@@ -1,0 +1,214 @@
+[
+  {
+    "id": "first-class", "title": "X-Men: First Class", "period": "1944 ve 1962", "kind": "film",
+    "summary": "Charles Xavier ile Erik Lehnsherr, Küba Füze Krizi sırasında aynı ekibi kurar ve farklı yollar seçer.",
+    "story": [
+      "Erik’in gücü, Nazi kampında annesinden koparıldığında ortaya çıkar. Yıllar sonra, Sebastian Shaw’un peşindeyken Charles’la tanışır. Charles ve Erik, başka mutantları bulup eğitir. Shaw’un insanlığı bir nükleer savaşa sürükleme planını durdurmak için yan yana savaşırlar.",
+      "Erik, Shaw’u öldürür ve kendilerine ateş açan filoya misilleme yapmak ister. Charles aldığı yara sonucu yürüyemez. Raven, Erik’i takip eder. Charles ise okuluyla, iki tarafın birlikte yaşayabileceği fikrini savunur. Eski X-Men ekibindeki dostluk da düşmanlık da bu ayrılıktan gelir."
+    ],
+    "related": ["x-men", "days-of-future-past"],
+    "sources": [{"label":"20th Century Studios • First Class","url":"https://www.20thcenturystudios.com/movies/x-men-first-class"}]
+  },
+  {
+    "id": "origins-wolverine", "title": "X-Men Origins: Wolverine", "period": "İlk tarih, 1970’lerin sonu", "kind": "film",
+    "summary": "Stryker, Logan’ın iskeletini adamantium ile kaplar. Logan bu geçmişin anılarını kaybeder.",
+    "story": [
+      "Logan ve kardeşi Victor farklı savaşlarda birlikte hayatta kalır. Stryker onları gizli ekibine alır. Logan, ekibin yöntemleri yüzünden ayrılır, fakat Victor’la hesaplaşabilmek için sonunda Stryker’ın kendisine sunduğu Weapon X deneyini kabul eder.",
+      "Adamantium Logan’ı çok daha zor durdurulur hale getirir. Stryker’ın silahından çıkan adamantium mermiler de Logan’ın anılarını siler. X-Men, yıllar sonra Logan’ı geçmişini ararken bulur. Filmin Wade Wilson yorumu ise Deadpool 2’nin jeneriğinde Wade’in geçmişe dönüp kendi eski sinema hikâyesini bozduğu sahneye malzeme olur."
+    ],
+    "related": ["x2", "deadpool-2"],
+    "sources": [{"label":"20th Century Studios • Origins","url":"https://www.20thcenturystudios.com/movies/x-men-origins-wolverine/"}]
+  },
+  {
+    "id": "x-men", "title": "X-Men", "period": "İlk tarih, modern dönem", "kind": "film",
+    "summary": "Logan ile Rogue, Xavier’ın okuluyla ve Magneto’nun mutant kayıt baskısına karşı planıyla tanışır.",
+    "story": [
+      "Rogue, dokunduğu kişilerin gücünü ve yaşam enerjisini çektiğini fark edince evden kaçar. Hafızasının büyük bölümünü kaybetmiş Logan’la karşılaşır. Xavier’ın okulu ikisine de kalacak yer sunar. Cyclops, Jean ve Storm, okulun dışında X-Men olarak çalışır.",
+      "Magneto, mutantları kayıt altına alma çağrısına dünya liderlerini zorla mutanta dönüştürerek karşılık vermek ister. Makineyi çalıştırabilmek için Rogue’u kullanır. Xavier’ın öğrencileri onu kurtarır. Film, Xavier ile Magneto’nun aynı insanlara yardım etmek isterken yöntemleri yüzünden nasıl karşı karşıya geldiğini gösterir."
+    ],
+    "related": ["first-class", "x2"],
+    "sources": [{"label":"Disney+ • Doomsday seçkisi","url":"https://www.disneyplus.com/explore/articles/countdown-to-avengers-doomsday"}]
+  },
+  {
+    "id": "x2", "title": "X2", "period": "İlk tarih, X-Men sonrası", "kind": "film",
+    "summary": "Stryker, Nightcrawler ve Cerebro üzerinden mutantlara savaş açınca Xavier ile Magneto geçici olarak birleşir.",
+    "story": [
+      "Zihni kontrol edilen Nightcrawler, başkana saldırır. Stryker bunu kullanarak Xavier’ın okuluna baskın düzenler ve Xavier’ı ele geçirir. Xavier’ı Cerebro’yla bütün mutantları öldürmeye zorlamak ister. Logan da Weapon X’in yürütüldüğü yere döner.",
+      "Magneto, Xavier’ı kurtarmak için ekiple işbirliği yapar, fakat fırsat bulan taraf olunca silahı insanlara çevirir. Jean, baraj yıkıldığında ekibin kaçabilmesi için geride kalır. Alkali Lake’te yaşananlar hem Jean’in Phoenix hikâyesini hem de Logan’ın sonraki kaybını hazırlar."
+    ],
+    "related": ["origins-wolverine", "last-stand"],
+    "sources": [{"label":"Disney+ • Doomsday seçkisi","url":"https://www.disneyplus.com/explore/articles/countdown-to-avengers-doomsday"}]
+  },
+  {
+    "id": "last-stand", "title": "X-Men: The Last Stand", "period": "İlk tarih, X2 sonrası", "kind": "film",
+    "summary": "Bir mutant tedavisi duyurulurken Jean Phoenix olarak döner ve Logan ekibi korumak için onu öldürmek zorunda kalır.",
+    "story": [
+      "Bir tedavi mutantların güçlerini elinden alabiliyor. Beast, bunu bir devlet görevlisi olarak öğrenir. Rogue kendi gücüyle baş etmek için tedaviyi düşünürken Magneto programı bir silah olarak görüp Alcatraz’a saldırmaya hazırlanır.",
+      "Jean hayattadır ve Phoenix tarafını kontrol edemez. Scott ve Charles ölür. Logan, Jean’e yaklaşabilen son kişi olduğunda onu durdurur. Jenerik, Charles’ın bilincinin başka bir bedende yaşadığına işaret eder. Logan’ın Jean’i kaybetmesi The Wolverine’in başlangıç noktasıdır."
+    ],
+    "related": ["the-wolverine", "days-of-future-past"],
+    "sources": [{"label":"20th Century Studios • The Last Stand","url":"https://www.20thcenturystudios.com/movies/x-men-the-last-stand"}]
+  },
+  {
+    "id": "the-wolverine", "title": "The Wolverine", "period": "İlk tarih, The Last Stand sonrası", "kind": "film",
+    "summary": "Logan, Jean’in ölümünden sonra Japonya’ya gider. Sonrasında Charles ve Erik onu gelişen Trask tehdidine karşı uyarır.",
+    "story": [
+      "Jean’in ölümünden sonra yalnızlaşan Logan, Nagasaki’de hayatını kurtardığı Yashida’ya veda etmek için Japonya’ya gider. Yashida, Logan’ın iyileşme gücüyle kendi hayatını uzatmak ister. Logan zorlandığında Mariko ve Yukio’yla kurduğu bağlar yeniden bir amaç bulmasına yardım eder.",
+      "Japonya’dan iki yıl sonra bir havaalanında Erik ve hayatta olan Charles onu durdurur. Mutantları hedef alan yeni bir silahtan söz ederler. Ekranda Trask Industries görünür. Bundan sonraki Sentinel kuşatması Days of Future Past’in açılışında görülecektir."
+    ],
+    "related": ["last-stand", "days-of-future-past"],
+    "sources": [{"label":"20th Century Studios • The Wolverine","url":"https://www.20thcenturystudios.com/movies/the-wolverine"},{"label":"Havaalanı sahnesi","url":"https://www.cinemablend.com/new/What-Going-End-Credits-Wolverine-38743.html"}]
+  },
+  {
+    "id": "days-of-future-past", "title": "X-Men: Days of Future Past", "period": "1973 ve iki ayrı 2023", "kind": "film",
+    "summary": "Sentineller’in kazandığı gelecekten Logan’ın bilinci 1973’e gider ve Raven’ın kararı tarihi değiştirir.",
+    "story": [
+      "2023’te Sentineller mutantları ve onlara yardım eden insanları avlar. Bu gelecekte Raven, 1973’te Bolivar Trask’ı öldürmüş ve yakalanmıştır. Onun biyolojisini inceleyenler, karşılaştıkları mutantlara uyum sağlayabilen Sentineller üretir. Kitty, Logan’ın bilincini geçmişteki bedenine yollar.",
+      "Logan genç Charles ile Erik’i yeniden bir araya getirmeye çalışır. Raven, Beyaz Saray’daki çatışmada başkanı kurtarıp Trask’ı öldürmekten vazgeçer. Logan başka bir 2023’e uyanır. Orada Scott ile Jean hayattadır. Bu sonuç Fox geçmişinde ikinci bir çizginin açıldığını gösterir."
+    ],
+    "related": ["first-class", "apocalypse", "dark-phoenix"],
+    "sources": [{"label":"20th Century Studios • Days of Future Past","url":"https://www.20thcenturystudios.com/movies/x-men-days-of-future-past"},{"label":"Simon Kinberg’in söyleşisi","url":"https://www.denofgeek.com/movies/simon-kinberg-interview-writing-x-men-days-of-future-past/"}]
+  },
+  {
+    "id": "apocalypse", "title": "X-Men: Apocalypse", "period": "Değişen tarih, 1983", "kind": "film",
+    "summary": "1973’te değişen tarihte genç Jean, Scott ve diğer mutantlar ilk kez birlikte büyük bir tehdide karşı savaşır.",
+    "story": [
+      "Antik mutant En Sabah Nur yeniden uyanınca Erik’i de yanına çeker. Xavier’a ulaşmak ister ve okulun gençleri onun planına müdahale eder. Jean’in açığa çıkardığı güç savaşın sonucunu değiştirir. Genç ekibi artık ilk üçlemedeki geçmişinden farklı bir yolda görürüz.",
+      "Stryker’ın tesisinde bu tarihin Weapon X’i olarak Logan’ı görürüz. Jean, kaçmasına yardım edip ona ulaşabileceği bir anı verir. Aynı karakterlerin farklı tarihlerde benzer biçimde karşılaşması, 1973’teki değişimin her şeyi baştan silmediğini gösterir."
+    ],
+    "related": ["days-of-future-past", "dark-phoenix"],
+    "sources": [{"label":"20th Century Studios • Apocalypse","url":"https://family.20thcenturystudios.com/movies/x-men-apocalypse"}]
+  },
+  {
+    "id": "dark-phoenix", "title": "Dark Phoenix", "period": "Değişen tarih, 1992", "kind": "film",
+    "summary": "Jean’in gücü bir uzay görevi sırasında değişir ve Phoenix hikâyesi bu tarihte farklı bir sonuç alır.",
+    "story": [
+      "X-Men bir uzay mekiğini kurtarmaya giderken Jean kendisine yönelen enerjiyi içine çeker. Bu güç büyüdükçe Charles’ın bastırdığı çocukluk anıları geri gelir. Jean’in kontrolden çıktığı sırada Raven hayatını kaybeder. Ekip, Jean’in başına gelenle nasıl yüzleşeceği konusunda ayrılır.",
+      "İlk tarihte Jean’i durdurma kararını Logan veriyordu. Bu hikâyede Jean kendi gücünün sonucunu üstlenir ve ekibi uzaylı saldırısından korur. Mutantların aynı kişileri tanıdığı ama farklı kararlar aldığı ikinci Fox tarihini okumak için bu sahneler yeterlidir."
+    ],
+    "related": ["apocalypse", "last-stand"],
+    "sources": [{"label":"20th Century Studios • Dark Phoenix","url":"https://www.20thcenturystudios.com/movies/dark-phoenix"}]
+  },
+  {
+    "id": "deadpool", "title": "Deadpool", "period": "Wade’in hattı, 2010’lar", "kind": "film",
+    "summary": "Wade Wilson’ın iyileşme gücü ve Vanessa’yla ilişkisi, daha sonra kendi dünyasını kurtarmak istemesinin zeminini kurar.",
+    "story": [
+      "Wade, kanserini tedavi edebileceğine inandığı bir programa katılır. Ajax’ın deneyleri iyileşme gücünü ortaya çıkarır ve bedeninde kalıcı izler bırakır. Wade, Vanessa’nın kendisini bu halde görmek istemeyeceğinden korkup yanına dönmeyi erteler.",
+      "Ajax’ın peşine düşerken Colossus ve Negasonic Teenage Warhead’le karşılaşır. Vanessa’yı kurtardığında maskesinin altında kalmaya ihtiyaç duymadığını fark eder. Anlatıda Wade’in evini kimlerin oluşturduğunu burada öğreniyoruz. Kendi dünyasını kaybetme ihtimali üçüncü filmde bu yüzden kişisel bir mesele."
+    ],
+    "related": ["deadpool-2", "deadpool-wolverine"],
+    "sources": [{"label":"20th Century Studios • Deadpool","url":"https://www.20thcenturystudios.com/movies/deadpool"}]
+  },
+  {
+    "id": "deadpool-2", "title": "Deadpool 2", "period": "Wade’in hattı, 2010’lar", "kind": "film",
+    "summary": "Wade, Vanessa’yı kaybeder ve Cable’ın cihazıyla kendi geçmişine müdahale eder.",
+    "story": [
+      "Vanessa’nın ölümü Wade’i X-Men’e yaklaştırır. Karşısına çıkan Russell, gelecekte Cable’ın ailesini öldürecek bir mutanta dönüşebilir. Cable bu sonucu değiştirmek için geçmişe gelir. Wade, Russell’ın hayatını kurtararak onda şiddeti tetikleyecek kararı değiştirmeye çalışır.",
+      "Cable’ın cihazı onarıldığında Wade onu birkaç kez kullanır. Vanessa’yı ölümden kurtarır ve eski Weapon XI sahnesindeki Wade’e müdahale eder. Deadpool & Wolverine’in açılışında ise yolculuk Earth-616’daki Happy Hogan görüşmesine kadar uzanır."
+    ],
+    "related": ["origins-wolverine", "deadpool-wolverine"],
+    "sources": [{"label":"20th Century Studios • Deadpool 2","url":"https://www.20thcenturystudios.com/movies/deadpool-2"}]
+  },
+  {
+    "id": "deadpool-wolverine", "title": "Deadpool & Wolverine", "period": "Wade için 2024, TVA’da farklı tarihler", "kind": "film",
+    "summary": "Paradox, Earth-10005’in çözüldüğünü söyleyince Wade dünyasını kurtarmak için başka bir Wolverine bulur.",
+    "story": [
+      "Wade, 2018’de Earth-616’da Happy Hogan’a Avengers’a katılmak istediğini söyler. Altı yıl sonra kendi dünyasında TVA onu alır. Paradox, Logan’ın ölümünü gösterir ve ölen kişinin Earth-10005’in Anchor Being’i olduğunu söyler. Wade’in önüne dünyasını terk etme seçeneği konur.",
+      "Wade’in bulduğu Wolverine kendi X-Men’ini kaybetmiştir. Paradox ikisini Void’e yollar. Orada Cassandra Nova, Laura ve Gambit’le karşılaşırlar. Cassandra, Paradox’un Time Ripper’ını başka dünyaları da yok etmek için kullanmaya kalkınca Wade ve Logan birlikte cihazı durdurur.",
+      "TVA, Wade’in dünyasının toparlandığını gözlemler ve yeni Wolverine orada kalır. Logan’ın 2029’daki ölümü Wade’in ana hikâyesinden ileride gerçekleşir. TVA’nın zamana dışarıdan erişebilmesi iki olayı birbirine bağlar."
+    ],
+    "related": ["logan", "loki-2", "encore"],
+    "sources": [{"label":"Disney • çekim senaryosu","url":"https://assets.debut.disney.com/documents/Deadpool_Book_Single_Pages.pdf"}]
+  },
+  {
+    "id": "logan", "title": "Logan", "period": "2029", "kind": "film",
+    "summary": "Yaşlanan Logan, Laura’yı ve diğer çocukları korurken hayatını kaybeder. TVA bu ölümü Wade’e gösterir.",
+    "story": [
+      "Mutantların çoğu ortadan kaybolmuştur. Logan iyileşme gücünü yitirirken Charles’a bakar ve kendisinden alınan genetik malzemeyle yaratılmış Laura’yla tanışır. Laura, laboratuvardan kaçan diğer çocuklara ulaşmak için yardım ister.",
+      "Logan çocuklara kaçma fırsatı verirken ölümcül biçimde yaralanır. Laura onun mezarına bir X bırakır. Deadpool & Wolverine’de Paradox’un monitöründe gösterdiği ölüm budur. Wade’in kendi zamanında bulduğu Wolverine’in geçmişi ve kayıpları farklıdır."
+    ],
+    "related": ["deadpool-wolverine"],
+    "sources": [{"label":"20th Century Studios • Logan","url":"https://www.20thcenturystudios.com/movies/logan"}]
+  },
+  {
+    "id": "loki-1", "title": "Loki · 1. sezon", "period": "2012 sapmasından sonra, zamanın dışında", "kind": "dizi",
+    "summary": "Tesseract’la kaçan Loki’yi TVA alır. Sylvie’yle birlikte kurumun hangi zaman çizgilerini yaşattığını öğrenir.",
+    "story": [
+      "Endgame’de 2012 New York’una giden Avengers, Tesseract’ın Loki’nin eline geçmesini engelleyemez. Loki kaçınca TVA onu tutuklar. Mobius, başka bir Loki varyantının peşine düşmek için ondan yardım ister. Loki izlediği kayıtlardan kendi hayatının ana zaman çizgisinde nereye gideceğini öğrenir.",
+      "Sylvie ile Loki, budananların Void’e gönderildiğini ve TVA çalışanlarının da varyant olduğunu keşfeder. Kaleye ulaştıklarında He Who Remains, daha önceki bir multiverse savaşını anlatır. Sylvie onu öldürür. Dallar hızla çoğalırken Loki, kurumun ve arkadaşlarının başına ne geleceğini görmek için geri döner."
+    ],
+    "related": ["endgame", "loki-2", "deadpool-wolverine"],
+    "sources": [{"label":"D23 • Loki ve TVA’nın başlangıcı","url":"https://d23.com/lokis-mcu-origins-explained/"}]
+  },
+  {
+    "id": "loki-2", "title": "Loki · 2. sezon", "period": "TVA ve zaman dalları", "kind": "dizi",
+    "summary": "Temporal Loom dalları taşıyamaz hale gelince Loki, hepsini koruyabilmek için zamanın sonuna gider.",
+    "story": [
+      "Loki TVA içinde farklı zamanlara kaymaya başlar. Mobius, O.B. ve arkadaşları, çoğalan dallar Temporal Loom’u aşmadan bir çözüm arar. 19. yüzyıldan Victor Timely’yi getirirler. Loki aynı olayları tekrar yaşayarak düzeneğin sınırını anlamaya çalışır.",
+      "Loom’un Sacred Timeline dışındaki dalları silmek için tasarlandığını öğrenir. Loki düzeneği parçalar ve ölmeye başlayan dalları kendisi yaşatır. Dallar ağaca benzeyen bir yapıda toplanır. TVA da dalları budamak yerine He Who Remains’in varyantlarını ve tehditleri izlemeye yönelir. Encore’da Mobius, Casey ve O.B.’nin çarpışmaları takip edebilmesi bu döneme aittir."
+    ],
+    "related": ["loki-1", "quantumania", "encore"],
+    "sources": [{"label":"Marvel • Loki finalinden sahne","url":"https://www.youtube.com/watch?v=T-MUZP_rtzE"},{"label":"Yönetmen ve yapımcıyla final söyleşisi","url":"https://www.tvinsider.com/1111345/LOKI-SEASON-2-FINALE-QUESTIONS-ANSWERED-GOD-SEASON-3-CITADEL-SYLVIE-RAVONNA-ALIOTH/"}]
+  },
+  {
+    "id": "what-if", "title": "What If…?", "period": "İki alternatif zaman çizgisi", "kind": "dizi",
+    "summary": "Infinity Ultron ve Captain Carter’ın dallar ağacıyla karşılaşması, alternatif sonuçları görmemizi sağlar.",
+    "story": [
+      "1. sezonda bir Ultron varyantı, Vision’ın bedenini ele geçirir ve Infinity Stones’a ulaşır. Kendi evrenini yıktıktan sonra Watcher’ı fark eder. Age of Ultron’da Avengers’ın engellediği plan burada gerçekleştiği için aynı başlangıcın farklı bir dünyada nasıl bitebileceğini görürüz.",
+      "2. sezon finalinde Captain Carter, Watcher’la birlikte zaman dallarını andıran ağacı görür. Bu sahne, Loki’nin finalinde gördüğümüz yapıya görsel olarak bağlanır. Captain Carter’ın bu macerası kendi animasyon dalında ilerler."
+    ],
+    "related": ["age-of-ultron", "loki-2", "multiverse-of-madness"],
+    "sources": [{"label":"Disney+ • What If…?","url":"https://www.disneyplus.com/browse/entity-fc588cfe-ff2b-4a44-abbd-d76359ce778f"}]
+  },
+  {
+    "id": "first-steps", "title": "The Fantastic Four: First Steps", "period": "Earth-828, 1960’ları andıran bir dönem", "kind": "film",
+    "summary": "Fantastic Four, Galactus’un Franklin’i istemesiyle aileleri ve dünyaları için birlikte mücadele eder.",
+    "story": [
+      "Reed, Sue, Johnny ve Ben, kendilerine güç veren uzay yolculuğundan sonra Earth-828’in kahramanları olmuştur. Shalla-Bal, Galactus’un Dünya’ya geldiğini haber verir. Galactus, gezegeni bırakmasının karşılığında Reed ve Sue’nun henüz doğmamış çocuğunu ister.",
+      "Franklin doğduktan sonra aile, Dünya’yı taşımak yerine Galactus’u bir geçide sürüklemek zorunda kalır. Shalla-Bal onlara yardım eder. Franklin’in Sue’yu geri getirmesi, Galactus’un peşinde olduğu gücü görünür kılar. Dört yıl sonra Sue, Franklin’in yanında maskesini tutan Victor von Doom’u görür.",
+      "Earth-616’da New Avengers’ın gördüğü 4 amblemli gemi, bu hikâyeye girişimiz. Resmî Doomsday görüntüleri ailenin diğer kahramanlarla buluştuğunu gösteriyor. Geminin yolculuğu ve Doom’un Franklin’e ne yaptığı, yayımlanan parçaların bıraktığı sorular."
+    ],
+    "related": ["thunderbolts", "encore", "doomsday"],
+    "sources": [{"label":"Disney • First Steps basın dosyası","url":"https://press.disney.co.uk/press-kit/the-fantastic-four-first-steps-press-kit"},{"label":"Marvel • First Steps ve Doomsday","url":"https://www.youtube.com/watch?v=zgfeAFGjPLI"}]
+  },
+  {
+    "id": "encore", "title": "Avengers: Endgame · Encore", "period": "2026 yeniden gösterimi", "kind": "sahne",
+    "summary": "Loki Steve ve Peggy’ye ulaşır, Doom Banner’ı alır ve TVA çarpışan dünyaları takip eder.",
+    "story": [
+      "Yeniden gösterimin ek sahnesinde Steve ve Peggy’nin dansı bir kapı vuruşuyla kesilir. Kapıda, onlara yardım edebileceğini söyleyen Loki vardır. Başka bir sahnede Doom, Bruce Banner’a ulaşır ve onu alır. Steve ve Peggy’nin ziyaretiyle Banner görüntüsü ayrı sahnelerdir.",
+      "TVA’da Mobius, Casey ve O.B. önce Earth-10005 ile Earth-1127’nin çarpışmasını görür, ardından çok sayıda başka uyarı belirir. Başka bir ek görüntüde Iron Man’deki çekiç sesleri duyulur ve montaj maskeli Doom’la biter. 1127’nin kimliği ve çarpışmaları başlatan olay, gösterilen görüntülerde açık kalır."
+    ],
+    "related": ["endgame", "loki-2", "doomsday"],
+    "sources": [{"label":"Disney • Russo kardeşler yeni sahneleri anlatıyor","url":"https://thewaltdisneycompany.com/news/russo-brothers-avengers-endgame-doomsday/"},{"label":"TheWrap • dört ek sahne","url":"https://www.thewrap.com/creative-content/movies/whats-in-avengers-endgame-encore-new-footage-doomsday/"}]
+  },
+  {
+    "id": "brand-new-day-extended", "title": "Brand New Day · 4 Aralık ek kurgusu", "period": "4 Aralık 2026 gösterimi", "kind": "sahne",
+    "summary": "Strange ve Wong, evren çarpışmalarını ve bunları durdurabilecek kişilerin hedef alınmasını konuşur.",
+    "story": [
+      "Sanctum’da Strange ve Wong, evrenlerin çarpışmasını araştırır. Strange, bu çöküşe müdahale edebilecek kişilerin hedef alındığını söyler. Bruce Banner ve Carol Danvers’ın adı geçer. Ardından yeşil bir geçit açılır ve iki büyücüyü alır. Geçidi açan kişi kadrajda görünmez.",
+      "Diğer jenerik sahnesinde Damage Control yöneticisi Bill Metzger, Peter’ın daha önce yaptığı güç baskılayıcı çipi inceler. Bu sahne, ana MCU’daki Jean Grey ve mutantlara yapılan deneylerle devam eder. Strange ile Wong’un konuşması ise Doomsday’e uzanan incursion hikâyesine eklenir."
+    ],
+    "related": ["brand-new-day", "multiverse-of-madness", "encore"],
+    "sources": [{"label":"Variety • 4 Aralık kurgusundaki iki jenerik sahnesi","url":"https://au.variety.com/2026/film/global/spider-man-brand-new-day-doctor-strange-doom-x-men-43252/"}]
+  },
+  {
+    "id": "visionquest-stinger", "title": "VisionQuest · Wundagore jeneriği", "period": "Kasım 2026 yayını", "kind": "sahne",
+    "summary": "Wundagore’un enkazında Doom’un sözüyle Wanda gözlerini açar.",
+    "story": [
+      "Multiverse of Madness’ın sonunda Wanda, Wundagore’u yıkıp Darkhold’u yok eder. VisionQuest jeneriği o enkaza döner. Doom’un Wanda’ya seslendiğini ve Wanda’nın gözlerini açtığını görürüz. Bu sahne, Wanda’nın çocuklarının Vision’la buluşmasından sonra yayımlanan son parçadır.",
+      "Kevin Feige, Doomsday hazırlığı sırasında Wanda’nın bu kısa dönüşünü VisionQuest’e eklemeye karar verdiklerini anlattı. Olay listesindeki yerini buradan alıyor. Wanda’nın sonraki kararları ve karşılaşmanın sonuçları henüz bu yayımlanmış sahnede anlatılmıyor."
+    ],
+    "related": ["visionquest", "multiverse-of-madness", "doomsday"],
+    "sources": [{"label":"ABS-CBN • Kevin Feige ile söyleşi","url":"https://www.abs-cbn.com/entertainment/showbiz/movies-series/2026/12/9/marvel-studios-kevin-feige-on-wanda-s-end-tag-return-there-was-on-opportunity-due-to-doomsday-2002"},{"label":"ScreenCrush • VisionQuest jeneriği","url":"https://screencrush.com/visionquest-post-credits-scene-doomsday/"}]
+  },
+  {
+    "id": "doomsday", "title": "Avengers: Doomsday", "period": "Türkiye vizyonu 18 Aralık 2026", "kind": "tanıtım",
+    "summary": "Avengers, New Avengers, X-Men ve Fantastic Four, Doctor Doom’un gölgesinde karşılaşıyor.",
+    "story": [
+      "Disney üç evrenden kahramanların karşı karşıya geldiğini açıkladı. Resmî kliplerde Thor ile Steve birlikte görülüyor. X-Mansion’da iki ekibin birbirine güvenmediği bir karşılaşma var. Fantastic Four da resmî görüntülerde diğer kahramanlarla yan yana geliyor.",
+      "TVA’nın izlediği çarpışmalar, Strange’in uyarısı ve Doom’un yayımlanmış sahnelerde Banner, Franklin ve Wanda’ya ulaşması, filmin öncesinde görebildiğimiz olaylar. Çarpışmaları başlatan olay, kullanılan evrenlerin tüm kimlikleri ve bu sahnelerin birbirine göre tam sırası henüz açıklanmadı."
+    ],
+    "related": ["encore", "first-steps", "brand-new-day-extended"],
+    "sources": [{"label":"Disney Türkiye • vizyon ve fragman","url":"https://www.disney.com.tr/filmler/avengers-doomsday"},{"label":"Marvel • X-Mansion klibi","url":"https://www.youtube.com/watch?v=qfp8ZMglYvQ"},{"label":"Marvel • Thor ve Steve klibi","url":"https://www.youtube.com/watch?v=Grd_L0JjeOk"}]
+  }
+]
