@@ -1,6 +1,6 @@
 /* Hallmark · shape: time reel · genre: atmospheric · theme: custom · job: listen · idea: "Loki’s threads bind six moments under Doom’s cloak." · vibe: "a luminous thread through the multiverse"
  * paper: oklch(14% 0.01 168) · accent: oklch(85% 0.15 159) · display: Archivo · body: Manrope · hero: full cover and film reel · nav: floating mast · footer: credits · imagery: photographs · signature: a time branch with six film frames
- * axes: dark/display-condensed/chromatic-green · posture: restrained · hero-review: ship · 2 findings · 2 resolved · contrast: pass · fold: pass · v2.0.0 */
+ * copy: verbatim (film summaries and date ranges from the Turkish catalogue) · axes: dark/display-condensed/chromatic-green · posture: restrained · hero-review: ship · 2 findings · 2 resolved · contrast: pass · fold: pass · v2.0.0 */
 /* Hallmark · pre-emit critique: P5 H5 E4 S4 R4 V5 · weakest: R, the six frames switch to a touch track on compact screens */
 :root {
   --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px;
@@ -123,15 +123,15 @@ h1 { font-size: clamp(84px,min(8.8vw,14.6svh),146px); font-weight: 865; font-str
 .node::after { width: 6px; height: 6px; background: var(--color-ink) }
 .frame {
   aspect-ratio: 1.44; position: relative; isolation: isolate; overflow: hidden; border-radius: var(--radius);
-  display: flex; align-items: flex-end; padding: clamp(var(--space-sm),1.15vw,20px);
+  display: flex; align-items: flex-end; transition: transform .38s var(--ease-out); padding: clamp(var(--space-sm),1.15vw,20px);
 }
 .frame img,.frame::before,.frame::after { content: ''; position: absolute; inset: 0; z-index: -1; border-radius: inherit }
-.frame img { z-index: -2; object-position: 50% 24%; transition: transform .55s var(--ease-out) }
+.frame img { z-index: -2; object-position: 50% 24% }
 .frame::before { background: linear-gradient(to top,var(--shade),color-mix(in oklab,var(--shade) 74%,transparent) 34%,transparent 80%) }
 .frame::after { border: 1px solid var(--color-rule) }
 .caption { font: 800 clamp(.96rem,9.6cqi,1.4rem)/1.1 var(--font-display); font-stretch: 94%; letter-spacing: -.025em }
 .caption span { display: block; margin-bottom: var(--space-2xs); font-size: .83rem; color: var(--color-accent); letter-spacing: .02em }
-.reel-link:is(:hover,:focus-visible) img { transform: scale(1.08) }
+.reel-link:is(:hover,:focus-visible) .frame { transform: translateY(-5px) }
 .reel-link:is(:hover,:focus-visible,[aria-current]) .frame::after { border-color: var(--color-accent) }
 .reel-link:is(:hover,:focus-visible,[aria-current]) .node::before { background: var(--color-accent); outline: 1px solid var(--color-accent); outline-offset: 5px }
 .reel-link:is(:hover,:focus-visible,[aria-current]) .node::after { background: var(--color-paper) }
@@ -205,7 +205,7 @@ h1 { font-size: clamp(84px,min(8.8vw,14.6svh),146px); font-weight: 865; font-str
   backdrop-filter: blur(20px); border-bottom: 1px solid var(--color-rule)
 }
 .chapter {
-  display: grid; gap: clamp(48px,6vw,96px); grid-template-columns: minmax(0,32%) minmax(0,1fr);
+  display: grid; gap: clamp(48px,6vw,var(--space-3xl)); grid-template-columns: minmax(0,32%) minmax(0,1fr);
   padding-block: var(--space-2xl);
 }
 .guide { align-self: start; position: sticky; top: calc(var(--topbar) + var(--space-lg)) }
@@ -220,7 +220,7 @@ h1 { font-size: clamp(84px,min(8.8vw,14.6svh),146px); font-weight: 865; font-str
 }
 .chapter-lead p { margin-top: var(--space-md); color: var(--color-ink-2); line-height: 1.68; max-width: 45ch }
 .tracks { margin-block: var(--space-lg); border-top: 1px solid var(--color-rule) }
-.tracks a,.steps,.steps button,.track h3,.reader-bar,.return,.context,.related-link,.pager { display: flex; align-items: center }
+.tracks a,.steps,.steps button,.track-head,.reader-bar,.return,.context,.related-link,.pager { display: flex; align-items: center }
 .tracks a { gap: var(--space-sm); font-size: 1rem; color: var(--lane); min-height: 50px; font-weight: 800; border-bottom: 1px solid var(--color-rule) }
 .tracks span { font-size: .875rem; color: var(--color-muted); font-weight: 500; margin-left: auto; white-space: nowrap }
 .tracks svg { width: 16px }
@@ -232,20 +232,21 @@ h1 { font-size: clamp(84px,min(8.8vw,14.6svh),146px); font-weight: 865; font-str
 .steps button:hover,.reader-bar a:hover,details a:hover,.credits a:hover,.pager a:hover { color: var(--color-accent) }
 .track { position: relative; padding-left: var(--rail); margin-left: var(--space-sm) }
 .track + .track { padding-top: var(--space-2xl) }
-.track h3 { gap: var(--space-sm); color: var(--lane); font: 800 1.14rem/1.25 var(--font-body); padding-block: var(--space-sm) }
-.track h3 span { color: var(--color-muted); font-size: .875rem; font-weight: 500 }
-.track h3,.moment,.stingers { position: relative }
-.track h3::before,.moment::before,.stingers::before {
+.track-head { gap: var(--space-sm); color: var(--lane); font: 800 1.14rem/1.25 var(--font-body); padding-block: var(--space-sm) }
+.track-head h3 { font: inherit; scroll-margin-top: var(--space-md) }
+.track-head span { color: var(--color-muted); font-size: .875rem; font-weight: 500 }
+.track-head,.moment,.stingers { position: relative }
+.track-head::before,.moment::before,.stingers::before {
   content: ''; position: absolute; left: calc(-1 * var(--rail)); width: 1px; top: 0; bottom: 0;
   background: color-mix(in oklab, var(--lane) 44%,transparent);
 }
-.track h3::before { top: 50% }
+.track-head::before { top: 50% }
 .moment:last-child::before { bottom: 50% }
-.track h3::after,.moment::after {
+.track-head::after,.moment::after {
   content: ''; position: absolute; left: calc(-1 * var(--rail)); width: 10px; height: 10px;
   background: var(--color-paper); border: 1px solid var(--lane); border-radius: 50%; top: 50%; transform: translate(-50%,-50%);
 }
-.track h3::after,.moment:is(:target,:hover,:focus-within)::after { background: var(--lane); outline: 1px solid var(--lane); outline-offset: 4px }
+.track-head::after,.moment:is(:target,:hover,:focus-within)::after { background: var(--lane); outline: 1px solid var(--lane); outline-offset: 4px }
 .moment { border-bottom: 1px solid var(--color-rule) }
 .open-event {
   display: grid; grid-template-columns: minmax(0,34%) minmax(0,1fr); align-items: center;
@@ -278,7 +279,8 @@ details a { width: 100%; padding-block: var(--space-xs) }
 
 /* Reader */
 @view-transition { navigation: auto }
-::view-transition-group(*) { animation-duration: .34s; animation-timing-function: var(--ease-out) }
+::view-transition { pointer-events: none }
+::view-transition-group(*) { animation-duration: .28s; animation-timing-function: var(--ease-out) }
 .reader { padding-top: var(--topbar) }
 .reader-bar { padding-block: var(--space-lg); font-size: .9rem; font-weight: 700 }
 .reader-bar > span { display: flex; align-items: center; gap: var(--space-md); color: var(--color-muted) }
@@ -288,7 +290,7 @@ details a { width: 100%; padding-block: var(--space-xs) }
 .share-result { position: absolute; white-space: nowrap; right: 100%; top: 50%; transform: translateY(-50%); background: var(--color-paper); font-size: .88rem }
 .spread {
   display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr);
-  gap: clamp(48px,5vw,92px); padding-bottom: var(--space-3xl); align-items: start;
+  gap: clamp(48px,6vw,var(--space-3xl)); padding-bottom: var(--space-3xl); align-items: start;
 }
 .spread figure { position: sticky; top: calc(var(--topbar) + var(--space-xl)) }
 .still { aspect-ratio: 1.5; max-height: 65svh }
@@ -321,7 +323,7 @@ figcaption { color: var(--color-muted); margin-top: var(--space-sm); font-size: 
 @media(max-width: 75rem) {
   .open-event { grid-template-columns: minmax(0,30%) minmax(0,1fr); gap: var(--space-md) }
   .scene { aspect-ratio: 1.28 }
-  .track h3 { flex-wrap: wrap }
+  .track-head { flex-wrap: wrap }
 }
 @media(max-width: 60rem) {
   .chapter,.spread { grid-template-columns: minmax(0,1fr) }
@@ -331,10 +333,10 @@ figcaption { color: var(--color-muted); margin-top: var(--space-sm); font-size: 
   .chapter-lead p,.reading,.spread figure { max-width: 68ch }
   .chapter-lead h2 { font-size: 3.5rem }
   .tracks { margin-bottom: var(--space-sm) }
-  .steps { position: sticky; top: calc(var(--topbar) - 1px); background: var(--color-paper); z-index: 2; padding-block: var(--space-xs); border-bottom: 1px solid var(--color-rule) }
+  .steps { margin-inline: calc(-1 * var(--gutter)); padding-inline: var(--gutter); position: sticky; top: calc(var(--topbar) - 1px); background: var(--color-paper); z-index: 2; padding-block: var(--space-xs); border-bottom: 1px solid var(--color-rule) }
   .steps b { display: block }
   .steps button span { display: none }
-  .track h3,.moment,.stingers { scroll-margin-top: 64px }
+  .track-head h3,.moment,.stingers { scroll-margin-top: 64px }
   .scene { aspect-ratio: 1.6 }
   .spread { gap: var(--space-lg); justify-items: center }
   .spread figure { position: static; width: 100% }
@@ -351,9 +353,9 @@ figcaption { color: var(--color-muted); margin-top: var(--space-sm); font-size: 
   .chapter-lead h2 { font-size: clamp(2.4rem,10.5vw,3.4rem) }
   .chapter-lead img { object-position: 50% 20% }
   .track { margin-left: var(--space-xs) }
-  .track h3 { gap: var(--space-xs); padding-block: var(--space-lg) var(--space-sm) }
-  .track h3 span { font-size: .8125rem }
-  .track h3::before,.track h3::after { top: calc(50% + 6px) }
+  .track-head { gap: var(--space-xs); padding-block: var(--space-lg) var(--space-sm) }
+  .track-head span { font-size: .8125rem }
+  .track-head::before,.track-head::after { top: calc(50% + 6px) }
   .open-event { grid-template-columns: minmax(0,1fr); padding-block: var(--space-lg); gap: var(--space-md) }
   .scene { aspect-ratio: 1.92 }
   .moment .icon { top: calc(var(--space-lg) + var(--space-xs)); right: var(--space-xs); background: color-mix(in oklab,var(--shade) 78%,transparent); color: var(--color-ink) }
@@ -391,7 +393,7 @@ dialog[open] { animation: slide .28s var(--ease-out) }
 @keyframes slide { from { opacity: .75; transform: translateY(12px) } }
 .panel { padding: 0 var(--space-lg) var(--space-lg) }
 .panel header,.panel nav > *,.panel label { display: flex; gap: var(--space-md); align-items: center }
-.panel header { position: sticky; top: 0; background: var(--color-well); padding-block: var(--space-md); z-index: 1 }
+.panel header { position: sticky; top: 0; color: var(--color-ink); background: var(--color-well); padding-block: var(--space-md); z-index: 1 }
 .panel h2 { flex: 1; font-size: 1.65rem; letter-spacing: -.03em }
 .panel nav > * { width: 100%; text-align: left; min-height: 54px; border-bottom: 1px solid var(--color-rule); font-weight: 800; padding-block: var(--space-sm) }
 .panel nav > :last-child { border: none }
@@ -399,13 +401,13 @@ dialog[open] { animation: slide .28s var(--ease-out) }
 .panel nav img { width: 24%; aspect-ratio: 1.8; height: auto; border-radius: var(--radius) }
 .panel small { display: block; color: var(--color-muted); font-size: .8125rem; font-weight: 500; margin-top: var(--space-2xs) }
 .panel .related-link:hover,.panel nav > :hover { color: var(--lane) }
-.panel label { padding-inline: var(--space-md); background: var(--color-paper); border: 1px solid var(--color-muted); border-radius: var(--radius) }
+.panel label { color: var(--color-ink); padding-inline: var(--space-md); background: var(--color-paper); border: 1px solid var(--color-muted); border-radius: var(--radius) }
 .panel label:focus-within { border-color: var(--color-accent) }
 .panel input { width: 100%; min-width: 0; height: 52px; font-size: 1rem; color-scheme: dark }
 .panel input::placeholder { color: var(--color-muted) }
 .panel input:focus-visible { outline: none }
 .panel label:has(:focus-visible) { outline: 2px solid var(--color-focus); outline-offset: 2px }
-.panel .status:not(:empty) { color: var(--color-ink-2); margin-block: var(--space-md); font-size: .94rem }
+.panel .status:not(:empty) { font-variant-numeric: tabular-nums; color: var(--color-ink-2); margin-block: var(--space-md); font-size: .94rem }
 .panel .related-link { border-bottom: 1px solid var(--color-rule) }
 @media(max-width: 40rem) {
   .panel { padding-inline: var(--space-md) }
@@ -420,3 +422,31 @@ dialog[open] { animation: slide .28s var(--ease-out) }
 .sound[aria-pressed=true] i:nth-child(even) { animation-delay: -.65s }
 .sound[aria-pressed=true] i:nth-child(3) { animation-delay: -.25s }
 @keyframes note { from { transform: scaleY(.35) } to { transform: scaleY(1.3) } }
+
+/* Each fork follows one story across the map. */
+.thread {
+  display: flex; position: relative; align-items: center; justify-content: space-between;
+  min-height: 44px; gap: var(--space-md); color: var(--color-ink-2);
+  font-size: .935rem; margin: 0 0 var(--space-lg) var(--space-xs); line-height: 1.5;
+}
+.thread::before {
+  content: ''; position: absolute; width: calc(var(--rail) - 3px); height: calc(50% + var(--space-xl));
+  bottom: 50%; left: calc(-1 * var(--rail) - var(--space-xs));
+  border: solid var(--lane); border-width: 0 0 1px 1px; border-bottom-left-radius: 22px; opacity: .62;
+}
+.thread strong { color: var(--lane); margin-left: var(--space-2xs); font-weight: 800 }
+.thread svg { color: var(--lane); transform: rotate(-45deg); width: 18px; margin-right: var(--space-sm) }
+.thread:hover strong { text-decoration: underline; text-underline-offset: .2em }
+.moment:has(.thread) .open-event { padding-bottom: var(--space-md) }
+.track.tva::after,.track.fantastic::after {
+  content: ''; position: absolute; height: 54px; bottom: calc(100% - 23px); left: 0; right: -40%;
+  border-top: 1px solid var(--lane); border-left: 1px solid var(--lane); border-top-left-radius: 60px;
+  mask-image: linear-gradient(90deg,var(--shade),transparent 92%);
+}
+.track.tva::after { right: auto; height: 68px; width: var(--rail); transform: scaleX(-1); left: calc(-1 * var(--rail)); bottom: calc(100% - 87px) }
+@media(max-width:40rem) {
+  .thread { margin-left: 0; font-size: .88rem }
+  .thread::before { left: calc(-1 * var(--rail)); width: calc(var(--rail) - var(--space-xs)) }
+  .track.fantastic::after { height: 24px; bottom: calc(100% - 35px) }
+  .track.tva::after { bottom: calc(100% - 99px) }
+}

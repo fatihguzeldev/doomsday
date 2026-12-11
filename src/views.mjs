@@ -103,6 +103,7 @@ function saveButton(entry) {
 
 function eventRow(id, model) {
   const entry = model.stories.get(id);
+  const [target, prompt] = model.threads[id] ?? [];
   return `<li class="moment" id="olay-${id}">
     <a class="open-event" href="${permalink(id)}">
       <div class="scene" style="view-transition-name: scene-${id}">${photo(model, id)}</div>
@@ -113,6 +114,9 @@ function eventRow(id, model) {
       </div>
     </a>
     ${saveButton(entry)}
+    ${target ? `<a class="thread ${model.placement.get(target).lane}" href="#olay-${target}">
+      <span>${esc(prompt)} <strong>${esc(model.stories.get(target).title)}</strong></span>
+      ${icon('down')}</a>` : ''}
   </li>`;
 }
 
@@ -141,7 +145,7 @@ function chapterView(chapter, i, model) {
     </div>
     <div class="events">
       ${tracks.map(([lane, ids]) => `<section class="track ${lane}" aria-labelledby="title-${id} ${id}-${lane}">
-        <h3 id="${id}-${lane}">${model.lanes[lane].title}<span>${model.lanes[lane].world}</span></h3>
+        <div class="track-head"><h3 id="${id}-${lane}">${model.lanes[lane].title}</h3><span>${model.lanes[lane].world}</span></div>
         ${id === 'esik' && lane === 'earth' ? '<h4 class="stingers" id="jenerik">Jenerik sonrası</h4>' : ''}
         <ol>${ids.map(eventId => eventRow(eventId, model)).join('')}</ol>
       </section>`).join('')}

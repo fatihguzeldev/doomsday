@@ -1,6 +1,6 @@
 import { cp, mkdir, readFile, rm, stat, writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
-import { chapters, lanes } from '../src/timeline.mjs';
+import { chapters, lanes, threads } from '../src/timeline.mjs';
 import { homePage, storyPage } from '../src/views.mjs';
 
 const root = new URL('../', import.meta.url);
@@ -53,7 +53,12 @@ for (const [id, still] of Object.entries(stills)) {
 if (!stills.hero) throw new Error('Kapak görseli eksik');
 
 const order = [...placement.keys()];
-const model = { chapters, lanes, stories, stills, placement, order, covers };
+for (const [start, [end, prompt]] of Object.entries(threads)) {
+  if (!prompt || !stories.get(start)?.related.includes(end) || order.indexOf(start) >= order.indexOf(end)) {
+    throw new Error(`Geçersiz geçiş: ${start} → ${end}`);
+  }
+}
+const model = { chapters, lanes, stories, stills, placement, order, covers, threads };
 if (!process.argv.includes('--check')) {
   await rm(output, { recursive: true, force: true });
   await mkdir(new URL('stills/', output), { recursive: true });
