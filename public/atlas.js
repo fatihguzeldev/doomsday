@@ -1,3 +1,4 @@
+import './library.js';
 document.documentElement.classList.add('js');
 
 const mast = document.querySelector('.mast');

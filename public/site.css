@@ -379,3 +379,38 @@ html:not(.js) .mast { position: absolute }
   }
   @keyframes advance { from { transform: scaleX(0) } to { transform: scaleX(1) } }
 }
+
+/* Quick access */
+html:has(dialog[open]) { overflow-y: hidden }
+dialog {
+  padding: 0; width: min(610px,92%); max-width: 100%; max-height: 80svh; overscroll-behavior: contain;
+  color: var(--color-ink); background: var(--color-well); border: 1px solid var(--color-rule); border-radius: 16px;
+}
+dialog::backdrop { background: color-mix(in oklab,var(--shade) 75%,transparent); backdrop-filter: blur(12px) }
+dialog[open] { animation: slide .28s var(--ease-out) }
+@keyframes slide { from { opacity: .75; transform: translateY(12px) } }
+.panel { padding: 0 var(--space-lg) var(--space-lg) }
+.panel header,.panel nav > *,.panel label { display: flex; gap: var(--space-md); align-items: center }
+.panel header { position: sticky; top: 0; background: var(--color-well); padding-block: var(--space-md); z-index: 1 }
+.panel h2 { flex: 1; font-size: 1.65rem; letter-spacing: -.03em }
+.panel nav > * { width: 100%; text-align: left; min-height: 54px; border-bottom: 1px solid var(--color-rule); font-weight: 800; padding-block: var(--space-sm) }
+.panel nav > :last-child { border: none }
+.panel nav svg { margin-left: auto; width: 19px }
+.panel nav img { width: 24%; aspect-ratio: 1.8; height: auto; border-radius: var(--radius) }
+.panel small { display: block; color: var(--color-muted); font-size: .8125rem; font-weight: 500; margin-top: var(--space-2xs) }
+.panel .related-link:hover,.panel nav > :hover { color: var(--lane) }
+.panel label { padding-inline: var(--space-md); background: var(--color-paper); border: 1px solid var(--color-muted); border-radius: var(--radius) }
+.panel label:focus-within { border-color: var(--color-accent) }
+.panel input { width: 100%; min-width: 0; height: 52px; font-size: 1rem; color-scheme: dark }
+.panel input::placeholder { color: var(--color-muted) }
+.panel input:focus-visible { outline-offset: var(--space-2xs) }
+.panel .status:not(:empty) { color: var(--color-ink-2); margin-block: var(--space-md); font-size: .94rem }
+.panel .related-link { border-bottom: 1px solid var(--color-rule) }
+@media(max-width: 40rem) {
+  .panel { padding-inline: var(--space-md) }
+  .panel header,.panel nav > *,.panel label { gap: var(--space-sm) }
+  .panel h2 { font-size: 1.35rem }
+  .panel .related-link { gap: var(--space-sm); font-size: .94rem }
+  .panel .related-link svg { display: none }
+  .panel input::placeholder { font-size: .86rem }
+}

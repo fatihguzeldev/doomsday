@@ -49,6 +49,7 @@ function shell(model, heading, description, content) {
   </div></header>
   <main id="icerik">${content}</main>
   ${footer(model)}
+  ${library(model)}
 </body>
 </html>`;
 }
@@ -203,4 +204,41 @@ export function storyPage(entry, model) {
       </div>
     </div>
   </article>`);
+}
+
+function library(model) {
+  const pictures = { earth: 'avengers', fox: 'deadpool-wolverine', tva: 'loki-2', fantastic: 'first-steps' };
+  return `<dialog id="library" aria-labelledby="panel-title">
+    <div class="panel">
+      <header>
+        <button class="icon" data-open="worlds" hidden aria-label="Evrenlere dön">${icon('back')}</button>
+        <h2 id="panel-title"></h2>
+        <button class="icon dismiss" aria-label="Kapat">${icon('close')}</button>
+      </header>
+      <nav data-panel="menu" hidden>
+        ${nav()}
+        <button data-open="chapters">Bölümler ${icon('list')}</button>
+      </nav>
+      <nav data-panel="worlds" hidden>
+        ${Object.entries(model.lanes).map(([key, lane]) => `<button data-open="${key}" class="${key}">
+          ${photo(model, pictures[key])}<span>${lane.title}<small>${lane.world}</small></span>${icon('next')}
+        </button>`).join('')}
+      </nav>
+      <nav data-panel="chapters" hidden>
+        ${model.chapters.map(({ id, title, lanes }, i) => `<a href="/#${id}"><img src="/chapters/${i+1}.webp" alt="">
+          <span>${number(i+1)} &nbsp; ${title}<small>${Object.values(lanes).flat().length} olay</small></span>${icon('next')}
+        </a>`).join('')}
+      </nav>
+      <label data-panel="search" hidden>${icon('search')}<input type="search" autocomplete="off" aria-label="Ara" placeholder="Yapım, karakter veya olay ara"></label>
+      <p class="status" role="status"></p>
+      <div class="hits"></div>
+      <template id="hit">
+        <a class="related-link">
+          <img loading="lazy" alt="">
+          <span><small></small><strong></strong></span>
+          ${icon('next')}
+        </a>
+      </template>
+    </div>
+  </dialog>`;
 }
