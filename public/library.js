@@ -52,7 +52,11 @@ function display() {
   hits.replaceChildren(...list.map(item => {
     const link = template.content.firstElementChild.cloneNode(true);
     link.href = `/olay/${item.id}/`;
-    link.querySelector('img').src = item.image;
+    const image = new Image();
+    image.loading = 'lazy';
+    image.alt = '';
+    image.src = item.image;
+    link.prepend(image);
     link.querySelector('strong').textContent = item.title;
     link.querySelector('small').textContent = [...new Set([worlds.get(item.lane), item.period])].join(' / ');
     return link;
@@ -67,10 +71,11 @@ async function openPanel(key) {
   panel.querySelectorAll('[data-panel]').forEach(section => { section.hidden = section.dataset.panel !== key; });
   status.textContent = '';
   hits.replaceChildren();
-  input.value = '';
+  if (key !== 'search') input.value = '';
   if (!panel.open) panel.showModal();
   panel.scrollTop = 0;
   (key === 'search' ? input : panel.querySelector('.dismiss')).focus({ preventScroll: true });
+  if (key === 'search') input.select();
   if (!isWorld && key !== 'saved' && key !== 'search') return;
 
   if (!catalog) {
@@ -105,7 +110,7 @@ document.addEventListener('click', event => {
       action.setAttribute('title', 'Yer imi sadece bu sayfa açıkken saklanacak.');
     }
     updateBookmarks();
-  } else if (event.target === panel || event.target.closest('#library a,.dismiss')) {
+  } else if (event.target === panel || event.target.closest('#library nav a,.dismiss')) {
     panel.close();
   }
 });

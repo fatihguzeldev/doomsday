@@ -234,7 +234,6 @@ function library(model) {
       <div class="hits"></div>
       <template id="hit">
         <a class="related-link">
-          <img loading="lazy" alt="">
           <span><small></small><strong></strong></span>
           ${icon('next')}
         </a>
