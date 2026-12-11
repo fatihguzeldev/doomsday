@@ -1,9 +1,9 @@
 {
   "hero": {
     "src": "/stills/hero.webp",
-    "alt": "Kapüşonlu ve metal maskeli Doctor Doom kollarını açıyor. Arkasından sarı bir ışık yükseliyor.",
-    "credit": "Marvel Studios / Disney",
-    "url": "https://movies.disney.com/avengers-doomsday"
+    "alt": "Doctor Doom, zırhının üstünde yeşil peleriniyle sisin içinden yürüyor.",
+    "credit": "Marvel Studios / TMDB",
+    "url": "https://image.tmdb.org/t/p/original/55LqZSCEruq8qxsjtOdyRtI5wLx.jpg"
   },
   "doomsday": {
     "src": "/stills/doomsday.webp",
