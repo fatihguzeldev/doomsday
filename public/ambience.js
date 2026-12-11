@@ -118,6 +118,7 @@ export function initAmbience(button) {
     const on = playing();
     button.setAttribute('aria-pressed', String(on));
     button.lastElementChild.textContent = on ? 'Ses açık' : 'Ses kapalı';
+    button.setAttribute('aria-label', button.lastElementChild.textContent);
     if (on && !interval) {
       schedule();
       interval = setInterval(schedule, 280);

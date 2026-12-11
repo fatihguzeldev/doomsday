@@ -54,7 +54,7 @@ function display() {
     link.href = `/olay/${item.id}/`;
     link.querySelector('img').src = item.image;
     link.querySelector('strong').textContent = item.title;
-    link.querySelector('small').textContent = worlds.get(item.lane) + ' / ' + item.period;
+    link.querySelector('small').textContent = [...new Set([worlds.get(item.lane), item.period])].join(' / ');
     return link;
   }));
 }
@@ -110,6 +110,11 @@ document.addEventListener('click', event => {
   }
 });
 document.addEventListener('keydown', event => {
+  if (panel.open && event.key === 'Escape') {
+    event.preventDefault();
+    event.stopPropagation();
+    panel.close();
+  }
   if (!panel.open && (event.key === '/' || (event.key === 'k' && (event.metaKey || event.ctrlKey)))) {
     event.preventDefault();
     openPanel('search');

@@ -14,7 +14,7 @@ function tools() {
   return `<div class="tools interactive">
     <button class="icon" data-open="search" aria-label="Ara">${icon('search')}</button>
     <button class="icon" data-open="saved" aria-label="Kaydettiklerim">${icon('bookmark')}</button>
-    <button class="sound" aria-label="Ortam sesi" aria-pressed="false"><span aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span>Ses kapalı</span></button>
+    <button class="sound" aria-label="Ses kapalı" aria-pressed="false"><span aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span>Ses kapalı</span></button>
     <button class="icon mobile" data-open="menu" aria-label="Menü">${icon('menu')}</button>
   </div>`;
 }
@@ -55,7 +55,7 @@ function shell(model, heading, description, content) {
 }
 
 function cover({ chapters, stills }) {
-  return `<section class="cover" aria-label="Doomsday">
+  return `<section class="cover" aria-label="Doomsday’e Giden Yol">
     <div class="poster"><img src="${stills.hero.src}" alt="${esc(stills.hero.alt)}" fetchpriority="high"></div>
     <div class="container intro">
       <h1><span>Doomsday’e</span> <span>Giden Yol</span></h1>
@@ -140,7 +140,7 @@ function chapterView(chapter, i, model) {
     </nav>
     </div>
     <div class="events">
-      ${tracks.map(([lane, ids]) => `<section class="track ${lane}" aria-labelledby="${id}-${lane}">
+      ${tracks.map(([lane, ids]) => `<section class="track ${lane}" aria-labelledby="title-${id} ${id}-${lane}">
         <h3 id="${id}-${lane}">${model.lanes[lane].title}<span>${model.lanes[lane].world}</span></h3>
         ${id === 'esik' && lane === 'earth' ? '<h4 class="stingers" id="jenerik">Jenerik sonrası</h4>' : ''}
         <ol>${ids.map(eventId => eventRow(eventId, model)).join('')}</ol>

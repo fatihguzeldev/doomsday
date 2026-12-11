@@ -138,7 +138,7 @@ h1 { font-size: clamp(84px,min(8.8vw,14.6svh),146px); font-weight: 865; font-str
 @media(max-width: 75rem) {
   .reel ol { gap: var(--space-sm) }
   .frame { aspect-ratio: 1.15 }
-  .caption { font-stretch: 82% }
+  .caption { font-stretch: 77% }
   .intro p { max-width: 45ch }
 }
 @media(max-width: 60rem) {
@@ -259,7 +259,7 @@ h1 { font-size: clamp(84px,min(8.8vw,14.6svh),146px); font-weight: 865; font-str
 .blurb p,.share-result { color: var(--color-ink-2) }
 .blurb p { text-wrap: pretty; line-height: 1.58; max-width: 52ch }
 .date,.context { color: var(--lane); font-size: .875rem; font-weight: 700 }
-.moment .icon { position: absolute; top: var(--space-lg); right: calc(-1 * var(--space-xs)); color: var(--color-muted) }
+.moment .icon { position: absolute; top: var(--space-lg); right: 0; color: var(--color-muted) }
 .moment .icon svg { width: 20px }
 .open-event:hover h4,.moment:target h4,.related-link:hover span { color: var(--lane) }
 [data-save][aria-pressed=true] svg,.tools .has-saved svg { color: var(--color-accent); fill: currentColor }
@@ -403,7 +403,8 @@ dialog[open] { animation: slide .28s var(--ease-out) }
 .panel label:focus-within { border-color: var(--color-accent) }
 .panel input { width: 100%; min-width: 0; height: 52px; font-size: 1rem; color-scheme: dark }
 .panel input::placeholder { color: var(--color-muted) }
-.panel input:focus-visible { outline-offset: var(--space-2xs) }
+.panel input:focus-visible { outline: none }
+.panel label:has(:focus-visible) { outline: 2px solid var(--color-focus); outline-offset: 2px }
 .panel .status:not(:empty) { color: var(--color-ink-2); margin-block: var(--space-md); font-size: .94rem }
 .panel .related-link { border-bottom: 1px solid var(--color-rule) }
 @media(max-width: 40rem) {
