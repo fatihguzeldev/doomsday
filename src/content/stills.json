@@ -1,0 +1,422 @@
+{
+  "hero": {
+    "src": "/stills/hero.webp",
+    "alt": "Kapüşonlu ve metal maskeli Doctor Doom kollarını açıyor. Arkasından sarı bir ışık yükseliyor.",
+    "credit": "Marvel Studios / Disney",
+    "url": "https://movies.disney.com/avengers-doomsday"
+  },
+  "doomsday": {
+    "src": "/stills/doomsday.webp",
+    "alt": "Fantastic Four, New Avengers ve Sam Wilson’ın ekibi aynı salonda.",
+    "credit": "Marvel Studios / Disney",
+    "url": "https://movies.disney.com/avengers-doomsday"
+  },
+  "first-avenger": {
+    "src": "/stills/first-avenger.webp",
+    "alt": "Steve Rogers, HYDRA üssünde askerlerin arasında Captain America kalkanıyla.",
+    "credit": "Marvel Studios / Disney",
+    "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+  },
+  "iron-man": {
+    "src": "/stills/iron-man.webp",
+    "alt": "Tony Stark atölyesinde avucuna taktığı itici sistemi deniyor.",
+    "credit": "Marvel Studios / Disney",
+    "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+  },
+  "avengers": {
+    "src": "/stills/avengers.webp",
+    "alt": "Altı Avenger, Chitauri saldırısı sırasında New York’ta yan yana duruyor.",
+    "credit": "Marvel Studios / Disney",
+    "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+  },
+  "civil-war": {
+    "src": "/stills/civil-war.webp",
+    "alt": "Steve Rogers ve ekibi, Leipzig Havalimanı’nda Tony Stark’ın ekibine doğru koşuyor.",
+    "credit": "Marvel Studios / Disney",
+    "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+  },
+  "infinity-war": {
+    "src": "/stills/infinity-war.webp",
+    "alt": "Thanos ile Iron Man Titan’da karşı karşıya.",
+    "credit": "Marvel Studios / Disney",
+    "url": "https://www.disneyplus.com/explore/articles/countdown-to-avengers-doomsday"
+  },
+  "endgame": {
+    "src": "/stills/endgame.webp",
+    "alt": "Steve Rogers önderliğindeki Avengers ve müttefikleri Thanos’un ordusuna doğru koşuyor.",
+    "credit": "Marvel Studios / Disney",
+    "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+  },
+  "loki-1": {
+    "src": "/stills/loki-1.webp",
+    "alt": "Mobius, TVA’da Loki’yi masanın karşısında sorguluyor.",
+    "credit": "Marvel / Disney+",
+    "url": "https://press.disneyplus.com/disney-plus/loki/images"
+  },
+  "loki-2": {
+    "src": "/stills/loki-2.webp",
+    "alt": "Loki, zaman çizgilerinin yeşil dallarını tutarak zamanın sonundaki tahtında oturuyor.",
+    "credit": "Marvel Studios / Disney+",
+    "url": "https://thedirect.com/article/loki-season-2-ending-explained"
+  },
+  "wandavision": {
+    "src": "/stills/wandavision.webp",
+    "alt": "Wanda ve Vision, siyah beyaz bir televizyon sahnesinde koltukta yan yana oturuyor.",
+    "credit": "Marvel / Disney+",
+    "url": "https://www.disneyplus.com/explore/articles/marvel-visionquest"
+  },
+  "no-way-home": {
+    "src": "/stills/no-way-home.webp",
+    "alt": "Tom Holland’ın Peter Parker’ı, Tobey Maguire ve Andrew Garfield’ın Peter Parker’larıyla karşı karşıya.",
+    "credit": "Sony Pictures / Marvel Studios",
+    "url": "https://www.cinemablend.com/movies/box-office/fall-2022-gets-off-to-a-dismal-start-at-the-box-office-as-spider-man-no-way-home-takes-the-top-spot-again"
+  },
+  "brave-new-world": {
+    "src": "/stills/brave-new-world.webp",
+    "alt": "Sam Wilson, Captain America kalkanını taşıyor.",
+    "credit": "Marvel Studios / Disney",
+    "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+  },
+  "thunderbolts": {
+    "src": "/stills/thunderbolts.webp",
+    "alt": "Yelena, Bucky, Red Guardian, Ghost ve John Walker, Thunderbolts*’tan bir karede.",
+    "credit": "Marvel Studios / Disney",
+    "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+  },
+  "brand-new-day": {
+    "src": "/stills/brand-new-day.webp",
+    "alt": "Peter Parker, Sony’nin The Letter adlı Brand New Day video tanıtımında gün batımında New York’a bakıyor.",
+    "credit": "Sony Pictures / Marvel Studios",
+    "url": "https://www.youtube.com/watch?v=1YsMIHeOoPo"
+  },
+  "brand-new-day-extended": {
+    "src": "/stills/brand-new-day-extended.webp",
+    "alt": "Spider-Man: [Brand New] Brand New Day’in Sony Pictures yeniden gösterim tanıtım görseli.",
+    "credit": "Sony Pictures / Marvel Studios",
+    "url": "https://spidermanbrandnewday.movie/gallery/"
+  },
+  "visionquest": {
+    "src": "/stills/visionquest.webp",
+    "alt": "Vision ve Tommy Maximoff, VisionQuest’ten bir karede yan yana.",
+    "credit": "Marvel / Disney+",
+    "url": "https://www.disneyplus.com/explore/articles/marvel-visionquest"
+  },
+  "first-class": {
+    "src": "/stills/first-class.webp",
+    "alt": "Genç Erik Lehnsherr ile Charles Xavier, Lincoln Anıtı’nın merdivenlerinde konuşuyor.",
+    "credit": "20th Century Fox",
+    "url": "https://www.looper.com/1130183/james-mcavoy-names-first-class-his-favorite-x-men-movie-but-hasnt-forgotten-days-of-future-past/"
+  },
+  "x-men": {
+    "src": "/stills/x-men.webp",
+    "alt": "X-Men (2000) tanıtım görselinde Wolverine, Storm, Magneto ve Profesör Xavier.",
+    "credit": "20th Century Fox",
+    "url": "https://www.disneyplus.com/explore/articles/countdown-to-avengers-doomsday"
+  },
+  "x2": {
+    "src": "/stills/x2.webp",
+    "alt": "Nightcrawler, X2’nin açılışında Beyaz Saray’daki Başkan’a doğru uzanıyor.",
+    "credit": "20th Century Studios / Disney",
+    "url": "https://www.denofgeek.com/movies/x2-nightcrawler-opening-still-standout-superhero-movie-scene/"
+  },
+  "days-of-future-past": {
+    "src": "/stills/days-of-future-past.webp",
+    "alt": "Genç Charles Xavier, renkli camlarla çevrili bir odada yaşlı hâliyle karşı karşıya.",
+    "credit": "Alan Markfield / 20th Century Fox",
+    "url": "https://www.inquirer.com/philly/entertainment/20140523__X-Men__Days_of_Future_Past___Trippy_mutant_time-travel.html"
+  },
+  "logan": {
+    "src": "/stills/logan.webp",
+    "alt": "Charles Xavier ve Logan, Logan filminden bir karede yan yana.",
+    "credit": "20th Century Fox",
+    "url": "https://www.20thcenturystudios.com/movies/logan"
+  },
+  "deadpool-wolverine": {
+    "src": "/stills/deadpool-wolverine.webp",
+    "alt": "Deadpool ve sarı kostümlü Wolverine, Deadpool & Wolverine filminden bir karede.",
+    "credit": "Marvel Studios / Disney",
+    "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+  },
+  "first-steps": {
+    "src": "/stills/first-steps.webp",
+    "alt": "Ben Grimm, Sue Storm, Reed Richards ve Johnny Storm, dev 4 ambleminin önünde sahnede.",
+    "credit": "Marvel Studios / Disney",
+    "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+  },
+  "encore": {
+    "src": "/stills/encore.webp",
+    "alt": "Avengers Endgame: Encore’un Disney+ tanıtım görseli.",
+    "credit": "Marvel Studios / Disney",
+    "url": "https://www.disneyplus.com/explore/articles/avengers-endgame-encore"
+  },
+  "eyes-of-wakanda": {
+    "src": "/stills/eyes-of-wakanda.webp",
+    "alt": "The Lion, Eyes of Wakanda’dan bir karede mızrağıyla bir tahtta oturuyor.",
+    "credit": "Marvel Animation / Disney+",
+    "url": "https://www.disneyplus.com/explore/articles/eyes-of-wakanda-plot-cast"
+  },
+  "agent-carter": {
+    "src": "/stills/agent-carter.webp",
+    "alt": "Peggy Carter, Agent Carter dizisinin tanıtım görselinde siyah bir otomobilin yanında.",
+    "credit": "Marvel Television / ABC",
+    "url": "https://www.disneyplus.com/en-cc/browse/entity-e4cbebda-a890-4e99-9a29-40d2162f7d46"
+  },
+  "captain-marvel": {
+    "src": "/stills/captain-marvel.webp",
+    "alt": "Carol Danvers, Captain Marvel filminden Dünya’da geçen bir sahnede.",
+    "credit": "Marvel Studios / Disney",
+    "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+  },
+  "iron-man-2": {
+    "src": "/stills/iron-man-2.webp",
+    "alt": "Zırhlı Tony Stark’ın karşısında gümüş renkli zırhıyla James Rhodes.",
+    "credit": "Marvel Studios / Disney",
+    "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+  },
+  "incredible-hulk": {
+    "src": "/stills/incredible-hulk.webp",
+    "alt": "Hulk, Abomination’la dövüştüğü New York sahnesinde alevlerin arasında.",
+    "credit": "Marvel Studios / Universal Pictures",
+    "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+  },
+  "thor": {
+    "src": "/stills/thor.webp",
+    "alt": "Thor ve babası Odin, Asgard’da karşı karşıya.",
+    "credit": "Marvel Studios / Disney",
+    "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+  },
+  "dark-world": {
+    "src": "/stills/dark-world.webp",
+    "alt": "Thor, Dokuz Âlem’den birinde savaşırken Mjölnir’i kaldırıyor.",
+    "credit": "Marvel Studios / Disney",
+    "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+  },
+  "iron-man-3": {
+    "src": "/stills/iron-man-3.webp",
+    "alt": "Tony Stark ve Pepper Potts, Iron Man 3 filminden bir karede.",
+    "credit": "Marvel Studios / Disney",
+    "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+  },
+  "winter-soldier": {
+    "src": "/stills/winter-soldier.webp",
+    "alt": "Winter Soldier, Steve Rogers’tan aldığı Captain America kalkanını tutuyor.",
+    "credit": "Marvel Studios / Disney",
+    "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+  },
+  "guardians-1": {
+    "src": "/stills/guardians-1.webp",
+    "alt": "Peter Quill, Gamora, Drax, Rocket ve Groot, Kyln hapishanesinden birlikte kaçıyor.",
+    "credit": "Marvel Studios / Disney",
+    "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+  },
+  "guardians-2": {
+    "src": "/stills/guardians-2.webp",
+    "alt": "Rocket ve Bebek Groot, Guardians of the Galaxy Vol. 2’den bir karede.",
+    "credit": "Marvel Studios / Disney",
+    "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+  },
+  "age-of-ultron": {
+    "src": "/stills/age-of-ultron.webp",
+    "alt": "Avengers, Ultron’a karşı savaşmaya hazırlanıyor.",
+    "credit": "Marvel Studios / Disney",
+    "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+  },
+  "ant-man": {
+    "src": "/stills/ant-man.webp",
+    "alt": "Küçülen Scott Lang, bir karıncanın sırtında.",
+    "credit": "Marvel Studios / Disney",
+    "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+  },
+  "black-widow": {
+    "src": "/stills/black-widow.webp",
+    "alt": "Natasha Romanoff ve Yelena Belova, Budapeşte’de bir motosikletin üzerinde.",
+    "credit": "Marvel Studios / Disney",
+    "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+  },
+  "black-panther": {
+    "src": "/stills/black-panther.webp",
+    "alt": "T’Challa, Black Panther zırhıyla Wakanda’da kollarını açıyor.",
+    "credit": "Marvel Studios / Disney",
+    "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+  },
+  "homecoming": {
+    "src": "/stills/homecoming.webp",
+    "alt": "Spider-Man, ikiye ayrılan Staten Island feribotunun ortasında ağlarına tutunuyor.",
+    "credit": "Sony Pictures / Marvel Studios",
+    "url": "https://gigazine.net/gsc_news/en/20161209-spider-man-homecoming-trailer/"
+  },
+  "doctor-strange": {
+    "src": "/stills/doctor-strange.webp",
+    "alt": "Stephen Strange, Agamotto’nun Gözü içindeki Zaman Taşı’yla bir elmayı eski hâline döndürüyor.",
+    "credit": "Marvel Studios / Disney",
+    "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+  },
+  "ragnarok": {
+    "src": "/stills/ragnarok.webp",
+    "alt": "Hela, Thor: Ragnarok’tan bir sahnede.",
+    "credit": "Marvel Studios / Disney",
+    "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+  },
+  "ant-man-wasp": {
+    "src": "/stills/ant-man-wasp.webp",
+    "alt": "Scott Lang ve Hope van Dyne, laboratuvarda yan yana.",
+    "credit": "Marvel Studios / Disney",
+    "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+  },
+  "shang-chi": {
+    "src": "/stills/shang-chi.webp",
+    "alt": "Shang-Chi ve babası Wenwu, Ta Lo’da On Halka’yla dövüşüyor.",
+    "credit": "Marvel Studios / Disney",
+    "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+  },
+  "falcon-winter-soldier": {
+    "src": "/stills/falcon-winter-soldier.webp",
+    "alt": "Sam Wilson ve Bucky Barnes, The Falcon and the Winter Soldier’dan bir karede.",
+    "credit": "Marvel / Disney+",
+    "url": "https://press.disneyplus.com/disney-plus/the-falcon-and-the-winter-soldier/images"
+  },
+  "far-from-home": {
+    "src": "/stills/far-from-home.webp",
+    "alt": "Quentin Beck ve Peter Parker, Prag’daki bir barda karşılıklı oturuyor.",
+    "credit": "Sony Pictures / Marvel Studios",
+    "url": "https://www.presse-citron.net/spider-man-far-from-home-mysterio-et-multivers/"
+  },
+  "eternals": {
+    "src": "/stills/eternals.webp",
+    "alt": "Eternals ekibi bir kumsalda yan yana duruyor.",
+    "credit": "Marvel Studios / Disney",
+    "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+  },
+  "multiverse-of-madness": {
+    "src": "/stills/multiverse-of-madness.webp",
+    "alt": "Stephen Strange, New York’ta America Chavez’i korumak için büyü yapıyor.",
+    "credit": "Marvel Studios / Disney",
+    "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+  },
+  "hawkeye": {
+    "src": "/stills/hawkeye.webp",
+    "alt": "Kate Bishop ve Clint Barton, Hawkeye dizisinden bir karede yan yana.",
+    "credit": "Marvel / Disney+",
+    "url": "https://press.disneyplus.com/disney-plus/hawkeye/images"
+  },
+  "wakanda-forever": {
+    "src": "/stills/wakanda-forever.webp",
+    "alt": "Black Panther zırhındaki Shuri, Wakandalı savaşçılarla birlikte.",
+    "credit": "Marvel Studios / Disney",
+    "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+  },
+  "ms-marvel": {
+    "src": "/stills/ms-marvel.webp",
+    "alt": "Kamala Khan, Ms. Marvel dizisinden bir karede.",
+    "credit": "Marvel / Disney+",
+    "url": "https://press.disneyplus.com/disney-plus/ms-marvel/images"
+  },
+  "love-and-thunder": {
+    "src": "/stills/love-and-thunder.webp",
+    "alt": "Mjölnir’i taşıyan Jane Foster ve Thor yan yana.",
+    "credit": "Marvel Studios / Disney",
+    "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+  },
+  "ironheart": {
+    "src": "/stills/ironheart.webp",
+    "alt": "Riri Williams, Ironheart’ın ilk bölümünde çalışma tezgâhına doğru kolunu uzatıyor.",
+    "credit": "Marvel Television / Disney+",
+    "url": "https://www.disneyplus.com/browse/entity-b2b50b9a-a055-4b31-a609-8ec46f3add98"
+  },
+  "holiday-special": {
+    "src": "/stills/holiday-special.webp",
+    "alt": "Nebula ve Mantis, Guardians of the Galaxy Holiday Special’dan bir karede.",
+    "credit": "Marvel Studios / Disney",
+    "url": "https://press.disneyplus.com/disney-plus/the-guardians-of-the-galaxy-holiday-special/images"
+  },
+  "quantumania": {
+    "src": "/stills/quantumania.webp",
+    "alt": "Scott Lang, Cassie Lang ve Hope van Dyne, Kuantum Âlemi’nde.",
+    "credit": "Marvel Studios / Disney",
+    "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+  },
+  "guardians-3": {
+    "src": "/stills/guardians-3.webp",
+    "alt": "Guardians of the Galaxy ekibi, arkalarında alevler yükselirken birlikte yürüyor.",
+    "credit": "Marvel Studios / Disney",
+    "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+  },
+  "secret-invasion": {
+    "src": "/stills/secret-invasion.webp",
+    "alt": "Nick Fury ve Talos, Secret Invasion dizisinden bir karede.",
+    "credit": "Marvel / Disney+",
+    "url": "https://press.disneyplus.com/disney-plus/secret-invasion/images"
+  },
+  "the-marvels": {
+    "src": "/stills/the-marvels.webp",
+    "alt": "Binary kostümündeki Maria Rambeau ve Beast, The Marvels’ın jenerik arası sahnesinde yan yana.",
+    "credit": "Marvel Studios / Disney",
+    "url": "https://www.digitalspy.com/movies/a45789324/the-marvels-beast-x-men/"
+  },
+  "agatha": {
+    "src": "/stills/agatha.webp",
+    "alt": "Agatha Harkness ile Wiccan kostümü içindeki Billy Maxwell, karanlıkta yan yana.",
+    "credit": "Marvel / Disney+",
+    "url": "https://www.disneyplus.com/explore/articles/marvel-visionquest"
+  },
+  "wonder-man": {
+    "src": "/stills/wonder-man.webp",
+    "alt": "Simon Williams ve Trevor Slattery, Wonder Man’den bir karede karşılıklı konuşuyor.",
+    "credit": "Marvel / Disney+",
+    "url": "https://www.disneyplus.com/explore/articles/marvels-wonder-man"
+  },
+  "origins-wolverine": {
+    "src": "/stills/origins-wolverine.webp",
+    "alt": "Victor Creed, Wade Wilson ve Logan, X-Men Origins: Wolverine’in tanıtım görselinde.",
+    "credit": "20th Century Fox",
+    "url": "https://www.20thcenturystudios.com/movies/x-men-origins-wolverine"
+  },
+  "last-stand": {
+    "src": "/stills/last-stand.webp",
+    "alt": "X-Men: The Last Stand’in stüdyo tanıtım görseli.",
+    "credit": "20th Century Fox",
+    "url": "https://www.20thcenturystudios.com/movies/x-men-the-last-stand"
+  },
+  "the-wolverine": {
+    "src": "/stills/the-wolverine.webp",
+    "alt": "Hugh Jackman’ın canlandırdığı Logan, The Wolverine’in stüdyo tanıtım görselinde.",
+    "credit": "20th Century Fox",
+    "url": "https://www.20thcenturystudios.com/movies/the-wolverine"
+  },
+  "apocalypse": {
+    "src": "/stills/apocalypse.webp",
+    "alt": "Mystique, Profesör Xavier ve Magneto, X-Men: Apocalypse’in stüdyo tanıtım görselinde.",
+    "credit": "20th Century Fox",
+    "url": "https://family.20thcenturystudios.com/movies/x-men-apocalypse"
+  },
+  "dark-phoenix": {
+    "src": "/stills/dark-phoenix.webp",
+    "alt": "Jean Grey’in yüzü, Dark Phoenix’ten bir sahnede Phoenix gücüyle parlıyor.",
+    "credit": "20th Century Fox",
+    "url": "https://www.20thcenturystudios.com/movies/dark-phoenix"
+  },
+  "deadpool": {
+    "src": "/stills/deadpool.webp",
+    "alt": "Deadpool ellerinde silahlarla devrilmiş aracın yanında duruyor.",
+    "credit": "20th Century Fox",
+    "url": "https://www.20thcenturystudios.com/movies/deadpool"
+  },
+  "deadpool-2": {
+    "src": "/stills/deadpool-2.webp",
+    "alt": "Domino, Zeitgeist, Deadpool ve Bedlam, X-Force ekibinde yan yana.",
+    "credit": "20th Century Fox",
+    "url": "https://www.20thcenturystudios.com/movies/deadpool-2"
+  },
+  "what-if": {
+    "src": "/stills/what-if.webp",
+    "alt": "Captain Carter, What If…? dizisinin animasyon karesinde.",
+    "credit": "Marvel Animation / Disney+",
+    "url": "https://press.disneyplus.com/disney-plus/what-if/images"
+  },
+  "visionquest-stinger": {
+    "src": "/stills/visionquest-stinger.webp",
+    "alt": "VisionQuest finalinin jenerik sonrası sahnesinde Wanda Maximoff, Wundagore’un enkazında gözlerini açıyor.",
+    "credit": "Marvel Television / Disney+",
+    "url": "https://nerdist.com/article/visionquest-season-finale-addresses-wanda-potential-return/"
+  }
+}
