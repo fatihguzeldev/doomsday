@@ -447,10 +447,10 @@ dialog[open] { animation: slide .28s var(--ease-out) }
   .track.tva::after { bottom: calc(100% - 99px) }
 }
 .premiere,.premiere > * { display: flex; align-items: center; gap: var(--space-xs) }
-.premiere { font-size: .845rem; color: var(--color-muted); padding-bottom: var(--space-lg); justify-content: space-between }
+.premiere { font-size: .845rem; color: var(--color-muted); padding-bottom: var(--space-2xl); justify-content: space-between }
 .premiere svg { width: 16px; height: 16px }
 @media (max-width: 40rem) {
-  .premiere { font-size: .75rem }
+  .premiere { font-size: .75rem; padding-bottom: var(--space-lg) }
   .premiere > * { gap: var(--space-2xs) }
 }
 @media (max-width: 23rem) { .premiere svg { display: none } }
