@@ -1,3 +1,4 @@
+import { initAmbience } from './ambience.js';
 import './library.js';
 document.documentElement.classList.add('js');
 
@@ -45,3 +46,4 @@ if (reader) {
     }
   });
 }
+initAmbience(document.querySelector('.sound'));

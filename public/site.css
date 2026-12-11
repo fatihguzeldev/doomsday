@@ -414,3 +414,8 @@ dialog[open] { animation: slide .28s var(--ease-out) }
   .panel .related-link svg { display: none }
   .panel input::placeholder { font-size: .86rem }
 }
+.sound[aria-pressed=true] { color: var(--color-accent) }
+.sound[aria-pressed=true] i { animation: note .9s ease-in-out infinite alternate }
+.sound[aria-pressed=true] i:nth-child(even) { animation-delay: -.65s }
+.sound[aria-pressed=true] i:nth-child(3) { animation-delay: -.25s }
+@keyframes note { from { transform: scaleY(.35) } to { transform: scaleY(1.3) } }
