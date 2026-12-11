@@ -8,7 +8,7 @@ export const lanes = {
 export const chapters = [
   {
     id: 'baslangic',
-    title: 'İki dünyanın başlangıcı',
+    title: 'Başlangıç',
     intro: 'Steve Rogers savaşa katılırken Erik Lehnsherr kendi savaşını yaşamaktadır. Yıllar sonra ikisi de dünyalarının geleceğini değiştirecek bir ekibin parçası olur.',
     lanes: {
       earth: ['eyes-of-wakanda', 'first-avenger', 'agent-carter', 'captain-marvel', 'iron-man', 'iron-man-2', 'incredible-hulk', 'thor', 'avengers'],
@@ -17,7 +17,7 @@ export const chapters = [
   },
   {
     id: 'ayrilik',
-    title: 'Ekipler dağılıyor',
+    title: 'İç Savaş',
     intro: 'Sokovia, Avengers’ı ikiye böler. Fox dünyasında mutantları bir araya getiren şey, Sentineller’in yarattığı gelecek olur.',
     lanes: {
       earth: ['dark-world', 'iron-man-3', 'winter-soldier', 'guardians-1', 'guardians-2', 'age-of-ultron', 'ant-man', 'civil-war', 'black-widow', 'black-panther', 'homecoming', 'doctor-strange'],
@@ -26,7 +26,7 @@ export const chapters = [
   },
   {
     id: 'endgame',
-    title: 'Thanos ve beş kayıp yıl',
+    title: 'Sonsuzluk Savaşı',
     intro: 'Thanos, evrendeki yaşamın yarısını siler. Avengers geçmişe gider ve New York’ta bir Loki varyantı Avengers’ın elinden kaçar.',
     lanes: {
       earth: ['ragnarok', 'ant-man-wasp', 'infinity-war', 'endgame'],
@@ -35,7 +35,7 @@ export const chapters = [
   },
   {
     id: 'blip-sonrasi',
-    title: 'Dönüşün ardından',
+    title: 'Çoklu Evren',
     intro: 'Wanda Westview’e kapanır, Sam kalkanın sorumluluğunu üstlenir, Peter başka dünyalardaki karşılıklarıyla tanışır. TVA da Wade’in dünyasına müdahale eder.',
     lanes: {
       earth: ['wandavision', 'shang-chi', 'falcon-winter-soldier', 'far-from-home', 'eternals', 'no-way-home', 'multiverse-of-madness', 'hawkeye', 'wakanda-forever', 'ms-marvel', 'love-and-thunder', 'ironheart', 'holiday-special', 'quantumania', 'guardians-3', 'secret-invasion', 'the-marvels', 'agatha'],
@@ -44,7 +44,7 @@ export const chapters = [
   },
   {
     id: 'yeni-ekipler',
-    title: 'Yeryüzünde yeni ekipler',
+    title: 'Yeni Avengers',
     intro: 'Sam’in kurmaya çalıştığı ekibin karşısına Val’in New Avengers’ı çıkar. Başka bir dünyanın geldiğini haber veren gemiyi de onlar görür.',
     lanes: {
       earth: ['brave-new-world', 'thunderbolts', 'wonder-man', 'brand-new-day', 'visionquest'],
@@ -52,7 +52,7 @@ export const chapters = [
   },
   {
     id: 'esik',
-    title: 'Dünyaların karşılaştığı yer',
+    title: 'Doomsday',
     intro: 'New Avengers’ın gördüğü işaret bizi Earth-828’e götürür. Jenerik sahnelerinde Strange, Wanda, Steve ve TVA yaklaşan krizi kendi açılarından görür.',
     lanes: {
       fantastic: ['first-steps'],
@@ -60,11 +60,3 @@ export const chapters = [
     },
   },
 ];
-
-export const featured = new Set([
-  'first-avenger', 'iron-man', 'avengers', 'first-class', 'days-of-future-past',
-  'guardians-1', 'age-of-ultron', 'civil-war', 'endgame', 'infinity-war',
-  'loki-1', 'loki-2', 'wandavision', 'no-way-home', 'deadpool-wolverine',
-  'wakanda-forever', 'guardians-3', 'the-marvels', 'thunderbolts', 'visionquest',
-  'first-steps', 'encore', 'brand-new-day-extended', 'doomsday',
-]);
