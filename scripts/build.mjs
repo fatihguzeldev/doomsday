@@ -9,6 +9,12 @@ const data = async name => JSON.parse(await readFile(new URL(`src/content/${name
 
 const entries = (await Promise.all(['infinity', 'multiverse', 'branches'].map(name => data(name)))).flat();
 const stills = await data('stills');
+const covers = await data('covers');
+if (covers.length !== chapters.length) throw new Error('Bölüm kapakları eksik');
+for (const [index, cover] of covers.entries()) {
+  if (!cover.name || new URL(cover.source).protocol !== 'https:') throw new Error('Kapak kaynağı eksik');
+  await stat(new URL(`public/chapters/${index + 1}.webp`, root));
+}
 const stories = new Map(entries.map(entry => [entry.id, entry]));
 const placement = new Map();
 
@@ -46,7 +52,8 @@ for (const [id, still] of Object.entries(stills)) {
 }
 if (!stills.hero) throw new Error('Kapak görseli eksik');
 
-const model = { chapters, lanes, stories, stills, placement };
+const order = [...placement.keys()];
+const model = { chapters, lanes, stories, stills, placement, order, covers };
 if (!process.argv.includes('--check')) {
   await rm(output, { recursive: true, force: true });
   await mkdir(new URL('stills/', output), { recursive: true });
@@ -58,6 +65,12 @@ if (!process.argv.includes('--check')) {
     new URL(`public${still.src}`, root), new URL(still.src.slice(1), output),
   )));
   await writeFile(new URL('index.html', output), homePage(model));
+  const index = order.map(id => {
+    const { title, period, summary, story } = stories.get(id);
+    const { lane } = placement.get(id);
+    return { id, title, period, lane, image: stills[id].src, text: [summary, ...story].join(' ') };
+  });
+  await writeFile(new URL('index.json', output), JSON.stringify(index));
   await Promise.all(entries.map(async entry => {
     const folder = new URL(`olay/${entry.id}/`, output);
     await mkdir(folder, { recursive: true });
@@ -65,4 +78,4 @@ if (!process.argv.includes('--check')) {
   }));
   console.log(`Site: ${resolve('dist')}`);
 }
-console.log(`${entries.length} olay, ${chapters.length} bölüm, ${Object.keys(stills).length} kaynaklı görsel doğrulandı.`);
+console.log(`${entries.length} olay, ${chapters.length} bölüm, ${Object.keys(stills).length + covers.length} kaynaklı görsel doğrulandı.`);

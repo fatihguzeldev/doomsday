@@ -48,6 +48,7 @@ function shell(model, heading, description, content) {
     ${tools()}
   </div></header>
   <main id="icerik">${content}</main>
+  ${footer(model)}
 </body>
 </html>`;
 }
@@ -77,10 +78,129 @@ function cover({ chapters, stills }) {
   </section>`;
 }
 
+function footer({ stills, covers }) {
+  return `<footer class="container credits">
+    <div>${brand}<p>Bağımsız bir Marvel okuma rehberi. Spoiler içerir.</p></div>
+    <div>
+      <details><summary>Kapak görselleri</summary>
+        <a href="${esc(stills.hero.url)}">Doctor Doom afişi ${icon('external')}</a>
+        ${covers.map(cover => `<a href="${esc(cover.source)}">${esc(cover.name)} ${icon('external')}</a>`).join('')}
+      </details>
+      <a href="https://www.disney.com.tr/filmler/avengers-doomsday">Avengers: Doomsday ${icon('external')}</a>
+    </div>
+  </footer>`;
+}
+
+function photo(model, id, priority = false) {
+  const { src, alt } = model.stills[id];
+  return `<img src="${esc(src)}" alt="${priority ? esc(alt) : ''}" ${priority ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">`;
+}
+
+function saveButton(entry) {
+  return `<button class="icon interactive" data-save="${entry.id}" aria-label="${esc(entry.title)} için yer imi" aria-pressed="false">${icon('bookmark')}</button>`;
+}
+
+function eventRow(id, model) {
+  const entry = model.stories.get(id);
+  return `<li class="moment" id="olay-${id}">
+    <a class="open-event" href="${permalink(id)}">
+      <div class="scene" style="view-transition-name: scene-${id}">${photo(model, id)}</div>
+      <div class="blurb">
+        <span class="date">${esc(entry.period)}</span>
+        <h4>${esc(entry.title)}</h4>
+        <p>${esc(entry.summary)}</p>
+      </div>
+    </a>
+    ${saveButton(entry)}
+  </li>`;
+}
+
+function chapterView(chapter, i, model) {
+  const tracks = Object.entries(chapter.lanes);
+  const { id, title, intro } = chapter;
+  const previous = model.chapters[i-1];
+  const next = model.chapters[i+1];
+  return `<section class="chapter container" id="${id}" aria-labelledby="title-${id}">
+    <div class="guide">
+    <div class="chapter-lead">
+      <header>
+        <img loading="lazy" src="/chapters/${i+1}.webp" alt="">
+        <h2 id="title-${id}">${title}</h2>
+      </header>
+      <p>${esc(intro)}</p>
+      <nav aria-label="${title} hatları" class="tracks">
+        ${tracks.map(([lane, ids]) => `<a href="#${id}-${lane}" class="${lane}">${esc(model.lanes[lane].title)}<span>${ids.length} olay</span>${icon('down')}</a>`).join('')}
+      </nav>
+    </div>
+    <nav class="steps" aria-label="${title} bölüm geçişleri">
+      <a class="icon" href="#${previous?.id ?? 'cizgi'}" aria-label="${previous?.title ?? 'Bölümlere dön'}">${icon('back')}</a>
+      <button class="interactive" data-open="chapters">${icon('list')}<span>Bölüm ${number(i+1)}</span> <b>${title}</b></button>
+      <a class="icon" href="#${next?.id ?? 'cizgi'}" aria-label="${next?.title ?? 'Bölümlere dön'}">${icon(next ? 'next' : 'list')}</a>
+    </nav>
+    </div>
+    <div class="events">
+      ${tracks.map(([lane, ids]) => `<section class="track ${lane}" aria-labelledby="${id}-${lane}">
+        <h3 id="${id}-${lane}">${model.lanes[lane].title}<span>${model.lanes[lane].world}</span></h3>
+        ${id === 'esik' && lane === 'earth' ? '<h4 class="stingers" id="jenerik">Jenerik sonrası</h4>' : ''}
+        <ol>${ids.map(eventId => eventRow(eventId, model)).join('')}</ol>
+      </section>`).join('')}
+    </div>
+  </section>`;
+}
+
 export function homePage(model) {
-  return shell(model, title, 'Avengers, X-Men, TVA ve Fantastic Four’u Doomsday’e bağlayan olaylar.', cover(model));
+  const sections = model.chapters.map((chapter, i) => chapterView(chapter, i, model));
+  return shell(model, title, 'Avengers, X-Men, TVA ve Fantastic Four’u Doomsday’e bağlayan olaylar.', cover(model) + sections.join(''));
+}
+
+function storyLink(model, id, label) {
+  return `<a class="related-link" href="${permalink(id)}">
+    ${photo(model, id)}
+    <span><small>${esc(label)}</small>${esc(model.stories.get(id).title)}</span>
+    ${icon('next')}
+  </a>`;
 }
 
 export function storyPage(entry, model) {
-  return shell(model, entry.title, entry.summary, '');
+  const { id, summary, story, sources, related } = entry;
+  const { chapter, lane } = model.placement.get(id);
+  const still = model.stills[id];
+  const film = entry.title.split(' · ')[0];
+  const index = model.order.indexOf(id);
+  const next = model.order[index+1];
+  const previous = model.order[index-1];
+  return shell(model, entry.title, summary, `<article class="reader ${lane}" data-story="${id}">
+    <div class="container reader-bar">
+      <a class="return" href="/#olay-${id}">${icon('back')} Zaman çizgisi</a>
+      <span>${chapter.title} <b>${number(index + 1)} / ${model.order.length}</b></span>
+      <div class="interactive">
+        <button class="icon" data-share aria-label="Bağlantıyı kopyala">${icon('share')}</button>
+        <span role="status" class="share-result"></span>
+        ${saveButton(entry)}
+      </div>
+    </div>
+    <div class="container spread">
+      <figure>
+        <div class="still" style="view-transition-name: scene-${id}">${photo(model, id, true)}</div>
+        <figcaption><a href="${esc(still.url)}">${esc(still.credit)} ${icon('external')}</a></figcaption>
+      </figure>
+      <div class="reading">
+        <div class="context"><a href="/#${chapter.id}-${lane}">${model.lanes[lane].title}</a><span>${kind[entry.kind]}</span>${entry.period === model.lanes[lane].title ? '' : `<span>${esc(entry.period)}</span>`}</div>
+        <h1><span lang="en">${esc(film)}</span>${esc(entry.title.slice(film.length))}</h1>
+        <p class="summary">${esc(summary)}</p>
+        <div class="prose">${story.map(p => `<p>${esc(p)}</p>`).join('')}</div>
+        <details>
+          <summary>Kaynaklar</summary>
+          ${sources.map(source => `<a href="${esc(source.url)}">${esc(source.label)} ${icon('external')}</a>`).join('')}
+        </details>
+        ${related.length ? `<section class="related"><h2>Bağlantılı olaylar</h2>
+          ${related.map(link => storyLink(model, link, model.lanes[model.placement.get(link).lane].title)).join('')}
+        </section>` : ''}
+        <nav class="pager" aria-label="Okuma sırası">
+          <a class="icon" aria-label="${previous ? esc(model.stories.get(previous).title) : 'Bölümler'}" href="${previous ? permalink(previous) : '/#cizgi'}">${icon('back')}</a>
+          ${next ? storyLink(model, next, 'Sıradaki olay') : `<a href="/#cizgi">Bölümlere dön ${icon('list')}</a>`}
+        </nav>
+      </div>
+    </div>
+  </article>`);
 }
