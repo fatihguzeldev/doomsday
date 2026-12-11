@@ -34,6 +34,7 @@ function shell(model, heading, description, content) {
   <title>${esc(heading)} | Nexus</title>
   <meta name="description" content="${esc(description)}">
   <meta name="theme-color" content="#080d0b">
+  <style>@media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto } }</style>
   <link rel="icon" href="/nexus.svg">
   <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/fonts/fonts.css">
@@ -76,12 +77,16 @@ function cover({ chapters, stills }) {
       </a></li>`).join('')}
       </ol>
     </nav>
+    <div class="premiere container">
+      <time datetime="2026-12-18">${icon('calendar')} 18 Aralık 2026’da sinemalarda</time>
+      <span>${icon('spoiler')} Spoiler içerir</span>
+    </div>
   </section>`;
 }
 
 function footer({ stills, covers }) {
   return `<footer class="container credits">
-    <div>${brand}<p>Bağımsız bir Marvel okuma rehberi. Spoiler içerir.</p></div>
+    <div>${brand}<p>Bağımsız bir Marvel okuma rehberi.</p></div>
     <div>
       <details><summary>Kapak görselleri</summary>
         <a href="${esc(stills.hero.url)}">Doctor Doom afişi ${icon('external')}</a>
@@ -140,7 +145,7 @@ function chapterView(chapter, i, model) {
     <nav class="steps" aria-label="${title} bölüm geçişleri">
       <a class="icon" href="#${previous?.id ?? 'cizgi'}" aria-label="${previous?.title ?? 'Bölümlere dön'}">${icon('back')}</a>
       <button class="interactive" data-open="chapters">${icon('list')}<span>Bölüm ${number(i+1)}</span> <b>${title}</b></button>
-      <a class="icon" href="#${next?.id ?? 'cizgi'}" aria-label="${next?.title ?? 'Bölümlere dön'}">${icon(next ? 'next' : 'list')}</a>
+      <a class="icon" href="#${next?.id ?? 'cizgi'}" aria-label="${next?.title ?? 'Bölümlere dön'}">${icon(next ? 'next' : 'up')}</a>
     </nav>
     </div>
     <div class="events">

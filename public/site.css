@@ -1,6 +1,6 @@
 /* Hallmark · shape: time reel · genre: atmospheric · theme: custom · job: listen · idea: "Loki’s threads bind six moments under Doom’s cloak." · vibe: "a luminous thread through the multiverse"
  * paper: oklch(14% 0.01 168) · accent: oklch(85% 0.15 159) · display: Archivo · body: Manrope · hero: full cover and film reel · nav: floating mast · footer: credits · imagery: photographs · signature: a time branch with six film frames
- * copy: verbatim (film summaries and date ranges from the Turkish catalogue) · axes: dark/display-condensed/chromatic-green · posture: restrained · hero-review: ship · 2 findings · 2 resolved · contrast: pass · fold: pass · v2.0.0 */
+ * copy: verbatim (film summaries and date ranges from the Turkish catalogue) · axes: dark/display-condensed/chromatic-green · posture: restrained · hero-review: ship · 2 findings · 2 resolved · finish-review: subagent · 3 findings · 3 resolved · gap: none · contrast: pass · fold: pass · v2.0.0 */
 /* Hallmark · pre-emit critique: P5 H5 E4 S4 R4 V5 · weakest: R, the six frames switch to a touch track on compact screens */
 :root {
   --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px;
@@ -63,7 +63,7 @@ button:active,.primary:active { transform: translateY(1px) }
 .bar nav { gap: clamp(var(--space-lg),3.2vw,56px) }
 .bar nav > * { display: flex; align-items: center; gap: var(--space-xs); min-height: 44px; position: relative }
 .bar nav svg { width: 14px }
-.bar nav a:first-child::after { content: ""; position: absolute; bottom: 0; height: 2px; width: 24px; background: var(--color-accent); left: calc(50% - 12px) }
+body:not(:has(#jenerik:target)) .bar nav a:first-child::after,body:has(#jenerik:target) .bar nav a:last-child::after { content: ""; position: absolute; bottom: 0; height: 2px; width: 24px; background: var(--color-accent); left: calc(50% - 12px) }
 .bar nav > :hover,.sound:hover,.watch:hover { color: var(--color-accent) }
 .tools { gap: var(--space-2xs) }
 .tools button { justify-content: center }
@@ -109,7 +109,7 @@ h1 { font-size: clamp(84px,min(8.8vw,14.6svh),146px); font-weight: 865; font-str
 .primary svg { width: 19px; stroke-width: 2.3 }
 .watch { gap: var(--space-sm); min-height: 48px }
 .watch svg { width: 34px; height: 34px; border: 1.5px solid currentColor; padding: var(--space-xs); border-radius: 50% }
-.reel { position: relative; padding: var(--space-sm) 0 var(--space-2xl) }
+.reel { position: relative; padding: var(--space-sm) 0 var(--space-lg) }
 .reel::before {
   position: absolute; z-index: -1; pointer-events: none; content: '';
   inset: var(--space-sm) 0 auto; height: clamp(250px,23vw,410px); transform: translateY(-72.22%);
@@ -174,7 +174,7 @@ h1 { font-size: clamp(84px,min(8.8vw,14.6svh),146px); font-weight: 865; font-str
   .watch svg { width: 30px; height: 30px }
   .poster img { width: max(870px,172%); left: 59%; top: 27% }
   .poster::after { background: linear-gradient(to top,var(--color-paper) 15%,color-mix(in oklab,var(--color-paper) 84%,transparent) 39%,transparent 68%),linear-gradient(var(--shade),transparent 18%) }
-  .reel { padding-bottom: var(--space-lg) }
+  .reel { padding-bottom: var(--space-xs) }
   .reel li { flex-basis: 44% }
   .caption { font-stretch: 82% }
 }
@@ -278,8 +278,8 @@ summary { cursor: pointer; font-weight: 700; color: var(--color-ink-2) }
 details a { width: 100%; padding-block: var(--space-xs) }
 
 /* Reader */
-@view-transition { navigation: auto }
-::view-transition { pointer-events: none }
+:root { view-transition-name: none }
+::view-transition,::view-transition-group(*) { pointer-events: none }
 ::view-transition-group(*) { animation-duration: .28s; animation-timing-function: var(--ease-out) }
 .reader { padding-top: var(--topbar) }
 .reader-bar { padding-block: var(--space-lg); font-size: .9rem; font-weight: 700 }
@@ -358,7 +358,6 @@ figcaption { color: var(--color-muted); margin-top: var(--space-sm); font-size: 
   .track-head::before,.track-head::after { top: calc(50% + 6px) }
   .open-event { grid-template-columns: minmax(0,1fr); padding-block: var(--space-lg); gap: var(--space-md) }
   .scene { aspect-ratio: 1.92 }
-  .moment .icon { top: calc(var(--space-lg) + var(--space-xs)); right: var(--space-xs); background: color-mix(in oklab,var(--shade) 78%,transparent); color: var(--color-ink) }
   .blurb { padding: 0 }
   .blurb h4 { font-size: 1.45rem }
   .blurb p { font-size: 1rem }
@@ -367,11 +366,8 @@ figcaption { color: var(--color-muted); margin-top: var(--space-sm); font-size: 
   .related-link img { width: 72px }
   .prose { font-size: 1.055rem; line-height: 1.73 }
   .steps button { font-size: .9rem; gap: var(--space-xs) }
-  .steps b { max-width: 40vw; text-wrap: balance; line-height: 1.17 }
+  .steps b { white-space: nowrap; font-size: clamp(.81rem,3.5vw,.94rem) }
   .steps svg { width: 19px }
-}
-@media(prefers-reduced-motion: reduce) {
-  @view-transition { navigation: none }
 }
 html:not(.js) .mast { position: absolute }
 @supports (animation-timeline: scroll()) {
@@ -439,7 +435,7 @@ dialog[open] { animation: slide .28s var(--ease-out) }
 .thread:hover strong { text-decoration: underline; text-underline-offset: .2em }
 .moment:has(.thread) .open-event { padding-bottom: var(--space-md) }
 .track.tva::after,.track.fantastic::after {
-  content: ''; position: absolute; height: 54px; bottom: calc(100% - 23px); left: 0; right: -40%;
+  content: ''; position: absolute; height: 54px; bottom: calc(100% - 23px); left: 0; right: 0;
   border-top: 1px solid var(--lane); border-left: 1px solid var(--lane); border-top-left-radius: 60px;
   mask-image: linear-gradient(90deg,var(--shade),transparent 92%);
 }
@@ -449,4 +445,24 @@ dialog[open] { animation: slide .28s var(--ease-out) }
   .thread::before { left: calc(-1 * var(--rail)); width: calc(var(--rail) - var(--space-xs)) }
   .track.fantastic::after { height: 24px; bottom: calc(100% - 35px) }
   .track.tva::after { bottom: calc(100% - 99px) }
+}
+.premiere,.premiere > * { display: flex; align-items: center; gap: var(--space-xs) }
+.premiere { font-size: .845rem; color: var(--color-muted); padding-bottom: var(--space-lg); justify-content: space-between }
+.premiere svg { width: 16px; height: 16px }
+@media (max-width: 40rem) {
+  .premiere { font-size: .75rem }
+  .premiere > * { gap: var(--space-2xs) }
+}
+@media (max-width: 23rem) { .premiere svg { display: none } }
+
+/* Preserve the titles and complete cast in the studio's widescreen key art. */
+:is(.scene,.still):has(img:is([src$="/origins-wolverine.webp"],[src$="/the-wolverine.webp"],[src$="/apocalypse.webp"],[src$="/last-stand.webp"])) { aspect-ratio: 2.33 }
+:is(.scene,.still):has(img[src*="/brand-new-day"]) { aspect-ratio: 1.84 }
+.related-link img { object-fit: contain }
+@media(max-width: 40rem) {
+  .moment { display: grid; grid-template-columns: minmax(0,1fr) }
+  .open-event { grid-area: 1/1/3/2; grid-template-rows: subgrid; align-items: start }
+  .moment .icon { position: static; grid-area: 2/1; place-self: start end; z-index: 1; background: none; color: var(--color-muted) }
+  .moment .icon:hover { background: var(--color-well) }
+  .blurb h4,.date { display: block; margin-right: 44px }
 }
