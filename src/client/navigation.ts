@@ -5,6 +5,7 @@ import {
   place,
   readingPosition,
   returningToTimeline,
+  snapshot,
   timelineOrigin,
   translatedPosition,
 } from './position.js';
@@ -45,7 +46,7 @@ function replacePage(doc: Document, page: HTMLElement) {
 
 export function navigate(setup: () => void) {
   history.scrollRestoration = 'manual';
-  const positions = new Map<number, number>();
+  const positions = new Map<number, ReturnType<typeof snapshot>>();
   let active: Visit = history.state ?? { entry: 0 };
   let latest = active.entry;
   let rendered = location.pathname;
@@ -75,6 +76,12 @@ export function navigate(setup: () => void) {
 
       // Nothing below yields: commit the URL, DOM, scroll and header in one paint.
       const translated = language && scrollY > 0 ? readingPosition() : undefined;
+      // Opening a guide or glossary changes the height above the saved scroll position.
+      const expanded = language ? active.expanded : (restore ?? origin)?.expanded;
+      if (expanded !== undefined) {
+        const details = (page ?? document).querySelector<HTMLDetailsElement>('main details');
+        if (details) details.open = expanded;
+      }
       if (restore) active = restore;
       else if (url.href !== location.href) {
         active = { entry: ++latest, origin: active.origin };
@@ -134,11 +141,11 @@ export function navigate(setup: () => void) {
           : undefined;
       const focus = link.closest('li')?.id;
       const origin = document.getElementById('timeline') ? timelineOrigin(link) : active.origin;
-      active = { entry: active.entry, y: scrollY, query, focus, origin };
+      active = { entry: active.entry, ...snapshot(), query, focus, origin };
       positions.delete(active.entry);
       history.replaceState(active, '');
     } else if (current && url.href === location.href) {
-      void visit(url, { ...current, y: positions.get(current.entry) ?? current.y });
+      void visit(url, { ...current, ...positions.get(current.entry) });
       return;
     }
     void visit(url, undefined, language);
@@ -146,9 +153,9 @@ export function navigate(setup: () => void) {
 
   window.addEventListener('popstate', (event) => {
     // popstate can run before the scroll event from the outgoing page.
-    positions.set(active.entry, scrollY);
+    positions.set(active.entry, snapshot());
     const state: Visit = event.state ?? { entry: ++latest };
     latest = Math.max(latest, state.entry);
-    void visit(new URL(location.href), { ...state, y: positions.get(state.entry) ?? state.y });
+    void visit(new URL(location.href), { ...state, ...positions.get(state.entry) });
   });
 }

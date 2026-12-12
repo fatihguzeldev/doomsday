@@ -184,3 +184,22 @@ test('selecting the current search result leaves no dialog on Forward', async ({
   await expect(page.locator('article')).toHaveAttribute('data-event', 'iron-man');
   await expect(page.locator('#search')).toBeHidden();
 });
+
+test('returning to an open guide and glossary preserves the reader’s place', async ({ page }) => {
+  await page.goto('/universes/x-men/');
+  const guide = page.locator('.reading-guide');
+  await guide.locator('summary').click();
+  const before = await offset(page);
+  await guide.locator('a').first().click();
+  await expect(page.locator('article')).toBeVisible();
+  const glossary = page.locator('.glossary');
+  await glossary.locator('summary').click();
+  await expect(glossary.locator('dl')).toBeVisible();
+  const story = await offset(page);
+  await page.goBack();
+  await expect(guide.locator('p')).toBeVisible();
+  expect(await offset(page)).toBe(before);
+  await page.goForward();
+  await expect(glossary.locator('dl')).toBeVisible();
+  expect(await offset(page)).toBe(story);
+});

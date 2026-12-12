@@ -1,7 +1,15 @@
 import { readingLine } from './reading.js';
 
-export type Position = { y?: number; query?: string; focus?: string };
-export type TimelineOrigin = { route: string; y: number; focus?: string; offset?: number };
+export function snapshot() {
+  return { y: scrollY, expanded: Boolean(document.querySelector('main details[open]')) };
+}
+
+export type Position = Partial<ReturnType<typeof snapshot>> & { query?: string; focus?: string };
+export type TimelineOrigin = ReturnType<typeof snapshot> & {
+  route: string;
+  focus?: string;
+  offset?: number;
+};
 
 function route(doc: Document) {
   return doc.querySelector<HTMLLinkElement>('link[hreflang="x-default"]')!.getAttribute('href')!;
@@ -18,7 +26,7 @@ export function timelineOrigin(link: HTMLAnchorElement): TimelineOrigin | undefi
     );
   return {
     route: route(document),
-    y: scrollY,
+    ...snapshot(),
     focus: row?.id,
     offset: row?.getBoundingClientRect().top,
   };
