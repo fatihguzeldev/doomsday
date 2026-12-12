@@ -1,12 +1,11 @@
 {
   "title": "Marvel One-Shot: Agent Carter",
   "period": "1946",
-  "summary": "A year after the war, a late-night call gives Peggy Carter a reason to leave her desk.",
+  "summary": "Assigned to desk duty after the war, Peggy Carter takes a call reporting the location of Zodiac.",
   "story": [
-    "A year has passed since [[first-avenger|Steve’s voice fell silent on the radio]]. [[@peggy-carter|Peggy Carter]] still works for the Strategic Scientific Reserve, where she served during the war. There are codes to break and reports to read. Her supervisor, John Flynn, keeps sending the same men out on field assignments. Peggy can remind him what she did in the war, and he can leave her exactly where she is.",
-    "One evening, after everyone else has gone home, the duty phone rings. Someone has located Zodiac, a target the agency has been tracking for some time. The caller recommends three to five agents. Peggy looks around an empty office. She takes down the address and goes.",
-    "At the address, she makes her way through cramped rooms and takes on the men guarding Zodiac. She gets hold of it and makes it out on her own. When Flynn sees her the next morning, she makes no effort to hide what she did.",
-    "Flynn is still reprimanding her when the phone rings again. It’s [[@howard-stark|Howard Stark]], who wants Peggy to help lead the newly formed S.H.I.E.L.D. She can clear out the desk she walked away from the night before. Howard tells Flynn to help her pack."
+    "A year after [[first-avenger|Steve Rogers disappears]], [[@peggy-carter|Peggy Carter]] still works at the Strategic Scientific Reserve. Her boss, [[@john-flynn|John Flynn]], assigns fieldwork to the men and keeps Peggy at a desk breaking codes.",
+    "Alone in the office one evening, Peggy takes a tip about the location of a substance called Zodiac. The operation calls for three to five agents. Peggy retrieves Zodiac on her own.",
+    "The next morning Flynn is reprimanding her for going without authorization when [[@howard-stark|Howard Stark]] calls. He wants Peggy to run the newly formed [[@shield|S.H.I.E.L.D.]] with him."
   ],
   "coverAlt": "Peggy Carter walks down a passage lit in red and blue.",
   "sceneAlt": "Peggy Carter points her gun across a warmly lit room.",
@@ -19,9 +18,17 @@
       "name": "Peggy Carter",
       "text": "The British agent who fought alongside Steve Rogers now breaks codes at the Strategic Scientific Reserve."
     },
+    "john-flynn": {
+      "name": "John Flynn",
+      "text": "Peggy’s supervisor in New York discounts her wartime field experience when assigning missions."
+    },
     "howard-stark": {
       "name": "Howard Stark",
       "text": "An inventor who developed technology for the military. He saw what Peggy could do in the field during the war."
+    },
+    "shield": {
+      "name": "S.H.I.E.L.D.",
+      "text": "An international intelligence agency founded after the war by Peggy Carter, Howard Stark and Chester Phillips."
     }
   }
 }

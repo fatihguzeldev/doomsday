@@ -1,19 +1,12 @@
 {
   "title": "Eyes of Wakanda",
   "period": "1260 BCE – 1896 CE",
-  "summary": "A ship leaves Crete with a hold full of captives. One of them went to considerable trouble to get aboard.",
+  "summary": "Wakanda sends agents around the world to recover missing vibranium and keep its technology a secret.",
   "story": [
-    "Of all the prisoners on the ship leaving Crete, only one knows where it’s headed. Getting caught was [[@noni|Noni]]’s way of getting there.",
-    "The man she’s hunting once served the same king she did. Now he calls himself [[@lion|the Lion]]. He personally trained every agent sent to bring him back. None of them returned. He’s never met Noni.",
-    "Out at sea the ships lock together. Before Noni’s eyes a city takes shape, built with technology stolen from Wakanda. The captives are to be the first subjects of the Lion’s new kingdom.",
-    "Noni sets the captives free. She defeats the Lion in his own stronghold, but he blows the place apart before she can bring him home alive. The stolen technology sinks. Noni returns to Wakanda with one eye and an offer to rejoin the royal guard. Her thoughts are still out at sea.",
-    "Whenever a piece of [[@vibranium|vibranium]] slips across Wakanda’s borders, someone has to go after it. Noni joins the people who do that work. They’re called the Hatut Zaraze.",
-    "Sixty years later, one of them rides through the gates of Troy inside a wooden horse. The Greeks know him as Memnon. His name is B’Kai. After nine years undercover, he’s finally within reach of Helen’s necklace. The one man standing between him and a quiet escape is Achilles, the friend who has fought beside him all those years.",
-    "B’Kai brings the necklace home. He’s had to kill Achilles to do it. Sitting across from a much older Noni, he confesses that after nine years away he feels like a stranger in his own country. He asks to be sent straight back out.",
-    "Centuries later, a statue taken from K’un-Lun brings its guardian all the way to Wakanda. Jorani once found the thief, Basha, half frozen in the snow and nursed him back to health. Now she uses the power of the Iron Fist to prise the vibranium out of the statue. Wakanda keeps the metal. Jorani takes the head of the statue home.",
-    "In Adwa, Ethiopia, in 1896, Prince Tafari is nearly through his first assignment. He has the axe he came for. Kuda, the veteran sent to guide him, is at his side. On the way home a Black Panther stops them with a bewildering request. Put it back.",
-    "She’s the queen of Wakanda, five hundred years from now. She shows them what’s left of her country. Ruins. No one came to their aid when the invasion began. Wakanda kept its secret so well that the rest of the world didn’t even know it was there.",
-    "If they take the axe home, the events that open Wakanda to the world will never happen. Tafari and Kuda turn back. For centuries their people have died to bring this metal home. This time they leave it on foreign soil."
+    "In 1260 BCE, [[@noni|Noni]] lets herself be captured in Crete to reach [[@lion|the Lion]], a former agent who stole Wakandan technology. He plans to populate a floating kingdom with captives. When Noni frees them, the Lion destroys the city.",
+    "Noni joins the Hatut Zaraze, agents who recover [[@vibranium|vibranium]] outside Wakanda. Sixty years later, one of them, [[@bkai|B’Kai]], enters Troy to retrieve Helen’s necklace. He kills his friend Achilles to complete the mission.",
+    "In the 15th century, Basha steals a statue from K’un-Lun. Its guardian, [[@iron-fist-jorani|Jorani]], follows him back to Wakanda. They reach a compromise. Jorani extracts the vibranium for Wakanda and takes the statue’s head home.",
+    "In 1896, [[@ta-fari|Prince Tafari]] and Kuda recover a vibranium axe in Ethiopia. A Black Panther from 500 years in the future shows them how isolation left Wakanda without allies when invaders destroyed it. To change that future, the agents leave the axe in Ethiopia."
   ],
   "coverAlt": "The Lion sits on a throne with his spear in Eyes of Wakanda.",
   "sceneAlt": "Noni, dressed in white, stands beside the Lion in gold armor.",
@@ -32,7 +25,19 @@
     },
     "vibranium": {
       "name": "Vibranium",
-      "text": "A metal that absorbs the energy of an impact. Much of Wakanda’s technology depends on it. Even a fragment could lead an outsider back to the source."
+      "text": "A metal that absorbs the energy of impacts. Much of Wakanda’s technology depends on it."
+    },
+    "bkai": {
+      "name": "B’Kai",
+      "text": "A Wakandan agent who spent nine years fighting alongside the Greeks under the name Memnon."
+    },
+    "iron-fist-jorani": {
+      "name": "Jorani",
+      "text": "The Iron Fist of her era. She nursed Basha back to health after finding him in the mountains."
+    },
+    "ta-fari": {
+      "name": "Tafari",
+      "text": "A Wakandan prince on his first field mission, accompanied by veteran agent Kuda."
     }
   },
   "extraAlt": "Achilles and B’Kai stand together at Troy."

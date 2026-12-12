@@ -1,24 +1,15 @@
 {
   "title": "Captain America: The First Avenger",
   "period": "1942–1945",
-  "summary": "Steve Rogers beşinci başvurusunda da askere alınmayacağını sanır. Bu kez karşısındaki doktor, neden bu kadar ısrar ettiğini merak eder.",
+  "summary": "Steve Rogers, sağlık sorunları yüzünden defalarca geri çevrildikten sonra ordunun süper asker programına kabul edilir.",
   "story": [
-    "Camp Lehigh’da talim yapan askerlerin arasına bir el bombası düşer. Herkes siper alır. Bir tek Steve Rogers, bombanın üstüne kapanıp ötekilere uzaklaşmalarını haykırır.",
-    "Birkaç saniye geçer. Patlama olmaz. Steve, kollarının arasından başını kaldırır. Bomba tatbikat içindir.",
-    "Bombayı atan Albay Phillips’tir. Az önce [[@abraham-erskine|Dr. Abraham Erskine]]’a, süper asker deneyi için yanlış adamı seçtiğini söylüyordu. Ordu, Brooklynli Steve’i astımı yüzünden defalarca geri çevirmiştir. Erskine onunla New York’ta bir bilim fuarında tanışır. Başvuru kâğıdında her seferinde başka bir şehir yazdığını fark eder. Steve’in bu kadar uğraşmasının tek nedeni vardır. Birinin başkasına zorbalık ettiğini gördüğünde kenarda duramaz.",
-    "Erskine, deneyden önceki gece Steve’in yatağının ucuna oturur. Almanya’da geliştirdiği serumu ilk deneyen adamın, [[@johann-schmidt|Johann Schmidt]]’in hikâyesini anlatır. Serum Schmidt’in gücüyle birlikte acımasızlığını da artırmıştır. Doktor, yarın ne olursa olsun Steve’den bir şeyi unutmamasını ister. Bu gece kim olduğunu.",
-    "Schmidt bu sırada Norveç’te bir kilisenin duvarına gizlenmiş [[@tesseract|Tesseract]]’ı çoktan ele geçirmiştir. Emrindeki [[@hydra|HYDRA]] birliklerini, Tesseract’tan çektiği enerjiyle donatır.",
-    "Ertesi sabah, Brooklyn’de bir antikacının arka odasından laboratuvara inerler. Steve, [[@howard-stark|Howard Stark]]’ın hazırladığı kapsüle girer. Serum verilir, ışık odayı doldurur. Kapaklar yeniden açılınca Steve karşısındaki [[@peggy-carter|Peggy Carter]]’a bakmak için ilk kez başını eğer. Alkışlar arasında bir silah sesi duyulur. HYDRA’nın adamı Erskine’i vurur. Doktor, Steve’in kollarında son nefesini verirken parmağıyla onun göğsüne, kalbinin üstüne dokunur.",
-    "Ordu elindeki tek süper askeri Captain America adıyla sahneye çıkarır. Steve şehir şehir dolaşır, her akşam aynı yumrukla aynı sahte Hitler’i yere serer. İtalya’da cephedeki askerler bu numaraya gülmez bile. O gün Steve, çocukluk arkadaşı [[@bucky-barnes|Bucky]]’nin birliğinden yüzlerce askerin geri dönmediğini öğrenir.",
-    "Peggy bir harita açar. Howard onları düşman hattının gerisine uçurur. Steve, HYDRA’nın fabrikasında hücrelerin kilitlerini kırar. Bir laboratuvarda Bucky’yi masaya bağlanmış, adını ve sicil numarasını sayıklarken bulur.",
-    "Çıkışta karşılarına Schmidt dikilir. Yüzündeki maskeyi çekip çıkarınca altında kıpkırmızı bir kafatası belirir. Fabrika etraflarında yıkılırken Red Skull kendi uçağına kaçar. Steve, tek başına çıktığı yoldan kampa yürüyerek döner. Yanında Bucky, arkasında yüzlerce asker vardır.",
-    "Howard’ın yaptığı kalkanlardan birini seçer Steve. Yuvarlak, boyasız, hafif. Howard, elindeki bütün [[eyes-of-wakanda|vibranyumu]] o kalkan için kullanmıştır. Steve ve Bucky, kurtardıkları adamlardan kurdukları ekiple HYDRA üslerini birer birer düşürür. Ta ki Alpler’de bir trenin yan tarafı parçalanana kadar. Bucky, vagonun dışındaki demire tutunur. Steve kolunu uzatır. Demir yerinden kopar.",
-    "Schmidt’in New York’a doğru havalanan uçağına yetiştiğinde Steve’in yanında artık kimse yoktur. Boğuşma sırasında Schmidt, Tesseract’ı eline alır. Uçağın tavanında bir yıldız denizi açılır ve Schmidt gözden kaybolur. Tesseract zemini eritip okyanusa düşer. Uçak hâlâ New York’a doğru yol almaktadır.",
-    "Uçaktaki bombalarla şehre yaklaşmayı göze alamaz. Uçağın burnunu buzlara çevirir. Telsizin öbür ucunda Peggy vardır. İkisi, sanki önlerinde bütün bir hafta varmış gibi, cumartesi akşamı için sözleşirler. Saat sekizde, Stork Club’da. Steve dans etmeyi hâlâ bilmediğini söyler. Peggy ona öğretecektir.",
-    "Sonra telsizde yalnızca parazit kalır.",
-    "Howard denizde Steve’i arar. Okyanusun dibinde bulduğu tek şey Tesseract’tır.",
-    "Steve gözlerini açtığında radyoda bir beyzbol maçı anlatılır. Bir süre dinler. Mayıs 1941. O maçı tribünden izlemiştir.",
-    "Odadan çıkıp kendini Times Meydanı’na atar. Dev ekranların altında onu Nick Fury karşılar. Neredeyse yetmiş yıl uyumuştur. Fury iyi olup olmadığını sorunca Steve’in aklına o cumartesi akşamı gelir."
+    "1942’de [[@hydra|HYDRA]]’nın lideri [[@johann-schmidt|Johann Schmidt]], Norveç’te saklanan [[@tesseract|Tesseract]]’ı bulur. Bilim insanı [[@arnim-zola|Arnim Zola]], Tesseract’tan elde ettiği enerjiyle HYDRA’nın ordusunu donatır.",
+    "Brooklyn’de [[@steve-rogers-1943|Steve Rogers]], astımı yüzünden defalarca reddedilse de askere başvurmaya devam eder. [[@abraham-erskine|Dr. Abraham Erskine]] onu süper asker programına alır. Eğitimde [[@colonel-phillips|Albay Phillips]] ortaya sahte bir el bombası atar. Steve diğer askerleri korumak için bombanın üzerine kapanır.",
+    "Erskine’in serumu ve [[@howard-stark|Howard Stark]]’ın geliştirdiği teknoloji Steve’e olağanüstü güç kazandırır. Deneyin hemen ardından bir HYDRA ajanı Erskine’i öldürür. Senatör Brandt, Steve’i Captain America adıyla savaş tahvili satmaya gönderir.",
+    "İtalya’da Steve, arkadaşı [[@bucky-barnes|Bucky Barnes]]’ın birliğinin esir düştüğünü öğrenir. [[@peggy-carter|Peggy Carter]] ve Howard’ın yardımıyla HYDRA üssüne girip yüzlerce askeri kurtarır. Üste Red Skull olarak bilinen Schmidt’le karşılaşır. Erskine’in ilk serumu Schmidt’in yüzünü kırmızı bir kafatasına çevirmiştir.",
+    "Steve, Howard’ın [[eyes-of-wakanda|vibranyumdan]] yaptığı kalkanı alır ve kurtardığı askerlerle HYDRA üslerine baskınlar düzenler. Ekip Zola’yı yakalarken Bucky trenden düşer.",
+    "Steve, New York’a saldırmak üzere havalanan Red Skull’ın uçağına biner. Red Skull, Tesseract’a dokununca bir geçitte kaybolur. Steve şehri kurtarmak için uçağı Kuzey Kutbu’ndaki buzlara çarptırır. Telsiz bağlantısı kesilmeden önce Peggy’yle cumartesi akşamı Stork Club’da dans etmek için sözleşirler.",
+    "Howard, Steve’i ararken okyanusta Tesseract’ı bulur. Steve’i ise yaklaşık yetmiş yıl sonra buzun içinden çıkarırlar. Uyandığında New York’tadır. Aradan kaç yıl geçtiğini [[@nick-fury-patch|Nick Fury]]’den öğrenir."
   ],
   "coverAlt": "Steve Rogers, HYDRA üssünde askerlerin arasında Captain America kalkanıyla.",
   "sceneAlt": "Steve Rogers ile Peggy Carter, çadırda oturup konuşuyor.",
@@ -27,33 +18,49 @@
     "D23, Steve ve Bucky’nin geçmişi"
   ],
   "notes": {
-    "abraham-erskine": {
-      "name": "Abraham Erskine",
-      "text": "Almanya’dan kaçan biyokimyacı. Geliştirdiği serumun insanın içinde zaten var olan özellikleri de güçlendirdiğine inanır."
+    "hydra": {
+      "name": "HYDRA",
+      "text": "Nazi Almanyası için ileri teknoloji geliştiren örgüt. Bilim insanları ve birlikleri doğrudan Schmidt’ten emir alır."
     },
     "johann-schmidt": {
       "name": "Johann Schmidt",
       "text": "Hitler’in gizli araştırma biriminin başındaki subay. Eski İskandinav efsanelerinde anlatılan nesnelerin gerçekten var olduğuna inanır."
     },
-    "hydra": {
-      "name": "HYDRA",
-      "text": "Nazi Almanyası için ileri teknoloji geliştiren örgüt. Bilim insanları ve birlikleri doğrudan Schmidt’ten emir alır."
-    },
     "tesseract": {
       "name": "Tesseract",
       "text": "Yüzyıllar boyunca Norveç’in Tønsberg kasabasında korunan bir güç kaynağı. Schmidt’in izini sürdüğü efsanelerde Odin’in hazineleri arasında geçer."
+    },
+    "arnim-zola": {
+      "name": "Arnim Zola",
+      "text": "Schmidt için çalışan İsviçreli bilim insanı. HYDRA’nın araştırma tesislerini yönetir."
+    },
+    "steve-rogers-1943": {
+      "name": "Steve Rogers",
+      "text": "Brooklyn’de büyüdü. Reddedildiği her başvurudan sonra farklı bir şehirden yeniden askere yazılmayı deniyor."
+    },
+    "abraham-erskine": {
+      "name": "Abraham Erskine",
+      "text": "Almanya’dan kaçan biyokimyacı. Geliştirdiği serumun insanın içinde zaten var olan özellikleri de güçlendirdiğine inanır."
+    },
+    "colonel-phillips": {
+      "name": "Chester Phillips",
+      "text": "Süper asker adaylarının eğitiminden sorumlu albay. Steve’in fiziksel olarak yetersiz olduğunu düşünüyor."
     },
     "howard-stark": {
       "name": "Howard Stark",
       "text": "Stark Industries’in kurucusu. Erskine’in deneyinde serumun etkisini başlatacak Vita ışınlarını üreten düzeneği o kurar."
     },
+    "bucky-barnes": {
+      "name": "James “Bucky” Barnes",
+      "text": "Steve’in Brooklyn’de birlikte büyüdüğü en yakın arkadaşı. Steve askere alınmanın bir yolunu ararken Bucky, 107. Piyade Alayı’yla Avrupa’ya gider."
+    },
     "peggy-carter": {
       "name": "Peggy Carter",
       "text": "İngiliz istihbaratından Strategic Scientific Reserve’e katılan ajan. Camp Lehigh’da adayların eğitiminden sorumlu ekibin başındadır."
     },
-    "bucky-barnes": {
-      "name": "James “Bucky” Barnes",
-      "text": "Steve’in Brooklyn’de birlikte büyüdüğü en yakın arkadaşı. Steve askere alınmanın bir yolunu ararken Bucky, 107. Piyade Alayı’yla Avrupa’ya gider."
+    "nick-fury-patch": {
+      "name": "Nick Fury",
+      "text": "Steve’in yeni döneme alışması için 1940’lardan bir hastane odası hazırlatan S.H.I.E.L.D. direktörü."
     }
   },
   "extraAlt": "Peggy, karargâhta telsizin başında."

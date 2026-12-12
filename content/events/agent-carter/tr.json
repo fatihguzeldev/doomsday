@@ -1,12 +1,11 @@
 {
   "title": "Marvel One-Shot: Agent Carter",
   "period": "1946",
-  "summary": "Savaşın ardından masa başına çekilen Peggy Carter’a bir gece sahaya dönme fırsatı çıkar.",
+  "summary": "Savaşın ardından masa başına çekilen Peggy Carter, Zodiac’ın yerini bildiren bir telefon alır.",
   "story": [
-    "[[first-avenger|Steve’in telsizdeki sesi]] kesileli bir yıl olur. [[@peggy-carter|Peggy Carter]] hâlâ savaşta görev yaptığı Strategic Scientific Reserve’de çalışır. Masasında çözülecek şifreler, incelenecek raporlar birikir. Saha görevlerini ise amiri John Flynn hep aynı adamlara dağıtır. Savaşta yaptıklarını ne kadar iyi bildiğini söylese de yeri değişmez.",
-    "Bir akşam ötekiler çıktıktan sonra nöbet telefonu çalar. Uzun süredir aranan Zodiac’ın yeri belirlenir. Görev için üç ila beş ajan gerekir. Peggy’nin yanında boş masalar vardır. Adresi alır ve ofisten çıkar.",
-    "Adrese vardığında içerideki adamlarla tek başına uğraşır. Dar odalarda birinden ötekine geçer, peşindekilerden sıyrılır ve sonunda Zodiac’ı alıp çıkar. Flynn’in ertesi sabah karşısında bulduğu Peggy, göreve kendi başına gittiğini saklamaz.",
-    "Flynn onu azarlarken telefon yine çalar. Arayan [[@howard-stark|Howard Stark]]’tır. Yeni kurulan S.H.I.E.L.D.’ın başına Peggy’yi getirmek ister. Bir gece önce yardım beklemeden kalktığı masayı şimdi toplayabilir. Howard, Flynn’e eşyalarını toplamasında ona yardım etmesini söyler."
+    "[[first-avenger|Steve Rogers’ın kaybolmasından]] bir yıl sonra [[@peggy-carter|Peggy Carter]] hâlâ Strategic Scientific Reserve’de çalışır. Amiri [[@john-flynn|John Flynn]] saha görevlerini erkek ajanlara verirken Peggy ofiste şifre çözer.",
+    "Bir akşam ofiste yalnızken Zodiac adlı maddenin yerini öğrenir. Normalde üç ila beş ajanın katılacağı operasyonu tek başına tamamlayıp Zodiac’ı ele geçirir.",
+    "Ertesi sabah Flynn, Peggy’yi izinsiz göreve çıktığı için azarlarken [[@howard-stark|Howard Stark]] arar. Peggy’den yeni kurulan [[@shield|S.H.I.E.L.D.]]’ı kendisiyle birlikte yönetmesini ister."
   ],
   "coverAlt": "Peggy Carter, kırmızı ve mavi ışıkların vurduğu koridorda ilerliyor.",
   "sceneAlt": "Peggy Carter, sıcak ışığın vurduğu bir odada silahını ileriye doğrultuyor.",
@@ -19,9 +18,17 @@
       "name": "Peggy Carter",
       "text": "Savaşta Steve Rogers’la çalışan İngiliz ajan, savaş sonrasında Strategic Scientific Reserve’de şifre çözüyor."
     },
+    "john-flynn": {
+      "name": "John Flynn",
+      "text": "Peggy’nin New York’taki birim amiri. Savaşta sahada edindiği deneyime rağmen Peggy’yi operasyonlara göndermiyor."
+    },
     "howard-stark": {
       "name": "Howard Stark",
       "text": "Savaşta ordu için teknoloji geliştiren mucit. Peggy’nin sahada neler yapabildiğini o günlerden biliyor."
+    },
+    "shield": {
+      "name": "S.H.I.E.L.D.",
+      "text": "Savaş sonrasında kurulan uluslararası istihbarat teşkilatı. Kurucuları arasında Peggy Carter, Howard Stark ve Chester Phillips var."
     }
   }
 }
