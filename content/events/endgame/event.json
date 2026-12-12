@@ -3,7 +3,10 @@
   "cover": {
     "credit": "Marvel Studios / Disney",
     "url": "https://movies.disney.com/avengers-endgame",
-    "focal": [50, 28]
+    "focal": [
+      50,
+      28
+    ]
   },
   "sources": [
     {
@@ -37,7 +40,7 @@
     "iron-man": {
       "then": {
         "paragraph": 4,
-        "image": "events/iron-man/scene"
+        "image": "guide/reactor-gift"
       },
       "now": {
         "paragraph": 8,

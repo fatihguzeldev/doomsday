@@ -3,7 +3,10 @@
   "cover": {
     "credit": "Marvel / Disney+",
     "url": "https://press.disneyplus.com/disney-plus/hawkeye/images",
-    "focal": [58, 23]
+    "focal": [
+      58,
+      23
+    ]
   },
   "sources": [
     {
@@ -17,21 +20,21 @@
     "avengers": {
       "then": {
         "paragraph": 4,
-        "image": "events/avengers/cover"
+        "image": "guide/clint-jump"
       },
       "now": {
         "paragraph": 1,
-        "image": "events/hawkeye/scene"
+        "image": "guide/kate-window"
       }
     },
     "endgame": {
       "then": {
         "paragraph": 4,
-        "image": "guide/natasha-romanoff"
+        "image": "guide/clint-natasha-cliff"
       },
       "now": {
         "paragraph": 3,
-        "image": "guide/yelena-belova"
+        "image": "guide/yelena-clint"
       }
     }
   }

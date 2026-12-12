@@ -3,7 +3,10 @@
   "cover": {
     "credit": "Marvel Studios / Disney",
     "url": "https://movies.disney.com/black-panther-wakanda-forever",
-    "focal": [50, 30]
+    "focal": [
+      50,
+      30
+    ]
   },
   "sources": [
     {
@@ -17,11 +20,11 @@
     "black-panther": {
       "then": {
         "paragraph": 4,
-        "image": "guide/erik-killmonger"
+        "image": "guide/burning-garden"
       },
       "now": {
         "paragraph": 3,
-        "image": "guide/shuri"
+        "image": "guide/synthetic-herb"
       }
     }
   }

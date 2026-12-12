@@ -1,10 +1,15 @@
 {
   "type": "film",
-  "searchYears": [2018],
+  "searchYears": [
+    2018
+  ],
   "cover": {
     "credit": "Marvel Studios / Disney via TMDB",
     "url": "https://image.tmdb.org/t/p/original/nUALljYSLfe8Toze5d28Oty2g1M.jpg",
-    "focal": [50, 0]
+    "focal": [
+      50,
+      0
+    ]
   },
   "sources": [
     {
@@ -18,31 +23,31 @@
     "first-avenger": {
       "then": {
         "paragraph": 6,
-        "image": "guide/johann-schmidt"
+        "image": "guide/tesseract-valkyrie"
       },
       "now": {
         "paragraph": 3,
-        "image": "events/infinity-war/scene"
+        "image": "guide/vormir-guide"
       }
     },
     "ragnarok": {
       "then": {
         "paragraph": 5,
-        "image": "guide/tesseract"
+        "image": "guide/asgard-vault"
       },
       "now": {
         "paragraph": 1,
-        "image": "guide/infinity-gauntlet"
+        "image": "guide/loki-surrenders-tesseract"
       }
     },
     "captain-marvel": {
       "then": {
         "paragraph": 5,
-        "image": "events/captain-marvel/scene"
+        "image": "guide/carol-fury-pager"
       },
       "now": {
         "paragraph": 7,
-        "image": "guide/nick-fury-patch"
+        "image": "guide/fury-pager"
       }
     }
   }
