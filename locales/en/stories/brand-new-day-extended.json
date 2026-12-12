@@ -54,9 +54,9 @@
   },
   "connections": {
     "brand-new-day": {
-      "topic": "Why Banner?",
-      "then": "When Peter starts producing his own webbing, he goes to Bruce Banner for answers.",
-      "now": "The extended cut shows nurse Claire Temple giving Peter the idea to ask a scientist."
+      "topic": "Banner’s chip",
+      "then": "A chip on Bruce Banner’s wrist keeps him from turning into the Hulk.",
+      "now": "Peter designs a similar chip to suppress his own powers."
     },
     "encore": {
       "topic": "Doom’s targets",

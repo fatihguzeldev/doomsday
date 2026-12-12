@@ -4,7 +4,7 @@
   "summary": "Cable travels back in time to kill a young mutant and prevent his family’s murder. Wade tries to protect the boy.",
   "story": [
     "One of the men after [[@wade-wilson|Wade]] kills [[@vanessa-carlysle|Vanessa]]. [[@colossus|Colossus]] takes Wade in and persuades him to join the X-Men.",
-    "On his first mission, Wade kills a staff member who abused [[@russell-collins|Russell]] at his orphanage. Police arrest Wade and Russell. A soldier named [[@cable|Cable]] attacks the prison. He’s come from a future in which Russell murdered his family.",
+    "On his first mission as an X-Men trainee, Wade kills a staff member who abused [[@russell-collins|Russell]] at his orphanage. Police arrest Wade and Russell. A soldier named [[@cable|Cable]] attacks the prison. He’s come from a future in which Russell murdered his family.",
     "Wade recruits [[@domino|Domino]] and forms X-Force to rescue Russell. The boy escapes and heads back to kill the headmaster. Wade thinks preventing Russell’s first murder could also save Cable’s family.",
     "Wearing a collar that suppresses his powers, Wade takes Cable’s bullet for Russell. Wade’s death convinces Russell to spare the headmaster. Cable goes back a few minutes and slips Vanessa’s arcade token over Wade’s heart. This time the token stops the bullet.",
     "[[@negasonic|Negasonic]] and her girlfriend [[@yukio-xmen|Yukio]] repair Cable’s time device. Wade uses it to save Vanessa, then shoots [[origins-wolverine|the other Wade who became Weapon XI]]."
@@ -48,9 +48,9 @@
   },
   "connections": {
     "deadpool": {
-      "topic": "Colossus",
-      "then": "Colossus helps Wade rescue Vanessa from Ajax.",
-      "now": "After Vanessa’s death, Colossus takes Wade in and persuades him to join the X-Men."
+      "topic": "X-Men",
+      "then": "Wade teams up with two X-Men, Colossus and Negasonic, to rescue Vanessa from Ajax.",
+      "now": "Wade’s first mission as an X-Men trainee ends with him and Russell under arrest."
     },
     "origins-wolverine": {
       "topic": "Weapon XI",

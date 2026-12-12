@@ -14,11 +14,11 @@
     "deadpool": {
       "then": {
         "paragraph": 4,
-        "image": "events/deadpool/scene"
+        "image": "guide/colossus"
       },
       "now": {
-        "paragraph": 1,
-        "image": "guide/colossus"
+        "paragraph": 2,
+        "image": "guide/russell-collins"
       }
     },
     "origins-wolverine": {

@@ -54,9 +54,9 @@
   },
   "connections": {
     "brand-new-day": {
-      "topic": "Neden Banner?",
-      "then": "Vücudu ağ üretmeye başlayınca Peter, Bruce Banner’a danışır.",
-      "now": "Ek sahnede hemşire Claire Temple, Peter’a bir bilim insanıyla konuşmasını önerir."
+      "topic": "Banner’ın çipi",
+      "then": "Bruce Banner’ın bileğindeki çip Hulk’a dönüşmesini engeller.",
+      "now": "Peter da kendi güçlerini baskılamak için benzer bir çip tasarlar."
     },
     "encore": {
       "topic": "Doom’un hedefleri",

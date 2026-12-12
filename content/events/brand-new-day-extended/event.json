@@ -23,11 +23,11 @@
     "brand-new-day": {
       "then": {
         "paragraph": 1,
-        "image": "guide/peter-parker"
+        "image": "guide/hulk-inhibitor"
       },
       "now": {
-        "paragraph": 1,
-        "image": "events/brand-new-day-extended/scene"
+        "paragraph": 2,
+        "image": "events/brand-new-day-extended/extra"
       }
     },
     "encore": {
