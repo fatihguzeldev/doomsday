@@ -1,16 +1,28 @@
 {
   "title": "Eternals",
   "period": "From antiquity to the aftermath of the Blip",
-  "summary": "The Eternals have spent thousands of years protecting humanity. The truth about their mission forces them to choose what happens to Earth.",
+  "summary": "In London, Sersi comes face to face with something she thought had died out centuries ago.",
   "story": [
-    "[[#scene|Sersi]], Ikaris and the other Eternals have guarded humanity against the Deviants for thousands of years. After their leader Ajak is killed, Arishem tells Sersi why they were sent. A Celestial called Tiamut is growing inside Earth. It will break the planet apart when its population is large enough to sustain the birth. [[endgame|The return of the people lost in the Blip]] has sped that process up.",
-    "Ajak had decided to stop the birth, so Ikaris, still loyal to Arishem, left her to die at the hands of the Deviants. Sersi channels the others’ powers and turns Tiamut to stone as it rises from the ocean. Ikaris flies into the Sun. Arishem takes Sersi, Phastos and Kingo away to judge whether humanity was worth saving. Tiamut’s petrified body remains on Earth.",
-    "In [[brave-new-world|Brave New World]], the United States and Japan clash over adamantium extracted from Tiamut’s remains. Back in the Eternals credits, Eros and Pip offer help to the team in space. In a separate scene, Dane Whitman unwraps the Ebony Blade he inherited and hears the voice of Blade. Both stories are left open."
+    "The ground shakes near a London museum. In the street at night, [[@sersi|Sersi]] comes face to face with a Deviant, a creature of a species she thought had died out. Ikaris arrives in time. The animal escapes into the water. The Eternals, who have lived on Earth for thousands of years and slowly gone their separate ways, have a reason to find each other again.",
+    "They find Ajak dead outside her home in South Dakota. Later, Arishem brings Sersi before him among the stars. There’s a Celestial growing beneath Earth’s surface. [[@tiamut|Tiamut]] needs a planet with a big enough population to be born. [[endgame|The return of the people lost in the Blip]] has sped things up. The Eternals were sent to protect humanity until that day.",
+    "Ajak has spent thousands of years among humans and can’t accept that they have to die. Ikaris stays loyal to Arishem. He leaves her to the Deviants and covers up what he did. Once the others learn the truth, the Eternals split again over whether to let Earth die.",
+    "Tiamut’s hand rises from the ocean. Sersi gathers the others’ power and moves toward the water. At her touch the emerging Celestial turns to stone. Ikaris looks at Sersi and cannot bring himself to kill her. He flies up and into the Sun. A stone hand remains in the sea. With the power she has left, Sersi turns Sprite into a human. After thousands of years of looking the same age, Sprite can grow up.",
+    "Arishem takes Sersi, Kingo and Phastos. He’ll look through their memories before deciding what to do with Earth. Out in space, Eros and Pip visit the remaining Eternals. In London, Dane Whitman opens a box passed down through his family and reaches for the Ebony Blade. In the quiet of the room, a voice asks if he’s ready."
   ],
   "coverAlt": "The Eternals stand together on a beach.",
   "sceneAlt": "Sersi stands in a crowd on a city street.",
   "sourceLabels": [
     "Disney · Film guide and stills",
     "Disney · The summit on Celestial Island"
-  ]
+  ],
+  "notes": {
+    "sersi": {
+      "name": "Sersi",
+      "text": "An Eternal who can change matter by touching it. She chooses to live among the people she was sent to protect."
+    },
+    "tiamut": {
+      "name": "Tiamut",
+      "text": "A Celestial growing inside Earth. Its birth is part of what Arishem sees as a cycle through which new stars are made."
+    }
+  }
 }

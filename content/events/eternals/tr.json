@@ -1,16 +1,28 @@
 {
   "title": "Eternals",
   "period": "Antik çağlardan Blip sonrasına",
-  "summary": "Eternals, insanlığı korumak için binlerce yıl önce Dünya’ya gönderilme nedenlerini öğrenince, gezegenin geleceği konusunda ikiye ayrılır.",
+  "summary": "Yüzyıllardır sessizce yaşadığı Londra’da Sersi, soyunun tükendiğini sandığı bir yaratıkla karşılaşır.",
   "story": [
-    "[[#scene|Sersi]], Ikaris ve arkadaşları binlerce yıldır insanlığı Deviant’lardan korur. Liderleri Ajak öldürülünce Arishem görevlerinin amacını Sersi’ye açıklar. Dünya’nın içinde bir Celestial, Tiamut, büyümektedir. Gezegenin nüfusu yeterli düzeye ulaştığında doğacak ve Dünya parçalanacaktır. [[endgame|Blip’te dönen insanlar]] bu süreci yeniden hızlandırmıştır.",
-    "Ajak doğumu durdurmak istemiş, Arishem’e sadık Ikaris onu Deviant’lara öldürtmüştür. Sersi arkadaşlarının güçlerini birleştirip okyanustan çıkan Tiamut’u taşa çevirir. Ikaris Güneş’e uçar. Arishem insanlığın kurtarılmaya değer olup olmadığına hükmetmek üzere Sersi, Phastos ve Kingo’yu götürür. Tiamut’un taşlaşan bedeni ise Dünya’da kalır.",
-    "[[brave-new-world|Brave New World]]’de ABD ve Japonya, Tiamut’un kalıntısından çıkarılan adamantium için karşı karşıya gelir. Jenerikte Eros ve Pip, uzaydaki Eternals’a yardım teklif eder. Ayrı bir sahnede Dane Whitman, miras kalan Ebony Blade’i açarken Blade’in sesini duyar. İki hikâye de bu filmin ötesinde açık kalır."
+    "Gece Londra’da bir müzenin yakınında yer sarsılır. [[@sersi|Sersi]], soyunun tükendiğini sandığı bir Deviant’la karşılaşır. Ikaris yetişir, yaratık suya kaçar. Eternals binlerce yıldır yeryüzünde yaşayıp ayrı yollara dağılmıştır. Şimdi birbirlerini bulmaları gerekir.",
+    "Ajak’ı Güney Dakota’daki evinin dışında ölü bulurlar. Bir süre sonra Arishem, Sersi’yi yıldızların ortasında karşısına alır. Dünya’nın altında [[@tiamut|Tiamut]] büyür. Bir Celestial’ın doğması için gezegenin nüfusu belli bir sayıya ulaşmalıdır. [[endgame|Kaybolan insanların geri dönmesi]] doğumu hızlandırır. Eternals buraya o güne dek insanlığı korumak üzere gönderilmiştir.",
+    "Ajak, binlerce yılda tanıdığı insanların ölmesine razı gelmez. Arishem’e bağlı kalan Ikaris onu Deviant’ların önüne atar ve yaptığını saklar. Gerçek ortaya çıktığında Eternals bir kez daha ayrılır. Bu kez ayrı düşmelerinin nedeni Dünya’nın yaşayıp yaşamayacağıdır.",
+    "Tiamut’un eli okyanustan yükselir. Sersi, arkadaşlarının gücünü toplayıp suya doğru ilerler. Doğmakta olan Celestial’a dokunduğunda el taşa dönüşür. Ikaris, Sersi’yi durdurabilecekken ona kıyamaz. Sonra gökyüzüne çıkıp Güneş’e uçar. Denizde taş bir el kalır. Sersi, gücünden geriye kalanla Sprite’ı insana dönüştürür. Binlerce yıldır aynı yaşta görünen Sprite artık büyüyebilecektir.",
+    "Arishem, Sersi, Kingo ve Phastos’u götürür. Dünya hakkında karar vermeden önce anılarına bakacaktır. Uzaydaki diğer Eternals’ın yanına Eros ile Pip gelir. Londra’da ise Dane Whitman, ailesinden kalan kutuyu açıp Ebony Blade’e elini uzatır. Oda bir anlığına sessizleşir. Sonra bir ses onun hazır olup olmadığını sorar."
   ],
   "coverAlt": "Eternals ekibi bir kumsalda yan yana duruyor.",
   "sceneAlt": "Sersi, bir şehir sokağında kalabalığın ortasında duruyor.",
   "sourceLabels": [
     "Disney · Film ve görseller",
     "Disney · Celestial Island zirvesi"
-  ]
+  ],
+  "notes": {
+    "sersi": {
+      "name": "Sersi",
+      "text": "Eternals’tan biri. Dokunduğu maddenin biçimini değiştirebilir ve insanlarla birlikte yaşamayı seçer."
+    },
+    "tiamut": {
+      "name": "Tiamut",
+      "text": "Dünya’nın altında gelişen bir Celestial. Arishem için onun doğumu, yeni yıldızların oluşmasıyla başlayan bir döngünün parçasıdır."
+    }
+  }
 }

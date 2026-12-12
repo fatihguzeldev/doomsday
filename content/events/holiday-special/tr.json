@@ -1,15 +1,32 @@
 {
   "title": "The Guardians of the Galaxy Holiday Special",
   "period": "Galaksinin Koruyucuları 3’ten önce · Knowhere",
-  "summary": "Mantis, Peter Quill’i Noel’de sevindirmeye çalışırken ona Ego’nun ikisinin de babası olduğunu açıklar.",
+  "summary": "Mantis, Peter’a Knowhere’de bir Noel sürprizi hazırlamak ister. Drax’la birlikte hediye aramak için Dünya’ya gider.",
   "story": [
-    "Guardians, Collector’dan aldıkları Knowhere’i üs haline getirir. Mantis, [[infinity-war|Gamora’yı kaybettiğinden]] beri keyifsiz olan Quill’e bir Noel hediyesi bulmak ister. Drax’la birlikte Dünya’ya gider ve Peter’ın çocukluk kahramanı [[#scene|Kevin Bacon]]’ı bulur. Kahraman sandıkları kişinin oyuncu olduğunu anlayınca bile onu kaçırıp Knowhere’e götürürler.",
-    "Peter, Bacon’ın zorla getirildiğini anlayınca kızar. Bacon, neden kaçırıldığını öğrendikten sonra kutlamaya şarkıyla katılır. Mantis nihayet Ego’nun Peter’ın da kendi babası olduğunu söyler. [[guardians-3|Vol. 3]] başladığında ekip Knowhere’de yerleşmiştir, Cosmo artık aralarındadır ve Peter ile Mantis kardeş olduklarını bilir."
+    "[[@peter-quill|Peter Quill]] daha çocukken Kraglin’le birlikte bir Noel ağacı süsler. Yondu kutlamayı görünce ağacı devirir. Yıllar sonra Kraglin bu hikâyeyi Knowhere’de anlatır. Peter, [[infinity-war|Gamora’yı kaybettiğinden beri]] zaten üzgündür. [[@mantis|Mantis]], Dünya’dan uzakta ona güzel bir Noel yaşatmak ister.",
+    "Peter’ın yıllardır anlattığı hikâyelerde Kevin Bacon diye bir kahraman vardır. Mantis ve [[@drax|Drax]], Dünya’ya uçup onun evini bulur. Bacon onları görünce kaçmaya çalışır. Mantis ona dokununca Bacon peşlerinden gitmeye razı olur. Yolda, çocukken Peter’ı etkileyen kahramanlıkların birer film sahnesi olduğunu öğrenirler.",
+    "Knowhere’de Peter, süslerin altında gerçekten Kevin Bacon’ı görünce dehşete kapılır. Mantis’in etkisi kalktığında Bacon eve dönmek ister. Yolculuğun nedenini duyunca gitmeden önce bir şarkı söylemeyi kabul eder. Meydanda müzik başlar, bulabildikleri şeylerden yaptıkları hediyeler birer birer ortaya çıkar. Kozmonot köpek Cosmo da ekiple kutlamaya katılır.",
+    "Mantis’in asıl getirmek istediği şeyi söylemesi daha uzun sürer. [[guardians-2|Ego]] onun da babasıdır. Bunu açıkladığında Peter’ın ne diyeceğini kestiremez. Peter ise hiç bilmediği bir kardeşi olduğunu yeni öğrenen biri gibi sevinir.",
+    "Meydandaki ışıklar yanmaya devam eder. Peter hediyelere bir daha bakmadan Mantis’e sarılır."
   ],
   "coverAlt": "Nebula ve Mantis, Guardians of the Galaxy Holiday Special’dan bir karede.",
   "sceneAlt": "Drax, Kevin Bacon ve Mantis, Noel süslerinin arasında.",
   "sourceLabels": [
     "Disney+ · Guardians Noel özel bölümü",
     "Disney · Guardians üçlemesinin finali"
-  ]
+  ],
+  "notes": {
+    "peter-quill": {
+      "name": "Peter Quill",
+      "text": "Star-Lord. Çocukken Dünya’dan ayrılır, ama müziği ve Kevin Bacon filmleri onun için evden kalan şeyler arasındadır."
+    },
+    "mantis": {
+      "name": "Mantis",
+      "text": "Dokunarak başkalarının hislerini okuyabilir ve değiştirebilir. Peter’ın Gamora’dan sonra ne halde olduğunu uzaktan da görür."
+    },
+    "drax": {
+      "name": "Drax",
+      "text": "Guardians’ın dövüşçülerinden. Mantis bir fikrini yarıda bırakmak istediğinde genellikle hevesini canlı tutan kişi olur."
+    }
+  }
 }

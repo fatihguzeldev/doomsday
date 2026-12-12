@@ -1,16 +1,32 @@
 {
   "title": "The Falcon and the Winter Soldier",
   "period": "After the Blip · 2024",
-  "summary": "When Steve’s shield changes hands, Sam Wilson decides what it would mean to become Captain America on his own terms.",
+  "summary": "Steve’s shield goes into a museum. Soon another man is carrying it on television.",
   "story": [
-    "Sam gives the shield [[endgame|Steve left him]] to the Smithsonian. The U.S. government puts it straight into the hands of its own Captain America, John Walker. When the Flag Smashers, who defend people displaced during the Blip, start using super-soldier serum, Sam and Bucky Barnes enlist their old enemy [[#scene|Zemo]]. The trail leads to Sharon Carter in Madripoor.",
-    "Isaiah Bradley tells Sam what the shield means to him. Isaiah is a Black super-soldier whom his own government imprisoned and experimented on decades earlier. Walker secretly takes the serum. After his friend Lemar is killed, Walker uses the shield to kill a Flag Smasher in front of a crowd. Sam and Bucky take it back. Sam becomes Captain America and challenges the decisions that keep displacing people.",
-    "Sam makes sure Isaiah’s story is told at the museum. Valentina Allegra de Fontaine recruits the disgraced Walker as [[thunderbolts|U.S. Agent]]. The credits reveal that Sharon was Madripoor’s Power Broker and that her pardon gives her access to the government again. Sam passes his old flight gear on to Joaquin Torres, who takes to the air as the new Falcon in [[brave-new-world|Brave New World]]."
+    "[[@sam-wilson|Sam Wilson]] gives [[endgame|the shield Steve left him]] to the Smithsonian, where it can stay a part of Steve’s history. Then he watches the U.S. government introduce a new Captain America on television. [[@john-walker|John Walker]] walks out with the same shield on his arm.",
+    "People who moved across borders during the Blip are being cleared out of their homes to make room for those who have returned. The Flag Smashers rise up against the expulsions. Some of them have taken super-soldier serum. Looking for its source, Sam and Bucky knock on a door in Baltimore.",
+    "[[@isaiah-bradley|Isaiah Bradley]] opens it. He knows Bucky from the Korean War. Sam learns the Army gave Isaiah the serum, then imprisoned him and ran tests on him for thirty years. Isaiah stops there. Sam and Bucky follow the trail to Madripoor with [[civil-war|Zemo]], and Sharon Carter helps them find the man they’re looking for.",
+    "Walker takes the serum in secret. When his partner Lemar is killed, he brings the shield down on a Flag Smasher in a public square. People around him raise their phones. Sam and Bucky fight him to get it back. When Sam picks the shield up again, he wipes the blood off himself. He tells Joaquin Torres to keep the battered wings from his old gear.",
+    "After getting the shield back, Sam returns to Isaiah. This time Isaiah tells him what put him in prison. He’d saved friends from a POW camp. In a new suit, Sam challenges the officials making people leave their homes. Then he takes Isaiah to the Smithsonian, where Isaiah sees a place for his story and pulls Sam into a hug. Elsewhere, Valentina gives Walker the name U.S. Agent. Sharon makes a call after receiving a pardon. She has a way back into government as Madripoor’s Power Broker."
   ],
   "coverAlt": "Sam Wilson and Bucky Barnes in a scene from The Falcon and the Winter Soldier.",
   "sceneAlt": "Zemo, in his purple mask, stands behind a line of flames.",
   "sourceLabels": [
     "Disney+ · Episode six",
     "Disney · Sam’s shield and Joaquin Torres"
-  ]
+  ],
+  "notes": {
+    "sam-wilson": {
+      "name": "Sam Wilson",
+      "text": "A former Air Force pararescueman. He’s still working out what carrying Steve’s shield would ask of him."
+    },
+    "john-walker": {
+      "name": "John Walker",
+      "text": "A highly decorated soldier handed the shield by the U.S. government."
+    },
+    "isaiah-bradley": {
+      "name": "Isaiah Bradley",
+      "text": "Bucky remembers Isaiah from an old mission. Isaiah and his family have lived quietly with his history as a super-soldier."
+    }
+  }
 }

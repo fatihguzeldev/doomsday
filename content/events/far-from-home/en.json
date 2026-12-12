@@ -1,16 +1,28 @@
 {
   "title": "Spider-Man: Far From Home",
   "period": "Eight months after the Blip",
-  "summary": "Peter trusts Mysterio in the aftermath of Tony Stark’s death. Mysterio repays him by exposing his identity to the world.",
+  "summary": "Peter wants a few days away from being Spider-Man on a school trip. Then something rises from a canal in Venice.",
   "story": [
-    "After [[endgame|Tony Stark dies]], Peter leaves for a school trip to Europe and hopes to spend some time with his friends. The man he believes is Nick Fury introduces him to Quentin Beck, who claims to be from another Earth. Peter takes [[#scene|Beck, also known as Mysterio]], for a genuine hero and gives him the E.D.I.T.H. glasses Tony left him. They control a fleet of Stark drones and satellites.",
-    "Beck and former Stark employees stage the Elemental attacks with drones and projected illusions. In London, Peter shuts the operation down and takes the glasses back. Beck dies, but an edited video released after his death pins the London attack on Peter. J. Jonah Jameson airs the footage and names Peter Parker as Spider-Man.",
-    "The credits show Talos and his wife Soren posing as Fury and Maria Hill. The real Fury is aboard a Skrull ship. The exposure of Peter’s identity leads straight into [[no-way-home|No Way Home]]. E.D.I.T.H. eventually turns up in [[visionquest|VisionQuest]], as one of the artificial intelligences inside Vision’s mind."
+    "The canals overflow in Venice while [[@peter-parker|Peter]] is out with his classmates. Since [[endgame|Tony died]], people keep asking whether he’ll be the next Iron Man. Peter’s hoping for a few days with MJ. Then green light flashes across the water.",
+    "The man Peter takes for Nick Fury introduces him to [[@mysterio|Quentin Beck]]. Beck says he came from another Earth and has fought these Elementals before. In a bar in Prague, Peter tells him how exhausted he is. He takes off the E.D.I.T.H. glasses Tony left him and hands them to Beck. It feels good to leave the weight of them with someone who seems to know what he’s doing.",
+    "As soon as Peter leaves, the other people in the bar raise their glasses. They all work with Beck, and some used to work for Tony Stark. Their drones and projectors stage the attacks and create the hero who swoops in to stop them. E.D.I.T.H. gives Beck control of Stark’s satellites, too. MJ finds a small projector left after one of the attacks and brings it to Peter.",
+    "In London, Peter steps into an illusion and starts disabling the drones inside it. His eyes are no help, so he waits until he can feel what’s coming. Beck is shot. Peter takes back the glasses and goes to find MJ.",
+    "Back in New York, J. Jonah Jameson appears on a screen above the street. An edited video Beck left behind lays the blame on Peter, and Jameson reads out Spider-Man’s name. Peter and MJ stare up at him. Elsewhere, Fury’s face gives way to Talos’s. Soren, his wife, has been posing as Hill. The real Fury is aboard a Skrull ship."
   ],
   "coverAlt": "Quentin Beck and Peter Parker sit across from each other in a bar in Prague.",
   "sceneAlt": "Green smoke swirls around Mysterio and lights up his spherical helmet.",
   "sourceLabels": [
     "Sony Pictures · The film and Tony’s legacy",
     "Disney · E.D.I.T.H. returns"
-  ]
+  ],
+  "notes": {
+    "peter-parker": {
+      "name": "Peter Parker",
+      "text": "Peter has been balancing school in Queens with a second life ever since Tony Stark called him up to fight alongside the Avengers."
+    },
+    "mysterio": {
+      "name": "Quentin Beck",
+      "text": "He appears during the attack in Venice and tells Fury that he’s already fought these creatures on his own Earth."
+    }
+  }
 }

@@ -1,16 +1,28 @@
 {
   "title": "Hawkeye",
   "period": "Christmas after the Blip · New York",
-  "summary": "Kate Bishop stumbles into Clint Barton’s past as Ronin, and Yelena confronts the person she blames for Natasha’s death.",
+  "summary": "Clint’s plans for Christmas run into a black-market auction and a painfully familiar piece of clothing.",
   "story": [
-    "[[#scene|Kate Bishop]] saw Clint Barton in action during the Battle of New York and took him as her model. Years later she puts on the Ronin suit at a black-market auction, drawing the enemies Clint made during the Blip. Clint means to get home for Christmas. Instead, he and Kate follow a trail that leads from her mother, Eleanor, to Kingpin.",
-    "[[black-widow|Valentina sends Yelena]] to kill Clint. He tells her that on Vormir, Natasha chose to give her life. Yelena finally hears him out when he shows he knows the whistle the sisters shared. Kate wants to protect her mother, but she also knows Eleanor has to answer for what she did. Eleanor is arrested.",
-    "Clint burns the Ronin suit and takes Kate home to spend Christmas with his family. Kate gets a new invitation at the end of [[the-marvels|The Marvels]]. Yelena, still trying to work out what she has left after Natasha, resurfaces in [[thunderbolts|Thunderbolts*]]. Both Kate and Yelena have been announced for Doomsday."
+    "During [[avengers|the Battle of New York]], a young [[@kate-bishop|Kate]] looks out through a hole where the wall of her home used to be. Across the street, Clint Barton shoots the Chitauri closing in on her. Years later he comes back for Christmas, unaware that Kate has put on his old suit at an underground auction.",
+    "He wore it [[endgame|as Ronin during the Blip]]. Now the Tracksuit Mafia is after whoever is wearing it. Clint pulls Kate out of trouble and tries to take the suit back. Kate follows a trail between her mother Eleanor and Kingpin. Clint keeps calling his children to move his trip home back by another day. They talk through what they’ll do when he gets there.",
+    "Under the Christmas lights, [[@yelena-belova|Yelena]] comes for Clint on [[black-widow|the assignment she took at Natasha’s grave]]. She knocks him down on the ice and asks him what happened on Vormir. Clint tells her Natasha let go and chose to die in his place. Then he makes the whistle the sisters used to call each other. Yelena backs away.",
+    "Kate knows that her mother is in trouble. She still can’t help Eleanor cover up what she’s done. After facing Kingpin, Kate watches the police walk Eleanor to their car. Clint asks Kate to come back with him to his family for Christmas.",
+    "At the farm, Clint drops the Ronin suit on the barbecue. Kate stands beside him, trying out names for herself. Clint says he has an idea. The credits come up before he can tell her."
   ],
   "coverAlt": "Kate Bishop and Clint Barton stand side by side in Hawkeye.",
   "sceneAlt": "Kate Bishop draws her bow and takes aim.",
   "sourceLabels": [
     "Disney+ · Kate Bishop and Clint Barton",
     "Disney+ · From Yelena to Thunderbolts*"
-  ]
+  ],
+  "notes": {
+    "kate-bishop": {
+      "name": "Kate Bishop",
+      "text": "She saw Clint shoot from a rooftop during the Battle of New York. It made her want to become an archer herself."
+    },
+    "yelena-belova": {
+      "name": "Yelena Belova",
+      "text": "A Black Widow raised by the Red Room. Since Natasha died, she’s had to work out for herself who to believe."
+    }
+  }
 }

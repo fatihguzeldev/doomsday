@@ -1,15 +1,32 @@
 {
   "title": "The Guardians of the Galaxy Holiday Special",
   "period": "Before Guardians of the Galaxy Vol. 3 · Knowhere",
-  "summary": "Mantis and Drax fetch Kevin Bacon as a Christmas surprise for Peter. Mantis has something else to tell him, too.",
+  "summary": "Mantis wants to surprise Peter with Christmas on Knowhere. She and Drax head to Earth to look for a present.",
   "story": [
-    "The Guardians turn Knowhere, which they bought from the Collector, into a home base. Quill has been miserable since [[infinity-war|losing Gamora]], so Mantis decides to get him something for Christmas. She and Drax fly to Earth for Peter’s childhood hero, [[#scene|Kevin Bacon]]. Even after finding out he is an actor, they kidnap him and take him to Knowhere.",
-    "Peter is furious when he realizes Bacon was brought there against his will. Once Bacon finds out why, he joins the celebration and performs a song. Mantis finally tells Peter they share a father, Ego. By [[guardians-3|Vol. 3]], the Guardians are settled on Knowhere, Cosmo is part of the team, and Peter and Mantis know they are siblings."
+    "As a kid, [[@peter-quill|Peter Quill]] decorates a Christmas tree with Kraglin. Yondu takes one look at the celebration and knocks down the tree. Years later, Kraglin tells the story on Knowhere. Peter is already hurting [[infinity-war|over losing Gamora]]. [[@mantis|Mantis]] wants him to have one good Christmas away from Earth.",
+    "Peter’s stories always seem to come back to a hero named Kevin Bacon. Mantis and [[@drax|Drax]] fly to Earth and find his house. Bacon tries to run. Mantis touches him, and now he’s willing to follow. On the way home, they find out that the feats Peter grew up admiring were scenes from movies.",
+    "On Knowhere, Peter is horrified to discover the real Kevin Bacon under the decorations. When Mantis lets go of his mind, Bacon wants to get home. Hearing why he was brought there, he agrees to stay for a song. Music starts in the square, and presents they’ve made from whatever they could find start coming out. Cosmo, the space dog, is there with the team.",
+    "It takes Mantis longer to say what she really came to give him. [[guardians-2|Ego]] was her father, too. She has no idea how Peter will react. He’s overjoyed to learn that he has a sister.",
+    "The lights in the square are still on. Peter leaves the presents where they are and hugs Mantis."
   ],
   "coverAlt": "Nebula and Mantis in a scene from The Guardians of the Galaxy Holiday Special.",
   "sceneAlt": "Drax, Kevin Bacon and Mantis amid Christmas decorations.",
   "sourceLabels": [
     "Disney+ · The Guardians’ Holiday Special",
     "Disney · The conclusion of the Guardians trilogy"
-  ]
+  ],
+  "notes": {
+    "peter-quill": {
+      "name": "Peter Quill",
+      "text": "Star-Lord left Earth as a child. The music he brought with him and the Kevin Bacon movies he remembers still mean home to him."
+    },
+    "mantis": {
+      "name": "Mantis",
+      "text": "She can read and change feelings by touching someone. She hardly needs that ability to see what losing Gamora has done to Peter."
+    },
+    "drax": {
+      "name": "Drax",
+      "text": "A fighter on the Guardians. When Mantis considers giving up on an idea, he’s often the person who keeps it going."
+    }
+  }
 }

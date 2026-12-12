@@ -1,16 +1,29 @@
 {
   "title": "WandaVision",
   "period": "Blip’ten birkaç hafta sonra",
-  "summary": "Wanda, Vision’la yaşayamadığı hayatı Westview’de büyüyle kurar ve bütün kasabayı bu hayata hapseder.",
+  "summary": "Wanda, Vision’la ev kurmayı hayal ettikleri arsaya gider. Westview’de onu bambaşka bir hayat bekler.",
   "story": [
-    "Blip’ten dönen [[#scene|Wanda]], S.W.O.R.D. merkezinde Vision’ın sökülmüş bedenini görür. Birlikte ev kurmayı hayal ettikleri Westview’deki arsaya gittiğinde, yası kasabayı kaplayan bir büyüye dönüşür. Wanda’nın yarattığı Vision ve hızla büyüyen ikizleri Billy ile Tommy, her bölümde başka bir dönemin sitcom’undaymış gibi yaşar.",
-    "Komşu Agnes, bu gücün kaynağını araştıran cadı [[agatha|Agatha Harkness]]’tır. Wanda’nın kaos büyüsü kullanan Scarlet Witch olduğunu fark eder. S.W.O.R.D. ise Vision’ın eski bedenini White Vision olarak çalıştırır. Wanda’nın büyüyle yarattığı Vision, kendi benzerini yok etmek yerine anılarını geri getirir. White Vision kasabadan ayrılır.",
-    "Wanda kasabalıları özgür bırakınca büyüyle kurduğu ev, Vision ve ikizler kaybolur. Agatha’nın Darkhold kitabını alır ve kitapta çalışırken çocuklarının sesini duyar. Westview sınırından tekrar tekrar geçen Monica Rambeau ise enerjiyi algılama ve dönüştürme gücü kazanır. Monica’nın kazandığı güç, [[the-marvels|The Marvels]]’ta ekibin kaderini belirler."
+    "[[@wanda-westview|Wanda]], S.W.O.R.D. laboratuvarına inip [[infinity-war|Wakanda’da kaybettiği]] [[@vision|Vision]]’ın başına elini uzatır. Onu parçalara ayırmışlardır. Wanda elinin altında hiçbir şey hissetmeyince laboratuvardan çıkar. Westview’e gidip Vision’ın ikisi için aldığı arsaya bakar. Evin yerinde otlar vardır.",
+    "Kasabayı kırmızı bir dalga kaplar. Wanda bir anda kendini Vision’la birlikte siyah beyaz bir televizyon komedisinin salonunda bulur. Bu hayat on yıldan on yıla atlarken Billy ile Tommy doğar. Komşuların ne söyleyeceğine bile büyü karar verir. Kasabanın dışında kayıp birini arayan Monica Rambeau, bariyere dokununca içeri çekilir. S.W.O.R.D. daha sonra kasabadan gelen yayını yakalar.",
+    "Agnes adıyla karşı evde oturan Agatha, Wanda’yı kendi geçmişinin içinden geçirir. Wanda korktuğunda da yas tuttuğunda da büyü yapar. Agatha buna kaos büyüsü der. S.W.O.R.D. ise masadaki parçaları birleştirip bembeyaz ikinci bir Vision’ı kasabaya sokar.",
+    "İki Vision bir kütüphanede durup bütün parçaları değişmiş bir geminin eskisiyle aynı gemi olup olmadığını tartışır. Wanda’nın yarattığı Vision, öbürünün saklı anılarına erişmesini sağlar. White Vision kim olduğunu hatırlayıp uçup gider.",
+    "Kasabalılar Wanda’ya onun kâbuslarını her gece gördüklerini söyler. Wanda sınırı kaldırırsa oğullarıyla Vision’ın da kaybolacağını bilir. Yine de kasabayı bırakır. Billy ile Tommy’yi yatırdıktan sonra Vision’la salonda bekler. Kırmızı duvar kapanırken evdeki son ışık söner.",
+    "Monica sınırdan geçe geçe ışığı algılayıp yönlendirmeyi öğrenir. Wanda ise Agatha’nın Darkhold’unu dağ başında bir kulübeye götürür. Sayfaları çevirirken bu sessiz yerde oğullarının sesini duyar."
   ],
   "coverAlt": "Wanda ve Vision, siyah beyaz bir televizyon sahnesinde koltukta yan yana oturuyor.",
   "sceneAlt": "Wanda, Westview sokağında kırmızı ışık saçan elini uzatıyor.",
   "sourceLabels": [
     "Disney+ · WandaVision",
     "Disney · VisionQuest ve Westview"
-  ]
+  ],
+  "notes": {
+    "wanda-westview": {
+      "name": "Wanda Maximoff",
+      "text": "Sokovia’dan gelen Wanda düşünceyi ve maddenin biçimini değiştirebilir. Westview’de gücünün ne kadar ileri gideceğini kendisi de bilmez."
+    },
+    "vision": {
+      "name": "Vision",
+      "text": "Mind Stone’la hayat bulan yapay insan, Wanda’yla birlikte kalabalıktan uzak bir ev kurmayı hayal eder."
+    }
+  }
 }

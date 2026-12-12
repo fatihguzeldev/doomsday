@@ -1,14 +1,31 @@
 {
   "title": "Deadpool 2",
   "period": "Wade’s timeline, 2010s",
-  "summary": "Vanessa’s death brings Wade closer to the X-Men. When he gets his hands on Cable’s device, he goes back to change what happened.",
+  "summary": "Wade and Vanessa are making plans for a family when he crosses paths with Russell, a boy whose hands can throw fire.",
   "story": [
-    "After losing Vanessa, Wade draws closer to the X-Men and meets Russell, a young mutant who could grow up to kill [[#scene|Cable]]’s family. Cable comes back to prevent that future. Wade tries to save Russell and change the choice that would send him down that path.",
-    "Once Cable’s device is repaired, Wade uses it more than once. He saves Vanessa and takes out his earlier counterpart in [[origins-wolverine|the old Weapon XI scene]]. By the opening of [[deadpool-wolverine|Deadpool & Wolverine]], the device has taken him as far as a meeting with Happy Hogan on Earth-616."
+    "On their anniversary, [[@wade-wilson|Wade]] gives [[@vanessa-carlysle|Vanessa]] the arcade token he kept from their first date. She hands him her IUD. They’re talking about having a child when gunmen who’ve been looking for Wade come to the house. Vanessa is shot. Wade holds her. His own body can heal, but he can’t do anything for hers.",
+    "Colossus brings him to the school. Later, outside an institution for mutant children, Wade tries to get through to a boy named Russell, who can send fire out of his hands. When Wade realizes what’s been done to Russell there, he goes after the staff. Both of them end up in prison wearing collars that suppress their powers.",
+    "[[@cable|Cable]] comes from the future to kill Russell, who will grow up to kill his family. Wade puts together a team. When they jump out of a plane, the wind blows most of them somewhere they can’t survive. Domino lands safely. Russell escapes from a prison transport and goes back to the institution to find the man who hurt him.",
+    "Wade puts the collar back on and steps between Cable and the boy. Cable’s bullet hits him, and Wade dies. Seeing someone give his life for him is enough to make Russell stop. Cable sees it too. He uses the last charge he’d kept to get home, goes back a few minutes and slips the token over Wade’s heart. When Cable fires again, the bullet hits the token.",
+    "During the credits, Negasonic and Yukio repair Cable’s device. Wade gets back to the moment Vanessa was shot and saves her. He makes another stop to see [[origins-wolverine|the other Wade, whom Stryker made into Weapon XI]]. Logan is about to fight him when Wade walks in and shoots his other self."
   ],
   "coverAlt": "Domino, Zeitgeist, Deadpool and Bedlam stand together as X-Force.",
   "sceneAlt": "Cable takes aim in Deadpool 2.",
   "sourceLabels": [
     "20th Century Studios · Deadpool 2"
-  ]
+  ],
+  "notes": {
+    "wade-wilson": {
+      "name": "Wade Wilson",
+      "text": "Thanks to his healing, Wade can get home to Vanessa even after a job goes badly. They’ve been talking about starting a family."
+    },
+    "vanessa-carlysle": {
+      "name": "Vanessa Carlysle",
+      "text": "She and Wade go to an arcade on their first date. Years later, he gives her a token he kept from that day."
+    },
+    "cable": {
+      "name": "Cable",
+      "text": "A soldier from the future who wants to save his family. He’s hunting a boy who hasn’t hurt them yet."
+    }
+  }
 }

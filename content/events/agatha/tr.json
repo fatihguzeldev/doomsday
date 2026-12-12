@@ -1,16 +1,32 @@
 {
   "title": "Agatha All Along",
   "period": "Westview’den yıllar sonra",
-  "summary": "Agatha, güçlerini geri almak için Witches’ Road’a çıkar ve yolun ardındaki büyünün Wanda’nın oğlu Billy’ye ait olduğunu anlar.",
+  "summary": "Agatha, Westview’de bir cinayeti çözmeye çalışır. Kasabanın dışından gelen bir genç, ilk şüpheliyi kendisinde araması gerektiğini söyler.",
   "story": [
-    "[[wandavision|Wanda’nın Westview’de büyüyle hapsettiği]] Agatha, genç birinin yardımıyla uyanır. Güçlerini geri alabileceğini umarak Lilia, Jennifer, Alice ve Sharon’ı bir araya getirir. Witches’ Road’daki sınavlar her birinin geçmişindeki kayıpları ortaya çıkarır. Agatha’nın yol arkadaşı [[#scene|Rio Vidal]]’ın aslında Death olduğu anlaşılır.",
-    "Genç, Wanda’nın oğlu Billy’dir. Westview büyüsü çözüldüğünde, bir kazada ölen William Kaplan’ın bedenine geçmiş ve kardeşi Tommy’yi aramaya başlamıştır. Billy farkında olmadan Witches’ Road’u yaratmıştır. Agatha, yıllarca aynı yolun varlığını uydurup cadıları tuzağa çekmiştir. Bu kez söylenti Billy’nin büyüsüyle gerçek olur.",
-    "Billy, Tommy’nin bilincinin yaşayabileceği bir beden bulmasına yardım eder. Agatha, Death karşısında Billy’yi korurken ölür ve hayalet olarak yanında kalır. İkisi Tommy’yi aramak üzere yola çıkar. [[visionquest|VisionQuest]] bu arayışın öbür tarafından başlar ve Tommy’yi bulmak isteyen kişilere White Vision’ı ekler."
+    "[[@agatha-harkness|Agatha]], Westview’de ormanda bulunan bir cesedi araştıran dedektiftir. Evinin arka odasında bir gençle karşılaşınca çevresindeki dekor değişir. Dedektifin evi, [[wandavision|Wanda’nın onu bıraktığı]] eve dönüşür. Agatha büyüden uyanır ama kendi gücü geri gelmez. İçeri giren genç, Witches’ Road’u bulmasına yardım edebileceğine inanır.",
+    "Agatha, Lilia’yı, Jennifer’ı, Alice’i ve Sharon’ı yanına alır. Bodrumda cadıların şarkısını söylediklerinde zeminde bir kapı açılır. Witches’ Road’da her durak, bir başkasının korkularını önlerine çıkarır. Sharon yolda ölür. Cadıların yanına gelen [[@rio-vidal|Rio]]’yu Agatha çok eskiden tanır.",
+    "Genç, [[@billy-maximoff|Billy]]’dir. Westview’in büyüsü çözülürken William Kaplan bir trafik kazasında ölür. Billy’nin bilinci onun bedenine geçer. Kendi odasında eski afişlere ve duvarlara astığı resimlere bakınca yolda karşılaştıkları şeyleri tanır. Agatha’nın cadıları tuzağa çekmek için anlattığı yolu gerçeğe dönüştürenin kendisi olduğunu anlar.",
+    "Rio’nun bir adı daha vardır. O, Death’tir ve Billy’nin ölümden kaçtığını bilir. Agatha, Billy’nin kardeşi Tommy’yi bir gölette boğulmakta olan çocuğun bedenine geçirmesine yardım eder. Sonra Billy’yi vermek yerine Rio’nun karşısına kendisi çıkar. Rio’yu öptüğü anda ölür. Billy onu yeniden gördüğünde Agatha bir hayalettir.",
+    "Billy, açtığı yolun kapısına orada ölenlerin adlarını yazar. Sonra arkasını dönüp Agatha’ya bakar. Birlikte Tommy’yi aramaya çıkarlar."
   ],
   "coverAlt": "Agatha Harkness ve Wiccan kostümündeki Billy Maximoff, karanlıkta yan yana duruyor.",
   "sceneAlt": "Agatha ve Rio ormanda karşı karşıya duruyor.",
   "sourceLabels": [
     "Disney+ · Agatha ve WandaVision",
     "Disney+ · WandaVision üçlemesi"
-  ]
+  ],
+  "notes": {
+    "agatha-harkness": {
+      "name": "Agatha Harkness",
+      "text": "Wanda’nın Westview’de komşusu olarak tanıdığı cadı. Agatha’nın kendi gücü yoktur ve kasabanın dışına çıkmak ister."
+    },
+    "rio-vidal": {
+      "name": "Rio Vidal",
+      "text": "Agatha’nın daha önce tanıdığı, cadılar arasında yeniden beliren bir kadın. Agatha onun yanındayken eskiden yaşadığı şeylerden söz etmekten kaçınır."
+    },
+    "billy-maximoff": {
+      "name": "Billy Maximoff",
+      "text": "Westview’de Wanda ile Vision’ın büyüttüğü ikizlerden biri. Tommy’yle birlikte kasabanın çevresindeki büyüye bağlıdır."
+    }
+  }
 }

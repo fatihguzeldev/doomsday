@@ -1,16 +1,28 @@
 {
   "title": "Shang-Chi and the Legend of the Ten Rings",
   "period": "Blip sonrası · San Francisco ve Ta Lo",
-  "summary": "Shang-Chi, babası Wenwu’nun açtığı kapıyı kapatmak için aileden kaçarken geride bıraktığı kız kardeşiyle yeniden yan yana gelir.",
+  "summary": "Shang-Chi, San Francisco’da başka bir adla yaşar. Bir otobüste bir yabancı annesinin kolyesini isteyince sakladığı hayat kapısına dayanır.",
   "story": [
-    "San Francisco’da Shaun adıyla yaşayan Shang-Chi, [[#scene|bir otobüs saldırısında]] annesinden kalan kolyeyi kaybeder. Saldırının arkasında yüzyıllardır on halkanın gücüyle yaşayan babası Xu Wenwu vardır. Shang-Chi, arkadaşı Katy’yle Makao’ya gidip çocukken geride bıraktığı kız kardeşi Xialing’i, kurduğu dövüş kulübünde bulur.",
-    "Wenwu, Ta Lo’da kapalı tutulan yaratığın sesini ölen eşi Ying Li’ye ait sanır. Kapıyı kırınca yaratık onu öldürür. Wenwu son anında halkaları oğluna bırakır. Shang-Chi, Xialing ve Katy, Ta Lo’yu koruyan ejderhanın yardımıyla yaratığı durdurur. Xialing daha sonra babasının örgütünün başına geçer.",
-    "[[iron-man-3|Iron Man 3]]’te sahte Mandarin’i oynayan Trevor Slattery, Wenwu’nun elinden kurtulup Shang-Chi’ye yardım eder. Iron Man’de Tony’yi kaçıran Ten Rings mensubu Raza, [[visionquest|VisionQuest]]’te yeniden görülür. Shang-Chi’nin taşıdığı halkalar ise başka bir soruyu açık bırakır. Wong, Bruce Banner ve Carol Danvers onların bilinmeyen bir hedefe sinyal gönderdiğini görür. Shang-Chi Doomsday’de geri döner."
+    "San Francisco’da bir otobüs yokuş aşağı iner. Bıçaklı bir adam [[@shang-chi|Shaun]]’un boynundaki yeşil kolyeyi almaya çalışır. Katy, birlikte araba park ettiği arkadaşını yolcuların arasından dövüşerek geçerken görür. Direksiyona geçer. Otobüs durduğunda annesinin kolyesi Shaun’un boynunda yoktur.",
+    "Shaun’un asıl adı Shang-Chi’dir. Kolyenin peşindekiler, [[iron-man|Tony Stark’ı kaçıran örgütün]] başındaki [[@xu-wenwu|Xu Wenwu]] için çalışır. Katy’yle Makao’ya gidip çocukken ardında bıraktığı kardeşi Xialing’i bulur. Kendi dövüş kulübünü kuran Xialing, ağabeyinin bir gün gelmesini beklemekten çoktan vazgeçmiştir.",
+    "Wenwu çocuklarını eve götürüp onlara annelerinin sesini duyduğunu söyler. Ta Lo’nun kapısını kırarsa Ying Li’yi kurtaracağına inanır. Kapının ardında insanları sevdiklerinin sesiyle kandıran bir yaratık vardır. Shang-Chi ile Xialing, [[iron-man-3|sahte Mandarin’i oynamış Trevor]] ve onun dostu Morris sayesinde Ta Lo’ya babalarından önce varır.",
+    "Shang-Chi gölün kıyısında babasıyla dövüşürken halkaları tek tek eline geçirir. Annesinin öğrettiği hareketlerle babasının öğrettiği hareketler aynı dövüşte buluşur. Yaratık kapıdan çıkıp Wenwu’yu yakalayınca baba, elinde kalan halkaları oğluna verir. Ta Lo’nun ejderhası sudan yükselir. Katy’nin oku yaratığı açıkta bırakır. Shang-Chi halkalarla son vuruşu yapar.",
+    "San Francisco’da Shang-Chi ile Katy olanları arkadaşlarına anlatırken Wong bir geçit açıp ikisini çağırır. Bruce Banner ile Carol Danvers, halkaların yaydığı sinyalin nereye gittiğini çözemez. Babasının karargâhında ise Xialing duvarları yeniden boyatır. Ten Rings artık onun emrindedir."
   ],
   "coverAlt": "Shang-Chi ve babası Wenwu, Ta Lo’da On Halka’yla dövüşüyor.",
   "sceneAlt": "Shang-Chi, San Francisco’da bir otobüste dövüşmeye hazırlanıyor.",
   "sourceLabels": [
     "Disney · Film ve karakterler",
     "The A.V. Club · Raza’nın dönüşü"
-  ]
+  ],
+  "notes": {
+    "shang-chi": {
+      "name": "Shang-Chi",
+      "text": "San Francisco’da Shaun adıyla çalışır. Katy, onun dövüşmeyi nerede öğrendiğini ilk kez otobüste merak eder."
+    },
+    "xu-wenwu": {
+      "name": "Xu Wenwu",
+      "text": "On halkanın gücüyle yüzyıllardır yaşayan Ten Rings lideri. Eşi Ying Li’nin ölümünden beri çocuklarıyla arasına mesafe girmiştir."
+    }
+  }
 }

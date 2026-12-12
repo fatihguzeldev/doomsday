@@ -1,15 +1,31 @@
 {
   "title": "Guardians of the Galaxy Vol. 3",
   "period": "Knowhere’deki Noel’den sonra",
-  "summary": "Rocket’ı kurtarmak için yola çıkan Guardians, onun çocukluğuna ulaşır ve ilk ekibin birlikte hikâyesi kapanır.",
+  "summary": "Knowhere’e yapılan bir saldırıda Rocket ağır yaralanır. Arkadaşlarının onu kurtarması için yıllardır anlatmadığı yere dönmesi gerekir.",
   "story": [
-    "Adam Warlock [[holiday-special|Knowhere]]’e saldırıp Rocket’ı ağır yaralar. Rocket’ın bedenindeki koruma kilidi tıbbi müdahaleyi engeller. Takım, kilidin kodunu bulmaya çalışırken [[endgame|2014’ten gelen]] ve artık Ravagers’la yaşayan Gamora’dan yardım alır. Peter’ın tanıdığı Gamora öldü. Bu Gamora’nın Peter’la bir beraberlik anısı yoktur.",
-    "[[#scene|Rocket’ın]] High Evolutionary’nin laboratuvarında yetiştiğini öğreniriz. Arkadaşları Lylla, Teefs ve Floor kaçmaya çalışırken öldürülmüştür. High Evolutionary şimdi Rocket’ın bir bilimsel sorunu kendi başına nasıl çözdüğünü anlamak ister. Guardians, onun yeni deneylerini durdurur, tutsak çocukları ve hayvanları kurtarır. Rocket deneyleri yapan adamı öldürmekten vazgeçer.",
-    "Peter Dünya’da dedesini bulur, Drax ve Nebula Knowhere’de kurtarılan çocuklarla kalır. Mantis kendi yoluna, Gamora Ravagers’a döner. Jenerikte Rocket, Groot, Cosmo, Kraglin, Adam Warlock, Phyla ve Blurp’la görev başındadır. Peter’ın Dünya’ya dönüşü orijinal ekibin uzaydaki maceralarının sona erdiğini somutlaştırır."
+    "Knowhere’de [[@rocket|Rocket]], kulaklığında bir şarkıyla sokaktan geçer. Adam Warlock bir anda istasyonda yoluna çıkan her şeyi parçalamaya başlar. Rocket ağır yaralanır. Arkadaşları yarasını kapatmak ister ama bedenine daha önce yerleştirilen bir düzenek, herhangi bir müdahalede onu öldürecektir.",
+    "Bu düzeneği kuran [[@high-evolutionary|High Evolutionary]]’dir. Kodunu bulmak için Guardians bir zamanlar ona çalışmış kişilerin peşine düşer. Yanlarına aldıkları [[@gamora|Gamora]], Peter’ın sevdiği kadınla aynı yüzü taşır. [[endgame|2014’ten gelen bu Gamora]], Peter’la hiç yaşamamış olduğu ânıları ona borçlu olmadığını söyler.",
+    "Rocket’ın bilinci kapalıyken kafeste geçirdiği çocukluğa döneriz. Yanında kendilerine Lylla, Teefs ve Floor adını veren üç arkadaş vardır. Hepsi bir gün gökyüzünü görmek ister. Rocket kapıyı açmanın bir yolunu bulur. High Evolutionary, Lylla’yı vurur. Ardından gelen silah sesleri kesildiğinde Teefs ile Floor da ölmüştür. Rocket tek başına kaçar.",
+    "Arkadaşları Rocket’ın hayatını kurtardıktan sonra High Evolutionary’nin gemisindeki tutsakları çıkarmaya gider. Rocket bir kafesin etiketinde ilk kez kendi türünün adını okur. İçeride onun gibi yavru rakunlar vardır. High Evolutionary onu orada yakalar. Guardians birlikte adamı yere serer. Rocket öldürmek yerine onu da gemiden çıkarır.",
+    "Peter Dünya’ya döner, dedesi kapıyı açar. Drax ve Nebula çocuklarla Knowhere’de kalır, Mantis kendi yolunu bulmak için gider, Gamora Ravagers’a döner. Rocket ise bir gün, Groot, Cosmo, Kraglin, Adam Warlock, Phyla ve Blurp’la birlikte yeni bir görevdedir. Bu kez şarkıyı seçen ve ekibi kaldıran odur."
   ],
   "coverAlt": "Guardians of the Galaxy ekibi, arkalarında alevler yükselirken birlikte yürüyor.",
   "sceneAlt": "Yavru Rocket karanlıktan dışarı bakıyor.",
   "sourceLabels": [
     "Disney · James Gunn ve filmin finali"
-  ]
+  ],
+  "notes": {
+    "rocket": {
+      "name": "Rocket",
+      "text": "Kendisine “rakun” dendiğinde hemen itiraz eden pilot ve tamirci. Kendi üzerinde yapılan deneylerden ekibine pek söz etmez."
+    },
+    "high-evolutionary": {
+      "name": "High Evolutionary",
+      "text": "Daha iyi bir tür yaratabileceğine inanan bir deneyci. Rocket, onun üzerinde çalıştığı canlılardan biri."
+    },
+    "gamora": {
+      "name": "Gamora",
+      "text": "2014’ten şimdiye gelmiş olan Gamora, Ravagers’la birlikte yaşar. Peter’ın anlattığı ilişki onun geçmişinde yoktur."
+    }
+  }
 }

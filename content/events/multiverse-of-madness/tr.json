@@ -1,16 +1,32 @@
 {
   "title": "Doctor Strange in the Multiverse of Madness",
   "period": "Westview’den sonra · Birden çok evren",
-  "summary": "Wanda, başka bir dünyada yaşayan çocuklarına ulaşmak için America Chavez’i avlarken Strange, evrenlerin nasıl çarpışabildiğini öğrenir.",
+  "summary": "Strange, Christine’in düğününde pencereden bakınca tek gözlü bir yaratığın bir kızın peşine düştüğünü görür.",
   "story": [
-    "America Chavez yıldız biçiminde geçitler açıp evrenler arasında yolculuk edebilir. [[#scene|Wanda]], Darkhold’un etkisi altında bu gücü alarak [[wandavision|oğullarının]] yaşadığı bir dünyaya ulaşmak ister. Strange ile America Earth-838’e sığınır. Oradaki Illuminati, uzun süreli evren müdahalelerinin iki gerçekliğin çarpışmasına yol açabilen bir incursion riski taşıdığını anlatır.",
-    "Wanda, dreamwalking yöntemiyle Earth-838’de yaşayan kendi karşılığının bedenini ele geçirir ve Illuminati üyelerinin çoğunu öldürür. Strange, başka bir versiyonunun yarattığı çöküşün izini görür ve yardıma dönebilmek için bir cesette dreamwalking yapar. America sonunda Wanda’yı, korkuyla geri çekilen çocukların karşısına çıkarır. Wanda onların gözünde kime dönüştüğünü anlar.",
-    "Wanda, Wundagore’daki Darkhold tapınağını yıkar ve diğer evrenlerdeki kopyaları da yok eder. Enkazın altında kalır. Jenerikte Clea, Strange’i açılmasına sebep olduğunu söylediği bir incursion’ı onarmaya götürür. [[visionquest|VisionQuest]] ise yıllar sonra Wundagore’daki anı yeniden göstererek Wanda’nın hikâyesini Doom’a bağlar."
+    "[[@stephen-strange|Stephen Strange]], Christine’in düğününde pencereden sokağa bakar. Tek gözlü bir yaratık, araçları yerinden söküp bir kızı yakalamaya çalışır. Strange sokağa iner. Kızın adı [[@america-chavez|America Chavez]]’dir. Korkuya kapıldığında başka evrenlere açılan yıldız biçimli geçitler oluşur.",
+    "Strange bir meyve bahçesinde [[@wanda-westview|Wanda]]’yı bulur. America’dan adını vermeden söz eder. Wanda’nın kızı adıyla çağırdığını duyunca bahçenin bir yanılsama olduğunu anlar. [[wandavision|Westview’de yitirdiği oğulları]] başka evrenlerde yaşar. Wanda, Darkhold’un yardımıyla onlara ulaşmak için America’nın gücünü almaya karar vermiştir.",
+    "America ve Strange, Earth-838’e kaçar. Orada Reed Richards, Profesör Xavier ve diğer Illuminati üyeleri Strange’i sorgular. Kendi Strange’leri bir evrenin yıkılmasına yol açmıştır. Onlar böyle iki gerçekliğin çarpışmasına incursion der. Wanda, o dünyanın Wanda’sının zihnine girip bedenini kullanarak binaya ulaşır ve üyelerin çoğunu öldürür.",
+    "Başka bir evrende mahsur kalan Strange, Darkhold’u açar ve gömdükleri Strange’in bedenine girerek America’ya ulaşır. America nihayet kendi açtığı geçidin nereye varacağını seçer ve Wanda’yı çocukların evine götürür. Billy ile Tommy onu görür görmez annelerine sığınır. Öteki Wanda onların yanında diz çöker.",
+    "Wanda, Wundagore’da Darkhold’un tapınağını yıkar. Kitabın başka evrenlerdeki kopyaları da yok olur. Duvarlar onun üstüne kapanırken America kendi açtığı geçitten döner. New York’ta bir gün Clea, Strange’in önünde başka bir yarık açar. Açılmasına sebep olduğunu söylediği incursion’ı kapatmak için onunla gelmesini ister. Strange yarığın içine adım atar."
   ],
   "coverAlt": "Stephen Strange, New York’ta America Chavez’i korumak için büyü yapıyor.",
   "sceneAlt": "Wanda, mumların üzerinde havada durarak meditasyon yapıyor.",
   "sourceLabels": [
     "Disney · Film ve görseller",
     "GamesRadar+ · Kevin Feige’nin Wundagore bağlantısı"
-  ]
+  ],
+  "notes": {
+    "stephen-strange": {
+      "name": "Stephen Strange",
+      "text": "Eskiden cerrahtı. Kamar-Taj’da büyü öğrendi. Christine, o yıllardan önce birlikte bir hayat kurmayı düşündüğü kadındır."
+    },
+    "america-chavez": {
+      "name": "America Chavez",
+      "text": "Yıldız biçimli geçitlerle başka evrenlere ulaşabilir. Şimdilik bir geçidin ne zaman açılacağına ya da nereye varacağına karar veremez."
+    },
+    "wanda-westview": {
+      "name": "Wanda Maximoff",
+      "text": "Westview’den ayrıldığında Agatha’nın Darkhold’unu yanında götürür. Kitapla çalıştığı günlerde oğullarının sesini duymaya başlar."
+    }
+  }
 }

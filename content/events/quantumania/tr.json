@@ -1,16 +1,32 @@
 {
   "title": "Ant-Man and the Wasp: Quantumania",
   "period": "Blip sonrası · Quantum Realm",
-  "summary": "Scott ve Cassie Lang, Janet’ın yıllarca sakladığı Kang’la Quantum Realm’de karşılaşır.",
+  "summary": "Cassie’nin evde kurduğu düzenek, Kuantum Âlemi’ne bir sinyal yollar. Janet sinyali kapatmalarını söyler ama çok geç kalır.",
   "story": [
-    "Cassie’nin Quantum Realm’e sinyal göndermek için kurduğu cihaz bütün aileyi o dünyaya çeker. Janet, orada geçirdiği otuz yıl boyunca sürgündeki [[#scene|Kang]]’ın kaçmasına engel olduğunu anlatır. Kang, [[endgame|Scott’ın kaybettiği zamanı]] geri vermeyi önererek ondan bozulan enerji çekirdeğini ister. Cassie’yi tehdit edince Scott anlaşmayı kabul eder.",
-    "Aile ve yerel direniş Kang’ın ordusuna karşı çıkar. Hope, Scott’ı yalnız bırakmaz. İkisi Kang’ı arızalanan çekirdeğin içine iter ve Cassie’nin açtığı geçitten eve döner. Scott kurtulduğunu düşünürken Kang’ın, diğer varyantlarını durdurabilecek tek kişi olduğu iddiasını da aklından atamaz.",
-    "Jenerik önce farklı Kang’ların toplantısını gösterir. Ardından Loki ve Mobius, geçmişte bir sahnede Victor Timely adlı Kang varyantını izler. Bu ikinci parça [[loki-2|Loki’nin ikinci sezonuna]] bağlanır. Cassie, [[the-marvels|The Marvels]]’ta Kamala’nın aklındaki genç kahramanlardan biridir. Doomsday fragmanlarında Cassie ve babası birlikte görünür."
+    "[[@cassie-lang|Cassie]], çalışma masasında Kuantum Âlemi’ne sinyal gönderebilen bir düzenek çalıştırır. [[@janet-van-dyne|Janet]] ne yaptığını anlayınca cihazı kapatmaya koşar. Masadaki eşyalar havalanır. Ardından Scott, Cassie, Janet, Hank ve Hope da düzeneğin açtığı geçide çekilir.",
+    "Scott ile Cassie orada evlerini kaybeden insanlarla karşılaşır. Janet’in [[ant-man-wasp|otuz yıl boyunca çıkamadığı yerde]] başka biri daha vardır. Başlangıçta Janet’e yardım eden [[@kang|Kang]], başka zamanlara ve dünyalara ulaşabilen aracının çekirdeğini tamir ettirmeye çalışır. Janet kiminle çalıştığını anlayınca çekirdeği büyütür ve Kang’ı burada tutar.",
+    "Kang bu kez Scott’a, [[endgame|Cassie küçükken yanında olamadığı]] yılları geri vermeyi teklif eder. Sonra Cassie’yi öldürmekle tehdit eder. Scott çekirdeği küçültürken etrafında verebileceği her kararın ayrı bir karşılığı belirir. Hepsi Cassie’nin sesini duyduklarında aynı yere tırmanır.",
+    "Cassie ve yerel direniş Kang’a karşı ayaklanır. Hank’in karıncaları da saldırıya katılır. Eve açılan geçitten diğerleri çıkarken Kang, Scott’ı durdurur. Hope onun yanına döner. Birlikte Kang’ı arızalanan çekirdeğe iterler. Cassie evden geçidi yeniden açınca ikisi de çıkar. Scott sonradan, Kang’ın sözünü ettiği tehlikeyi gerçekten atlattıklarından emin olamaz.",
+    "Jenerik arasında Kang’ın başka evrenlerdeki karşılıkları bir araya gelir. Jenerik sonunda [[loki-2|Loki ile Mobius]], geçmişte Victor Timely adında bir adamın gösterisini izler. Loki, Timely’nin yüzünü tanıyınca koltuğunda doğrulur."
   ],
   "coverAlt": "Scott Lang, Cassie Lang ve Hope van Dyne, Kuantum Âlemi’nde.",
   "sceneAlt": "Mavi zırhlı Kang karanlığın içinden bakıyor.",
   "sourceLabels": [
     "Disney · Film ve karakterler",
     "Disney+ · Doomsday’de Cassie Lang"
-  ]
+  ],
+  "notes": {
+    "cassie-lang": {
+      "name": "Cassie Lang",
+      "text": "Scott Kuantum Âlemi’nde kalınca babasını yıllarca görmez. Şimdi o âleme kendi kurduğu cihazla ulaşmaya çalışır."
+    },
+    "janet-van-dyne": {
+      "name": "Janet van Dyne",
+      "text": "Kuantum Âlemi’nde otuz yıl yaşar. Dışarı çıktığında orada tanıdığı herkesin hikâyesini ailesine anlatmaz."
+    },
+    "kang": {
+      "name": "Kang",
+      "text": "Zaman ve evrenler arasında gidebilen bir aracı olan sürgün. Kuantum Âlemi’nde bozulan bir çekirdekle kalır."
+    }
+  }
 }

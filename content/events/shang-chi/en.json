@@ -1,16 +1,28 @@
 {
   "title": "Shang-Chi and the Legend of the Ten Rings",
   "period": "After the Blip · San Francisco and Ta Lo",
-  "summary": "Shang-Chi and his estranged sister reunite to close a gate their father Wenwu has forced open.",
+  "summary": "Shang-Chi lives in San Francisco under another name. Then a stranger on the bus demands the pendant his mother left him.",
   "story": [
-    "Shang-Chi is living in San Francisco as Shaun when [[#scene|an ambush on a city bus]] costs him the pendant his mother left him. The attack was ordered by his father, Xu Wenwu, who has lived for centuries through the power of the Ten Rings. Shang-Chi and his friend Katy fly to Macau, where his estranged sister Xialing runs an underground fight club.",
-    "The creature imprisoned in Ta Lo speaks in the voice of Wenwu’s late wife, Ying Li. Believing he can rescue her, Wenwu breaks open the gate and the creature mortally wounds him. He passes the rings to Shang-Chi with his last breath. With Xialing, Katy and Ta Lo’s guardian dragon, Shang-Chi stops the creature. Xialing takes over their father’s organization.",
-    "Trevor Slattery, who played the fake Mandarin in [[iron-man-3|Iron Man 3]], escapes Wenwu and helps Shang-Chi. Raza, the Ten Rings member who abducted Tony Stark in Iron Man, later appears in [[visionquest|VisionQuest]]. The rings themselves are still a mystery. Wong, Bruce Banner and Carol Danvers see them transmit a signal to an unknown destination. Shang-Chi returns in Doomsday."
+    "A San Francisco bus hurtles downhill. A man with a blade reaches for the green pendant around [[@shang-chi|Shaun]]’s neck. Katy watches the friend she parks cars with fight his way through a bus full of passengers. She gets behind the wheel. By the time the bus stops, he has lost the necklace his mother left him.",
+    "Shaun is Shang-Chi. The men who took the necklace work for his father, [[@xu-wenwu|Xu Wenwu]], whose organization [[iron-man|once abducted Tony Stark]]. Shang-Chi and Katy go to Macau for his sister, Xialing, whom he left behind as a child. She has built a fight club of her own. She stopped expecting her brother to show up a long time ago.",
+    "At home, Wenwu tells his children that someone behind a gate in Ta Lo is speaking in their mother’s voice. He means to break it open and rescue Ying Li. The thing behind the gate knows how to use the voices people miss most. With help from [[iron-man-3|Trevor, the fake Mandarin]], and his companion Morris, Shang-Chi and Xialing reach Ta Lo ahead of their father.",
+    "By the lake, Shang-Chi fights Wenwu and pulls the rings away from him one by one. He uses movements his mother taught him alongside those he learned from his father. When the creature gets out and catches Wenwu, he gives his son the rings he has left. Ta Lo’s dragon rises out of the water. Katy’s arrow leaves the creature open for Shang-Chi to finish the fight.",
+    "Back in San Francisco, the pair are telling their friends what happened when Wong steps through a portal. Bruce Banner and Carol Danvers can’t work out where the rings are sending their signal. Back at her father’s compound, Xialing is having the walls repainted. The Ten Rings answer to her now."
   ],
   "coverAlt": "Shang-Chi and Wenwu fight for control of the Ten Rings in Ta Lo.",
   "sceneAlt": "Shang-Chi braces himself to fight on a bus in San Francisco.",
   "sourceLabels": [
     "Disney · Film and characters",
     "The A.V. Club · Raza returns"
-  ]
+  ],
+  "notes": {
+    "shang-chi": {
+      "name": "Shang-Chi",
+      "text": "He has been working as Shaun in San Francisco. The bus ride is the first time Katy sees what he was trained to do."
+    },
+    "xu-wenwu": {
+      "name": "Xu Wenwu",
+      "text": "The leader of the Ten Rings has lived for centuries through their power. Since losing Ying Li, he and his children have grown estranged."
+    }
+  }
 }

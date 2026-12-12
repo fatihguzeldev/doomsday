@@ -1,14 +1,27 @@
 {
   "title": "Deadpool",
   "period": "Wade’in zaman çizgisi, 2010’lar",
-  "summary": "Wade Wilson iyileşme gücü kazanırken Vanessa’yı neredeyse kaybeder. Onunla kurduğu hayat, ileride dünyasını kurtarmak istemesinin nedenidir.",
+  "summary": "Kanser tedavisi arayan Wade, kendisine yardım edebileceğini söyleyen adamla gider. Vanessa’ya bunun nereye varacağını söyleyemez.",
   "story": [
-    "Wade kanserini tedavi edebileceğini düşündüğü bir programa katılır. Ajax’ın deneyleri iyileşme gücünü açığa çıkarır ama bedeninde kalıcı izler bırakır. [[#scene|Vanessa]]’nın onu bu hâlde görmek istemeyeceğinden korkunca yanına dönmeyi erteler.",
-    "Ajax’ın peşine düşerken Colossus ve Negasonic Teenage Warhead’le karşılaşır. Vanessa’yı kurtardıktan sonra onun yanında maskesinin arkasına saklanmak zorunda olmadığını anlar. Wade’in evini ev yapan insanların kim olduğunu burada görürüz. [[deadpool-wolverine|TVA dünyasının yok olacağını söylediğinde]], Wade bu hayatı korumak için mücadele eder."
+    "[[@wade-wilson|Wade Wilson]] otoyolun üzerindeki köprüye oturmuş, elindeki çizime bakıyordur. Aşağıda beklediği arabayı görünce kendini bırakır. Direksiyonun başına ulaşana kadar arabadakilere neden orada olduğunu anlatmaya vakti yoktur. O hikâye, bir barın gürültüsünde Vanessa’yla tanıştığı geceye uzanır.",
+    "[[@vanessa-carlysle|Vanessa]], Wade’in kendisini saklamakta zorlandığı az sayıda insandan biridir. Beraber bir hayat kurarlar. Wade kanser olduğunu öğrenince gizli bir tedavi teklifini kabul eder. Tedavi dediği şey, Ajax’ın insanların içinde saklı mutant gücünü zorla ortaya çıkarmaya çalıştığı bir deneydir.",
+    "Ajax, Wade’i günlerce hava alamadığı bir kabinde tutar. Wade’in yaraları kapanmaya başlar. Yüzündeki izler kalıcıdır. Tesis yanarken kurtulur ama Vanessa’nın yanına gitmez. Onu böyle görürse yüzünü çevireceğini düşünür. Bunun yerine kendisini eski hâline getirebileceğine inandığı Ajax’ı arar.",
+    "Otoyolda Ajax elinden kaçar. Wade Vanessa’ya dönmeden Ajax’ın adamları onu kaçırır. Wade onu kurtarmaya gittiğinde yanında Colossus ile Negasonic Teenage Warhead vardır. Vanessa’yı dışarı çıkardıktan sonra Ajax’ın yüzündeki izleri geri alamayacağını öğrenir.",
+    "Wade, karşısındaki kadının yüzüne bakabilmesi için sonunda maskesini çıkarır. Vanessa, onu beklettiği için önce kızar. Sonra yüzünü başka yere çevirmez."
   ],
   "coverAlt": "Deadpool ellerinde silahlarla devrilmiş aracın yanında duruyor.",
   "sceneAlt": "Wade Wilson ile Vanessa evlerinde karşı karşıya duruyor.",
   "sourceLabels": [
     "20th Century Studios • Deadpool"
-  ]
+  ],
+  "notes": {
+    "wade-wilson": {
+      "name": "Wade Wilson",
+      "text": "Kendi hesabına çalışan bir dövüşçü. Vanessa’yla birlikteyken hastalığını ve korkularını saklaması giderek zorlaşır."
+    },
+    "vanessa-carlysle": {
+      "name": "Vanessa Carlysle",
+      "text": "Wade’in birlikte yaşam kurduğu kadın. Tedaviden sonra Wade ortadan kaybolduğunda ona ne olduğunu bilmez."
+    }
+  }
 }

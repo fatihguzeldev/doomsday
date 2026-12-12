@@ -1,16 +1,28 @@
 {
   "title": "Spider-Man: Far From Home",
   "period": "Blip’ten sekiz ay sonra",
-  "summary": "Tony’nin ölümünden sonra Peter’ın güvendiği Mysterio, onun kimliğini dünyaya açıklayarak hayatını değiştirir.",
+  "summary": "Peter, okul gezisinde birkaç gün boyunca Spider-Man’i unutmak ister. Venedik’te sudan yükselen bir şey buna izin vermez.",
   "story": [
-    "Peter, [[endgame|Tony’nin ölümünün]] ardından Avrupa gezisine çıkıp bir süre okul arkadaşlarıyla vakit geçirmek ister. Nick Fury sandığı adam onu, başka bir Dünya’dan geldiğini söyleyen [[#scene|Quentin Beck]]’le tanıştırır. Peter, Beck’i yeni bir kahraman sanıp Tony’nin kendisine bıraktığı Stark uydularına ve dronlarına erişebilen E.D.I.T.H. gözlüklerini ona verir.",
-    "Beck, Stark’ın eski çalışanlarıyla dronlar ve görüntü teknolojisi kullanarak Elemental saldırıları sahneler. Londra’da Peter düzeni bozup gözlükleri geri alır. Beck ölür ancak ölümünden sonra yayımlanan montaj, Peter’ı Londra saldırısından sorumlu gösterir. J. Jonah Jameson kaydı yayımlayıp Peter’ın Spider-Man olduğunu açıklar.",
-    "Jenerikte Fury ve Maria Hill kılığında Talos ile eşi Soren’i görürüz. Gerçek Fury bir Skrull gemisindedir. Kimlik ifşası Peter’ı doğrudan [[no-way-home|No Way Home]]’un başına taşır. E.D.I.T.H. ise [[visionquest|VisionQuest]]’te yeniden karşımıza çıkar. Bu kez Vision’ın zihnindeki yapay zekâlardan biridir."
+    "Venedik’te kanallar taşarken [[@peter-parker|Peter]] okul arkadaşlarıyla sokaktadır. [[endgame|Tony öldüğünden]] beri herkes bir sonraki Iron Man olup olmayacağını sorar. Peter’ın aklında birkaç günlüğüne MJ’le vakit geçirmek vardır. Suyun üzerinde yeşil ışıklar belirince başını kanala çevirir.",
+    "Nick Fury olduğunu sandığı adam Peter’ı [[@mysterio|Quentin Beck]]’le tanıştırır. Kendini başka bir Dünya’dan gelen bir savaşçı olarak tanıtan Beck, Elemental’ların peşinde olduğunu söyler. Peter, Prag’da bir masanın başında ona içini açar. Sonra Tony’nin bıraktığı E.D.I.T.H. gözlüklerini çıkarıp Beck’e verir. Birinin o gözlüklerle ne yapacağını biliyor gibi görünmesi Peter’a iyi gelir.",
+    "Peter gidince bardaki müşteriler kadeh kaldırır. Hepsi Beck için çalışır. Aralarında Tony’nin eski çalışanları da vardır. Dronlar ve projektörlerle hem saldırıları hem de saldırılara yetişen kahramanı yaratırlar. Gözlükler şimdi Beck’e Stark uydularının kontrolünü verir. MJ, saldırılardan birinde düşen küçük bir projektörü bulup Peter’a gösterir.",
+    "Londra’da Peter bir yanılsamanın arasına girip dronları birer birer bozar. Gördüklerine güvenemediği için hareketi hissedene kadar bekler. Beck vurulur. Peter gözlükleri alıp MJ’in yanına döner.",
+    "New York’ta bir sokak ekranında J. Jonah Jameson’ın yüzü belirir. Beck’in ölümünden sonra yayımlanan kurgu, saldırıları Peter’ın üstüne yıkar. Jameson, Spider-Man’in gerçek adını okurken Peter’la MJ başlarını ekrana kaldırır. Fury’nin yüzü ise başka yerde çözülür. Dünya’daki adam Talos, Hill olarak dolaşan da eşi Soren’dir. Gerçek Fury bir Skrull gemisinin içindedir."
   ],
   "coverAlt": "Quentin Beck ve Peter Parker, Prag’daki bir barda karşılıklı oturuyor.",
   "sceneAlt": "Mysterio’nun cam küre biçimindeki kaskının etrafını yeşil duman sarıyor.",
   "sourceLabels": [
     "Sony Pictures · Film ve Tony’nin mirası",
     "Disney · E.D.I.T.H.’in dönüşü"
-  ]
+  ],
+  "notes": {
+    "peter-parker": {
+      "name": "Peter Parker",
+      "text": "Queens’te okula giden Peter, Tony Stark onu Avengers saflarına çağırdığından beri iki ayrı hayatı bir arada yürütür."
+    },
+    "mysterio": {
+      "name": "Quentin Beck",
+      "text": "Venedik’te saldırı başladığında ortaya çıkar. Fury’ye, bu yaratıklarla daha önce kendi dünyasında karşılaştığını söyler."
+    }
+  }
 }

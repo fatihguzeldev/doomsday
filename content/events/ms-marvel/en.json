@@ -1,16 +1,28 @@
 {
   "title": "Ms. Marvel",
   "period": "After the Blip · Jersey City and Karachi",
-  "summary": "A family bangle gives Kamala Khan powers and sends her back to a moment her grandmother remembers from Partition.",
+  "summary": "Kamala takes the Captain Marvel costume she’s been hiding to AvengerCon. She has no idea what the bangle on her wrist can do.",
   "story": [
-    "[[captain-marvel|Captain Marvel]] fan Kamala Khan puts on her grandmother’s bangle at AvengerCon and suddenly [[#scene|starts shaping light into solid forms]]. Damage Control comes for her. Najma, who comes from the Noor Dimension, wants the bangle to get home. In Karachi, Kamala learns how her great-grandmother Aisha was separated from her family during the Partition of India.",
-    "The bangle takes Kamala back to 1947. She is the one who leaves the trail of lights that guides young Sana back to her father at the train. When the Noor portal opens, Najma passes her power to her son Kamran as she seals it. Back in Jersey City, Kamala and her friends keep Kamran out of Damage Control’s hands.",
-    "Bruno discovers a mutation in Kamala’s genes. In the credits, Carol Danvers suddenly appears where Kamala was standing. [[the-marvels|The Marvels]] explains the swap and reveals who has the other bangle. Kamala also pays Kate Bishop a visit there. Marvel announced Kamala for Doomsday on December 10."
+    "[[@kamala-khan|Kamala Khan]] puts on a bangle her grandmother sent to finish her Captain Marvel costume at AvengerCon. Light shoots out of her arm and hardens. A huge decoration topples, and Kamala catches a falling girl with the same power. That night, clips of the new hero go all over Jersey City. Damage Control looks for her face in the footage.",
+    "Najma recognizes the bangle. She’s from the Noor Dimension and wants Kamala to help her get back. Kamala goes to Karachi to find out how her family came to have it. Her grandmother Sana remembers losing her father in a railway station during Partition in 1947. A trail of lights led her back to him.",
+    "The bangle takes Kamala to that station. Her great-grandmother Aisha is hurt, and little Sana is alone in the crowd. Kamala lays a trail of lights by a train so Sana can find where to step. Kamala herself is the person in the story her grandmother has told for years.",
+    "Najma sees the Noor portal kill someone who tries to cross it. She gives her life to close it, passing her power on to her son Kamran. Back in Jersey City, Kamala, Bruno and their friends hold off Damage Control at the school long enough for him to get away. Later, Kamala’s father tells her what her name means in Urdu. She’s admired Carol for years, and now she has a name of her own, Ms. Marvel.",
+    "Bruno finds a mutation in Kamala’s genes. Back in her bedroom, the bangle lights up without warning. In her place stands [[@carol-danvers|Carol Danvers]], the hero in [[captain-marvel|the pictures on her walls]]. Carol looks around at her own face."
   ],
   "coverAlt": "Kamala Khan in a scene from Ms. Marvel.",
   "sceneAlt": "Kamala extends her arm, streaked with light.",
   "sourceLabels": [
     "Disney+ · Kamala Khan and Ms. Marvel",
     "Marvel · Kamala joins Doomsday"
-  ]
+  ],
+  "notes": {
+    "kamala-khan": {
+      "name": "Kamala Khan",
+      "text": "A high school student in Jersey City. She draws Avengers stories and wants to look like Captain Marvel at AvengerCon."
+    },
+    "carol-danvers": {
+      "name": "Carol Danvers",
+      "text": "Captain Marvel, who can fly and release light energy. She’s Kamala’s favorite hero."
+    }
+  }
 }

@@ -1,16 +1,32 @@
 {
   "title": "The Falcon and the Winter Soldier",
   "period": "Blip sonrası · 2024",
-  "summary": "Steve’in kalkanı el değiştirirken Sam Wilson, Captain America olmanın sorumluluğunu kendi koşullarıyla üstlenir.",
+  "summary": "Steve’in kalkanı bir müzeye teslim edilir. Çok geçmeden onu televizyonda başka bir adam taşır.",
   "story": [
-    "Sam, [[endgame|Steve’den aldığı kalkanı]] Smithsonian’a verir. Amerikan yönetimi kalkanı kendi Captain America’sı John Walker’a teslim eder. Blip sırasında yer değiştiren insanların haklarını savunan Flag Smashers, süper asker serumu kullanmaya başlayınca Sam ve Bucky Barnes eski düşmanları [[#scene|Zemo]]’dan yardım ister. İpuçları onları Madripoor’da Sharon Carter’a götürür.",
-    "Onlarca yıl önce devletin üzerinde deney yaptığı ve hapse attığı Siyah süper asker Isaiah Bradley, Sam’e kalkanın başka bir tarihini anlatır. Gizlice serum alan Walker, arkadaşı Lemar öldürülünce bir Flag Smasher’ı kalabalık önünde kalkanla öldürür. Sam ve Bucky kalkanı geri alır. Sam, Captain America olarak insanları yeniden yerinden eden kararlara karşı çıkar.",
-    "Sam, Isaiah’ın hikâyesine müzede yer açar. Valentina Allegra de Fontaine, görevden alınan Walker’a [[thunderbolts|U.S. Agent]] adını verir. Jenerikte Sharon’ın Madripoor’un Power Broker’ı olduğu ve affedilince devletin içine yeniden eriştiği görülür. Sam’in eski uçuş ekipmanı Joaquin Torres’e kalır. Joaquin, [[brave-new-world|Brave New World]]’de Falcon olarak uçar."
+    "[[@sam-wilson|Sam Wilson]], [[endgame|Steve’in kendisine bıraktığı]] kalkanı Smithsonian’a teslim eder. Kalkanı orada bırakırsa Steve’in hikâyesinin bir parçası olarak kalacağını düşünür. Televizyonda Amerikan yönetiminin yeni Captain America’yı takdim edişini izler. Kürsüye çıkan [[@john-walker|John Walker]]’ın kolunda aynı kalkan vardır.",
+    "Blip sırasında başka ülkelere yerleşen insanlar, kaybolanlar geri gelince evlerinden çıkarılır. Flag Smashers buna karşı ayaklanır. İçlerinden bazıları süper asker serumu kullanır. Sam ile Bucky serumun kaynağını ararken Baltimore’daki bir evin kapısını çalar.",
+    "Kapıyı açan [[@isaiah-bradley|Isaiah Bradley]], Bucky’yi Kore Savaşı’ndan tanır. Sam, ordunun Isaiah’a da süper asker serumu verdiğini ve ardından onu otuz yıl hapiste tutup üzerinde deney yaptığını öğrenir. Isaiah konuşmayı orada keser. Sam ile Bucky, serumun izini sürmek için [[civil-war|Zemo]]’nun yardımıyla Madripoor’a gider. Sharon Carter, aradıkları kişiye orada ulaşmalarını sağlar.",
+    "Walker gizlice serum alır. Ortağı Lemar öldürülünce bir Flag Smasher’ı meydanda yere düşürüp kalkanla öldürür. Etrafındaki insanlar telefonlarını kaldırır. Sam ile Bucky kalkanı geri almak için Walker’la dövüşür. Sam kalkanı eline aldığında üzerindeki kanı siler. Eski uçuş takımının hasarlı kanatlarını Joaquin Torres’e bırakır.",
+    "Sam kalkanı geri aldıktan sonra Isaiah’ya döner. Bu kez Isaiah, arkadaşlarını esir kampından kurtardığı için hapse atıldığını anlatır. Sam yeni kostümüyle insanları evlerinden eden kararları herkesin önünde eleştirir. Sonra Isaiah’yı Smithsonian’a götürür. Orada kendi hikâyesini gören Isaiah, Sam’e sarılır. Başka bir odada Valentina, Walker’a U.S. Agent adını verir. Affedildiğini öğrenen Sharon ise bir telefon açar. Madripoor’da Power Broker olarak kurduğu iş için artık hükümetin kapıları açıktır."
   ],
   "coverAlt": "Sam Wilson ve Bucky Barnes, The Falcon and the Winter Soldier’dan bir karede.",
   "sceneAlt": "Mor maskesini takan Zemo, alevlerin arkasında duruyor.",
   "sourceLabels": [
     "Disney+ · Altıncı bölüm",
     "Disney · Sam’in kalkanı ve Joaquin"
-  ]
+  ],
+  "notes": {
+    "sam-wilson": {
+      "name": "Sam Wilson",
+      "text": "Eski bir hava kuvvetleri kurtarma personeli. Steve’den kalan kalkanın kendisinden ne isteyeceğini tartar."
+    },
+    "john-walker": {
+      "name": "John Walker",
+      "text": "Amerikan yönetimi, çok kez madalya almış bu askeri Captain America olarak görevlendirir."
+    },
+    "isaiah-bradley": {
+      "name": "Isaiah Bradley",
+      "text": "Bucky’yi eski bir görevden hatırlayan Isaiah, kendi süper asker geçmişini yıllardır ailesiyle sessizce taşır."
+    }
+  }
 }

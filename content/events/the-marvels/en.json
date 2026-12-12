@@ -1,16 +1,32 @@
 {
   "title": "The Marvels",
   "period": "After the Blip · Earth and space",
-  "summary": "Carol, Monica and Kamala have to fight together when their powers get tangled. Closing the final breach leaves Monica in another world.",
+  "summary": "Kamala wants to meet Captain Marvel. The first time it happens, one of them can’t even stay on Earth.",
   "story": [
-    "After Carol Danvers overthrows the Kree Supreme Intelligence, Hala descends into civil war and famine. [[#scene|Dar-Benn]] tries to save the planet with a Quantum Band that siphons air, water and sunlight from other worlds. [[ms-marvel|Kamala has the other band]]. Carol and Monica touch different portals, tangling the three heroes’ light-based powers. Using them makes the women swap places.",
-    "Dar-Benn uses both bands at once, killing herself and tearing open reality. Monica seals the rift from the far side and cannot get back. Carol uses her own power to reignite Hala’s sun. Monica wakes up in another universe with [[#cover|Binary and Beast]]. Binary looks just like Monica’s mother and has no idea who Monica is. Beast is a mutant scientist.",
-    "In the final scene, Kamala approaches [[hawkeye|Kate Bishop]] about forming a team and mentions Ant-Man’s daughter. Kate, Cassie and Kamala were subsequently announced for Doomsday. The film leaves open which X-Men history Monica’s new world follows and whether its Beast is the same one seen in Doomsday."
+    "[[@kamala-khan|Kamala]] is in her bedroom in Jersey City. Her bangle lights up, and suddenly [[@carol-danvers|Carol Danvers]] is in the room instead. Kamala has landed in front of Kree soldiers in space. Meanwhile, [[@monica-rambeau|Monica]] is studying a jump point in Earth orbit.",
+    "Monica has known Carol since she was a girl. When Carol went away, Monica believed she’d come back. Now they can barely stay in the same room. The power Monica [[wandavision|gained in Westview]] is tangled up with Carol’s energy and the bangle [[ms-marvel|Kamala inherited]]. Whenever two of them use their powers at once, they swap places. They start learning how to control it in Kamala’s living room.",
+    "Dar-Benn, a Kree commander, wants to make Hala habitable again. The planet fell into civil war and famine after Carol overthrew the Supreme Intelligence. Dar-Benn uses a Quantum Band to draw air, water and sunlight from other worlds. Kamala has the second band. Using both bands kills Dar-Benn. A breach opens where she was, with another universe on the far side.",
+    "Monica works out that she can seal the breach from the far side. Carol and Kamala give her the energy to do it. Monica crosses over, and the gap closes before Carol can follow. Monica can’t get back. Carol later goes to Hala and reignites its sun.",
+    "One evening, [[hawkeye|Kate Bishop]] comes home to find a teenager waiting to ask her about starting a team. Monica wakes in a hospital bed in another world. The woman beside her looks like her mother but introduces herself as Binary. The scientist nearby goes by Beast. The woman doesn’t know why Monica calls her Mom."
   ],
   "coverAlt": "Binary and Beast stand side by side in the mid-credits scene.",
   "sceneAlt": "Dar-Benn stands with Ty-Rone and other Kree in a sunlit plaza.",
   "sourceLabels": [
     "Disney · Film guide and stills",
     "GamesRadar+ · Kamala’s offer to Kate"
-  ]
+  ],
+  "notes": {
+    "kamala-khan": {
+      "name": "Kamala Khan",
+      "text": "A Captain Marvel fan from Jersey City. Her family’s bangle lets her make solid shapes out of light."
+    },
+    "carol-danvers": {
+      "name": "Carol Danvers",
+      "text": "Captain Marvel has spent years away from Earth. She was around when Monica was growing up."
+    },
+    "monica-rambeau": {
+      "name": "Monica Rambeau",
+      "text": "An astronaut who can sense and move through light. Carol is an old friend of her family."
+    }
+  }
 }

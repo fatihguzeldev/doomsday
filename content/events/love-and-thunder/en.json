@@ -1,16 +1,32 @@
 {
   "title": "Thor: Love and Thunder",
   "period": "After the Blip · New Asgard",
-  "summary": "Thor and Jane Foster try to stop Gorr from using a single wish to wipe out the gods.",
+  "summary": "The children of New Asgard disappear. When Thor comes to help, he finds his hammer in someone else’s hands.",
   "story": [
-    "Thor leaves the [[endgame|Guardians he set out with]] to track [[#scene|Gorr]], a man killing gods. Gorr’s daughter starved while the god he begged for help looked on with indifference. In New Asgard, Thor finds Jane Foster wielding a reassembled Mjolnir. She has cancer, and each transformation takes more out of her.",
-    "Gorr kidnaps Asgardian children as bait and uses Stormbreaker to open the gate to Eternity. Jane lifts Mjolnir one last time and helps destroy the Necrosword. Thor gives up the race for the wish and stays beside Jane as she dies. Seeing him choose her, Gorr wishes for his daughter Love to live instead of wishing the gods dead.",
-    "Thor takes Love in, and we see them head into battle together. Thor’s [[doomsday|Doomsday teaser]] centers on his wish to return to her. In separate credit scenes, Zeus sends his son Hercules after Thor, and Heimdall welcomes Jane to Valhalla. What Hercules does next is left unresolved."
+    "[[@gorr|Gorr]] carries his daughter across a desert. They’ve run out of water. After she dies, he finds the god he worships feasting in a green garden. Gorr asks for mercy and is mocked. He takes the Necrosword from the ground and makes that god his first victim.",
+    "[[@thor-avenger|Thor]] says goodbye to the Guardians [[endgame|he left Earth with]] and goes after Gorr. On a street under attack in New Asgard, he sees Mjolnir where there should only be pieces. [[@jane-foster|Jane Foster]] is holding it. During her cancer treatment, every time Jane takes up the hammer she can stand on her feet again. Every time she puts it down, her body is further from healing.",
+    "Gorr takes the children to the Shadow Realm and seizes Stormbreaker when Thor follows them. The axe can open the way to Eternity, where the first person to arrive gets a wish. Thor shares his power with the children long enough for them to defend themselves. Jane gets up from her hospital bed and comes back with Mjolnir. Its fragments destroy the Necrosword.",
+    "At Eternity, Thor leaves the wish to Gorr and kneels beside Jane. Gorr watches them. He was ready to wish away all the gods, but he asks for his daughter to live. Jane dies in Thor’s arms. When the child comes back, Gorr leaves her in Thor’s care with his last breath.",
+    "Thor and Love go into battle together. Elsewhere, Zeus sends his son Hercules after Thor. Jane reaches the gates of Valhalla, where [[infinity-war|Heimdall, killed by Thanos]], is there to greet her."
   ],
   "coverAlt": "Jane Foster holds Mjolnir beside Thor.",
   "sceneAlt": "Gorr lifts his hood to reveal his face.",
   "sourceLabels": [
     "Disney · Film guide and stills",
     "Disney · Doomsday trailers"
-  ]
+  ],
+  "notes": {
+    "gorr": {
+      "name": "Gorr",
+      "text": "A father who’s lost his daughter. He carries the Necrosword, a blade capable of killing a god."
+    },
+    "jane-foster": {
+      "name": "Jane Foster",
+      "text": "An astrophysicist and Thor’s former partner. During cancer treatment, she visits the broken pieces of Mjolnir in New Asgard."
+    },
+    "thor-avenger": {
+      "name": "Thor",
+      "text": "Former king of Asgard and a founding Avenger. He has wielded Stormbreaker since losing Mjolnir."
+    }
+  }
 }

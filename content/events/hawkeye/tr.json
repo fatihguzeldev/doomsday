@@ -1,16 +1,28 @@
 {
   "title": "Hawkeye",
   "period": "Blip sonrası Noel · New York",
-  "summary": "Kate Bishop, Clint Barton’ın Ronin geçmişini ortaya çıkarır ve Yelena’nın Natasha’nın ölümü hakkındaki hesabı kapanır.",
+  "summary": "Clint’in Noel planı, New York’ta bir müzayedeye ve kendisine çok tanıdık gelen bir kostüme takılır.",
   "story": [
-    "[[#scene|Kate]], çocukken New York Savaşı’nda Clint’i görmüş ve kendine örnek almıştır. Yıllar sonra bir yeraltı müzayedesinde Ronin’in kıyafetini giyince Clint’in Blip sırasında edindiği düşmanlar onun peşine düşer. Clint’in eve Noel’e yetişme çabası, Kate’in annesi Eleanor’un Kingpin’le bağını ortaya çıkaran bir soruşturmaya dönüşür.",
-    "Yelena, [[black-widow|Valentina’nın verdiği görevle]] Clint’i öldürmek için gelir. Clint, Vormir’de Natasha’nın kendini feda etmeyi seçtiğini söyler. Natasha ile Yelena arasında özel olan ıslığı bildiğini gösterince Yelena onu dinler. Kate annesini korumakla yaptıklarının hesabını vermesi arasında kalır ve sonunda Eleanor tutuklanır.",
-    "Clint, Ronin kostümünü yakar ve Kate’i Noel için ailesinin yanına götürür. Kate’in hikâyesi [[the-marvels|The Marvels]]’ın kapanışında yeni bir yön alır. Yelena ise [[thunderbolts|Thunderbolts*]]’ta Natasha’nın ardından hayatında ne kaldığını sorgular. Bu iki karakter, Doomsday için ayrı ayrı duyurulan isimler arasındadır."
+    "Küçük [[@kate-bishop|Kate]], [[avengers|New York Savaşı’nda]] evinin yıkılan duvarından sokağa bakar. Karşı binanın çatısındaki Clint Barton, Kate’e yaklaşan Chitauri’yi bir okla vurur. Yıllar sonra Noel için New York’a döndüğünde, Kate’in bir yeraltı müzayedesinde kendi eski kıyafetini giydiğinden habersizdir.",
+    "Kıyafet, [[endgame|Blip yıllarında Ronin olarak dolaştığı]] günlerdendir. Tracksuit Mafia onu giyen kişinin peşine düşer. Clint, Kate’i kurtarıp kıyafeti geri almaya çalışırken Kate, annesi Eleanor’un Kingpin’le ilişkisini araştırır. Clint bir yandan çocuklarını arayıp eve döneceği günü erteler. Evde yapacakları şeyleri telefonda konuşurlar.",
+    "Noel ışıkları altında karşılarına [[@yelena-belova|Yelena]] çıkar. [[black-widow|Natasha’nın mezarı başında]] aldığı görevi bitirmeye gelmiştir. Clint’i buzun üstüne düşürüp Vormir’de ne olduğunu sorar. Clint, Natasha’nın onun yerine ölmeye karar verdiğini anlatır. Sonra kız kardeşlerin birbirine seslenmek için kullandıkları ıslığı çalar. Yelena geri çekilir.",
+    "Kate, annesinin zor durumda olduğunu görür. Yine de Eleanor’un yaptıklarını saklamasına izin vermez. Kingpin’le karşılaştıktan sonra annesi polis arabasına götürülürken arkasından bakar. Clint o gece Kate’i kendi ailesinin Noel’ine davet eder.",
+    "Çiftlikte Clint, Ronin kıyafetini barbekü ateşine bırakır. Kate yanında durup kendine kahraman adı bulmaya çalışır. Clint’in aklına bir isim gelir. Söylemeye fırsat kalmadan jenerik başlar."
   ],
   "coverAlt": "Kate Bishop ve Clint Barton, Hawkeye dizisinden bir karede yan yana.",
   "sceneAlt": "Kate Bishop yayını gerip nişan alıyor.",
   "sourceLabels": [
     "Disney+ · Kate Bishop ve Clint Barton",
     "Disney+ · Yelena’dan Thunderbolts*’a"
-  ]
+  ],
+  "notes": {
+    "kate-bishop": {
+      "name": "Kate Bishop",
+      "text": "Çocukken New York Savaşı sırasında Clint’i bir çatıda ok atarken görür. O günden sonra kendisi de okçuluğa başlar."
+    },
+    "yelena-belova": {
+      "name": "Yelena Belova",
+      "text": "Red Room’da yetişmiş bir Black Widow. Natasha’nın ölümünden bu yana kime güveneceğine kendi başına karar verir."
+    }
+  }
 }

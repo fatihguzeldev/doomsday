@@ -1,16 +1,29 @@
 {
   "title": "WandaVision",
   "period": "A few weeks after the Blip",
-  "summary": "Wanda uses magic to give herself and Vision the life they never had, trapping all of Westview inside it.",
+  "summary": "Wanda visits the plot where she and Vision planned to build a home. In Westview, a different life is waiting for her.",
   "story": [
-    "Back from the Blip, [[#scene|Wanda]] finds Vision’s body in pieces at S.W.O.R.D. headquarters. She drives to the Westview plot where they had planned to build a home, and her grief spills out into a spell that engulfs the town. She creates a new Vision and raises their fast-growing twins, Billy and Tommy, as their lives skip through decades of television sitcoms.",
-    "The nosy neighbor Agnes is [[agatha|Agatha Harkness]], a witch studying the source of the spell. She realizes that Wanda wields chaos magic and is the Scarlet Witch. Meanwhile, S.W.O.R.D. brings Vision’s original body online as White Vision. The Vision Wanda made unlocks his counterpart’s memories, and White Vision leaves Westview.",
-    "Wanda frees the townspeople, knowing the decision will cost her the house, Vision and the twins. She takes Agatha’s Darkhold and later hears her children’s voices as she studies it. Monica Rambeau crosses the barrier often enough to gain the ability to sense and manipulate energy. That ability becomes the difference between life and death in [[the-marvels|The Marvels]]."
+    "[[@wanda-westview|Wanda]] walks down into a S.W.O.R.D. lab and reaches for the head of [[@vision|Vision]], the man [[infinity-war|she lost in Wakanda]]. They’ve taken him apart. She can’t feel him anymore. She drives to Westview and stands on the plot he bought for the two of them. There’s just grass where the house should be.",
+    "A red wave sweeps across the town. Suddenly Wanda is home with Vision in a black-and-white living room. Their sitcom skips through decades. Billy and Tommy are born, and the neighbors have little say in the words that come out of their mouths. Outside town, Monica Rambeau is investigating a disappearance when she touches the barrier and gets pulled inside. S.W.O.R.D. later picks up the broadcast.",
+    "The woman across the street calls herself Agnes. As Agatha Harkness, she walks Wanda through the worst days of her life and identifies the magic Wanda used to survive them. What came out on the plot in Westview was chaos magic. S.W.O.R.D., meanwhile, sends a second Vision into town, assembled from the pieces on the lab table.",
+    "The two Visions pause in a library to talk about a ship that has had every plank replaced. The Vision made by Wanda unlocks the memories his counterpart is carrying. White Vision remembers himself and flies away.",
+    "The residents tell Wanda they have been dreaming her nightmares. She knows lifting the spell will cost her the boys and Vision. She lets the town go anyway. They tuck the twins into bed and wait together downstairs until the red wall reaches the house and its last light goes out.",
+    "Crossing the barrier has changed Monica. She can sense and redirect light. Wanda takes Agatha’s Darkhold to a cabin in the mountains. In the silence, as she turns its pages, she hears her sons calling for her."
   ],
   "coverAlt": "Wanda and Vision sit side by side on a couch in a black-and-white sitcom scene.",
   "sceneAlt": "In a Westview street, Wanda holds out a hand glowing red.",
   "sourceLabels": [
     "Disney+ · WandaVision press kit",
     "Disney · VisionQuest and Westview"
-  ]
+  ],
+  "notes": {
+    "wanda-westview": {
+      "name": "Wanda Maximoff",
+      "text": "The Sokovian Avenger can alter minds and matter. Even she has no idea how far that power reaches in Westview."
+    },
+    "vision": {
+      "name": "Vision",
+      "text": "An artificial person brought to life by the Mind Stone. He and Wanda have been dreaming of a home away from the Avengers."
+    }
+  }
 }

@@ -1,16 +1,32 @@
 {
   "title": "Secret Invasion",
   "period": "After the Blip · Fury returns to Earth",
-  "summary": "Nick Fury and Talos’s daughter face a Skrull rebellion born from a promise Fury never kept.",
+  "summary": "Fury returns to Earth in secret. A familiar face is no guarantee that the person wearing it is a friend.",
   "story": [
-    "Nick Fury returns to Earth at the request of Talos, his shapeshifting Skrull ally. Gravik has lost faith in [[captain-marvel|Fury and Carol Danvers’ promise]] to find his people a home. He organizes Skrulls who take the places of world leaders. In Moscow, Gravik wears Fury’s face and kills Maria Hill. Talos dies trying to save the U.S. president.",
-    "Gravik acquires the DNA of heroes collected from the [[endgame|Endgame battlefield]] so he can transfer their powers into himself. [[#scene|G’iah, Talos’s daughter]], enters the machine disguised as Fury. Both gain powers, and G’iah kills Gravik. Rhodey is among the people the Skrulls have replaced. The series leaves the timing of James Rhodes’s replacement open.",
-    "President Ritson declares extraterrestrials a threat. Fury returns to space with Varra, his Skrull wife, to prepare for peace talks. In [[the-marvels|The Marvels]], he is still working from orbit while Skrull refugees need somewhere safe to go. What G’iah will do with her powers remains unresolved."
+    "In Moscow, [[@nick-fury-patch|Nick Fury]] tries to stop an attack with Talos and Maria Hill. Talos has called him back to Earth because some Skrulls are passing as people in government. A bomb goes off in a square. Maria Hill runs toward a man she knows. It’s [[@gravik|Gravik]] wearing Fury’s face, and he shoots her.",
+    "Gravik grew up hearing [[captain-marvel|a promise]]. Fury and Carol were going to find his people a home. Years have gone by and they’re still in hiding. Gravik wants to drive humanity into war and take control in the aftermath. Talos is tired of waiting, too, but he keeps helping Fury. When the U.S. president’s convoy is hit, Talos dies trying to save him.",
+    "Talos’s daughter [[@giah|G’iah]] takes Fury’s face to get close to Gravik. She brings him the Harvest, the vial of DNA Fury had collected [[endgame|after the Avengers fought Thanos]]. Gravik takes it and switches on the machine before he realizes who’s standing beside him. The powers in the samples pass into both of them.",
+    "G’iah kills Gravik and helps free the prisoners the Skrulls replaced. Rhodey is among them. The president they rescued declares every extraterrestrial a threat. The opening Talos had tried to negotiate closes in public. G’iah strikes a deal with British intelligence officer Sonya Falsworth and insists on a say in how they’ll work together.",
+    "Fury’s wife Varra has lived on Earth for years with a human face. He asks her to come to the space station and help negotiate peace between the Kree and the Skrulls. At the doorway, Varra changes back into herself. They step through together."
   ],
   "coverAlt": "Nick Fury and Talos appear together in Secret Invasion.",
   "sceneAlt": "G’iah and Talos face each other in a dark room.",
   "sourceLabels": [
     "Disney+ · Marvel guide",
     "Disney+ · Fury, Talos and Gravik"
-  ]
+  ],
+  "notes": {
+    "nick-fury-patch": {
+      "name": "Nick Fury",
+      "text": "The former head of S.H.I.E.L.D. relied on Skrull allies to run missions that other people never knew about."
+    },
+    "gravik": {
+      "name": "Gravik",
+      "text": "A Skrull taken to Fury as a child. He’s finished waiting for someone else to keep their promise."
+    },
+    "giah": {
+      "name": "G’iah",
+      "text": "Talos’s daughter grew up on Earth. She’s seen the distance between the faith her father puts in people and what happens to her own."
+    }
+  }
 }

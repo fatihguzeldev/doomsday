@@ -1,16 +1,28 @@
 {
   "title": "Black Panther: Wakanda Forever",
   "period": "T’Challa’nın ölümünden bir yıl sonra",
-  "summary": "Shuri, annesini kaybettikten sonra Black Panther olur ve Wakanda ile Talokan arasındaki savaşı bitirir.",
+  "summary": "Wakanda yas tutarken bir MIT öğrencisinin icadı, okyanusun altındaki bir krallığın sakladığı şeyi bulur.",
   "story": [
-    "T’Challa’nın ölümünden sonra Wakanda’nın vibranyum üzerindeki denetimi tartışmaya açılır. MIT öğrencisi Riri Williams’ın ürettiği dedektör, okyanus tabanındaki vibranyumu bulur. Bu keşif, sualtı ülkesi Talokan’ın gizliliğini tehlikeye atar. Hükümdarı [[#scene|Namor]], Wakanda’dan Riri’yi teslim etmesini isteyince iki ülke savaşın eşiğine gelir.",
-    "Namor Wakanda’ya saldırır ve Ramonda, Riri’yi sudan çıkarırken ölür. Shuri, Namor’un annesinin bilekliğinde kalan bitki izinden yeni bir kalp biçimli ot üretir. Atalarının dünyasında intikam almasını isteyen [[black-panther|Killmonger]]’ı görür. Namor’u savaşta yener ama onu öldürmekten vazgeçerek iki ülkeyi aynı çatışmanın içinde tutan döngüyü kırar.",
-    "M’Baku taht için meydan okumaya gelir. Shuri, Haiti’de Nakia’nın T’Challa’dan olan oğlu Toussaint’le tanışır. Riri’nin kendi hayatına dönüşü [[ironheart|Ironheart]]’ın başlangıcıdır. [[doomsday|Doomsday]]’de Shuri, M’Baku, Namor ve Namora’nın dönüşü doğrulandı. İki ülkenin yeni krizde kimi ve neyi savunacağı filmde açıklanacak."
+    "Laboratuvarda [[@shuri|Shuri]], ağabeyi T’Challa’yı yaşatacak kalp biçimli otu yeniden üretmeye çalışır. Annesi Ramonda içeri girdiğinde artık çok geçtir. Bir yıl sonra, Wakanda’dan vibranyum isteyen ülkeler sabrını kaybeder. Ramonda bir toplantıda ülkesinin adına konuşurken okyanusta bir dedektör daha önce bilinmeyen bir yatağı bulur.",
+    "Dedektörü yapan MIT öğrencisi Riri Williams’tır. Bulduğu vibranyum, [[@namor|Namor]]’un sualtı ülkesi Talokan’a aittir. Namor halkının yaşadığı yerin öğrenilmesinden korkar. Shuri’ye, Riri’yi teslim etmelerini söyler. Shuri onunla suyun altına iner ve yukarıdakilerden saklı tutmak istediği şehri görür.",
+    "Namor, Wakanda’ya saldırır. Saraya dolan suyun altında Riri kalınca Ramonda peşinden atlar. Riri’yi yukarı çıkarır ama kendisi boğulur. Shuri, Namor’un annesinden kalan bileklikte Talokanlıların kullandığı bitkinin izini bulur. Bu sayede kalp biçimli otu yeniden üretir. Atalarının arasına gittiğinde karşısına [[black-panther|Killmonger]] çıkar. Shuri’nin duyduğu öfkeyi o da tanır.",
+    "Shuri, Namor’u denizden uzaklaştırıp gücünü kaybedene kadar dövüşür. Sonunda mızrak Namor’un boğazının dibindedir. Shuri annesini ve yetiştiği toprağı hatırlar. Namor’u öldürmeden mızrağını çeker. Namor Wakanda’yla ateşkesi kabul eder.",
+    "M’Baku taht için meydana çıkarken Shuri Haiti’ye, Nakia’nın yanına gider. Denizin kenarında ağabeyinin cenazesinde giydiği giysiyi yakar. Nakia, elinden tuttuğu Toussaint’le gelir. Oğlan Shuri’ye babasının adını taşıdığını söyler. Wakanda’daki adı T’Challa’dır."
   ],
   "coverAlt": "Black Panther zırhındaki Shuri, Wakandalı savaşçılarla birlikte.",
   "sceneAlt": "Namor’un boynunda altın bir kolye, yanında dik duran bir mızrak var.",
   "sourceLabels": [
     "Disney · Film ve oyuncular",
     "Disney+ · Shuri, M’Baku, Namor ve Namora"
-  ]
+  ],
+  "notes": {
+    "shuri": {
+      "name": "Shuri",
+      "text": "T’Challa’nın kız kardeşi. Wakanda’nın teknolojisini geliştirir ve kalp biçimli otu laboratuvarda yeniden elde etmeye çalışır."
+    },
+    "namor": {
+      "name": "Namor",
+      "text": "Sualtındaki Talokan’ı yönetir. Halkı güvende kalmak için yerini yüzeyde yaşayanlardan gizler."
+    }
+  }
 }

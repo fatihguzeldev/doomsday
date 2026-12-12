@@ -1,15 +1,31 @@
 {
   "title": "Guardians of the Galaxy Vol. 3",
   "period": "After Christmas on Knowhere",
-  "summary": "The fight to save Rocket takes the Guardians into his childhood and brings the original team’s time together to a close.",
+  "summary": "An attack on Knowhere leaves Rocket badly hurt. To save him, his friends have to go back to a place he’s spent years refusing to talk about.",
   "story": [
-    "Adam Warlock attacks [[holiday-special|Knowhere]] and nearly kills Rocket. A safeguard built into Rocket’s body prevents the team from treating him. They need a code to disable it, and turn to the Gamora who came from 2014 and now runs with the Ravagers. The Gamora Peter knew is dead. This one has never been in a relationship with him.",
-    "[[#scene|Rocket grew up]] in the High Evolutionary’s lab. His friends Lylla, Teefs and Floor were killed when they tried to escape. The High Evolutionary wants to know how Rocket solved an engineering problem on his own. The Guardians stop his latest experiments and free the captive children and animals. Rocket decides to spare the man who did this to him.",
-    "Peter goes back to Earth and finds his grandfather. Drax and Nebula stay on Knowhere with the children they rescued. Mantis goes her own way, and Gamora returns to the Ravagers. In the credits, Rocket is already in the field with Groot, Cosmo, Kraglin, Adam Warlock, Phyla and Blurp. Peter’s decision to go home closes the original team’s adventures in space."
+    "[[@rocket|Rocket]] walks down a street on Knowhere with a song in his headphones. Suddenly Adam Warlock is tearing his way through the station. Rocket is badly hurt. The others try to close the wound and discover a safeguard someone put inside him. Treat him without disabling it and it’ll kill him.",
+    "The man who put it there is the [[@high-evolutionary|High Evolutionary]]. The Guardians follow people he once worked with in search of the code. Their help comes from [[@gamora|Gamora]], who looks exactly like the woman Peter loved. [[endgame|This Gamora came from 2014]]. She tells Peter he can’t expect her to share a life she never lived.",
+    "While Rocket lies unconscious, we see the cage he grew up in, with three friends who call themselves Lylla, Teefs and Floor. They all want to see the sky someday. Rocket works out how to open the door. The High Evolutionary shoots Lylla. By the time the gunfire stops, Teefs and Floor are dead too. Rocket escapes alone.",
+    "After saving Rocket’s life, the Guardians go back for the captives aboard the High Evolutionary’s ship. A label on a cage tells Rocket the name of his own species for the first time. The babies inside are raccoons, just like him. The High Evolutionary catches up with him there. The Guardians bring the man down together, and Rocket has him taken off the ship alive.",
+    "Peter goes back to Earth and his grandfather answers the door. Drax and Nebula stay on Knowhere with the children, Mantis goes her own way, and Gamora returns to the Ravagers. On another day, Rocket is on a mission with Groot, Cosmo, Kraglin, Adam Warlock, Phyla and Blurp. He gets to pick the song and tell the others when to move."
   ],
   "coverAlt": "The Guardians walk toward the camera with flames behind them.",
   "sceneAlt": "A young Rocket peers out from the dark.",
   "sourceLabels": [
     "Disney · James Gunn on the Guardians’ finale"
-  ]
+  ],
+  "notes": {
+    "rocket": {
+      "name": "Rocket",
+      "text": "The pilot and mechanic objects whenever anyone calls him a raccoon. He’s told the team little about what was done to him."
+    },
+    "high-evolutionary": {
+      "name": "High Evolutionary",
+      "text": "An experimenter convinced he can build better species. Rocket was one of the creatures he worked on."
+    },
+    "gamora": {
+      "name": "Gamora",
+      "text": "She came forward from 2014 and lives with the Ravagers. The relationship Peter describes isn’t part of the life she’s lived."
+    }
+  }
 }

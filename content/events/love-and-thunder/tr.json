@@ -1,16 +1,32 @@
 {
   "title": "Thor: Love and Thunder",
   "period": "Blip sonrası · New Asgard",
-  "summary": "Thor, Gorr’un tanrılara açtığı savaşı durdururken Jane’i kaybeder ve Gorr’un geri dönen kızının sorumluluğunu üstlenir.",
+  "summary": "New Asgard’ın çocukları kaybolur. Thor yardıma geldiğinde kendi çekicini başka birinin elinde görür.",
   "story": [
-    "Thor, [[endgame|Guardians’la çıktığı yolculuğu]] bırakıp tanrıları öldüren [[#scene|Gorr]]’un izini sürer. Gorr, kızı açlıktan ölünce yardım istediği tanrının kayıtsızlığıyla karşılaşmıştır. New Asgard’da Thor’un karşısına yeniden birleşmiş Mjolnir’i taşıyan Jane Foster çıkar. Jane kanserle yaşamaktadır ve her dönüşümü bedenini biraz daha zorlar.",
-    "Gorr, kaçırdığı Asgardlı çocukları yem olarak kullanıp Stormbreaker’la Eternity’nin kapısını açar. Jane, son kez Mjolnir’i kaldırarak Necrosword’un yok edilmesine yardım eder. Thor, dilek hakkı için yarışmayı bırakıp ölmekte olan Jane’in yanında kalır. Gorr bunu görünce tanrıları yok etmek yerine kızı Love’ın yaşamasını diler.",
-    "Thor küçük Love’ı yanına alır. İkisini yeniden savaşmaya giderken görürüz. İleride [[doomsday|Doomsday’in Thor tanıtımı]], onun Love’a dönme isteğini öne çıkarır. Ayrı jenerik sahnelerinde Zeus, oğlu Hercules’i Thor’a karşı görevlendirir ve Heimdall, Jane’i Valhalla’da karşılar. Hercules’in bu hesapta ne yapacağı açık kalır."
+    "Çölde [[@gorr|Gorr]] kızını taşır. Suları tükenmiştir. Kız ölünce Gorr, kendisine taptığı tanrının yeşil bir bahçede yemek yediğini görür. Ondan merhamet diler, karşılığında aşağılanır. Yerdeki Necrosword’u alır ve öldürdüğü ilk tanrı o olur.",
+    "[[@thor-avenger|Thor]], [[endgame|Dünya’dan birlikte ayrıldığı]] Guardians’a veda edip Gorr’un peşine düşer. New Asgard’da saldırıya uğrayan sokaklardan geçerken dağılmış olması gereken Mjolnir karşısına çıkar. Çekici taşıyan kişi [[@jane-foster|Jane Foster]]’dır. Kanser tedavisi gören Jane, Mjolnir’i eline her aldığında ayağa kalkar. Çekici bıraktığındaysa bedeni iyileşmeye biraz daha uzak kalır.",
+    "Gorr çocukları Shadow Realm’e götürür. Thor peşlerinden gelince Gorr, Stormbreaker’ı ele geçirir. Balta, Eternity’ye giden kapıyı açabilir. Oraya ulaşan ilk kişinin bir dileği gerçekleşecektir. Thor çocukların kendilerini savunabilmeleri için gücünü kısa süreliğine onlarla paylaşır. Jane hastane yatağından bir kez daha kalkıp Mjolnir’le yetişir. Çekicin parçaları Necrosword’u yok eder.",
+    "Eternity’nin önünde Thor, dileğe ulaşmak yerine Jane’in yanına çömelir. Gorr onlara bakar. Tanrıların yok olmasını dilemeye hazırlanırken kızının yaşamasını ister. Jane son nefesini Thor’un kollarında verir. Gorr ölürken yanına dönen çocuğunu Thor’a emanet eder.",
+    "Thor ile Love daha sonra birlikte savaşa gider. Başka bir salonda Zeus, oğlu Hercules’ü Thor’un peşine yollar. Jane’in yoluysa Valhalla’ya çıkar. Kapıda [[infinity-war|Thanos’un öldürdüğü]] Heimdall onu karşılar."
   ],
   "coverAlt": "Mjölnir’i taşıyan Jane Foster ve Thor yan yana.",
   "sceneAlt": "Gorr kapüşonunu kaldırıp yüzünü açıyor.",
   "sourceLabels": [
     "Disney · Film ve görseller",
     "Disney · Doomsday fragmanları"
-  ]
+  ],
+  "notes": {
+    "gorr": {
+      "name": "Gorr",
+      "text": "Kızını kaybeden bir baba. Necrosword tanrıları öldürebilir ve Gorr onu yanında taşır."
+    },
+    "jane-foster": {
+      "name": "Jane Foster",
+      "text": "Thor’un eski sevgilisi ve bir astrofizikçi. Kanser tedavisi görürken New Asgard’daki Mjolnir parçalarını ziyaret eder."
+    },
+    "thor-avenger": {
+      "name": "Thor",
+      "text": "Asgard’ın eski kralı ve Avengers’ın kurucularından. Mjolnir’i kaybettiğinden beri Stormbreaker’ı kullanır."
+    }
+  }
 }

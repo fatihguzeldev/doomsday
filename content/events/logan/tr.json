@@ -1,14 +1,31 @@
 {
   "title": "Logan",
   "period": "2029",
-  "summary": "Yaşlanan Logan, Laura’yı ve diğer çocukları korurken hayatını kaybeder. TVA daha sonra Wade’e tam o anı gösterir.",
+  "summary": "Logan’ın iyileşme gücü zayıflarken Laura, onu laboratuvardan kaçan çocukları bulmaya ikna etmeye çalışır.",
   "story": [
-    "Mutantların çoğu ortadan kaybolmuştur. İyileşme gücünü yitiren Logan, [[#cover|Charles Xavier]]’a bakarken kendi genetik malzemesinden yaratılmış [[#scene|Laura]]’yla tanışır. Laura, laboratuvardan kaçan diğer çocuklara ulaşmak için onun yardımını ister.",
-    "Logan, çocuklara kaçacak zaman kazandırırken ölümcül biçimde yaralanır. Laura onun mezarına bir X bırakır. [[deadpool-wolverine|Deadpool & Wolverine]]’de Paradox’un TVA monitöründe gösterdiği ölüm budur. Wade’in kendi zamanında bulduğu Wolverine’in geçmişi ve kayıpları farklıdır."
+    "Gece vakti bir limuzinin yanında lastik söken adamlar vardır. [[@logan|Logan]] aracın içinden kalkıp onlara yaklaşır. Silah patladığında yarası hemen kapanmaz. Para kazanmak için geceleri direksiyon başındadır. Gündüzleri sınırın öte tarafında, boş bir sanayi tesisinde yaşayan [[@charles-xavier|Charles Xavier]]’a bakar.",
+    "Bir hemşire, yanında [[@laura-kinney|Laura]] adında bir kızla Logan’ı bulur. Kadın öldürülür. Logan ve Charles kızı yanlarına almak zorunda kalır. Peşlerindeki adamlar tesise geldiğinde Laura, Logan’ın tanıdığı pençelere benzeyen pençeler çıkarır. Laboratuvarda kızın bedenini onun genlerinden yapmışlardır.",
+    "Yol kenarında yardım ettikleri aile onları eve davet eder. Charles uzun zamandan beri ilk kez başkalarıyla aynı masaya oturur. Gece odasına giren adamı Logan sanır. Gelen, laboratuvarın Logan’a benzeyen X-24’üdür ve Charles’ı ölümcül biçimde yaralar. Logan, Charles’ı eve götüremeden toprağa verir.",
+    "Laura, çocukların buluşma yerini bildiğini söyler. Logan, onun yanındaki çizgi romanda gösterilen koordinatlara inanmaz. Yine de kızı oraya götürür ve çocukların onu beklediğini görür. Takipçiler ormana girdiğinde Logan son gücüyle peşlerine düşer. X-24 onu bir ağacın kırık gövdesine saplar. Laura, Logan’ın kendisi için sakladığı adamantium mermiyle X-24’ü vurur.",
+    "Logan’ın yarası bu kez kapanmaz. Laura elini tutar ve ona baba der. Çocuklar onu gömer. Laura tahta haçı yerinden çıkarıp yana yatırır. Tepede, mezarın başında bir X kalır."
   ],
   "coverAlt": "Charles Xavier ve Logan, Logan filminden bir karede yan yana.",
   "sceneAlt": "Direksiyon başındaki Logan’ın yanında Laura güneş gözlükleriyle oturuyor.",
   "sourceLabels": [
     "20th Century Studios • Logan"
-  ]
+  ],
+  "notes": {
+    "logan": {
+      "name": "Logan",
+      "text": "Geceleri limuzin sürerek para kazanır ve Charles’a bakar. Eskiden her yarasını kapatan iyileşme gücü ağırlaşmıştır."
+    },
+    "charles-xavier": {
+      "name": "Charles Xavier",
+      "text": "Bir zamanlar mutant okulunu kuran telepat, yaşlılığında güçlerini kontrol etmekte zorlanır. Logan onun yanında kalır."
+    },
+    "laura-kinney": {
+      "name": "Laura Kinney",
+      "text": "Bir laboratuvarda büyütülen Laura, oradan kurtulan diğer çocuklara ulaşmak için Logan’ın yardımına ihtiyaç duyar."
+    }
+  }
 }

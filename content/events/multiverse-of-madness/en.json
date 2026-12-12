@@ -1,16 +1,32 @@
 {
   "title": "Doctor Strange in the Multiverse of Madness",
   "period": "After Westview · Across multiple universes",
-  "summary": "Wanda hunts America Chavez to find the children she lost. Strange finds out what happens when one universe presses too hard against another.",
+  "summary": "At a wedding in New York, Strange looks out the window and sees a girl trying to escape a monster.",
   "story": [
-    "America Chavez can open star-shaped portals and step between universes. Driven by the Darkhold, [[#scene|Wanda]] wants to take that power and reach a world where [[wandavision|the sons she lost in Westview]] are still alive. Strange and America take refuge on Earth-838. Its Illuminati warn that sustained interference between realities can trigger an incursion, a collision between two universes.",
-    "Wanda uses dreamwalking to take over her Earth-838 counterpart’s body and kills most of the Illuminati. Strange sees what another version of himself did to a dying world, then dreamwalks into a corpse so he can return to help. America takes Wanda to the boys. They recoil in fear, and Wanda sees what she has become through their eyes.",
-    "Wanda brings down the Darkhold’s temple on Mount Wundagore and destroys every copy of the book across the multiverse. The rubble buries her. In the credits, Clea comes for Strange and says he caused an incursion they must repair. Years later, [[visionquest|VisionQuest]] returns to the moment at Wundagore and brings Doom into Wanda’s story."
+    "At Christine’s wedding, [[@stephen-strange|Stephen Strange]] looks out over the street. A one-eyed creature is throwing vehicles aside to reach a girl. Strange goes down to help. Her name is [[@america-chavez|America Chavez]]. When she panics, star-shaped doors open onto other universes.",
+    "Strange finds [[@wanda-westview|Wanda]] in an orchard. He’s careful not to mention America by name. When he realizes Wanda already knows it, the trees around them fall away. The boys [[wandavision|she lost in Westview]] are alive elsewhere, and Wanda wants America’s power to reach them. She’s been working out how with the Darkhold.",
+    "America takes Strange to Earth-838. Reed Richards, Professor Xavier and the other Illuminati question him there. Their own Strange had caused the destruction of a universe. An incursion is what they call it when two realities collide. Wanda uses the mind and body of her counterpart in that world to get into the building and kills most of them.",
+    "Stranded in another universe, Strange opens the Darkhold and uses the body of the Strange they buried to reach America. She finally gets to choose where her own portal leads and takes Wanda to the boys’ house. Billy and Tommy see Wanda and hide behind their mother. The other Wanda kneels beside them.",
+    "At Wundagore, Wanda brings down the temple. The Darkhold and its copies across other worlds are destroyed. As the walls close over her, America can open her own way home. Later, Clea opens a tear in front of Strange on a New York street. She says he started an incursion and asks him to help put it right. He steps through."
   ],
   "coverAlt": "Stephen Strange casts a spell to protect America Chavez in New York.",
   "sceneAlt": "Wanda levitates in meditation above a ring of candles.",
   "sourceLabels": [
     "Disney · Film guide and stills",
     "GamesRadar+ · Kevin Feige on the Wundagore connection"
-  ]
+  ],
+  "notes": {
+    "stephen-strange": {
+      "name": "Stephen Strange",
+      "text": "A former surgeon who learned magic at Kamar-Taj. Years before that, he imagined a life with Christine."
+    },
+    "america-chavez": {
+      "name": "America Chavez",
+      "text": "She can open star-shaped gateways to other worlds. She can’t yet choose when they open or where they’ll lead."
+    },
+    "wanda-westview": {
+      "name": "Wanda Maximoff",
+      "text": "She takes Agatha’s Darkhold with her when she leaves Westview. In the days she spends with the book, she begins to hear her sons’ voices."
+    }
+  }
 }

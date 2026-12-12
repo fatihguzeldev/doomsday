@@ -1,16 +1,28 @@
 {
   "title": "Black Panther: Wakanda Forever",
   "period": "One year after T’Challa’s death",
-  "summary": "After losing her mother, Shuri becomes the Black Panther and ends the war between Wakanda and Talokan.",
+  "summary": "While Wakanda is in mourning, an MIT student’s invention finds something hidden beneath the ocean.",
   "story": [
-    "Wakanda’s control of vibranium comes under pressure after T’Challa dies. A detector built by MIT student Riri Williams locates a deposit on the ocean floor, exposing the secret of Talokan, the nation beneath it. Its ruler, [[#scene|Namor]], demands that Wakanda hand Riri over. The two countries edge toward war.",
-    "Namor strikes Wakanda. Ramonda dies pulling Riri from the water. Shuri uses a trace of the plant on Namor’s mother’s bracelet to recreate the heart-shaped herb. On the ancestral plane, [[black-panther|Killmonger]] urges her to take revenge. She defeats Namor in battle but spares him, ending the cycle that would have kept both countries fighting.",
-    "M’Baku appears to challenge for the throne. In Haiti, Nakia introduces Shuri to Toussaint, her son with T’Challa. Riri’s return home sets up [[ironheart|Ironheart]]. Shuri, M’Baku, Namor and Namora are all confirmed for [[doomsday|Doomsday]]. What the two nations will defend in that crisis is still open."
+    "In the lab, [[@shuri|Shuri]] is trying to recreate the heart-shaped herb that could save her brother T’Challa. When her mother Ramonda comes in, it’s too late. A year on, countries that want Wakanda’s vibranium are getting impatient. As Ramonda speaks for Wakanda at a summit, a detector finds a new deposit out in the ocean.",
+    "An MIT student, Riri Williams, built the detector. The vibranium belongs to Talokan, the underwater nation ruled by [[@namor|Namor]]. He’s afraid the people on the surface will find his home. He asks Shuri to hand Riri over. Underwater, he shows her the city he’s trying to keep out of their reach.",
+    "When Namor attacks Wakanda, water pours into the palace. Ramonda dives after Riri and gets her to the surface, then drowns. In the bracelet handed down from Namor’s mother, Shuri finds traces of the plant the Talokanil used. It gives her what she needs to recreate the heart-shaped herb. On the ancestral plane, [[black-panther|Killmonger]] knows her anger when he sees it.",
+    "Shuri gets Namor away from the sea and fights him until he weakens. When her spear is at his throat, Shuri remembers her mother and the land she grew up on. Shuri pulls the spear away. Namor agrees to a truce.",
+    "M’Baku appears to challenge for the throne while Shuri goes to see Nakia in Haiti. At the shore, she burns the clothes she wore to her brother’s funeral. Nakia comes down holding Toussaint’s hand. When he tells Shuri his Wakandan name, it’s the one he shares with his father. T’Challa."
   ],
   "coverAlt": "Shuri in her Black Panther suit with Wakandan warriors.",
   "sceneAlt": "Namor wears a gold collar, with his spear upright beside him.",
   "sourceLabels": [
     "Disney · Film and cast",
     "Disney+ · Shuri, M’Baku, Namor and Namora"
-  ]
+  ],
+  "notes": {
+    "shuri": {
+      "name": "Shuri",
+      "text": "T’Challa’s sister develops Wakanda’s technology. In the lab, she’s trying to grow a new heart-shaped herb."
+    },
+    "namor": {
+      "name": "Namor",
+      "text": "The ruler of Talokan, a nation beneath the sea. Secrecy has kept his people safe."
+    }
+  }
 }
