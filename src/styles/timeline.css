@@ -1,0 +1,272 @@
+/* Timeline */
+.timeline {
+  --gutter: clamp(40px, 7vw, 120px);
+  max-width: 1240px;
+  margin-block: calc(var(--bar) + 46px) 100px;
+  display: grid;
+  grid-template-columns: 24% 1fr;
+  gap: var(--gutter);
+}
+.timeline aside {
+  position: sticky;
+  top: calc(var(--bar) + 24px);
+  align-self: start;
+}
+.timeline aside :is(h1, h2) {
+  font-size: clamp(22px, 2vw, 32px);
+  font-weight: 700;
+  letter-spacing: -0.04em;
+}
+.timeline aside nav {
+  margin-block: 24px;
+}
+.timeline aside a {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  color: var(--muted);
+  font-weight: 650;
+  padding-block: 13px;
+  transition: color 0.2s;
+}
+.timeline aside nav a {
+  border-bottom: 1px solid var(--line);
+}
+.timeline aside a:is(:hover, :focus-visible, [aria-current]),
+.lane h3 a:is(:hover, :focus-visible) {
+  color: var(--accent);
+}
+.timeline aside nav span {
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.08em;
+}
+.spoilers {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  color: var(--muted);
+  text-wrap: balance;
+}
+.spoilers svg {
+  color: var(--green);
+  width: 26px;
+  height: 26px;
+}
+.era + .era {
+  margin-top: 96px;
+}
+.era h2 {
+  font:
+    600 clamp(32px, 4vw, 58px)/1.15 Cinzel,
+    Georgia,
+    serif;
+  margin-bottom: 32px;
+  text-wrap: balance;
+}
+.era h2 span {
+  margin-right: 0.8em;
+  color: var(--green);
+  font:
+    600 0.4em Manrope,
+    sans-serif;
+  vertical-align: middle;
+}
+.lane {
+  --hue: var(--green);
+  position: relative;
+  padding-left: 38px;
+}
+.fox {
+  --hue: #f1c279;
+}
+.tva {
+  --hue: #ff9c75;
+}
+.fantastic {
+  --hue: #87cbfa;
+}
+.lane::before {
+  content: '';
+  position: absolute;
+  width: 1px;
+  inset: 12px auto 0 7px;
+  background: linear-gradient(
+    var(--hue),
+    color-mix(in srgb, var(--hue), transparent 65%) 94%,
+    transparent
+  );
+}
+.lane + .lane {
+  margin-top: 44px;
+}
+.lane h3 {
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--hue);
+  margin-bottom: 10px;
+}
+.lane h3::before,
+.lane li::before {
+  content: '';
+  width: 9px;
+  height: 9px;
+  background: var(--hue);
+  transform: rotate(45deg);
+  position: absolute;
+  top: 6px;
+  left: 3px;
+  box-shadow: 0 0 14px color-mix(in srgb, var(--hue), transparent 50%);
+}
+.lane ol {
+  list-style: none;
+  padding: 0;
+}
+.lane li {
+  position: relative;
+}
+.lane li::before {
+  left: -36px;
+  top: calc(50% - 5px);
+  width: 9px;
+  height: 9px;
+  background: var(--bg);
+  border: 1px solid var(--hue);
+  border-radius: 50%;
+  transition: background 0.24s;
+  box-shadow: none;
+}
+.lane li:is(:hover, :focus-within, :target)::before {
+  background: var(--hue);
+  box-shadow: 0 0 15px var(--hue);
+}
+.lane li:is(:hover, :focus-within)::before {
+  --hue: var(--accent);
+}
+.event {
+  display: flex;
+  align-items: center;
+  gap: clamp(16px, 2vw, 36px);
+  padding: 18px 0;
+  border-bottom: 1px solid var(--line);
+}
+.event > span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.event img {
+  flex: none;
+  width: clamp(146px, 17vw, 230px);
+  object-fit: cover;
+  aspect-ratio: 2;
+  border-radius: 7px;
+  transition: transform 0.45s var(--ease);
+}
+.event strong {
+  display: block;
+  font-size: clamp(20px, 1.75vw, 30px);
+  line-height: 1.28;
+  letter-spacing: -0.03em;
+  text-wrap: pretty;
+}
+.event small {
+  display: block;
+  color: var(--muted);
+  font-size: 14px;
+  margin-bottom: 5px;
+  text-wrap: pretty;
+}
+.event svg {
+  margin-left: auto;
+  color: var(--muted);
+  transition: transform 0.35s var(--ease);
+}
+.event:is(:hover, :focus-visible) img {
+  transform: scale(1.03);
+}
+.event:is(:hover, :focus-visible) {
+  color: var(--accent);
+}
+.event:is(:hover, :focus-visible) svg {
+  transform: translateX(4px);
+  color: inherit;
+}
+
+@media (max-width: 900px) {
+  .timeline {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    margin-block: calc(var(--bar) + 24px) 58px;
+  }
+  .timeline aside {
+    position: static;
+    min-width: 0;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 20px;
+  }
+  .timeline aside nav {
+    display: flex;
+    gap: 24px;
+    order: 1;
+    flex-basis: 100%;
+    overflow-x: auto;
+    margin: 0;
+    white-space: nowrap;
+    scrollbar-width: none;
+  }
+  .timeline aside a {
+    gap: 8px;
+    font-size: 14px;
+  }
+  .spoilers {
+    order: 2;
+    margin-top: 10px;
+    font-size: 13px;
+    gap: 9px;
+  }
+  .timeline aside .all {
+    padding-block: 0;
+  }
+  .flow {
+    min-width: 0;
+  }
+}
+
+@media (max-width: 680px) {
+  .lane {
+    padding-left: 25px;
+  }
+  .lane li::before {
+    left: -23px;
+  }
+  .lane h3 {
+    font-size: 12px;
+  }
+  .event {
+    gap: 14px;
+    padding-block: 14px;
+  }
+  .event svg {
+    display: none;
+  }
+  .event small {
+    font-size: 12px;
+  }
+  .event strong {
+    font-size: 17px;
+  }
+  .event img {
+    width: 33%;
+    aspect-ratio: 1.45;
+  }
+  .era h2 {
+    font-size: 28px;
+    margin-bottom: 24px;
+  }
+  .era + .era {
+    margin-top: 62px;
+  }
+}

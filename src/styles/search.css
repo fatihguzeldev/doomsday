@@ -1,0 +1,151 @@
+/* Search */
+:root:has(dialog[open]) {
+  overflow: hidden;
+}
+#search {
+  width: min(94vw, 640px);
+  max-width: none;
+  max-height: 78dvh;
+  margin: min(12svh, 126px) auto 0;
+  padding: 0;
+  border-radius: 18px;
+  color: var(--white);
+  animation: reveal 0.24s var(--ease);
+}
+#search::backdrop {
+  background: #020605a3;
+  backdrop-filter: blur(10px);
+}
+.query {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 12px 16px 12px 24px;
+}
+.query > svg {
+  color: var(--muted);
+}
+.query input {
+  min-width: 0;
+  flex: 1;
+  outline: none;
+  height: 52px;
+  font-size: 18px;
+}
+.query input::-webkit-search-cancel-button {
+  display: none;
+}
+.query input::placeholder {
+  color: #a9afae;
+}
+.query button,
+.found button {
+  padding: 9px;
+  border-radius: 8px;
+  font-size: 14px;
+  color: var(--muted);
+}
+#search button:is(:hover, :focus-visible) {
+  color: var(--accent);
+  background: #8cf29e12;
+}
+.found {
+  overflow-y: auto;
+  max-height: calc(78dvh - 80px);
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+}
+.found p:not(:empty) {
+  padding: 16px 26px;
+  color: var(--muted);
+  font-size: 14px;
+  border-top: 1px solid var(--line);
+}
+.found button {
+  margin: 0 16px 16px;
+}
+#matches:not(:empty) {
+  padding: 0 10px 10px;
+}
+.match {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 10px 14px;
+  border-radius: 10px;
+}
+.match img {
+  object-fit: cover;
+  width: 105px;
+  aspect-ratio: 1.85;
+  border-radius: 6px;
+}
+.match strong,
+.match small {
+  display: block;
+}
+.match small {
+  color: var(--muted);
+  margin-top: 4px;
+  font-size: 13px;
+}
+.match > small {
+  margin: 0 0 0 auto;
+  white-space: nowrap;
+  color: var(--green);
+}
+.match:hover {
+  background: #8cf29e12;
+  color: var(--accent);
+}
+.match[aria-selected='true'] {
+  background: #30443a;
+}
+@media (max-width: 680px) {
+  #search {
+    margin-top: 12px;
+    max-height: 90dvh;
+  }
+  .query {
+    gap: 8px;
+    padding: 8px 6px 8px 14px;
+  }
+  .query input {
+    height: 46px;
+    font-size: 16px;
+  }
+  .query input::placeholder {
+    font-size: 14px;
+  }
+  .query [data-clear] {
+    font-size: 0;
+    padding: 6px;
+  }
+  .query [data-clear]::after {
+    color: var(--green);
+    font-size: 18px;
+    content: '↺';
+  }
+  .found {
+    max-height: calc(90dvh - 74px);
+  }
+  .found p:not(:empty) {
+    padding: 12px 16px;
+    font-size: 13px;
+  }
+  .match {
+    gap: 12px;
+    font-size: 14px;
+    padding: 9px 7px;
+  }
+  .match img {
+    width: 25%;
+    aspect-ratio: 1.5;
+  }
+  .match small {
+    font-size: 12px;
+  }
+  .match > small {
+    display: none;
+  }
+}

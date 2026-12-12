@@ -1,5 +1,4 @@
-import { createHash } from 'node:crypto';
-import { readFileSync } from 'node:fs';
+import { styleVersion } from './styles.js';
 import { type Catalog, locales } from '../content/catalog.js';
 import { type World, worlds } from '../content/events.js';
 import { escape as e } from '../text.js';
@@ -8,11 +7,6 @@ import { icon } from './icons.js';
 export const brand = { lead: 'The Road to', name: 'Doomsday' };
 const siteTitle = `${brand.lead} ${brand.name}`;
 const github = 'https://github.com/fatihguzeldev/doomsday';
-const styleVersion = createHash('sha256')
-  .update(readFileSync('public/site.css'))
-  .digest('hex')
-  .slice(0, 12);
-
 function header({ base, code, ui }: Catalog, route: string) {
   const sections = (Object.keys(worlds) as World[])
     .map((key) => {

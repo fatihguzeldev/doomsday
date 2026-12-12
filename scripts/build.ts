@@ -1,5 +1,6 @@
 import { cp, mkdir, mkdtemp, rename, rm, writeFile } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
+import { styles } from '../src/site/styles.js';
 import sharp from 'sharp';
 import { renderSite } from '../src/site/render.js';
 import { locales } from '../src/content/catalog.js';
@@ -7,8 +8,8 @@ import { locales } from '../src/content/catalog.js';
 async function publish({ files, images, eventIds }: ReturnType<typeof renderSite>) {
   const stage = await mkdtemp('.doomsday-dist-');
   try {
-    await cp('public/fonts', join(stage, 'fonts'), { recursive: true });
-    await cp('public/site.css', join(stage, 'site.css'));
+    await cp('public', stage, { recursive: true });
+    await writeFile(join(stage, 'site.css'), styles);
     await cp('.build/src/client', join(stage, 'client'), { recursive: true });
     await cp('content/art', join(stage, 'art'), { recursive: true });
     await cp('content/guide', join(stage, 'guide'), { recursive: true });
