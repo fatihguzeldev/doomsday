@@ -16,6 +16,11 @@ function restore(link: HTMLAnchorElement) {
   link.hidden = false;
 }
 
+// Use the same edge as scrollIntoView, including the space under the header.
+export function readingLine() {
+  return parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 0;
+}
+
 export function setupReading() {
   const link = document.querySelector<HTMLAnchorElement>('.resume');
   if (link) restore(link);
@@ -23,7 +28,6 @@ export function setupReading() {
   if (!article) return;
   const paragraphs = [...article.querySelectorAll('.prose p')];
   const meter = document.querySelector<HTMLElement>('.progress')!;
-  const mast = document.querySelector('.mast')!;
   let last = '';
 
   return (remember: boolean) => {
@@ -31,7 +35,7 @@ export function setupReading() {
     meter.style.transform = `scaleX(${Math.min(1, Math.max(0, scrollY / Math.max(1, extent)))})`;
     if (!remember || scrollY < 40) return;
     // A paragraph survives a change of language or screen size. Pixel offsets don't.
-    const line = mast.getBoundingClientRect().bottom;
+    const line = readingLine();
     const current = paragraphs.find(p => p.getBoundingClientRect().bottom > line) ?? paragraphs.at(-1)!;
     if (current.id === last || current.getBoundingClientRect().top > innerHeight * .7) return;
     last = current.id;

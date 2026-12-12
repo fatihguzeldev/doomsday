@@ -1,3 +1,5 @@
+import { readingLine } from './reading.js';
+
 type Position = { y?: number; query?: string; focus?: string };
 const reduced = matchMedia('(prefers-reduced-motion: reduce)');
 let rendered = location.pathname;
@@ -26,15 +28,16 @@ function place(url: URL, restore: Position, smooth: boolean) {
 function readingPosition() {
   const items = document.querySelectorAll('.prose > *, .lane li');
   const bottom = document.documentElement.scrollHeight - innerHeight - scrollY;
-  if (bottom <= 1 && document.querySelector('article')) return { bottom };
+  const prose = document.querySelector('.prose');
+  if (bottom <= 1 && prose) return { bottom };
+  const line = prose ? readingLine() : innerHeight / 2;
   for (const [index, item] of items.entries()) {
     const { top, bottom } = item.getBoundingClientRect();
-    if (bottom > innerHeight / 2 && top < innerHeight) {
+    if (bottom > line && top < innerHeight) {
       return { selector: item.id ? '#' + item.id : '.prose > :nth-child(' + (index + 1) + ')', top };
     }
   }
-  const prose = document.querySelector('.prose');
-  if (prose && prose.getBoundingClientRect().bottom < innerHeight / 2) return { bottom };
+  if (prose && prose.getBoundingClientRect().bottom <= line) return { bottom };
 }
 
 // Keep real links for external navigation, opening new tabs, and browsers without JS.
