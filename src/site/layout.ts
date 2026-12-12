@@ -39,8 +39,9 @@ function search({ ui, base }: Catalog) {
   return `<dialog id="search" aria-label="${e(ui.search)}" data-index="${base}search.json">
     <div class="query">
       ${icon('search')}
-      <input type="search" role="combobox" aria-label="${e(ui.search)}" aria-controls="matches" aria-expanded="true"
+      <input type="search" role="combobox" aria-label="${e(ui.search)}" aria-controls="matches" aria-expanded="false"
         aria-autocomplete="list" autocomplete="off" spellcheck="false" placeholder="${e(ui.searchHint)}">
+      <button type="button" data-clear hidden>${e(ui.clear)}</button>
       <button aria-label="${e(ui.close)}" data-close>${icon('close')}</button>
     </div>
     <div class="found">
