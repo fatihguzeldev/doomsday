@@ -100,4 +100,10 @@ test('translations keep the same reading anchors, notes and scene breaks', () =>
     const path = `events/${id}/index.html`;
     assert.deepEqual(article('tr/' + path), article(path), id);
   }
+  assert.deepEqual(article('events/encore/index.html').breaks, [
+    'p-1', 'events/encore/scene.webp',
+    'p-2', 'events/encore/extra.webp',
+    'p-3', 'events/encore/closing.webp',
+    'p-4',
+  ]);
 });

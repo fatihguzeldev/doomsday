@@ -24,6 +24,7 @@ type Story = {
   coverAlt: string;
   sceneAlt: string;
   extraAlt?: string;
+  closingAlt?: string;
   sourceLabels: string[];
 };
 export type Entry = Story & EventMeta & {
@@ -77,7 +78,8 @@ export const chapterCredits = ['content/art/credits.json', 'content/art/chapters
 const guide = read<Record<string, { source: string; image: string }>>('content/guide/credits.json');
 
 function readStills(dir: string, copy: Story): Entry['stills'] {
-  const names = existsSync(dir + 'extra.json') ? ['scene', 'extra'] as const : ['scene'] as const;
+  const names = (['scene', 'extra', 'closing'] as const)
+    .filter(name => name === 'scene' || existsSync(dir + name + '.json'));
   const images = [readFileSync(dir + 'cover.webp')];
   let last = 0;
   return names.map(name => {
