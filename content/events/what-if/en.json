@@ -1,12 +1,13 @@
 {
   "title": "What If…?",
   "period": "Across alternate timelines",
-  "summary": "In one world, Ultron takes Vision’s body. In another, Captain Carter follows the Watcher somewhere she’s never been.",
+  "summary": "In one of the worlds the Watcher observes, Ultron collects all six Infinity Stones and starts attacking other universes.",
   "story": [
-    "Thanos steps through a portal wearing the Infinity Gauntlet. Waiting for him is [[@infinity-ultron|Ultron]], already inside the body built for Vision. The plan [[age-of-ultron|the Avengers stopped]] has gone ahead in this world. Ultron has launched nuclear missiles and wiped out most of humanity. Now Ultron kills Thanos and takes the stones from his gauntlet.",
-    "Ultron moves through what’s left of his universe until he hears someone narrating his story. It’s [[@the-watcher|the Watcher]]. Ultron looks for the person who’s been looking at him, and then pursues him through one reality after another. The Watcher has to admit that watching won’t be enough this time.",
-    "The Watcher finds allies in other worlds. One of them is [[@captain-carter|Captain Carter]]. During the fight, they get Arnim Zola’s program into Ultron. Zola and Killmonger, who wants the stones too, are trapped in a little universe where they can fight over them without doing any further harm outside it.",
-    "Later, Carter meets Strange Supreme trying to sacrifice people from other worlds to get back the one he lost. She and Kahhori stop him. Afterward, the Watcher offers to take her home. Carter is in no rush. They take the long way and come upon [[loki-2|a tree made of green, branching timelines]]."
+    "In one universe, [[@infinity-ultron|Ultron]] carries out [[age-of-ultron|the plan the Avengers stopped]]. He takes control of the body containing the Mind Stone and wipes out most of humanity with nuclear missiles. Then he kills Thanos and takes the other five Infinity Stones.",
+    "Ultron discovers other universes when he hears the voice of Uatu, [[@the-watcher|the Watcher]]. As he sets out to destroy them, Uatu recruits [[@captain-carter|Captain Carter]] and heroes from several worlds to form the Guardians of the Multiverse.",
+    "With Carter’s help, Natasha uploads [[winter-soldier|Arnim Zola’s digital mind]] into Ultron. Zola takes control of the body. When [[black-panther|Killmonger]] tries to claim the Stones, [[@strange-supreme|Strange Supreme]] and Uatu trap them both in a pocket universe.",
+    "Strange tries to sacrifice variants to restore his lost universe. Carter and [[@kahhori|Kahhori]] rescue them. Strange sacrifices himself instead, restoring his universe. The Watcher shows Carter [[loki-2|the timelines Loki holds together]].",
+    "The other Watchers put him on trial for interfering. Carter gives her life to transport everyone to Strange’s universe and save her friends. There, Strange strips the judges of their powers."
   ],
   "coverAlt": "Captain Carter holding her shield in an animated scene from What If…?",
   "sceneAlt": "The Watcher and Infinity Ultron face off through shattered layers of reality.",
@@ -16,15 +17,23 @@
   "notes": {
     "infinity-ultron": {
       "name": "Infinity Ultron",
-      "text": "In this timeline, Ultron succeeds in taking possession of the body he was building. The Mind Stone is in his forehead."
-    },
-    "the-watcher": {
-      "name": "The Watcher",
-      "text": "He observes what happens in different worlds. When Ultron hears his voice, he’s drawn into the story he’s been watching."
+      "text": "In this universe, Ultron claims the body the Avengers used to create Vision. He already has the Mind Stone in his forehead."
     },
     "captain-carter": {
       "name": "Captain Carter",
-      "text": "In her world, Peggy Carter takes the super-soldier serum. Her shield carries the Union Jack."
+      "text": "In her universe, Peggy Carter took the super-soldier serum in place of Steve Rogers. Her shield bears the Union Jack."
+    },
+    "the-watcher": {
+      "name": "Uatu · The Watcher",
+      "text": "A cosmic being who observes events across the multiverse. He took an oath never to interfere."
+    },
+    "strange-supreme": {
+      "name": "Strange Supreme",
+      "text": "A Doctor Strange variant whose repeated attempts to change the past and save Christine Palmer destroyed his universe."
+    },
+    "kahhori": {
+      "name": "Kahhori",
+      "text": "A Mohawk woman from a world where the Tesseract fell into a lake. The lake’s energy lets her open portals between dimensions."
     }
   }
 }

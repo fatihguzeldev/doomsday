@@ -1,20 +1,15 @@
 {
   "title": "Loki · Season 2",
   "period": "The TVA and its branching timelines",
-  "summary": "Loki keeps landing in the same TVA hallways at different points in time. He can’t tell where the next jump will take him.",
+  "summary": "Loki slips between the TVA’s past and future as its machinery struggles to handle the growing number of timelines.",
   "story": [
-    "[[@mobius|Mobius]] raises the alarm. Halfway down the hall [[@loki-tva|Loki]] feels himself being pulled inside out. He lands in the same corridor, facing Mobius again. This time his friend knows him.",
-    "That first Mobius was in the past. Loki is slipping through time. The two take a long elevator ride down to Repairs and Advancement. [[@ouroboros|O.B.]] is delighted to see them. It’s been four hundred years since his last visitor.",
-    "Loki disappears again. He lands in an earlier version of the workshop and asks O.B. about a device. Back in the present, standing beside Mobius, O.B. suddenly remembers having this very conversation with Loki years ago. He’s already built the thing.",
-    "Mobius pulls Loki back into the present. Beyond the glass is another problem. [[loki-1|Since the death of the man in the citadel]], more branches have grown than the [[@temporal-loom|Temporal Loom]] can accommodate. To get inside they need the man who built it to open the door.",
-    "At the Chicago World’s Fair in 1893 they find his face on a stage. An inventor named [[@victor-timely|Victor Timely]] is stammering his way through a demonstration. They bring him back to the TVA. The security doors open.",
-    "Timely puts on a protective suit. One step out onto the walkway and his body unravels into threads. Everything beyond the glass goes white.",
-    "When Loki comes to, his friends are back in their old lives. Mobius is Don, a father of two who sells jet skis. Sylvie wants to know why Loki is so determined to gather these people up again. At last he admits he’s afraid of losing his friends.",
-    "As his world unravels, this time he chooses where to land. Timely hasn’t stepped through the door yet.",
-    "He tries again. And again. He spends centuries learning everything O.B. knows. Finally Timely makes it across the walkway and the device works. Seconds later the alarm sounds again. However much they increase the capacity of the machine, there will always be more branches.",
-    "Loki returns to the citadel an instant before Sylvie strikes. He Who Remains explains what the Loom is for. When overloaded, it saves the Sacred Timeline by deleting every other branch. He designed it that way.",
-    "This time Loki walks through the doors himself. He breaks the Loom apart and the branches go dark. He takes one in his palm. It glows green again. He gathers up the others, carries them to the end of time and sits on the empty throne.",
-    "At the TVA they’re keeping watch for variants of He Who Remains. Mobius takes some time off. Across the street from Don’s house, he stops to watch the boys playing in the yard. Far away, the branches in Loki’s hands have grown into a great tree."
+    "[[@loki-tva|Loki]] keeps jumping back and forth in time. [[@mobius|Mobius]] didn’t recognize him because Loki had slipped into the TVA’s past. An engineer named [[@ouroboros|O.B.]] helps Mobius pull Loki back to the present.",
+    "Since the death of [[loki-1|the TVA’s founder]], [[@he-who-remains|He Who Remains]], timelines have multiplied faster than the [[@temporal-loom|Temporal Loom]] can process them. The team needs the founder’s temporal signature to unlock the doors and reach the machine.",
+    "Loki and Mobius find a variant of the founder at the 1893 Chicago World’s Fair. Inventor [[@victor-timely|Victor Timely]] comes to the TVA and unlocks the doors, but radiation kills him as soon as he steps outside. The Loom explodes.",
+    "Loki finds his friends living their old lives before the TVA. As their worlds start to unravel, he learns to control his time slips and returns to the moments before the explosion.",
+    "After centuries of trial and error, Loki helps Timely repair the Loom. But no machine can process an infinite number of branches. Loki returns to the citadel and learns that He Who Remains designed the Loom to erase every branch except the Sacred Timeline when overloaded.",
+    "Loki destroys the Loom and revives the dying branches with his magic. From the end of time, he now sustains the timelines himself, holding them together in the shape of a tree.",
+    "The TVA starts protecting the branches and monitoring variants of He Who Remains. Mobius takes time off from the agency."
   ],
   "coverAlt": "Loki in a golden lift at the TVA.",
   "sceneAlt": "Loki and Mobius wear period hats and suits on their visit to 1893.",
@@ -23,25 +18,29 @@
     "The director and producer on the finale"
   ],
   "notes": {
-    "mobius": {
-      "name": "Mobius",
-      "text": "Loki’s friend at the TVA. When Loki keeps disappearing from the hallways, Mobius works with O.B. to bring him back."
-    },
-    "temporal-loom": {
-      "name": "Temporal Loom",
-      "text": "The machine that the timelines run through at the TVA. More branches are growing than it can process."
-    },
-    "victor-timely": {
-      "name": "Victor Timely",
-      "text": "A nineteenth-century inventor. Loki and Mobius see him demonstrate one of his machines at the fair in Chicago."
-    },
     "loki-tva": {
       "name": "Loki",
-      "text": "The Loki Sylvie sent back from the citadel. He has to tell his friends that the man who built the TVA is dead."
+      "text": "The Loki variant who found the TVA’s founder with Sylvie. She sent him back to the TVA from the citadel."
+    },
+    "mobius": {
+      "name": "Mobius M. Mobius",
+      "text": "A TVA analyst who investigates dangerous variants. He’s studied the case files of Lokis from many timelines."
     },
     "ouroboros": {
       "name": "Ouroboros · O.B.",
-      "text": "The one-man repair department behind the TVA’s equipment. He also wrote the handbook its agents carry."
+      "text": "The engineer who designs and repairs TVA equipment. He also wrote the handbook its agents use."
+    },
+    "he-who-remains": {
+      "name": "He Who Remains",
+      "text": "A variant of a 31st-century scientist who discovered parallel universes."
+    },
+    "temporal-loom": {
+      "name": "Temporal Loom",
+      "text": "A machine inside the TVA that weaves raw time into a physical timeline. Every new branch adds to the load."
+    },
+    "victor-timely": {
+      "name": "Victor Timely",
+      "text": "A 19th-century variant of He Who Remains. He bases his inventions on a TVA handbook he received as a child."
     }
   },
   "extraAlt": "Loki sits alone in the green glow of the timelines."

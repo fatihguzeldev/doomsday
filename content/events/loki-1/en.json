@@ -1,21 +1,16 @@
 {
   "title": "Loki · Season 1",
-  "period": "Outside time, after the 2012 divergence",
-  "summary": "Loki gets away from the Avengers with the Tesseract. Where he lands, a different set of people are waiting to arrest him.",
+  "period": "The 2012 branch and the TVA",
+  "summary": "The TVA arrests Loki for changing the timeline when he escapes with the Tesseract in 2012. The agency needs his help catching another Loki.",
   "story": [
-    "[[endgame|The Tesseract skids across the floor in New York]] and comes to rest at a pair of boots. [[@loki-tva|Loki]] bends down to pick it up. An instant later he’s flat on his back in the Gobi Desert.",
-    "An orange door opens in the sand. A woman in uniform steps through and presents him with a warrant. Before Loki can finish protesting, there’s a collar around his neck. Someone sets a small device down where he landed.",
-    "On the other side of the door is the [[@tva|Time Variance Authority]], the TVA for short. A cartoon plays in the waiting room. A smiling clock traces the path time is supposed to take. The Sacred Timeline. When someone strays from that path, a new branch grows. The TVA cuts it off. That’s what the device in the desert was for.",
-    "In court Loki has a perfectly reasonable question. The Avengers are the ones who traveled through time. Why is he on trial? According to the judge, what the Avengers did was supposed to happen. His escape wasn’t.",
-    "[[@mobius|Mobius]] sits him down in front of a projector. On film Loki’s mother dies. He fights alongside his brother. Then [[infinity-war|Thanos’s hand]] closes around his throat. The reel runs out. For this Loki, the defeat in New York was only hours ago.",
-    "Trying to escape, he gets the Tesseract back and finds something even stranger. A clerk has a drawer full of Infinity Stones. None of them work here. Some people in the office use them as paperweights.",
-    "Mobius needs help finding whoever has been ambushing his agents. Another Loki. A breakthrough comes in a marketplace in Pompeii. Loki turns the goats loose and makes a scene. Mobius checks his instrument. No branch. Vesuvius is about to erupt. No one will be here tomorrow to remember what Loki did.",
-    "That’s where [[@sylvie|Sylvie]] hides, in the last minutes before a disaster. Loki finds her in a superstore in the path of a hurricane. Their escape lands them on Lamentis, where pieces of a planet are falling out of the sky. Sylvie tells him something the TVA has kept even from its employees. They all had lives before they came through those doors.",
-    "Brought before the Time-Keepers who rule the TVA, Sylvie takes the head off one of them. Wires trail across the floor. Their judges are machines. Before Loki can make sense of it, a baton touches his back and he dissolves.",
-    "He wakes among heaps of debris, ruined buildings and other Lokis. Everything the TVA prunes lands here, in the Void. Sylvie follows him. Over the wreckage roams [[@alioth|Alioth]], devouring anything alive. Hand in hand, they enchant the creature. Behind the cloud is a citadel.",
-    "Inside, [[@he-who-remains|He Who Remains]] has been expecting them. Long ago he met other versions of himself across the multiverse. He won the war that followed by harnessing Alioth. He built the TVA to cut off every branch that could give rise to his rivals again.",
-    "Now he offers them his job. Loki wants time to think. Sylvie has been running since she was a child. She’s done waiting. She kisses Loki, pushes him through a door back to the TVA and runs her sword through the man’s chest.",
-    "Outside, the timeline branches. Loki finds Mobius and pours out the whole story in a rush. Mobius looks up at him. He’s never seen this man in his life."
+    "[[@loki-tva|Loki]] grabs the [[endgame|Tesseract during the Avengers’ time heist in New York]] and teleports to the Gobi Desert. The [[@tva|TVA]] arrests him. Judge [[@ravonna|Ravonna Renslayer]] explains that the Avengers were supposed to travel back in time. Loki’s escape created an unauthorized timeline.",
+    "[[@miss-minutes|Miss Minutes]] explains that the TVA protects a single history called the Sacred Timeline. Its agents erase any branches that split off, a process they call pruning.",
+    "Agent [[@mobius|Mobius]] shows Loki a recording of his life on the Sacred Timeline. During an escape attempt, Loki finds a handful of Infinity Stones in [[@casey|Casey]]’s drawer. None of them work inside the TVA. He returns to the recording and watches [[infinity-war|Thanos kill him]].",
+    "Mobius asks Loki to track down a Loki variant who’s attacking his agents. The variant, [[@sylvie|Sylvie]], hides in places about to be destroyed. Since nobody survives these disasters, her actions leave no trace in the future.",
+    "Sylvie tells Loki that all TVA employees are variants whose memories have been erased. The Time-Keepers who supposedly run the agency turn out to be robots.",
+    "When the TVA prunes Loki, he lands in the Void at the end of time. Sylvie follows. Together they enchant [[@alioth|Alioth]], the creature guarding a citadel beyond the Void.",
+    "Inside, [[@he-who-remains|He Who Remains]] explains how he used Alioth to win a war against his variants. He created the TVA to keep them from emerging again. Now he offers Loki and Sylvie control of the agency.",
+    "Sylvie sends Loki back to the TVA and kills He Who Remains. The timeline keeps branching. Back at the TVA, Mobius doesn’t recognize Loki."
   ],
   "coverAlt": "Mobius questions Loki across a table at the TVA.",
   "sceneAlt": "Infinity Stones lie among office supplies in a TVA desk drawer.",
@@ -23,29 +18,41 @@
     "D23 · Loki and the TVA’s debut"
   ],
   "notes": {
-    "mobius": {
-      "name": "Mobius",
-      "text": "A TVA analyst who has spent years studying Loki’s file. One of the few people willing to sit in a room alone with him."
-    },
-    "sylvie": {
-      "name": "Sylvie",
-      "text": "A Loki variant who has been running from the TVA since childhood. She can get inside other people’s minds."
-    },
-    "he-who-remains": {
-      "name": "He Who Remains",
-      "text": "A man living in a citadel at the end of time. Loki and Sylvie hear how the TVA began from him."
-    },
     "loki-tva": {
       "name": "Loki",
-      "text": "The prisoner Thor was about to take back to Asgard in 2012. For him, the Battle of New York has only just ended."
+      "text": "The Loki who escapes New York in 2012. Until then, his history is identical to that of the Loki Thor takes back to Asgard."
     },
     "tva": {
       "name": "Time Variance Authority",
-      "text": "The agency that monitors deviations in time. It calls the person responsible for a branch a variant and the act of cutting it off pruning."
+      "text": "The agency that tracks changes to timelines. Its agents call someone who creates a new branch a variant."
+    },
+    "miss-minutes": {
+      "name": "Miss Minutes",
+      "text": "The TVA’s animated AI assistant. She explains the rules to newly arrived variants."
+    },
+    "casey": {
+      "name": "Casey",
+      "text": "A TVA clerk who handles confiscated items from different timelines. He keeps some of them in his desk drawer."
+    },
+    "mobius": {
+      "name": "Mobius M. Mobius",
+      "text": "A TVA analyst who investigates dangerous variants. He’s studied the case files of Lokis from many timelines."
+    },
+    "sylvie": {
+      "name": "Sylvie",
+      "text": "A Loki variant on the run from the TVA since childhood. Her enchantments let her access people’s memories and control their bodies."
     },
     "alioth": {
       "name": "Alioth",
-      "text": "A living cloud in the Void at the end of time. In seconds it can reduce a ship to a rusting shell."
+      "text": "A cloud-like creature that consumes people and objects the TVA sends to the Void."
+    },
+    "he-who-remains": {
+      "name": "He Who Remains",
+      "text": "A variant of a 31st-century scientist who discovered parallel universes."
+    },
+    "ravonna": {
+      "name": "Ravonna Renslayer",
+      "text": "The judge who hears cases against variants brought to the TVA. Agent Mobius reports to her."
     }
   },
   "extraAlt": "At the Citadel at the End of Time, Sylvie and Loki face the glowing Miss Minutes."

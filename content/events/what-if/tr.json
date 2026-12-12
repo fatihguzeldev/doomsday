@@ -1,12 +1,13 @@
 {
   "title": "What If…?",
   "period": "Alternatif evrenler",
-  "summary": "Bir dünyada Ultron, Vision için hazırlanan bedene herkesten önce ulaşır. Watcher o dünyanın buradan nereye gittiğini izler.",
+  "summary": "Watcher’ın gözlemlediği evrenlerden birinde Ultron altı taşın hepsini toplar ve diğer evrenlere saldırmaya başlar.",
   "story": [
-    "Thanos, elinde Infinity Gauntlet’la bir geçitten çıkar. Karşısında Vision için hazırlanan bedene yerleşmiş [[@infinity-ultron|Ultron]] vardır. Bu dünyada Ultron, [[age-of-ultron|Avengers’ın durdurduğu planı]] gerçekleştirip nükleer füzelerle insanlığın büyük kısmını yok eder. Ultron şimdi Thanos’u öldürüp eldivenindeki taşları alır.",
-    "Başka dünyaların varlığını fark edene dek Ultron kendi evreninde ilerler. Sonra hikâyeyi seyreden [[@the-watcher|Watcher]]’ın sesini duyar. Kendisine bakanın nerede olduğunu aramaya başlar. Ultron, Watcher’ı farklı gerçeklikler boyunca kovalar. Watcher ilk kez yalnızca bakarak olanları durduramayacağını kabul etmek zorunda kalır.",
-    "Watcher farklı dünyalardan insanları bir araya getirir. Aralarında [[@captain-carter|Captain Carter]] da vardır. Ultron’la savaşlarında Arnim Zola’nın programını onun sistemine yerleştirirler. Zola ile taşları isteyen Killmonger’ın kavgası, dışarıya çıkamayacakları küçük bir evrenin içine kapatılır.",
-    "Daha sonra Carter, kaybettiği dünyasını geri almak için başkalarını feda etmeye çalışan Strange Supreme’le karşılaşır. Kahhori’yle birlikte ona engel olur. Ardından Watcher onu evine götürmeyi teklif eder. Carter acele etmez. Önlerine [[loki-2|yeşil dallardan oluşan, zamanı taşıyan ağaç]] çıkana kadar birlikte yol alırlar."
+    "Bir evrende [[@infinity-ultron|Ultron]], [[age-of-ultron|Avengers’ın engellediği planı]] tamamlar. Mind Stone’u taşıyan bedene yerleşip nükleer füzelerle insanlığın büyük bölümünü yok eder. Thanos’u öldürüp diğer beş taşı da alır.",
+    "Ultron, [[@the-watcher|Watcher]] Uatu’nun sesini duyunca başka evrenlerin varlığını fark eder. Onları da yok etmeye kalkınca Uatu, aralarında [[@captain-carter|Captain Carter]]’ın da olduğu Guardians of the Multiverse ekibini kurar.",
+    "Carter’ın yardımıyla Natasha, [[winter-soldier|Arnim Zola’nın dijital bilincini]] Ultron’a yükler. Zola bedenin kontrolünü ele geçirir. [[black-panther|Killmonger]] taşları almaya çalışınca [[@strange-supreme|Strange Supreme]] ve Uatu ikisini küçük bir evrene hapseder.",
+    "Strange, kaybettiği evreni geri getirmek için başka varyantları feda etmeye kalkar. Carter ve [[@kahhori|Kahhori]] onları kurtarır. Strange kendini feda ederek evrenini geri getirir. Watcher, Carter’a [[loki-2|Loki’nin bir arada tuttuğu zaman çizgilerini]] gösterir.",
+    "Diğer Watcher’lar, olaylara müdahale ettiği için Uatu’yu yargılar. Carter, arkadaşlarını kurtarmak için hayatını feda ederek herkesi Strange’in evrenine taşır. Strange, Uatu’yu yargılayanların güçlerini elinden alır."
   ],
   "coverAlt": "Captain Carter, What If…? dizisinin animasyon karesinde.",
   "sceneAlt": "Watcher ve Infinity Ultron, parçalanan gerçekliklerin arasında karşı karşıya.",
@@ -16,15 +17,23 @@
   "notes": {
     "infinity-ultron": {
       "name": "Infinity Ultron",
-      "text": "Bu zaman çizgisinde Ultron, kendisi için hazırlanan bedene geçmeyi başarır. Alnında Mind Stone vardır."
-    },
-    "the-watcher": {
-      "name": "The Watcher",
-      "text": "Farklı dünyalarda olup bitenleri gözlemleyen bir varlık. Ultron onun sesini duyunca kendi izlediği olayın içine çekilir."
+      "text": "Bu evrende Ultron, Avengers’ın Vision’a hayat vermek için kullandığı bedeni ele geçiriyor. Mind Stone alnında."
     },
     "captain-carter": {
       "name": "Captain Carter",
-      "text": "Bir zaman çizgisinde süper asker serumunu Peggy Carter alır. Kalkanında Birleşik Krallık bayrağı vardır."
+      "text": "Kendi evreninde süper asker serumunu Steve Rogers yerine Peggy Carter aldı. Kalkanında Britanya bayrağı var."
+    },
+    "the-watcher": {
+      "name": "Uatu · The Watcher",
+      "text": "Farklı evrenlerde olanları gözlemleyen kozmik bir varlık. Olaylara müdahale etmeyeceğine yemin etti."
+    },
+    "strange-supreme": {
+      "name": "Strange Supreme",
+      "text": "Christine Palmer’ı kurtarmak için geçmişi defalarca değiştirmeye çalışan bir Doctor Strange varyantı. Bu süreçte kendi evrenini yok etti."
+    },
+    "kahhori": {
+      "name": "Kahhori",
+      "text": "Tesseract’ın bir göle düştüğü evrende yaşayan Mohawk savaşçısı. Gölün enerjisi sayesinde boyutlar arasında geçitler açabiliyor."
     }
   }
 }

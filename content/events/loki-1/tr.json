@@ -1,21 +1,16 @@
 {
   "title": "Loki · 1. sezon",
-  "period": "Alternatif 2012 · TVA",
-  "summary": "Loki, New York’ta ayaklarının önüne kayan Tesseract’ı alıp kaçar. Onu bulmaya gelen görevliler, hangi yıla ait olduğunu çoktan bilir.",
+  "period": "2012’den ayrılan dal ve TVA",
+  "summary": "2012’de Tesseract’la kaçan Loki, zaman çizgisini değiştirdiği için tutuklanır. TVA, başka bir Loki’yi yakalamak için ondan yardım ister.",
   "story": [
-    "[[endgame|New York’ta yere düşen Tesseract]] bir çift çizmenin dibinde durur. [[@loki-tva|Loki]] eğilip onu alır. Bir an sonra Gobi Çölü’nde sırtüstü yatmaktadır.",
-    "Kumların üzerinde turuncu bir kapı açılır. İçinden çıkan üniformalı kadın Loki’ye bir kâğıt uzatır. Tutuklama kararı. Loki’nin itirazını bitirmesine bile fırsat kalmadan boynuna bir tasma takılır. Bir görevli de az önce düştüğü yere küçük bir aygıt bırakır.",
-    "Kapının ardında [[@tva|Time Variance Authority]] vardır. Kısaca TVA. Bekleme salonunda çizgi film oynar. Perdedeki gülümseyen saat, zamanın izlemesi gereken yolu gösterir. Adı Sacred Timeline. Birisi kendisi için belirlenen yoldan saparsa yeni bir dal çıkar. TVA o dalı keser. Çöldeki aygıtın işi budur.",
-    "Loki mahkemede gayet makul bir soru sorar. Zamanda yolculuk yapan Avengers’tır. Neden sanık sandalyesinde kendisi oturmaktadır? Hâkime göre Avengers’ın yaptıkları zaten olması gerekenlerdir. Loki’nin kaçışıysa kayıtlarda yoktur.",
-    "[[@mobius|Mobius]] onu bir projektörün karşısına oturtur. Filmde Loki’nin annesi ölür. Thor’la omuz omuza savaşırlar. Sonra [[infinity-war|Thanos’un eli]] boğazına kapanır. Makara biter. Loki için New York’taki yenilgisinin üzerinden henüz birkaç saat geçmiştir.",
-    "Kaçmak için Tesseract’ı geri aldığında daha da tuhaf bir şey bulur. Bir memurun çekmecesinde avuç dolusu Infinity Stone vardır. Burada hiçbirinin gücü yoktur. Bazı çalışanlar kâğıtları uçmasın diye üstlerine birer tane koyar.",
-    "Mobius’un görevlilerini pusuya düşüren birini bulması gerekir. Bir başka Loki’yi. İpucu, Pompeii’de bir pazar yerinde çıkar. Loki keçileri serbest bırakır, bağırıp çağırır. Mobius’un aygıtında tek bir dal bile belirmez. Birazdan Vezüv patlayacaktır. Loki’nin yaptıklarını yarına taşıyacak kimse kalmayacaktır.",
-    "Aradıkları [[@sylvie|Sylvie]] de felaketlerin hemen öncesinde saklanır. Loki onu bir kasırganın vurmak üzere olduğu markette bulur. İkisi kaçarken gökten parçalar yağan Lamentis’e düşer. Orada Sylvie, TVA’nın kendi çalışanlarından bile sakladığı bir şeyi anlatır. Hepsinin bu kapılardan geçmeden önce bir hayatı vardır.",
-    "TVA’nın başındaki Time-Keepers’ın huzuruna çıkarıldıklarında Sylvie içlerinden birinin başını uçurur. Yerde kablolar görünür. Onlara hüküm verenler birer makinedir. Loki daha ne olduğunu anlayamadan sırtına bir cop değer ve bedeni dağılıp kaybolur.",
-    "Gözlerini çöplerin, yıkılmış binaların ve başka Loki’lerin arasında açar. TVA’nın budadığı her şey buraya, Void’e düşer. Sylvie de peşinden gelir. Yıkıntıların üzerinde canlı ne bulsa yutan [[@alioth|Alioth]] dolaşır. İkisi el ele verip yaratığı büyüler. Bulutun arkasında bir kale belirir.",
-    "Kalede onları [[@he-who-remains|He Who Remains]] bekler. Vaktiyle başka evrenlerdeki hâlleriyle tanışmış, aralarında çıkan savaşı Alioth sayesinde kazanmıştır. TVA’yı kurup diğerlerinin yeniden ortaya çıkabileceği her dalı kestiren odur.",
-    "Şimdi yerini onlara bırakmayı teklif eder. Loki durup düşünmek ister. Çocukluğundan beri kaçan Sylvie’nin bekleyecek bir anı daha yoktur. Loki’yi öper, açtığı kapıdan TVA’ya geri iter ve kılıcını adamın göğsüne saplar.",
-    "Dışarıda çizgi dallanır. Loki, Mobius’u bulur ve nefes almadan anlatmaya başlar. Mobius yüzüne bakar. Karşısındaki adamı hayatında ilk kez görüyordur."
+    "[[@loki-tva|Loki]], New York’ta [[endgame|Avengers’ın geçmişten almaya çalıştığı Tesseract]]’ı kapıp Gobi Çölü’ne ışınlanır. [[@tva|TVA]] ajanları onu tutuklar. Yargıç [[@ravonna|Ravonna Renslayer]]’a göre Avengers’ın geçmişe gitmesi planın parçasıdır ama Loki’nin kaçışı yeni bir zaman çizgisi yaratmıştır.",
+    "[[@miss-minutes|Miss Minutes]], TVA’nın koruduğu ana zaman çizgisine Sacred Timeline dendiğini anlatır. TVA, bu çizgiden ayrılan dalları siler. Çalışanlar bu işleme “budama” der.",
+    "Ajan [[@mobius|Mobius]], Loki’ye ana zaman çizgisindeki hayatının kaydını gösterir. Loki kaçmaya çalışırken [[@casey|Casey]]’nin çekmecesinde bir avuç Infinity Stone bulur. Taşların hiçbiri TVA’da çalışmaz. Geri dönüp kaydın devamını izlediğinde [[infinity-war|Thanos’un onu öldürdüğünü]] görür.",
+    "Mobius, ajanlarına saldıran bir Loki varyantını yakalamak için Loki’den yardım ister. [[@sylvie|Sylvie]] felaketlerin yaşanacağı yerlere olaydan hemen önce gidip saklanır. Kimse sağ çıkmadığı için orada yaptıkları geleceği değiştirmez.",
+    "Loki, Sylvie’den TVA çalışanlarının da hafızaları silinmiş varyantlar olduğunu öğrenir. Kurumu yönettiği söylenen Time-Keepers ise birer robottur.",
+    "TVA, Loki’yi budayınca Loki zamanın sonundaki Void’e düşer. Sylvie de peşinden gelir. İkisi, Void’deki [[@alioth|Alioth]]’u büyüleyip arkasındaki kaleye ulaşır.",
+    "Kalede [[@he-who-remains|He Who Remains]] onlara kendi varyantları arasındaki savaşı Alioth sayesinde kazandığını anlatır. Rakiplerinin yeniden ortaya çıkmasını önlemek için TVA’yı kurmuştur. Şimdi yönetimi Loki ve Sylvie’ye devretmek ister.",
+    "Sylvie, Loki’yi TVA’ya geri gönderir ve He Who Remains’i öldürür. Zaman çizgisi dallanmaya devam eder. Loki döndüğünde Mobius onu tanımaz."
   ],
   "coverAlt": "Mobius, TVA’da Loki’yi masanın karşısında sorguluyor.",
   "sceneAlt": "TVA’da bir memurun çekmecesi. Evrakların arasında rengârenk Infinity Stones duruyor.",
@@ -23,29 +18,41 @@
     "D23 • Loki ve TVA’nın başlangıcı"
   ],
   "notes": {
-    "mobius": {
-      "name": "Mobius",
-      "text": "TVA’da Loki’nin dosyasına yıllarını vermiş bir ajan. Onunla bir odada baş başa kalmayı göze alan birkaç kişiden biri."
-    },
-    "sylvie": {
-      "name": "Sylvie",
-      "text": "Çocukluğundan beri TVA’dan kaçan bir Loki varyantı. Başkalarının zihinlerine ulaşabilir."
-    },
-    "he-who-remains": {
-      "name": "He Who Remains",
-      "text": "Zamanın sonundaki kalede yaşayan adam. Loki ve Sylvie, TVA’nın ortaya nasıl çıktığını onun ağzından duyar."
-    },
     "loki-tva": {
       "name": "Loki",
-      "text": "2012’de Thor’un Asgard’a götüreceği tutuklu. Onun için New York savaşı daha yeni bitti."
+      "text": "2012’de New York’tan kaçan Loki. Thor’un Asgard’a geri götürdüğü Loki’yle bu ana kadar aynı geçmişi paylaşıyor."
     },
     "tva": {
       "name": "Time Variance Authority",
-      "text": "Zamandaki sapmaları izleyen kurum. Yeni bir dalın çıkmasına yol açan kişiye “varyant”, dalı ortadan kaldırma işlemine “budama” derler."
+      "text": "Zaman çizgilerindeki değişiklikleri izleyen kurum. Yeni bir dalın oluşmasına yol açan kişiye varyant deniyor."
+    },
+    "miss-minutes": {
+      "name": "Miss Minutes",
+      "text": "TVA’nın çizgi film karakterine benzeyen yapay zekâ asistanı. Kuruma getirilen varyantlara kuralları anlatıyor."
+    },
+    "casey": {
+      "name": "Casey",
+      "text": "TVA’da el konulan eşyaları kayda alan memur. Evrak çekmecesinde farklı zaman çizgilerinden gelen nesneler var."
+    },
+    "mobius": {
+      "name": "Mobius M. Mobius",
+      "text": "TVA’da tehlikeli varyantları araştıran ajan. Başka zaman çizgilerindeki Loki’lerin dosyalarını yakından biliyor."
+    },
+    "sylvie": {
+      "name": "Sylvie",
+      "text": "Çocukluğundan beri TVA’dan kaçan bir Loki varyantı. Büyüyle insanların anılarına erişebilir ve bedenlerini kontrol edebilir."
     },
     "alioth": {
       "name": "Alioth",
-      "text": "Zamanın sonunda, Void’i kaplayan canlı bir bulut. Hedef aldığı bir gemiden geriye saniyeler içinde paslı bir iskelet kalır."
+      "text": "Void’de yaşayan, bulut biçiminde bir yaratık. TVA’nın buraya gönderdiği canlıları ve nesneleri tüketiyor."
+    },
+    "he-who-remains": {
+      "name": "He Who Remains",
+      "text": "31. yüzyılda kendi evrenine paralel başka evrenler keşfeden bir bilim insanının varyantı."
+    },
+    "ravonna": {
+      "name": "Ravonna Renslayer",
+      "text": "TVA’ya getirilen varyantların davalarına bakan yargıç. Ajan Mobius soruşturmalarını ona rapor ediyor."
     }
   },
   "extraAlt": "Sylvie ile Loki, zamanın sonundaki kalede parlayan Miss Minutes’la karşı karşıya."
