@@ -1,13 +1,14 @@
 {
   "title": "Deadpool & Wolverine",
-  "period": "Wade’s 2024 and other moments seen by the TVA",
-  "summary": "The TVA says Wade can leave his world behind. He goes looking for a way to get out of the deal and keep his home.",
+  "period": "Earth-10005 · 2024",
+  "summary": "The TVA tells Wade that Wolverine’s death has destabilized Earth-10005. Wade searches other universes for another Wolverine.",
   "story": [
-    "In 2018, [[@wade-wilson|Wade Wilson]] sits across a desk from Happy Hogan on Earth-616. [[deadpool-2|The device he got from Cable]] has taken him far enough for a job interview with the Avengers. It doesn’t go his way. Six years later, he’s selling used cars back in his world when the TVA comes knocking at his birthday party.",
-    "Paradox plays him a recording of Wolverine dying. Earth-10005 has begun to disintegrate now that the man the TVA calls its Anchor Being is dead. Paradox has a machine called the Time Ripper to speed things up. He’s saved Wade a place in another world. Wade takes his device and goes looking for a [[@logan-variant|Wolverine]] who will help him instead.",
-    "The Logan in the yellow suit has lost his own X-Men. Paradox sends them both to the Void, where [[@cassandra-nova|Cassandra Nova]] puts her fingers into people’s heads and finds what she wants inside. When they get away from her, a group that includes Gambit and [[@laura-void|Laura]] gives them a place to stay. By the fire, Laura knows the face sitting across from her. She gives this man room to be someone other than the Logan she remembers.",
-    "Cassandra reaches the Time Ripper beneath a subway station in Wade’s world. Stopping the machine means closing a circuit that’s carrying more energy than one person can bear. Wade goes in. Logan follows and reaches for his hand. The current runs through both of them. The machine breaks apart.",
-    "The TVA watches Earth-10005 start to recover. When Logan has nowhere he needs to go, Wade invites him to breakfast. Later, in a small apartment, there’s room for Laura at the table too."
+    "In 2018, [[@wade-wilson|Wade]] uses [[deadpool-2|Cable’s device]] to travel to Earth-616 and apply to the Avengers. [[@happy-hogan|Happy Hogan]] turns him down. Six years later, Wade sells used cars back home on Earth-10005.",
+    "[[@tva|TVA]] official [[@paradox|Paradox]] explains that Wolverine was the Anchor Being who held Wade’s universe together. Paradox shows Wade this Wolverine’s death in 2029. The resulting collapse of Earth-10005 could take thousands of years. Paradox wants to cut that down to minutes with a device called the Time Ripper.",
+    "Paradox offers Wade a life on Earth-616. Wade brings back another [[@logan-variant|Wolverine]] to save his own world instead. Paradox tells him an Anchor Being can’t be replaced and sends both of them to [[loki-1|the Void]].",
+    "[[@cassandra-nova|Cassandra Nova]] rules the Void. With help from [[@laura-void|Laura]] and [[@gambit|Gambit]], Wade and Logan disable Cassandra’s powers. When they learn Paradox has ordered her death, they save her life.",
+    "Cassandra sends them back to Earth-10005, then follows them to use the Time Ripper to destroy everything outside the Void. Wade and Logan destroy the machine together, killing Cassandra and stopping the collapse of Earth-10005.",
+    "The TVA arrests Paradox. Logan stays in Wade’s world, where Laura joins them after her rescue from the Void."
   ],
   "coverAlt": "Deadpool stands beside Wolverine in his yellow suit.",
   "sceneAlt": "Cassandra Nova stands amid rusted machinery in the Void.",
@@ -15,21 +16,37 @@
     "Disney · The shooting script"
   ],
   "notes": {
+    "happy-hogan": {
+      "name": "Happy Hogan",
+      "text": "Tony Stark’s former bodyguard and close friend. He interviews Wade for a place on the Avengers on Earth-616."
+    },
     "wade-wilson": {
       "name": "Wade Wilson",
-      "text": "Wade can reach far enough outside his world to look for a job with the Avengers. When the TVA arrives, his friends are all in the room with him."
+      "text": "A mercenary who goes by Deadpool. His mutation allows him to recover quickly from severe injuries."
+    },
+    "paradox": {
+      "name": "Mr. Paradox",
+      "text": "The TVA official in charge of monitoring Earth-10005. He favors the agency’s former policy of pruning timelines."
+    },
+    "tva": {
+      "name": "Time Variance Authority",
+      "text": "The agency that monitors timelines. The TVA now protects branches and forbids agents from erasing universes on their own."
+    },
+    "logan-variant": {
+      "name": "Logan · Wolverine",
+      "text": "A Wolverine variant who was away when the X-Men were killed. He blames himself for failing to save them."
     },
     "cassandra-nova": {
       "name": "Cassandra Nova",
-      "text": "A telepath who has made a place for herself in the Void. She can reach into someone else’s mind directly."
+      "text": "Charles Xavier’s twin sister. She can enter people’s minds by touch and move objects with her thoughts."
+    },
+    "gambit": {
+      "name": "Remy LeBeau · Gambit",
+      "text": "A mutant fighting Cassandra in the Void. He can charge objects with explosive energy and usually uses playing cards."
     },
     "laura-void": {
-      "name": "Laura Kinney",
-      "text": "A young mutant the two meet in the Void. This Wolverine has a face Laura knows, but she gives him the chance to speak for himself."
-    },
-    "logan-variant": {
-      "name": "Wolverine",
-      "text": "The man in the yellow suit comes from a different world, where he lost his X-Men. It’s a loss he brings with him when Wade asks for help."
+      "name": "Laura Kinney · X-23",
+      "text": "A mutant created from the DNA of the Logan she knew. She shares his claws and ability to heal rapidly."
     }
   }
 }

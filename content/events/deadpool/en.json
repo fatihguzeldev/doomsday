@@ -1,13 +1,12 @@
 {
   "title": "Deadpool",
   "period": "Wade’s timeline, 2010s",
-  "summary": "Wade agrees to leave with a man who claims he can cure his cancer. He can’t tell Vanessa where that decision is going to take him.",
+  "summary": "Wade Wilson signs up for an experimental cancer treatment and gains the ability to heal from almost any injury.",
   "story": [
-    "[[@wade-wilson|Wade Wilson]] sits above the freeway looking at a drawing. When the car he’s waiting for comes into sight, he drops down after it. There’s no time to explain himself to the people inside before he gets to the wheel. That story goes back to the night he met Vanessa in a crowded bar.",
-    "[[@vanessa-carlysle|Vanessa]] is one of the few people Wade can’t hide himself from for long. They make a life together. When Wade learns he has cancer, he agrees to a treatment nobody can tell him much about. It turns out that Ajax is trying to force out abilities that might be lying dormant in people.",
-    "Ajax keeps Wade in a chamber that starves him of air. His wounds begin to heal, but the scars on his face will stay there. He makes it out as the facility burns. He doesn’t go to Vanessa. He thinks she’ll turn away from him if she sees him now. He goes looking for Ajax instead, hoping that the man who did this can undo it.",
-    "Ajax gets away on the freeway. His men take Vanessa before Wade can go back to her. When Wade goes after her, Colossus and Negasonic Teenage Warhead come with him. He gets Vanessa out and learns that Ajax can’t take away the scars after all.",
-    "Wade finally takes off the mask so the woman in front of him can look at his face. Vanessa is angry that he kept her waiting. She stays where she is."
+    "Soon after getting engaged to [[@vanessa-carlysle|Vanessa]], mercenary [[@wade-wilson|Wade Wilson]] learns he has advanced cancer. He leaves home to join a secret program that promises a cure.",
+    "[[@ajax|Ajax]], who runs the lab, injects Wade with a serum and tortures him to activate his mutant genes. Wade’s body starts healing fast enough to keep the cancer in check, but the scarring on his skin is permanent.",
+    "Wade escapes the lab. He doesn’t want Vanessa to see him like this, so he takes the name Deadpool and hunts down Ajax, believing he can reverse the damage.",
+    "When Ajax kidnaps Vanessa, Wade rescues her with help from two X-Men, [[@colossus|Colossus]] and [[@negasonic|Negasonic Teenage Warhead]]. Ajax admits he can’t undo the scarring. Wade kills him and reconciles with Vanessa."
   ],
   "coverAlt": "Deadpool stands with guns drawn beside an overturned vehicle.",
   "sceneAlt": "Wade Wilson and Vanessa face each other in their apartment.",
@@ -15,13 +14,25 @@
     "20th Century Studios · Deadpool"
   ],
   "notes": {
-    "wade-wilson": {
-      "name": "Wade Wilson",
-      "text": "A fighter for hire. With Vanessa, he has a harder time keeping his illness and fear out of sight."
-    },
     "vanessa-carlysle": {
       "name": "Vanessa Carlysle",
-      "text": "The woman Wade is building a life with. When he vanishes after his treatment, she doesn’t know what’s happened to him."
+      "text": "Wade’s fiancée. They met in a bar and got engaged a year later."
+    },
+    "wade-wilson": {
+      "name": "Wade Wilson",
+      "text": "A former Canadian special forces soldier who now works as a mercenary."
+    },
+    "ajax": {
+      "name": "Francis · Ajax",
+      "text": "A mutant who feels no pain. His lab turns people into mutants and sells them as mercenaries."
+    },
+    "colossus": {
+      "name": "Piotr Rasputin · Colossus",
+      "text": "An X-Man who can turn his body into organic steel. He wants Wade to join the team."
+    },
+    "negasonic": {
+      "name": "Negasonic Teenage Warhead",
+      "text": "A young mutant training under Colossus. She can build up energy in her body and release it in explosive bursts."
     }
   }
 }

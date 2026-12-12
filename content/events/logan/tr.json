@@ -1,13 +1,13 @@
 {
   "title": "Logan",
   "period": "2029",
-  "summary": "Logan’ın yaraları eskisi kadar çabuk kapanmaz. Laura yine de onu kuzeye giden bir yola çıkarır.",
+  "summary": "2029’da Logan, bir laboratuvardan kaçan Laura’yı Kanada sınırına götürmeyi kabul eder.",
   "story": [
-    "Gece vakti bir limuzinin yanında lastik söken adamlar vardır. [[@logan|Logan]] aracın içinden kalkıp onlara yaklaşır. Silah patladığında yarası hemen kapanmaz. Para kazanmak için geceleri direksiyon başındadır. Gündüzleri sınırın öte tarafında, boş bir sanayi tesisinde yaşayan [[@charles-xavier|Charles Xavier]]’a bakar.",
-    "Bir hemşire, yanında [[@laura-kinney|Laura]] adında bir kızla Logan’ı bulur. Kadın öldürülür. Logan ve Charles kızı yanlarına almak zorunda kalır. Peşlerindeki adamlar tesise geldiğinde Laura, Logan’ın tanıdığı pençelere benzeyen pençeler çıkarır. Laboratuvarda kızın bedenini onun genlerinden yapmışlardır.",
-    "Yol kenarında yardım ettikleri aile onları eve davet eder. Charles uzun zamandan beri ilk kez başkalarıyla aynı masaya oturur. Gece odasına giren adamı Logan sanır. Gelen, laboratuvarın Logan’a benzeyen X-24’üdür ve Charles’ı ölümcül biçimde yaralar. Logan, Charles’ı eve götüremeden toprağa verir.",
-    "Laura, çocukların buluşma yerini bildiğini söyler. Logan, onun yanındaki çizgi romanda gösterilen koordinatlara inanmaz. Yine de kızı oraya götürür ve çocukların onu beklediğini görür. Takipçiler ormana girdiğinde Logan son gücüyle peşlerine düşer. X-24 onu bir ağacın kırık gövdesine saplar. Laura, Logan’ın kendisi için sakladığı adamantium mermiyle X-24’ü vurur.",
-    "Logan’ın yarası bu kez kapanmaz. Laura elini tutar ve ona baba der. Çocuklar onu gömer. Laura tahta haçı yerinden çıkarıp yana yatırır. Tepede, mezarın başında bir X kalır."
+    "2029’da [[@logan|Logan]] Teksas’ta limuzin şoförlüğü yapar. Kemiklerini kaplayan adamantium onu zehirlediği için yaraları artık yavaş iyileşir. Meksika’da [[@charles-xavier|Charles Xavier]]’a bakar. Xavier nöbet geçirdiğinde telepatik güçlerini kontrol edemez.",
+    "Bir hemşire, Logan’dan [[@laura-kinney|Laura]]’yı Kanada sınırına yakın Eden adlı bir yere götürmesini ister. Transigen şirketi, Laura’yı Logan’ın DNA’sını kullanarak dünyaya getirmiştir. Şirketin adamları hemşireyi öldürünce Logan, Xavier ve Laura birlikte kaçar.",
+    "Geceyi geçirdikleri çiftlikte Logan’ın klonu [[@x24|X-24]], Xavier’ı öldürür. Logan ve Laura, Eden’a ulaştıklarında laboratuvardan kaçan diğer çocukların Kanada’ya geçmek için hazırlandığını görür.",
+    "Transigen çocukların peşine düşer. Logan onları korurken X-24 onu ölümcül biçimde yaralar. Laura, X-24’ü adamantium bir mermiyle öldürür. Logan ölmeden önce Laura ona ilk kez baba der.",
+    "Çocuklar Logan’ı gömer. Laura mezarındaki haçı çevirip X şekline getirir."
   ],
   "coverAlt": "Charles Xavier ve Logan, Logan filminden bir karede yan yana.",
   "sceneAlt": "Direksiyon başındaki Logan’ın yanında Laura güneş gözlükleriyle oturuyor.",
@@ -15,17 +15,21 @@
     "20th Century Studios • Logan"
   ],
   "notes": {
-    "logan": {
-      "name": "Logan",
-      "text": "Geceleri limuzin sürerek para kazanır ve Charles’a bakar. Eskiden her yarasını kapatan iyileşme gücü ağırlaşmıştır."
-    },
     "charles-xavier": {
       "name": "Charles Xavier",
-      "text": "Bir zamanlar mutant okulunu kuran telepat, yaşlılığında güçlerini kontrol etmekte zorlanır. Logan onun yanında kalır."
+      "text": "Professor X adıyla tanınan telepat ve X-Men’in kurucusu. İlerleyen hastalığı nedeniyle sürekli bakıma ihtiyaç duyuyor."
+    },
+    "logan": {
+      "name": "Logan",
+      "text": "Wolverine adıyla X-Men’de görev yapan Logan, artık Charles Xavier’ın bakım masraflarını karşılamak için şoförlük yapıyor."
     },
     "laura-kinney": {
-      "name": "Laura Kinney",
-      "text": "Bir laboratuvarda büyütülen Laura, oradan kurtulan diğer çocuklara ulaşmak için Logan’ın yardımına ihtiyaç duyar."
+      "name": "Laura Kinney · X-23",
+      "text": "Transigen’in laboratuvarında büyüyen çocuklardan biri. Ellerinde ve ayaklarında pençeleri var. Yaraları hızla iyileşiyor."
+    },
+    "x24": {
+      "name": "X-24",
+      "text": "Transigen’in Logan’ın gençliğini örnek alarak geliştirdiği klon. Logan’la aynı güçlere sahip."
     }
   }
 }

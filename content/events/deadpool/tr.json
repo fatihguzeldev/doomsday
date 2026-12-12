@@ -1,13 +1,12 @@
 {
   "title": "Deadpool",
   "period": "Wade’in zaman çizgisi, 2010’lar",
-  "summary": "Kanser tedavisi arayan Wade, kendisine yardım edebileceğini söyleyen adamla gider. Vanessa’ya bunun nereye varacağını söyleyemez.",
+  "summary": "Wade Wilson, kanser tedavisi için katıldığı bir deneyde hızla iyileşme gücü kazanır.",
   "story": [
-    "[[@wade-wilson|Wade Wilson]] otoyolun üzerindeki köprüye oturmuş, elindeki çizime bakıyordur. Aşağıda beklediği arabayı görünce kendini bırakır. Direksiyonun başına ulaşana kadar arabadakilere neden orada olduğunu anlatmaya vakti yoktur. O hikâye, bir barın gürültüsünde Vanessa’yla tanıştığı geceye uzanır.",
-    "[[@vanessa-carlysle|Vanessa]], Wade’in kendisini saklamakta zorlandığı az sayıda insandan biridir. Beraber bir hayat kurarlar. Wade kanser olduğunu öğrenince gizli bir tedavi teklifini kabul eder. Tedavi dediği şey, Ajax’ın insanların içinde saklı mutant gücünü zorla ortaya çıkarmaya çalıştığı bir deneydir.",
-    "Ajax, Wade’i günlerce hava alamadığı bir kabinde tutar. Wade’in yaraları kapanmaya başlar. Yüzündeki izler kalıcıdır. Tesis yanarken kurtulur ama Vanessa’nın yanına gitmez. Onu böyle görürse yüzünü çevireceğini düşünür. Bunun yerine kendisini eski hâline getirebileceğine inandığı Ajax’ı arar.",
-    "Otoyolda Ajax elinden kaçar. Wade Vanessa’ya dönmeden Ajax’ın adamları onu kaçırır. Wade onu kurtarmaya gittiğinde yanında Colossus ile Negasonic Teenage Warhead vardır. Vanessa’yı dışarı çıkardıktan sonra Ajax’ın yüzündeki izleri geri alamayacağını öğrenir.",
-    "Wade, karşısındaki kadının yüzüne bakabilmesi için sonunda maskesini çıkarır. Vanessa, onu beklettiği için önce kızar. Sonra yüzünü başka yere çevirmez."
+    "Paralı asker [[@wade-wilson|Wade Wilson]], [[@vanessa-carlysle|Vanessa]]’yla nişanlandıktan kısa süre sonra kanserinin tüm vücuduna yayıldığını öğrenir. Tedavi vaadinde bulunan gizli bir programa katılmak için evden ayrılır.",
+    "Laboratuvarı yöneten [[@ajax|Ajax]], Wade’e bir serum verir ve mutant genlerini harekete geçirmek için ona işkence eder. Wade’in vücudu artık kendini yenileyerek kanseri kontrol altında tutar ama cildindeki izler kalıcıdır.",
+    "Wade tesisten kaçar. Vanessa’nın onu bu hâlde görmesini istemez. Deadpool adını alır ve yüzünü düzeltebileceğini düşündüğü Ajax’ın peşine düşer.",
+    "Ajax, Vanessa’yı kaçırınca Wade, X-Men’den [[@colossus|Colossus]] ve [[@negasonic|Negasonic Teenage Warhead]]’le birlikte onu kurtarır. Ajax izleri gideremeyeceğini itiraf eder. Wade onu öldürür ve Vanessa’yla barışır."
   ],
   "coverAlt": "Deadpool ellerinde silahlarla devrilmiş aracın yanında duruyor.",
   "sceneAlt": "Wade Wilson ile Vanessa evlerinde karşı karşıya duruyor.",
@@ -15,13 +14,25 @@
     "20th Century Studios • Deadpool"
   ],
   "notes": {
-    "wade-wilson": {
-      "name": "Wade Wilson",
-      "text": "Kendi hesabına çalışan bir dövüşçü. Vanessa’yla birlikteyken hastalığını ve korkularını saklaması giderek zorlaşır."
-    },
     "vanessa-carlysle": {
       "name": "Vanessa Carlysle",
-      "text": "Wade’in birlikte yaşam kurduğu kadın. Tedaviden sonra Wade ortadan kaybolduğunda ona ne olduğunu bilmez."
+      "text": "Wade’in bir barda tanışıp bir yıl sonra evlenme teklif ettiği sevgilisi."
+    },
+    "wade-wilson": {
+      "name": "Wade Wilson",
+      "text": "Kanada özel kuvvetlerinden ayrıldıktan sonra para karşılığı iş alan eski asker."
+    },
+    "ajax": {
+      "name": "Francis · Ajax",
+      "text": "İnsanları zorla mutanta dönüştürüp paralı asker olarak satan laboratuvarın yöneticisi. Kendisi de acı hissetmeyen bir mutant."
+    },
+    "colossus": {
+      "name": "Piotr Rasputin · Colossus",
+      "text": "Vücudunu organik çeliğe dönüştürebilen X-Men üyesi. Wade’i ekibe katmak istiyor."
+    },
+    "negasonic": {
+      "name": "Negasonic Teenage Warhead",
+      "text": "Colossus’un yetiştirdiği genç mutant. Vücudunda biriktirdiği enerjiyi patlamalar hâlinde açığa çıkarabilir."
     }
   }
 }

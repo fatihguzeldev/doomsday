@@ -1,13 +1,13 @@
 {
   "title": "Logan",
   "period": "2029",
-  "summary": "With his healing slowing down, Logan meets a girl who needs him to help find the other children from her laboratory.",
+  "summary": "In 2029, Logan agrees to take Laura, a child who escaped a laboratory, to the Canadian border.",
   "story": [
-    "It’s night, and a few men are taking the tires off a limousine. [[@logan|Logan]] gets out to see what they’re doing. A gun goes off, and the wound doesn’t close right away. He makes money driving at night. During the day, he looks after [[@charles-xavier|Charles Xavier]], who lives in an abandoned industrial site across the border.",
-    "A nurse finds Logan with a girl named [[@laura-kinney|Laura]] beside her. The woman is killed. Logan and Charles have to take the girl with them. When the men following her reach the compound, Laura brings out claws like Logan’s. The people at the lab made her with his genetic material.",
-    "One night, a family they’ve helped invites them to stay. For the first time in a long while, Charles sits down at a table with other people. Later, a man Charles takes for Logan comes into his room and fatally wounds him. It’s X-24, the lab’s copy of Logan. Logan buries Charles before he can bring him home.",
-    "Laura knows where the other children are supposed to meet. Logan doubts the coordinates in the comic she carries. He takes her there anyway and finds the children waiting. When the men come after them in the woods, Logan goes in after them with the strength he has left. X-24 impales him on a broken tree. Laura shoots X-24 with the adamantium bullet Logan had been saving for himself.",
-    "Logan’s wound doesn’t close. Laura holds his hand and calls him her father. After the children bury him, she lifts the wooden cross and turns it on its side. She leaves an X at the head of the grave."
+    "In 2029, [[@logan|Logan]] drives a limousine in Texas. The adamantium coating his bones is poisoning him, slowing his healing. In Mexico, he cares for [[@charles-xavier|Charles Xavier]], whose seizures send his telepathic powers out of control.",
+    "A nurse asks Logan to take [[@laura-kinney|Laura]] to a place called Eden near the Canadian border. A company called Transigen created Laura using Logan’s DNA. When its men kill the nurse, Logan, Xavier and Laura flee together.",
+    "At a farm where they stop for the night, Logan’s clone [[@x24|X-24]] kills Xavier. Logan and Laura reach Eden and find the other children who escaped the lab preparing to cross into Canada.",
+    "Transigen pursues the children. As Logan defends them, X-24 mortally wounds him. Laura kills X-24 with an adamantium bullet. Before Logan dies, Laura calls him Dad for the first time.",
+    "The children bury Logan. Laura turns the cross on his grave to form an X."
   ],
   "coverAlt": "Charles Xavier and Logan together in a scene from Logan.",
   "sceneAlt": "Laura wears sunglasses in the passenger seat while Logan drives.",
@@ -15,17 +15,21 @@
     "20th Century Studios · Logan"
   ],
   "notes": {
-    "logan": {
-      "name": "Logan",
-      "text": "Logan drives a limousine at night and takes care of Charles. The power that used to close every wound right away is slowing down."
-    },
     "charles-xavier": {
       "name": "Charles Xavier",
-      "text": "The telepath who founded the school has trouble controlling his abilities in old age. Logan stays with him."
+      "text": "A telepath known as Professor X who founded the X-Men. His declining health means he now needs constant care."
+    },
+    "logan": {
+      "name": "Logan",
+      "text": "Once an X-Man known as Wolverine, Logan now works as a driver to pay for Charles Xavier’s care."
     },
     "laura-kinney": {
-      "name": "Laura Kinney",
-      "text": "Laura grew up in a laboratory. She needs Logan’s help to get to the other children who escaped it."
+      "name": "Laura Kinney · X-23",
+      "text": "One of the children raised in a Transigen laboratory. She heals quickly and has claws in both her hands and feet."
+    },
+    "x24": {
+      "name": "X-24",
+      "text": "A clone engineered by Transigen to have the strength and abilities of a younger Logan."
     }
   }
 }

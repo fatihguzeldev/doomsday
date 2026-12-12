@@ -1,13 +1,13 @@
 {
   "title": "The Wolverine",
   "period": "İlk zaman çizgisi, The Last Stand sonrası",
-  "summary": "Japonya’dan gelen bir davet, Logan’ı kimsenin onu bulmasını istemediği yerden çıkarır.",
+  "summary": "Logan, yıllar önce Nagasaki’de kurtardığı bir subayın davetiyle Japonya’ya gider.",
   "story": [
-    "Nagasaki’de bir savaş esiri, gökyüzündeki parlamayı görünce genç bir Japon subayını saklandığı kuyuya çeker. Kendi sırtını ateşe döner. Yanmış derisi subayın gözü önünde yeniden kapanır. [[@logan|Logan]] o sabah Yashida’nın hayatını kurtarır.",
-    "Yıllar sonra Logan ormanda yalnız yaşamaktadır. Rüyalarında hâlâ [[last-stand|Jean’i]] görür. [[@yukio|Yukio]] onu bulup Yashida’nın vedalaşmak istediğini söyler. Logan Japonya’ya gittiğinde karşısında ömrünün sonuna gelmiş bir adam vardır. Yashida, Logan’ın iyileşme gücünü devralmayı teklif eder. Logan bunu reddeder.",
-    "Yashida’nın cenazesinde silahlı adamlar torunu Mariko’nun üzerine yürür. Logan, Mariko’yu cenazeden uzaklaştırırken vurulur. Yaraları bu kez açık kalır. Mariko’yla birlikte güneye giderken onun yardımına ihtiyaç duyar. Logan, vücuduna yerleştirilen aygıtı bulup kalbinin yakınından çıkarınca yaraları yeniden kapanmaya başlar.",
-    "Mariko’yu geri almak için girdiği tesiste, Yashida’nın öldüğünü sanmakla yanıldığını görür. Yashida bir zırhın içindedir ve Logan’ın gücünü çekmeye başlar. Mariko dedesine karşı çıkar. Logan yeniden ayağa kalkar, adamantiumun altında kalan kemik pençelerini çıkarır ve Yashida’yı aşağı iter.",
-    "Japonya’dan iki yıl sonra Logan bir havaalanında yürürken etrafındaki metal eşyalar kıpırdar. Erik onu bulur. Kalabalığın arasından tekerlekli sandalyesiyle [[@charles-xavier|Charles]] yaklaşır. Erik, mutantları hedef alacak yeni bir silahtan söz eder. Havaalanındaki bir ekranda Trask Industries’in reklamı dönmektedir."
+    "1945’te Logan, Nagasaki’ye atom bombası atıldığında genç bir Japon subayını kurtarır. Subay, Logan’ın yanıklarının birkaç saniyede iyileştiğini görür.",
+    "[[@yukio|Yukio]], [[last-stand|Jean’in ölümünden]] sonra Kanada’da tek başına yaşayan [[@logan|Logan]]’ı Tokyo’ya davet eder. Onu gönderen, Logan’ın kurtardığı subay [[@yashida|Yashida]]’dır. Ölmek üzere olan Yashida, Logan’dan iyileşme gücünü kendisine devretmesini ister. Logan kabul etmez.",
+    "Yashida’nın cenazesinde Yakuza, şirketin yeni varisi [[@mariko|Mariko]]’yu kaçırmaya çalışır. Logan onu kurtarırken vurulur. Bu kez yaraları iyileşmez.",
+    "Yakuza ikinci denemesinde Mariko’yu kaçırır. Logan ve Yukio, Logan’ın kalbine yerleştirilen bir cihazın iyileşmesini engellediğini keşfeder. Logan cihazı çıkarıp Mariko’yu kurtarmaya gider. Yashida hâlâ hayattadır. Silver Samurai zırhıyla Logan’ın metal pençelerini kesip gücünü çekmeye başlar. Mariko araya girince Logan kemik pençeleriyle Yashida’yı öldürür.",
+    "İki yıl sonra [[@erik-lehnsherr|Magneto]] ve [[@charles-xavier|Xavier]] bir havaalanında Logan’dan mutantları hedef alan yeni bir silaha karşı yardım ister. Ekranda Trask Industries’in reklamı vardır."
   ],
   "coverAlt": "Loş bir odada Logan’ın pençeleri ışığı yansıtıyor.",
   "sceneAlt": "Yukio ile Logan, The Wolverine filminden bir karede yan yana yürüyor.",
@@ -18,15 +18,27 @@
   "notes": {
     "logan": {
       "name": "Logan",
-      "text": "Nagasaki’de iyileşme gücü sayesinde Yashida’yı koruyan Logan, yıllar sonra aynı adamın davetiyle Japonya’ya gider."
+      "text": "Wolverine adıyla da bilinen mutantın yaraları hızla iyileşir. Pençeleri adamantium kaplıdır."
+    },
+    "yashida": {
+      "name": "Ichirō Yashida",
+      "text": "Logan’ın Nagasaki’de kurtardığı Japon subay. Savaştan sonra büyük bir teknoloji şirketi kurdu."
     },
     "yukio": {
       "name": "Yukio",
-      "text": "Kılıç kullanan Yukio ölümlere dair görüntüler görebilir. Yashida, Logan’ı Japonya’ya getirme işini ona verir."
+      "text": "Yashida ailesiyle büyüyen bir mutant. Bazen insanların nasıl öleceğini önceden görebilir."
+    },
+    "mariko": {
+      "name": "Mariko Yashida",
+      "text": "Yashida’nın torunu ve şirketinin varisi. Çocukluğunu Yukio’yla birlikte geçirdi."
     },
     "charles-xavier": {
       "name": "Charles Xavier",
-      "text": "Mutant okulunu kuran telepat. Logan, onu Alcatraz olaylarından önce Jean’in evinde kaybettiğini sanıyordu."
+      "text": "Professor X olarak da bilinen telepat. Okulunda genç mutantlara güçlerini kontrol etmeyi öğretir."
+    },
+    "erik-lehnsherr": {
+      "name": "Erik Lehnsherr · Magneto",
+      "text": "Charles Xavier’ın eski dostu. Manyetik alanları kontrol eder. İnsanların mutantlara karşı harekete geçeceğine inanır."
     }
   }
 }

@@ -1,13 +1,13 @@
 {
   "title": "Deadpool 2",
   "period": "Wade’s timeline, 2010s",
-  "summary": "Wade and Vanessa are making plans for a family when he crosses paths with Russell, a boy whose hands can throw fire.",
+  "summary": "Cable travels back in time to kill a young mutant and prevent his family’s murder. Wade tries to protect the boy.",
   "story": [
-    "On their anniversary, [[@wade-wilson|Wade]] gives [[@vanessa-carlysle|Vanessa]] the arcade token he kept from their first date. She hands him her IUD. They’re talking about having a child when gunmen who’ve been looking for Wade come to the house. Vanessa is shot. Wade holds her. His own body can heal, but he can’t do anything for hers.",
-    "Colossus brings him to the school. Later, outside an institution for mutant children, Wade tries to get through to a boy named Russell, who can send fire out of his hands. When Wade realizes what’s been done to Russell there, he goes after the staff. Both of them end up in prison wearing collars that suppress their powers.",
-    "[[@cable|Cable]] comes from the future to kill Russell, who will grow up to kill his family. Wade puts together a team. When they jump out of a plane, the wind blows most of them somewhere they can’t survive. Domino lands safely. Russell escapes from a prison transport and goes back to the institution to find the man who hurt him.",
-    "Wade puts the collar back on and steps between Cable and the boy. Cable’s bullet hits him, and Wade dies. Seeing someone give his life for him is enough to make Russell stop. Cable sees it too. He uses the last charge he’d kept to get home, goes back a few minutes and slips the token over Wade’s heart. When Cable fires again, the bullet hits the token.",
-    "Negasonic and Yukio repair Cable’s device. Wade gets back to the moment Vanessa was shot and saves her. He makes another stop to see [[origins-wolverine|the other Wade, whom Stryker made into Weapon XI]]. Logan is about to fight him when Wade walks in and shoots his other self."
+    "One of the men after [[@wade-wilson|Wade]] kills [[@vanessa-carlysle|Vanessa]]. [[@colossus|Colossus]] takes Wade in and persuades him to join the X-Men.",
+    "On his first mission, Wade kills a staff member who abused [[@russell-collins|Russell]] at his orphanage. Police arrest Wade and Russell. A soldier named [[@cable|Cable]] attacks the prison. He’s come from a future in which Russell murdered his family.",
+    "Wade recruits [[@domino|Domino]] and forms X-Force to rescue Russell. The boy escapes and heads back to kill the headmaster. Wade thinks preventing Russell’s first murder could also save Cable’s family.",
+    "Wearing a collar that suppresses his powers, Wade takes Cable’s bullet for Russell. Wade’s death convinces Russell to spare the headmaster. Cable goes back a few minutes and slips Vanessa’s arcade token over Wade’s heart. This time the token stops the bullet.",
+    "[[@negasonic|Negasonic]] and her girlfriend Yukio repair Cable’s time device. Wade uses it to save Vanessa, then shoots [[origins-wolverine|the other Wade who became Weapon XI]]."
   ],
   "coverAlt": "Domino, Zeitgeist, Deadpool and Bedlam stand together as X-Force.",
   "sceneAlt": "Cable takes aim in Deadpool 2.",
@@ -15,17 +15,33 @@
     "20th Century Studios · Deadpool 2"
   ],
   "notes": {
-    "wade-wilson": {
-      "name": "Wade Wilson",
-      "text": "Thanks to his healing, Wade can get home to Vanessa even after a job goes badly. They’ve been talking about starting a family."
+    "colossus": {
+      "name": "Piotr Rasputin · Colossus",
+      "text": "An X-Man who can turn his body into organic steel. He wants Wade to join the team."
     },
     "vanessa-carlysle": {
       "name": "Vanessa Carlysle",
-      "text": "She and Wade go to an arcade on their first date. Years later, he gives her a token he kept from that day."
+      "text": "Wade’s fiancée. They met in a bar and got engaged a year later."
+    },
+    "wade-wilson": {
+      "name": "Wade Wilson",
+      "text": "A mercenary who goes by Deadpool. His mutation allows him to recover quickly from severe injuries."
     },
     "cable": {
       "name": "Cable",
-      "text": "A soldier from the future who wants to save his family. He’s hunting a boy who hasn’t hurt them yet."
+      "text": "A soldier from the future with a partly mechanical body and a device that lets him travel through time."
+    },
+    "russell-collins": {
+      "name": "Russell Collins · Firefist",
+      "text": "A young mutant who can generate fire with his hands. Staff at the Essex orphanage have been abusing him."
+    },
+    "domino": {
+      "name": "Domino",
+      "text": "An X-Force recruit whose mutant ability makes improbable events work in her favor."
+    },
+    "negasonic": {
+      "name": "Negasonic Teenage Warhead",
+      "text": "A young mutant training under Colossus. She can build up energy in her body and release it in explosive bursts."
     }
   }
 }
