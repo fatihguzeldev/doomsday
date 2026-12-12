@@ -14,6 +14,10 @@ export function syncAudio() {
       ? control.dataset.play
       : control.dataset.pause;
   control.setAttribute('aria-pressed', String(!score.paused && !score.error));
+  control.toggleAttribute(
+    'data-blocked',
+    enabled && needsGesture && score.paused && !score.error && document.readyState === 'complete',
+  );
   control.setAttribute('aria-label', label!);
   control.title = label!;
 }
@@ -31,6 +35,11 @@ async function play() {
 
 for (const type of ['play', 'pause', 'error']) score.addEventListener(type, syncAudio);
 function onInteraction(event: Event) {
+  // Mouse presses activate on down. A touch or pen activates on release.
+  if (event instanceof PointerEvent && event.type !== 'click') {
+    const activation = event.pointerType === 'mouse' ? 'pointerdown' : 'pointerup';
+    if (!event.isPrimary || event.button !== 0 || event.type !== activation) return;
+  }
   if (event.target instanceof Element && event.target.closest('[data-music]')) {
     // Button taps and keyboard activation also dispatch a click. Toggle only once.
     if (event.type !== 'click') return;
@@ -47,7 +56,9 @@ function onInteraction(event: Event) {
   }
 }
 
-for (const type of ['click', 'keydown', 'touchend']) document.addEventListener(type, onInteraction);
+for (const type of ['pointerdown', 'pointerup', 'touchend', 'click', 'keydown']) {
+  document.addEventListener(type, onInteraction, { capture: true, passive: true });
+}
 
 function remember() {
   try {

@@ -91,7 +91,34 @@
   width: 19px;
 }
 .music {
+  position: relative;
   gap: 3px;
+}
+.music[data-blocked]::before {
+  content: attr(data-play);
+  position: absolute;
+  right: calc(100% + 1px);
+  white-space: nowrap;
+  font-size: 12px;
+  line-height: 44px;
+}
+.music[aria-pressed='false']::after {
+  content: '';
+  width: 7px;
+  height: 9px;
+  margin-left: 2px;
+  background: currentColor;
+  clip-path: polygon(0 0, 100% 50%, 0 100%);
+}
+@media (min-width: 370px) {
+  .music[data-blocked]::after {
+    content: none;
+  }
+}
+@media (max-width: 369px) {
+  .music[data-blocked]::before {
+    content: none;
+  }
 }
 .music i {
   width: 2px;
