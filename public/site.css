@@ -1466,27 +1466,6 @@ footer p:first-child {
   }
 }
 
-:root {
-  view-transition-name: none;
-}
-main {
-  view-transition-name: reader;
-}
-::view-transition,
-::view-transition-group(*) {
-  pointer-events: none;
-}
-::view-transition-old(reader) {
-  animation: fade 0.15s ease-in reverse;
-}
-::view-transition-new(reader) {
-  animation: fade 0.28s 0.04s var(--ease) both;
-}
-@keyframes fade {
-  from {
-    opacity: 0;
-  }
-}
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,

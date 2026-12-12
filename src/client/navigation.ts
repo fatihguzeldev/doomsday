@@ -1,111 +1,97 @@
-import { readingLine } from './reading.js';
+import {
+  type Position,
+  type TimelineOrigin,
+  place,
+  readingPosition,
+  returningToTimeline,
+  timelineOrigin,
+  translatedPosition,
+} from './position.js';
 
-type Position = { y?: number; query?: string; focus?: string };
-const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-let rendered = location.pathname;
-let pending: AbortController | undefined;
+type Visit = Position & { entry: number; origin?: TimelineOrigin };
 
-function place(url: URL, restore: Position, smooth: boolean) {
-  const target = document.getElementById(url.hash.slice(1));
-  const behavior = smooth && !reduced.matches ? 'smooth' : 'instant';
-  if (restore.y !== undefined) scrollTo({ top: restore.y, behavior });
-  else if (target) target.scrollIntoView({ behavior });
-  else scrollTo({ top: 0, behavior });
-
-  const focus = restore.focus ? document.getElementById(restore.focus) : target;
-  const destination = focus?.matches('li') ? focus.querySelector('a') : focus;
-  if (destination && !destination.matches('a, [tabindex]')) destination.tabIndex = -1;
-  (destination ?? document.querySelector('main'))?.focus({ preventScroll: true });
-  if (restore.query !== undefined) {
-    const input = document.querySelector<HTMLInputElement>('#search input')!;
-    input.value = restore.query;
-    document.querySelector<HTMLButtonElement>('[data-search]')!.click();
-    input.dispatchEvent(new Event('input'));
-  }
+// Decode the first visible art offscreen. A slow image must never hold up the reader.
+async function prepare(page: HTMLElement, focus?: string) {
+  const row = focus ? page.querySelector('#' + CSS.escape(focus)) : null;
+  const images = row
+    ? [row.previousElementSibling, row, row.nextElementSibling].map((item) =>
+        item?.querySelector('img'),
+      )
+    : [...page.querySelectorAll<HTMLImageElement>('img[fetchpriority="high"]')];
+  const decoded = images.map((image) => {
+    if (!image) return;
+    image.loading = 'eager';
+    return image.decode();
+  });
+  await Promise.race([
+    Promise.allSettled(decoded),
+    new Promise((resolve) => setTimeout(resolve, 400)),
+  ]);
 }
 
-// A translation can change line lengths. Align the same paragraph or timeline row.
-function readingPosition() {
-  const items = document.querySelectorAll('.prose > *, .lane li');
-  const bottom = document.documentElement.scrollHeight - innerHeight - scrollY;
-  const prose = document.querySelector('.prose');
-  if (bottom <= 1 && prose) return { bottom };
-  const line = prose ? readingLine() : innerHeight / 2;
-  for (const [index, item] of items.entries()) {
-    const { top, bottom } = item.getBoundingClientRect();
-    if (bottom > line && top < innerHeight) {
-      return {
-        selector: item.id ? '#' + item.id : '.prose > :nth-child(' + (index + 1) + ')',
-        top,
-      };
-    }
-  }
-  if (prose && prose.getBoundingClientRect().bottom <= line) return { bottom };
+function replacePage(doc: Document, page: HTMLElement) {
+  const style = document.querySelector<HTMLLinkElement>('link[data-site]')!;
+  const nextStyle = doc.querySelector<HTMLLinkElement>('link[data-site]')!;
+  if (style.href !== nextStyle.href) style.href = nextStyle.href;
+  document.documentElement.lang = doc.documentElement.lang;
+  document.title = doc.title;
+  const metadata = 'meta[name=description], link[hreflang]';
+  for (const meta of document.head.querySelectorAll(metadata)) meta.remove();
+  document.head.append(...doc.head.querySelectorAll(metadata));
+  document.getElementById('page')!.replaceWith(page);
 }
 
-// Keep real links for external navigation, opening new tabs, and browsers without JS.
 export function navigate(setup: () => void) {
   history.scrollRestoration = 'manual';
-  // Track the active entry, not just the URL. Back/Forward can leave a page without a click.
   const positions = new Map<number, number>();
-  let entry = 0;
-  let latest = 0;
-  history.replaceState({ entry }, '');
-  window.addEventListener('scroll', () => positions.set(entry, scrollY), { passive: true });
+  let active: Visit = history.state ?? { entry: 0 };
+  let latest = active.entry;
+  let rendered = location.pathname;
+  let pending: AbortController | undefined;
+  history.replaceState(active, '');
+  window.addEventListener('scroll', () => positions.set(active.entry, scrollY), { passive: true });
 
-  async function visit(url: URL, restore?: Position, language = false) {
+  async function visit(url: URL, restore?: Visit, language = false) {
     pending?.abort();
     const request = new AbortController();
     pending = request;
-    const current = url.pathname === rendered;
-    let incoming: Document | undefined;
     try {
-      if (!current) {
+      let incoming: Document | undefined;
+      let page: HTMLElement | undefined;
+      let origin: TimelineOrigin | undefined;
+      if (url.pathname !== rendered) {
         const response = await fetch(url, { signal: request.signal });
         if (!response.ok) throw new Error('Navigation failed');
         incoming = new DOMParser().parseFromString(await response.text(), 'text/html');
-        if (!incoming.getElementById('page')) throw new Error('Unknown page');
+        const content = incoming.getElementById('page');
+        if (!content) throw new Error('Unknown page');
+        if (!restore) origin = returningToTimeline(incoming, url, active.origin);
+        if (origin) url.hash = '';
+        page = document.adoptNode(content);
+        await prepare(page, origin?.focus ?? restore?.focus ?? url.hash.slice(1));
+        if (request.signal.aborted) return;
       }
 
-      const swap = () => {
-        if (request.signal.aborted) return;
-        if (!restore && url.href !== location.href) {
-          entry = ++latest;
-          history.pushState({ entry }, '', url);
-        }
-        const translated = language && scrollY > 0 ? readingPosition() : undefined;
-        if (incoming) {
-          const style = document.querySelector<HTMLLinkElement>('link[data-site]');
-          const nextStyle = incoming.querySelector<HTMLLinkElement>('link[data-site]');
-          if (style && nextStyle && style.href !== nextStyle.href) style.href = nextStyle.href;
-          document.documentElement.lang = incoming.documentElement.lang;
-          document.title = incoming.title;
-          for (const meta of document.head.querySelectorAll(
-            'meta[name=description], link[hreflang]',
-          ))
-            meta.remove();
-          document.head.append(
-            ...incoming.head.querySelectorAll('meta[name=description], link[hreflang]'),
-          );
-          document.getElementById('page')!.replaceWith(incoming.getElementById('page')!);
-          rendered = url.pathname;
-          setup();
-        }
-        let destination = restore;
-        if (translated?.selector) {
-          const anchor = document.querySelector(translated.selector);
-          if (anchor)
-            destination = { y: scrollY + anchor.getBoundingClientRect().top - translated.top };
-        } else if (translated?.bottom !== undefined) {
-          destination = {
-            y: document.documentElement.scrollHeight - innerHeight - translated.bottom,
-          };
-        }
-        place(url, destination ?? {}, current && !restore);
-      };
-      if (!current && document.startViewTransition && !reduced.matches) {
-        await document.startViewTransition(swap).updateCallbackDone;
-      } else swap();
+      // Nothing below yields: commit the URL, DOM, scroll and header in one paint.
+      const translated = language && scrollY > 0 ? readingPosition() : undefined;
+      if (restore) active = restore;
+      else if (url.href !== location.href) {
+        active = { entry: ++latest, origin: active.origin };
+        history.pushState(active, '', url);
+      }
+      if (incoming && page) {
+        replacePage(incoming, page);
+        rendered = url.pathname;
+      }
+      const destination = language ? translatedPosition(translated) : (restore ?? origin ?? {});
+      place(url, destination, !incoming && !restore && !language, origin?.offset);
+      if (incoming) setup();
+      if (restore?.query !== undefined) {
+        const input = document.querySelector<HTMLInputElement>('#search input')!;
+        input.value = restore.query;
+        document.querySelector<HTMLButtonElement>('[data-search]')!.click();
+        input.dispatchEvent(new Event('input'));
+      }
     } catch {
       if (!request.signal.aborted) location.assign(url.href);
     }
@@ -138,13 +124,15 @@ export function navigate(setup: () => void) {
       ? document.querySelector<HTMLInputElement>('#search input')!.value
       : undefined;
     const focus = link.closest('li')?.id;
-    history.replaceState({ entry, y: scrollY, query, focus }, '');
+    const origin = document.getElementById('timeline') ? timelineOrigin(link) : active.origin;
+    active = { entry: active.entry, y: scrollY, query, focus, origin };
+    history.replaceState(active, '');
     void visit(url, undefined, language);
   });
 
   window.addEventListener('popstate', (event) => {
-    entry = event.state?.entry ?? ++latest;
-    const y = positions.get(entry) ?? event.state?.y;
-    void visit(new URL(location.href), { ...event.state, y });
+    const state: Visit = event.state ?? { entry: ++latest };
+    latest = Math.max(latest, state.entry);
+    void visit(new URL(location.href), { ...state, y: positions.get(state.entry) ?? state.y });
   });
 }
