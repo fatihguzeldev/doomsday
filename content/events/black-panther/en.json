@@ -1,15 +1,14 @@
 {
   "title": "Black Panther",
   "period": "2016",
-  "summary": "T’Challa succeeds his father as king of Wakanda. A man whose family history has been buried arrives to claim the throne.",
+  "summary": "Shortly after T’Challa becomes king, an American soldier arrives in Wakanda with a claim to the throne.",
   "story": [
-    "In Oakland in 1992, a handful of kids play basketball between apartment buildings. Upstairs, King T’Chaka of Wakanda accuses his brother N’Jobu of helping a thief steal vibranium from their country. One of the boys on the court is N’Jobu’s son. That night he comes home to find his father dead on the floor.",
-    "After [[civil-war|his father’s death in Vienna]], [[@tchalla|T’Challa]] returns to Wakanda. M’Baku challenges him at the waterfall. T’Challa wins, spares his life and takes the throne. His sister [[@shuri|Shuri]] gives him a new suit made of vibranium. Nakia, who has worked outside Wakanda, asks him to put some of the country’s wealth and technology to work beyond its borders.",
-    "In a London museum, [[@erik-killmonger|Erik Killmonger]] recognizes [[eyes-of-wakanda|the axe two Wakandan agents left behind in Ethiopia]]. He steals it with Ulysses Klaue, then kills Klaue and brings his body to Wakanda. Standing before the king, Erik reveals who he is. He’s the son of N’Jobu, the man T’Chaka killed in Oakland.",
-    "Erik defeats T’Challa in a duel and throws him over the waterfall. His first orders as king are to send Wakanda’s weapons to its agents around the world and burn the heart-shaped herbs that give the Black Panther his strength. Nakia manages to save one.",
-    "A Jabari fisherman found T’Challa on the riverbank. High in the mountains, M’Baku has kept him alive in the snow. The herb Nakia saved restores his strength, and he returns to stop the shipments. After wounding Erik in the fight, T’Challa takes him up the hillside to see the sunset his father used to describe. T’Challa offers to have the wound treated. Erik pulls the blade out himself.",
-    "T’Challa takes Shuri to Oakland. He’s bought the building where N’Jobu died. Nakia and Shuri will open an outreach center there. A child from the basketball court walks around the ship that lands beside the building. He looks up at T’Challa and asks who he is.",
-    "T’Challa goes to the United Nations and tells the delegates that Wakanda will open its doors to the world. Shuri comes down to the water in a Wakandan village. [[civil-war|Bucky, whom we last saw choosing to go back to sleep]], gets to his feet. The children call him White Wolf."
+    "In 1992, King [[@tchaka|T’Chaka]] of Wakanda learns that his brother N’Jobu, living in Oakland, helped someone steal vibranium from their country. N’Jobu dies that night. His young son stays behind in America.",
+    "Years later, [[@tchalla|T’Challa]] returns to Wakanda after [[civil-war|his father’s death in Vienna]]. He defeats [[@mbaku|M’Baku]] in ritual combat and becomes king. His sister [[@shuri|Shuri]] designs a new Black Panther suit for him. Wakandan spy [[@nakia|Nakia]] wants the country to use its resources to help people beyond its borders.",
+    "In London, [[@erik-killmonger|Erik Killmonger]] and smuggler [[@klaue|Ulysses Klaue]] steal [[eyes-of-wakanda|the axe Wakandan agents left in Ethiopia]] from a museum. Erik kills Klaue and brings his body to Wakanda. He reveals he’s the son of N’Jobu, the man T’Chaka killed in Oakland. He challenges his cousin T’Challa for the throne.",
+    "Erik wins the duel and throws T’Challa over a waterfall. He orders shipments of Wakandan weapons to arm Black uprisings around the world. He also burns the herbs that give the Black Panther his powers.",
+    "M’Baku’s people find T’Challa alive. Nakia saves one last herb, which restores T’Challa’s powers. He stops the shipments and mortally wounds Erik in combat. Erik refuses treatment and dies.",
+    "T’Challa establishes an outreach center in Oakland and tells the UN that Wakanda will share its knowledge with the world. [[@bucky-barnes-winter|Bucky Barnes]] comes out of suspended animation in Wakanda. The local children call him White Wolf."
   ],
   "coverAlt": "T’Challa spreads his arms in his Black Panther armor in Wakanda.",
   "sceneAlt": "Nakia and T’Challa talk outside in Wakanda.",
@@ -20,15 +19,35 @@
   "notes": {
     "tchalla": {
       "name": "T’Challa",
-      "text": "The prince already protects Wakanda as the Black Panther. After his father T’Chaka dies, he returns home to claim the throne."
+      "text": "Wakanda’s protector, the Black Panther. To become king he must surrender his powers and face any challengers from the tribes."
+    },
+    "mbaku": {
+      "name": "M’Baku",
+      "text": "Leader of the Jabari, a mountain tribe. He objects to the royal family’s use of technology."
     },
     "shuri": {
       "name": "Shuri",
-      "text": "T’Challa’s sister is an inventor in Wakanda’s laboratory. She uses vibranium to build new vehicles, armor and medical equipment."
+      "text": "She heads Wakanda’s technology lab. Her new suit stores the energy of incoming blows and releases it on demand."
+    },
+    "nakia": {
+      "name": "Nakia",
+      "text": "T’Challa’s former partner. She helps rescue abducted women during undercover missions outside Wakanda."
     },
     "erik-killmonger": {
       "name": "Erik Killmonger",
-      "text": "A former soldier who grew up in Oakland as Erik Stevens. It’s through his father’s stories that he knows Wakanda."
+      "text": "A former US special forces operative from Oakland. He earned the nickname Killmonger in the military."
+    },
+    "klaue": {
+      "name": "Ulysses Klaue",
+      "text": "He sold the vibranium he stole from Wakanda to Ultron years later. He lost an arm during the deal."
+    },
+    "tchaka": {
+      "name": "T’Chaka",
+      "text": "T’Challa’s father held the mantle of Black Panther. He sent his brother N’Jobu undercover in the US."
+    },
+    "bucky-barnes-winter": {
+      "name": "Bucky Barnes",
+      "text": "T’Challa offered Bucky sanctuary after learning he had been framed for the bombing in Vienna."
     }
   }
 }

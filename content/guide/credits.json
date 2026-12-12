@@ -35,6 +35,10 @@
     "source": "https://epicstream.com/article/david-harbour-teases-red-guardian-in-marvel-thunderbolts",
     "image": "https://gdm-universal-media.b-cdn.net/epicstream/0c9667101e298b92ce4af28ea1925f507c3c9410-1250x669.png?height=840&width=1600"
   },
+  "alexei-shostakov": {
+    "source": "https://myseldon.com/ru/news/index/225749902",
+    "image": "https://www.soyuz.ru/public/uploads/files/3/7404308/202003161214550e154688d5.jpg"
+  },
   "alioth": {
     "source": "https://www.distractify.com/p/thanoscopter-loki",
     "image": "https://media.distractify.com/brand-img/VRsnHDuc6/1600x838/loki-alioth-1625693013565.png"
@@ -54,6 +58,10 @@
   "arnim-zola": {
     "source": "https://www.imdb.com/title/tt0458339/mediaviewer/rm260423424/",
     "image": "https://m.media-amazon.com/images/M/MV5BMTA1MTM2NzMzNjheQTJeQWpwZ15BbWU3MDk0Mjk5OTU%40._V1_.jpg"
+  },
+  "aunt-may": {
+    "source": "https://gamebomb.ru/gbnews/40309",
+    "image": "https://gamebomb.ru/files/galleries/001/3/37/411288.jpg"
   },
   "ava-starr": {
     "source": "https://www.marvel.com/articles/movies/ghost-story-ava-starr-ant-man-and-the-wasp",
@@ -199,9 +207,17 @@
     "source": "https://www.slashfilm.com/781248/zazie-beetz-is-working-on-a-rapunzel-movie-complete-with-a-massive-afro/",
     "image": "https://www.slashfilm.com/img/gallery/zazie-beetz-is-working-on-a-rapunzel-movie-complete-with-a-massive-afro/intro-1645898027.jpg"
   },
+  "dormammu": {
+    "source": "https://www.allocine.fr/diaporamas/cinema/diaporama-18696586/",
+    "image": "https://fr.web.img4.acsta.net/newsv7/21/02/03/16/52/19837340.jpg"
+  },
   "drax": {
     "source": "https://www.businessinsider.com/dave-bautista-marvel-dropped-ball-with-drax-in-guardians-movies-2021-5",
     "image": "https://i.insider.com/5af3598a42e1cc64895bd736?width=700"
+  },
+  "dreykov": {
+    "source": "https://www.digitalspy.com/movies/a60010740/ray-winstone-black-widow-soul-destroying/",
+    "image": "https://hips.hearstapps.com/hmg-prod/images/ray-winstone-black-widow-65de187216ec4.jpg?crop=0.834375xw%3A1xh%3Bcenter%2Ctop&resize=1200%3A%2A"
   },
   "ego": {
     "source": "https://www.marvel.com/characters/ego/on-screen",
@@ -307,6 +323,10 @@
     "source": "https://www.philstar.com/movies/2017/10/11/1747777/cate-blanchett-plays-marvel-films-first-female-villain",
     "image": "https://media.philstar.com/images/the-philippine-star/entertainment/20171011/Cate%20Blanchett.jpg"
   },
+  "helmut-zemo": {
+    "source": "https://www.digitalspy.com/movies/a807272/captain-america-civil-war-originally-had-an-even-darker-introduction-to-zemo/",
+    "image": "https://hips.hearstapps.com/digitalspyuk.cdnds.net/16/21/1464172789-zemo-daniel-bruhl-captain-america-civil-war.png"
+  },
   "high-evolutionary": {
     "source": "https://ca.news.yahoo.com/guardians-galaxy-3s-high-evolutionary-142000843.html",
     "image": "https://s.yimg.com/ny/api/res/1.2/d0IOAKe01BBuTkH8rfZ9iQ--/YXBwaWQ9aGlnaGxhbmRlcjt3PTI0MDA7aD0xMDA2O2NmPXdlYnA-/https%3A/media.zenfs.com/en/digital_spy_281/3c259a16f423abf36d336893b884ff71"
@@ -395,6 +415,10 @@
     "source": "https://www.belloflostsouls.net/2024/11/marvel-crisis-protocol-we-need-the-armor-wars-with-these-five-characters.html",
     "image": "https://www.belloflostsouls.net/wp-content/uploads/2024/11/Sam-Rockwell-as-Justin-Hammer.jpg"
   },
+  "kaecilius": {
+    "source": "https://www.irishtimes.com/culture/film/mads-mikkelsen-it-s-always-great-fun-to-play-the-villain-1.2845909",
+    "image": "https://www.irishtimes.com/resizer/v2/PVGMGLQNZV2TM7UOOJMPF6D5IA.jpg?auth=dc071393dbbeef84f6b5fbb638f6f0121cec410d05905fd2246ec481d8954d3e&height=630&smart=true&width=1200"
+  },
   "kahhori": {
     "source": "https://www.murphysmultiverse.com/what-if-creatives-go-behind-the-scenes-on-episode-6/",
     "image": "https://assets.murphysmultiverse.com/uploads/2023/12/what-if-kahhori-review.jpg"
@@ -407,6 +431,10 @@
     "source": "https://www.distractify.com/p/how-strong-is-kang-the-conqueror",
     "image": "https://media.distractify.com/brand-img/nZOhCdPxJ/2160x1130/how-strong-is-kang-the-conqueror-1676580318157.jpg"
   },
+  "karl-mordo": {
+    "source": "https://www.disneylatino.com/novedades/quien-es-mordo-en-doctor-strange-en-el-multiverso-de-la-locura",
+    "image": "https://lumiere-a.akamaihd.net/v1/images/mordo_dr_strange_7dc48a84.jpeg?region=0%2C27%2C1067%2C426"
+  },
   "kate-bishop": {
     "source": "https://www.tvline.com/interviews/hawkeye-hailee-steinfeld-episode-6-kingpin-kate-yelena-disney-plus-1234767251/",
     "image": "https://www.tvline.com/tvline/interviews/hawkeye-hailee-steinfeld-episode-6-kingpin-kate-yelena-disney-plus-1234767251/HawkeyeHaileeSteinfeld.jpg"
@@ -418,6 +446,10 @@
   "kitty-pryde": {
     "source": "https://www.looper.com/858798/the-ending-of-x-men-days-of-future-past-explained/",
     "image": "https://www.looper.com/img/gallery/the-ending-of-x-men-days-of-future-past-explained/what-in-the-time-blip-just-happened-1652207431.jpg"
+  },
+  "klaue": {
+    "source": "https://geeksofcolor.co/2017/07/26/andy-serkins-talks-about-his-characters-motivations-in-black-panther/",
+    "image": "https://i0.wp.com/geeksofcolor.co/wp-content/uploads/2017/07/andy-serkis-vengadores.jpg?fit=1024%2C552&ssl=1"
   },
   "laura-kinney": {
     "source": "https://www.goodfon.com/films/wallpaper-logan-dafne-keen-laura.html",
@@ -434,6 +466,10 @@
   "lion": {
     "source": "https://www.gamesradar.com/entertainment/marvel-tv-shows/does-new-mcu-show-eyes-of-wakanda-tie-into-the-black-panther-movies/",
     "image": "https://cdn.mos.cms.futurecdn.net/v2/t%3A0%2Cl%3A420%2Ccw%3A1080%2Cch%3A1080%2Cq%3A80%2Cw%3A1080/CxWCdB2SiyGF6xbNbtM2td.jpg"
+  },
+  "liz-toomes": {
+    "source": "https://www.looper.com/773196/all-of-spider-mans-love-interests-explained/",
+    "image": "https://www.looper.com/img/gallery/peter-parkers-love-interests/liz-allan-1645131707.jpg"
   },
   "logan": {
     "source": "https://www.flickeringmyth.com/the-true-story-behind-dougray-scott-playing-wolverine-in-x-men-and-why-hugh-jackman-took-over/",
@@ -475,6 +511,14 @@
     "source": "https://mx.pinterest.com/pin/mariko-yashida-the-wolverine--474285404519296930/",
     "image": "https://i.pinimg.com/736x/9a/3d/3b/9a3d3becda79a63cd0eea23a94ff8749.jpg"
   },
+  "mbaku": {
+    "source": "https://duniaku.idntimes.com/film/marvel/zihan-berliana-ram-ghani/fakta-mbaku-marvel",
+    "image": "https://cdn.idntimes.com/content-images/duniaku/post/20200830/mbaku-black-panther-ad60f1cb7da2eb62d85eb3e2bc8addbb.jpg"
+  },
+  "melina-vostokoff": {
+    "source": "https://www.buzzfeed.de/serien/marvel-sti1521646/black-widow-marvel-alles-zu-den-wichtigsten-charakteren-90824471.html",
+    "image": "https://www.buzzfeed.de/assets/images/26/392/26392545-rachel-weisz-als-melina-vostokoff-im-black-widow-trailer-OjBG.jpg"
+  },
   "miss-minutes": {
     "source": "https://epicstream.com/article/what-is-miss-minutes-secret-about-ravonna-renslayer",
     "image": "https://gdm-universal-media.b-cdn.net/epicstream/06ac37ce9b7d07a2be84790774de9d326fa03ca1-1155x692.jpg?height=840&width=1600"
@@ -503,6 +547,10 @@
     "source": "https://naekranie.pl/aktualnosci/x-men-ostatni-bastion-rebeka-romijn-krytyka-1688814936",
     "image": "https://cdn1.naekranie.pl/media/cache/amp/2022/09/mystique_6324364c744bb.jpeg"
   },
+  "nakia": {
+    "source": "https://www.naraaksara.com/2018/04/meneliti-aksara-aksara-dari-wakanda.html",
+    "image": "https://2.bp.blogspot.com/-LsNKwSAkOY4/WuHS0fkP7uI/AAAAAAAAEaA/a6x55JW3yJAePBmGpTaGeWpSdtfhjZ95ACLcBGAs/s1600/Nsibidi2.jpg"
+  },
   "namor": {
     "source": "https://www.syfy.com/syfy-wire/why-we-wont-see-a-namor-solo-movie-anytime-soon",
     "image": "https://www.syfy.com/sites/syfy/files/2022/11/wakanda_forever_namor.jpg"
@@ -514,6 +562,10 @@
   "nebula": {
     "source": "https://www.thedailybeast.com/guardians-of-the-galaxy-vol-2-star-karen-gillan-on-her-directorial-debut-and-nebulas-return-to-the-light/",
     "image": "https://www.thedailybeast.com/resizer/v2/MPKU2RZD2BOQ3GEOTCPVQXFFVQ.jpg?auth=970011e710cb693a0ed4d5b75704459d0f04f01e926f358ae66f595eb9e243e4&height=675&smart=true&width=1200"
+  },
+  "ned-leeds": {
+    "source": "https://www.infobae.com/espana/2023/12/14/donde-y-en-que-orden-ver-las-peliculas-de-spider-man/",
+    "image": "https://cloudfront-us-east-1.images.arcpublishing.com/infobae/SSPN4XTIGBDBFJLWA3UA3KIPJY.jpg"
   },
   "negasonic": {
     "source": "https://www.looper.com/240106/why-elodie-davis-from-trinkets-looks-so-familiar/",
@@ -667,6 +719,10 @@
     "source": "https://www.digitalspy.com/movies/a37348826/shang-chi-review/",
     "image": "https://hips.hearstapps.com/hmg-prod/images/simu-liu-shang-chi-legend-of-the-ten-rings-1629210410.jpg"
   },
+  "sharon-carter": {
+    "source": "https://www.elle.com/culture/movies-tv/a36110034/emily-vancamp-falcon-winter-soldier-interview-power-broker-theories/",
+    "image": "https://hips.hearstapps.com/hmg-prod/images/d7e4d25bb980d3611c1eb22b68990ccb-4096x2734-b2b0cc8d-1618342004.jpeg?crop=0.529xw%3A0.473xh%3B0.263xw%2C0.0826xh&resize=1200%3A%2A"
+  },
   "shield": {
     "source": "https://www.slashfilm.com/1608525/marvel-avengers-loki-hulk-helicarrier-cell-shield-triskelion/",
     "image": "https://www.slashfilm.com/img/gallery/lokis-hulk-proof-helicarrier-cell-in-marvels-avengers-actually-comes-from-another-shield-location/the-influence-of-the-ultimates-on-the-marvel-cinematic-universe-1719237897.jpg"
@@ -734,6 +790,10 @@
   "taskmaster": {
     "source": "https://d23.com/marvel-studios-youre-such-a-poser-gallery/",
     "image": "https://d23.com/app/uploads/2021/10/1180w-600h_100621_gallery-youre-such-a-poser.jpg"
+  },
+  "tchaka": {
+    "source": "https://www.imdb.com/title/tt3498820/mediaviewer/rm929835520/",
+    "image": "https://m.media-amazon.com/images/M/MV5BMjJiMThiMTctMmI0Ni00NTYzLWFhYTEtNGU0N2RmZDk0Y2E3XkEyXkFqcGc%40._V1_.jpg"
   },
   "tchalla": {
     "source": "https://www.gamesradar.com/the-32-greatest-casting-choices-in-superhero-movies/",

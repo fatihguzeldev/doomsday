@@ -1,15 +1,15 @@
 {
   "title": "Captain America: Civil War",
   "period": "2016",
-  "summary": "As the Avengers argue over who should give them orders, a bomb in Vienna pulls Steve and Tony into a more personal fight.",
+  "summary": "The Avengers disagree over who should authorize their missions. When Bucky is blamed for a bombing in Vienna, Steve and Tony end up on opposite sides.",
   "story": [
-    "In Lagos, Steve has Crossbones on the ground when the man sets off the bomb he’s wearing. Wanda lifts the explosion away from the street, and it hits a building. Soon the Avengers are looking at pictures of the dead and the text of [[@sokovia-accords|the Sokovia Accords]]. Tony wants to sign. Steve can’t agree to let other people decide which calls they answer.",
-    "A bomb goes off at the signing ceremony in Vienna, killing King T’Chaka of Wakanda. His son [[@tchalla|T’Challa]] goes after the man on the security footage. Steve recognizes [[@bucky-barnes-winter|Bucky Barnes]], the friend [[winter-soldier|HYDRA held captive for years]], but he can’t believe Bucky planted the bomb. While Bucky is in custody in Berlin, Tony tries to persuade Steve to sign the Accords. Helmut Zemo gets in to see Bucky by posing as a psychiatrist. One by one, he reads out the words HYDRA used to make Bucky obey.",
-    "When Bucky comes to, he knows where Zemo is headed. Five more soldiers like him are frozen in a HYDRA facility in Siberia. He and Steve need to get there before Zemo wakes them. Sam thinks of [[ant-man|Scott Lang, the man he fought at the Avengers compound]]. Tony pays a visit to a high school student in Queens named Peter Parker.",
-    "At Leipzig Airport, Peter snatches Steve’s shield with a web. Scott grows to the size of a giant and draws everyone’s attention. Natasha lets Steve and Bucky reach the jet. Rhodey gives chase and takes a blast Vision meant for Sam. Tony can’t catch his friend before he hits the ground.",
-    "When Tony learns that Zemo planted the bomb in Vienna, he follows his friends to Siberia to help. They find all five soldiers dead. Ever since [[age-of-ultron|his family died in Sokovia]], Zemo has been looking for a way to turn the Avengers against each other. He plays them a recording from 1991. They watch Bucky kill Tony’s parents.",
-    "Tony asks Steve if he knew. Finally, Steve admits he did. When Tony goes after Bucky, Steve steps between them. At the end of the fight Steve leaves his shield at Tony’s feet and helps Bucky out. Outside, T’Challa catches up with the man who killed his father and stops Zemo from taking his own life.",
-    "In Wakanda, Bucky asks to go back into cryogenic sleep until someone can undo HYDRA’s conditioning. Steve watches through the glass as his friend closes his eyes."
+    "Cornered by the Avengers in Lagos, former HYDRA agent Crossbones detonates a bomb. Wanda redirects the blast away from the street, killing civilians in a nearby building. A coalition of 117 countries backs the [[@sokovia-accords|Sokovia Accords]], placing the Avengers under UN oversight. Tony wants accountability. Steve wants the team to decide when and where to intervene.",
+    "A bomb at the signing in Vienna kills King [[@tchaka|T’Chaka]] of Wakanda. His son [[@tchalla|T’Challa]] hunts the suspect, [[@bucky-barnes-winter|Bucky Barnes]]. Steve tries to protect [[winter-soldier|the friend HYDRA controlled for years]].",
+    "Posing as a psychiatrist, [[@helmut-zemo|Helmut Zemo]] visits Bucky in custody in Berlin and reads him HYDRA’s trigger words. Once Bucky recovers, he tells Steve about five more super soldiers in suspended animation in Siberia. They suspect Zemo plans to wake them.",
+    "Sam calls [[ant-man|Scott Lang, whom he met at the Avengers compound]]. Tony recruits [[@peter-parker|Peter Parker]], a high school student from Queens. CIA agent [[@sharon-carter|Sharon Carter]] retrieves Steve’s shield and Sam’s wings from custody and secretly returns them. The two sides clash at Leipzig airport. Natasha lets Steve and Bucky escape. [[@vision|Vision]] accidentally hits [[@james-rhodes|Rhodey]], who suffers a spinal injury in the fall.",
+    "Tony discovers Zemo was behind the bombing and follows Steve to Siberia. Zemo has killed the soldiers. He [[age-of-ultron|lost his family in Sokovia]] and wants the Avengers to turn on each other.",
+    "Zemo plays footage from 1991 of Bucky killing Tony’s parents on HYDRA’s orders. Steve admits he knew their deaths were no accident. Tony attacks Bucky. Steve disables Tony’s armor, leaves his shield behind and walks out with Bucky.",
+    "T’Challa captures Zemo. Steve breaks the teammates arrested in Leipzig out of prison. Bucky takes refuge in Wakanda and asks to be put back under until someone can undo HYDRA’s conditioning."
   ],
   "coverAlt": "Steve Rogers and his team charge toward Tony Stark’s team at Leipzig Airport.",
   "sceneAlt": "Tony Stark and Steve Rogers sit across from one another in front of a bank of security monitors.",
@@ -20,15 +20,39 @@
   "notes": {
     "sokovia-accords": {
       "name": "Sokovia Accords",
-      "text": "An agreement to put a United Nations panel in charge of when and where the Avengers can operate. Their actions were already under scrutiny before Lagos."
+      "text": "Under the agreement, the Avengers can only deploy with authorization from a UN panel."
+    },
+    "tchaka": {
+      "name": "T’Chaka",
+      "text": "The king attending the signing on behalf of the Wakandan aid workers killed in Lagos."
     },
     "tchalla": {
       "name": "T’Challa",
-      "text": "The son of Wakanda’s King T’Chaka. He wears the Black Panther armor of his people."
+      "text": "Wakanda’s crown prince. He inherited the duty of protecting his country as Black Panther from his father."
     },
     "bucky-barnes-winter": {
       "name": "Bucky Barnes",
-      "text": "Steve’s old friend was turned into an assassin by HYDRA. A set of trigger words can put him under the organization’s control again."
+      "text": "Steve’s childhood friend. HYDRA used him as an assassin known as the Winter Soldier."
+    },
+    "helmut-zemo": {
+      "name": "Helmut Zemo",
+      "text": "A former colonel who led a special operations unit in Sokovia. He’s been working through HYDRA’s classified files."
+    },
+    "peter-parker": {
+      "name": "Peter Parker",
+      "text": "He fights crime in Queens as Spider-Man. He built his own web-shooters."
+    },
+    "james-rhodes": {
+      "name": "James Rhodes",
+      "text": "One of Tony’s closest friends, an Air Force colonel and the Avenger known as War Machine."
+    },
+    "sharon-carter": {
+      "name": "Sharon Carter",
+      "text": "Peggy Carter’s great-niece. While working for S.H.I.E.L.D., she posed as Steve’s neighbor to keep an eye on him."
+    },
+    "vision": {
+      "name": "Vision",
+      "text": "A synthetic being powered by the Mind Stone. He sides with Tony on the Sokovia Accords."
     }
   },
   "extraAlt": "Steve stands alone behind his shield at the Siberian facility."

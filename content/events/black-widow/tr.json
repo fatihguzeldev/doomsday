@@ -1,13 +1,13 @@
 {
   "title": "Black Widow",
   "period": "Civil War sonrası, 2016",
-  "summary": "Avengers dağıldıktan sonra Natasha saklanacak bir yer arar. Yolu, çocukken kardeşi olarak bildiği Yelena’yla yeniden kesişir.",
+  "summary": "Natasha, yıllar önce yok ettiğini sandığı Red Room’un hâlâ faal olduğunu Yelena’dan öğrenir.",
   "story": [
-    "Ohio’da bir akşam küçük Yelena, ablası Natasha’yla eve döner. Kendilerini anne babaları olarak tanıtan Melina ile Alexei, onları toparlayıp gizli bir uçakla ülkeden çıkarır. Görevin süresi dolmuştur. Küba’ya indiklerinde iki kız birbirinden ayrılır. O ana dek evde anne baba diye seslendikleri insanların kimler olduğunu öğrenmek için zamanları bile kalmaz.",
-    "[[civil-war|Steve’in kaçmasına yardım ettiği için]] aranan [[@natasha-romanoff|Natasha Romanoff]], yıllar sonra kendi saklanma yerine doğru araba sürerken biri önünü keser. Maskeli saldırganın peşinde olduğu küçük çanta onu Budapeşte’de [[@yelena-belova|Yelena Belova]]’ya götürür. Karşılaştıklarında mutfakta birbirlerine ne bulurlarsa fırlatırlar. Sonra Yelena ona çantadaki kırmızı tüpleri gösterir. Kadınları denetim altında tutan maddenin etkisini kırarlar.",
-    "Bu kadınları yetiştiren yerin adı [[@red-room|Red Room]]’dur. Natasha, yıllar önce General Dreykov’la birlikte onu yok ettiğini sanmıştır. Yelena kendisine yapılanlardan söz edince Natasha, uçan üssü bulmak için eski ailesini bir araya getirir. Alexei’yi hapisten çıkarırlar ve Melina’ya giderler. Aynı masaya tekrar oturduklarında Yelena, çocukken yaşadıklarını sahte saymaya yanaşmaz.",
-    "Dreykov’un kokusu Natasha’nın ona saldırmasını engeller. Natasha yüzünü masaya vurup burnunu kırar. Artık Dreykov’a karşı elini kaldırabilir. Üsteki ajanlar, arkadaşlarının yaydığı panzehirle kendilerine gelir. Natasha ayrıca yıllar önce Dreykov’u öldürmeye çalışırken yaralanan kızı Antonia’yı maskesinin ardında tanır. Üs düşerken Natasha Antonia’yı da kırmızı panzehirle özgür bırakır.",
-    "Natasha yerde Yelena’yı bulur ve ona geriye kalan panzehiri verir. Yelena diğer kadınları aramaya gider. Natasha da eski arkadaşlarını bulmak için bir uçağa biner."
+    "1995’te Ohio’da gizli görevde olan Rus ajanları [[@melina-vostokoff|Melina]] ve [[@alexei-shostakov|Alexei]], Natasha ve Yelena’yı kızları olarak tanıtır. Görev bitince dördü Küba’ya kaçar. Melina ve Alexei, iki kızı [[@red-room|Red Room]]’a teslim eder.",
+    "Yıllar sonra [[civil-war|Steve’in kaçmasına yardım ettiği için]] aranan [[@natasha-romanoff|Natasha Romanoff]], Norveç’te saklanır. Maskeli [[@taskmaster|Taskmaster]], Natasha’ya gönderilen bir paketi almak için ona saldırır. Natasha paketin izini Budapeşte’ye kadar sürer. Paketi Ohio’da kardeşi olarak büyüdüğü [[@yelena-belova|Yelena Belova]] göndermiştir.",
+    "Yelena, tüplerdeki panzehirin ajanları Red Room’un kullandığı kimyasal maddelerin etkisinden kurtardığını anlatır. Natasha’nın yıllar önce öldürdüğünü sandığı General [[@dreykov|Dreykov]] programı hâlâ yönetir.",
+    "İkili Alexei’yi hapisten çıkarıp Melina’ya gider. Melina’nın yardımıyla Red Room’un havadaki üssüne sızarlar. Natasha, Taskmaster’ın aslında Dreykov’un kızı Antonia olduğunu öğrenir. Natasha yıllar önce Budapeşte’de Dreykov’u öldürmeye çalışırken Antonia’yı ağır yaralamıştır.",
+    "Yelena panzehiri ajanlara ulaştırır ve Dreykov’un kaçtığı helikopteri patlatır. Natasha da Antonia’yı panzehirle kurtarır. Yelena dünyanın dört bir yanındaki ajanları bulmaya giderken Natasha, hapisteki arkadaşlarını kurtarmaya hazırlanır."
   ],
   "coverAlt": "Natasha Romanoff ve Yelena Belova, Budapeşte’de bir motosikletin üzerinde.",
   "sceneAlt": "Maskeli Taskmaster, Budapeşte’de yayını geriyor.",
@@ -16,17 +16,33 @@
     "D23, Yelena’nın mezarlık sahnesi"
   ],
   "notes": {
-    "natasha-romanoff": {
-      "name": "Natasha Romanoff",
-      "text": "S.H.I.E.L.D.’a ve Avengers’a katılmadan önce Red Room’da yetiştirilen bir suikastçıydı. Şimdi Steve’e yardım ettiği için aranıyor."
+    "melina-vostokoff": {
+      "name": "Melina Vostokoff",
+      "text": "Red Room’da yetişen bir bilim insanı. Programın zihin kontrolü çalışmalarına katıldı."
     },
-    "yelena-belova": {
-      "name": "Yelena Belova",
-      "text": "Ohio’daki gizli görev sırasında Natasha’nın küçük kardeşi olarak büyür. Red Room, ikisini ülkeden kaçtıktan sonra ayırır."
+    "alexei-shostakov": {
+      "name": "Alexei Shostakov",
+      "text": "Red Guardian adıyla tanınan Sovyet süper askeri. Ohio’da Amerikan araştırma verilerini çalmakla görevliydi."
     },
     "red-room": {
       "name": "Red Room",
-      "text": "Dreykov’un kız çocuklarını alıp Black Widow ajanlarına dönüştürdüğü gizli eğitim programı."
+      "text": "Küçük yaşta ailelerinden alınan kızları Black Widow adıyla casus ve suikastçı olarak yetiştiren program."
+    },
+    "natasha-romanoff": {
+      "name": "Natasha Romanoff",
+      "text": "Red Room’dan ayrıldıktan sonra S.H.I.E.L.D.’a katıldı. Avengers’ın kurucu üyelerinden biri."
+    },
+    "taskmaster": {
+      "name": "Taskmaster",
+      "text": "Dövüş görüntülerini izleyerek rakiplerinin hareketlerini birebir taklit edebiliyor."
+    },
+    "yelena-belova": {
+      "name": "Yelena Belova",
+      "text": "Bir görev sırasında panzehir sayesinde özgürlüğünü kazanan Black Widow. Diğer ajanları da kurtarmak için Natasha’dan yardım istiyor."
+    },
+    "dreykov": {
+      "name": "Dreykov",
+      "text": "Red Room’un yöneticisi. Natasha, S.H.I.E.L.D.’a katılmak için Budapeşte’de ona bir suikast düzenledi."
     }
   }
 }

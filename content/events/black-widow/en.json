@@ -1,13 +1,13 @@
 {
   "title": "Black Widow",
   "period": "After Civil War, 2016",
-  "summary": "With the Avengers split and Natasha on the run, she crosses paths with the girl she once called her sister.",
+  "summary": "A package from Yelena leads Natasha back to the Red Room, the program she thought she’d shut down years ago.",
   "story": [
-    "One evening in Ohio, a young Yelena comes home with her big sister Natasha. Melina and Alexei, the people the girls know as their parents, get them onto a plane out of the country. The assignment is over. The girls are separated after they land in Cuba, before they’ve had a chance to understand who they’ve been calling Mom and Dad.",
-    "Wanted for [[civil-war|helping Steve get away]], [[@natasha-romanoff|Natasha Romanoff]] is driving to a hiding place when a masked attacker ambushes her. The bag the attacker wants leads Natasha to [[@yelena-belova|Yelena Belova]] in Budapest. The two throw whatever they can reach around a kitchen before Yelena shows Natasha the red vials. They contain an antidote to the chemical used to control women like them.",
-    "They were trained by [[@red-room|the Red Room]]. Natasha believed she destroyed it when she went after General Dreykov years ago. When Yelena tells her what’s happened since, Natasha brings their former family together to find the airborne base. They break Alexei out of prison and go to Melina. Around the same table again, Yelena refuses to treat the childhood they shared as make-believe.",
-    "Dreykov’s scent makes it impossible for Natasha to attack him. She smashes her nose against the desk until she can fight back. The others spread the antidote and free the agents on the base. Beneath a mask, Natasha recognizes Antonia, Dreykov’s daughter, whom she injured trying to kill him years earlier. As the base falls apart, Natasha frees Antonia too.",
-    "On the ground, Natasha finds Yelena and gives her the last of the antidote. Yelena goes after the remaining women. Natasha boards a plane to find her old friends."
+    "In 1995, four people posing as a family in Ohio flee to Cuba when their undercover mission ends. The agents playing the parents, [[@melina-vostokoff|Melina]] and [[@alexei-shostakov|Alexei]], hand the girls over to the [[@red-room|Red Room]].",
+    "Years later, [[@natasha-romanoff|Natasha Romanoff]] is hiding in Norway after [[civil-war|helping Steve escape]]. A masked attacker called [[@taskmaster|Taskmaster]] tries to take a package sent to Natasha. She traces it to Budapest and finds the sender, [[@yelena-belova|Yelena Belova]], the girl she grew up with as her sister in Ohio.",
+    "Yelena explains that the vials contain an antidote to the chemicals the Red Room uses to control its agents. General [[@dreykov|Dreykov]], the man Natasha thought she killed years ago, still runs the program.",
+    "They break Alexei out of prison and visit Melina. With her help they infiltrate the Red Room’s airborne headquarters. Natasha learns that Taskmaster is Dreykov’s daughter Antonia. Years earlier, Natasha seriously injured Antonia while trying to kill Dreykov in Budapest.",
+    "Yelena releases the antidote among the agents and blows up Dreykov’s escape helicopter. Natasha frees Antonia with the antidote. Yelena sets out to find the remaining agents around the world while Natasha prepares to help her friends escape prison."
   ],
   "coverAlt": "Natasha Romanoff and Yelena Belova escape through Budapest on a motorcycle.",
   "sceneAlt": "A masked Taskmaster draws a bow in Budapest.",
@@ -16,17 +16,33 @@
     "D23 · Yelena at Natasha’s grave"
   ],
   "notes": {
-    "natasha-romanoff": {
-      "name": "Natasha Romanoff",
-      "text": "An assassin trained by the Red Room before she joined S.H.I.E.L.D. and the Avengers. She’s wanted for helping Steve escape."
+    "melina-vostokoff": {
+      "name": "Melina Vostokoff",
+      "text": "A scientist trained in the Red Room who worked on the program’s mind control research."
     },
-    "yelena-belova": {
-      "name": "Yelena Belova",
-      "text": "She grew up as Natasha’s little sister during the undercover assignment in Ohio. The Red Room separated them when they fled the country."
+    "alexei-shostakov": {
+      "name": "Alexei Shostakov",
+      "text": "The Soviet super soldier known as the Red Guardian. His mission in Ohio was to steal American research."
     },
     "red-room": {
       "name": "Red Room",
-      "text": "Dreykov’s covert program takes girls from their homes and trains them to become Black Widow agents."
+      "text": "A program that takes girls from their families and trains them as spies and assassins called Black Widows."
+    },
+    "natasha-romanoff": {
+      "name": "Natasha Romanoff",
+      "text": "She joined S.H.I.E.L.D. after leaving the Red Room and became one of the founding Avengers."
+    },
+    "taskmaster": {
+      "name": "Taskmaster",
+      "text": "Taskmaster can copy an opponent’s movements after studying footage of their fights."
+    },
+    "yelena-belova": {
+      "name": "Yelena Belova",
+      "text": "A Black Widow freed by the antidote during a mission. She wants Natasha’s help to free the others."
+    },
+    "dreykov": {
+      "name": "Dreykov",
+      "text": "The director of the Red Room. Natasha tried to assassinate him in Budapest to earn her place in S.H.I.E.L.D."
     }
   }
 }

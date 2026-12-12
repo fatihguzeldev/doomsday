@@ -1,13 +1,13 @@
 {
   "title": "Spider-Man: Homecoming",
   "period": "2016 sonbaharı",
-  "summary": "Peter Parker, Avengers’tan gelecek bir sonraki çağrıyı beklerken Queens sokaklarında bir silah satışına rastlar.",
+  "summary": "Peter Parker, Queens’teki bir soygunda kullanılan silahların New York Savaşı’ndan kalan uzaylı teknolojisiyle yapıldığını keşfeder.",
   "story": [
-    "[[civil-war|Leipzig’deki çatışmanın]] ardından [[@peter-parker|Peter Parker]] evine döner. Queens’te okul başlamıştır. Her gün mesajlarına bakar, Happy’ye arada ne zaman göreve çağrılacağını sorar. Tony’nin verdiği kıyafetle sokakta gezdiğinde karşısına çıkan en büyük iş bir bisiklet hırsızıdır. Sonra bir gece, bir banka soygununda duvarı delip geçen bir silah görür.",
-    "Silahı satanlar, [[avengers|New York savaşının]] ardından yıkıntıları temizlemek için tutulan [[@adrian-toomes|Adrian Toomes]]’un adamlarıdır. Damage Control işi ellerinden aldığında enkazdan ayırdıkları Chitauri parçalarıyla çalışmaya devam ederler. Peter onları takip ederken Staten Island feribotuna kadar gider. Bir silah ateş alır ve gemi ortadan ayrılır. Peter iki yana ağ atıp arayı kapatmaya uğraşır. Tony yolcuları kurtarır ve Peter’ın kostümünü geri alır.",
-    "Okul dansında birlikte gideceği Liz’i almaya gelen Peter’a kapıyı Toomes açar. Liz arabadan indikten sonra Toomes, Peter’ın kim olduğunu anladığını belli eder. Peter dans salonuna kadar yürür. Orada bir süre kalması yeterlidir, fakat Toomes’un Avengers’a ait yük uçağını soymaya gittiğini bilir. Evde yaptığı eski kıyafeti giyip peşine düşer.",
-    "Toomes’un kanatları deponun kolonlarını yerinden oynatır. Peter betonun altında kalır. Elini çıkaramadığı anda yardım ister. Sonunda kendi gücüyle ayağa kalkar ve uçağa yetişir. Çatışma sahildeki enkaza kadar sürer. Toomes’un zırhı alev alınca Peter onu da enkazdan çekip çıkarır.",
-    "Tony onu tesise çağırıp daha güçlü bir zırh ve Avengers’ta bir yer teklif eder. Peter Queens’e dönmeyi seçer. Odasına çıkıp geri aldığı kıyafeti denerken May kapıyı açar. May, Peter’ı ondan bunca zamandır sakladığı kostümle ilk kez görür."
+    "[[@peter-parker|Peter Parker]], [[civil-war|Leipzig’deki çatışmadan]] sonra Queens’e döner. Okuldan çıkınca Spider-Man kostümünü giyip mahallede devriye gezer. Avengers’la yeni bir göreve çıkmak için [[@happy-hogan|Happy Hogan]]’dan haber bekler. En yakın arkadaşı [[@ned-leeds|Ned]] onu kostümle görünce Peter’ın sırrını öğrenir.",
+    "Peter bir banka soygununu durdururken uzaylı teknolojisiyle yapılmış silahlara rastlar. Silahların izini sürünce [[@adrian-toomes|Adrian Toomes]]’a ulaşır. Toomes, [[avengers|New York Savaşı]] sonrasında enkazı temizleme işini [[@damage-control|Damage Control]]’a kaptırmıştır. O günden beri ekibiyle birlikte enkazdan topladıkları [[@chitauri|Chitauri]] parçalarını silaha dönüştürüp satar.",
+    "Peter, Staten Island feribotunda bir satışı engellemeye çalışırken feribot ikiye ayrılır. Tony yolcuları kurtarır ve Peter’a verdiği kostümü geri alır.",
+    "Peter okul balosuna birlikte gideceği [[@liz-toomes|Liz]]’i almaya gider. Kapıyı açan Toomes, Liz’in babasıdır. Toomes da Peter’ın kimliğini çözer ve onu tehdit eder. Peter kendi diktiği kostümle Toomes’un peşine düşer. Çöken bir deponun enkazından çıkıp Avengers’ın kargo uçağını soymasını engeller.",
+    "Uçak sahile düşer. Peter, Toomes’u da kurtarıp polise teslim eder. Tony’nin Avengers’a katılma teklifini geri çevirip Queens’te kalır. Peter evde kostümünü denerken yengesi [[@aunt-may|May]] onu görür. Hapiste Toomes, Spider-Man’in kimliğini bildiğini diğer mahkûmlardan saklar."
   ],
   "coverAlt": "Spider-Man sarı ceketi ve kulaklığıyla New York manzarası önünde uzanıyor.",
   "sceneAlt": "Peter, kendi diktiği kostümle deponun enkazı altında.",
@@ -17,11 +17,35 @@
   "notes": {
     "peter-parker": {
       "name": "Peter Parker",
-      "text": "Queens’te teyzesi May’le yaşayan lise öğrencisi. Tony Stark onu havaalanındaki çatışmaya çağırmış ve yeni bir kıyafet vermişti."
+      "text": "May yengesiyle yaşayan lise öğrencisi. Bir örümcek ısırığından sonra insanüstü güç kazandı ve duvarlara tırmanmaya başladı."
+    },
+    "happy-hogan": {
+      "name": "Happy Hogan",
+      "text": "Tony’nin eski şoförü ve güvenlik sorumlusu. Tony, Peter’la irtibatta kalma işini ona verdi."
+    },
+    "ned-leeds": {
+      "name": "Ned Leeds",
+      "text": "Peter’ın okul arkadaşı. Bilgisayarlardan anlıyor ve Spider-Man’e uzaktan yardım etmek istiyor."
     },
     "adrian-toomes": {
       "name": "Adrian Toomes",
-      "text": "New York’taki yıkıntıları temizleyen bir şirketin sahibiydi. Artık oradan kalan uzaylı parçalarını silaha dönüştürüyor."
+      "text": "Vulture adıyla tanınan eski müteahhit. Mekanik kanatları sayesinde havada ağır yükleri taşıyabiliyor."
+    },
+    "chitauri": {
+      "name": "Chitauri",
+      "text": "Loki’nin New York’a getirdiği uzaylı ordusu. Savaştan sonra şehirde çok sayıda araç ve silah parçası kaldı."
+    },
+    "liz-toomes": {
+      "name": "Liz",
+      "text": "Peter’ın hoşlandığı okul arkadaşı. Okulun bilgi yarışması takımının kaptanı."
+    },
+    "damage-control": {
+      "name": "Damage Control",
+      "text": "Stark Industries ve ABD hükümetinin süper kahramanların çatışmalarından geriye kalan enkazı temizlemek için kurduğu birim."
+    },
+    "aunt-may": {
+      "name": "May Parker",
+      "text": "Peter’ı büyüten yengesi. Peter’ın okuldan sonra Stark Industries’te staj yaptığını sanıyor."
     }
   }
 }

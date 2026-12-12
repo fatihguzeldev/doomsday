@@ -1,13 +1,13 @@
 {
   "title": "Spider-Man: Homecoming",
   "period": "Fall 2016",
-  "summary": "While Peter Parker waits for the Avengers to call again, he discovers an arms deal on the streets of Queens.",
+  "summary": "Peter Parker discovers that weapons on the streets of Queens are built from alien technology left over from the Battle of New York.",
   "story": [
-    "After [[civil-war|the fight in Leipzig]], [[@peter-parker|Peter Parker]] goes home to Queens. School is back in session. He checks his messages every day and asks Happy when he’ll get another assignment. Out in Tony’s suit, the biggest job he can find is a bicycle thief. Then he interrupts a bank robbery and sees a weapon punch through a wall.",
-    "The weapons come from [[@adrian-toomes|Adrian Toomes]] and the crew he took on to clear rubble after [[avengers|the Battle of New York]]. Damage Control took their contract, and they kept the Chitauri parts they’d already salvaged. Peter follows them onto the Staten Island Ferry. A weapon goes off and the ferry splits. Peter tries to hold it together with webs. Tony saves the passengers and takes the suit away from him.",
-    "Peter goes to pick Liz up for the school dance, and Toomes opens the door. After Liz gets out of the car at school, Toomes lets Peter know he’s worked out who he is. Peter walks as far as the dance. He could stay there, but he knows Toomes plans to rob a plane carrying Avengers equipment. He puts on the old suit he made himself and goes after him.",
-    "Toomes’s wings knock out the pillars of a warehouse. Peter is pinned under concrete. When he can’t pull a hand free, he cries out for help. He gets himself out and catches up with the plane. The fight ends in the wreckage on the beach. When Toomes’s rig catches fire, Peter pulls him clear too.",
-    "Tony brings Peter to the compound to offer him a better suit and a place on the Avengers. Peter chooses to go back to Queens. When he gets to his room, he tries on the suit Tony returned. Aunt May opens the door and finds him standing there in it."
+    "After [[civil-war|the fight in Leipzig]], [[@peter-parker|Peter Parker]] returns to Queens. He patrols the neighborhood as Spider-Man after school, waiting for [[@happy-hogan|Happy Hogan]] to call about another Avengers mission. His best friend [[@ned-leeds|Ned]] learns his secret when he catches Peter in costume.",
+    "While stopping a bank robbery, Peter spots weapons built from alien technology. He traces them to [[@adrian-toomes|Adrian Toomes]], who lost the cleanup contract after [[avengers|the Battle of New York]] to [[@damage-control|Damage Control]]. His crew has been making and selling weapons from salvaged [[@chitauri|Chitauri]] parts ever since.",
+    "Peter tries to stop a sale on the Staten Island Ferry. The ferry splits in two. Tony rescues the passengers and takes back the suit he gave Peter.",
+    "When Peter picks up [[@liz-toomes|Liz]] for homecoming, her father answers the door. It’s Toomes. He figures out Peter’s identity and warns him off. Peter changes into his homemade suit and follows him. He digs his way out of a collapsed warehouse and stops Toomes from robbing an Avengers cargo plane.",
+    "The plane crashes on the beach. Peter pulls Toomes from the wreckage and leaves him for the police. He turns down Tony’s offer to join the Avengers and stays in Queens. Back home, [[@aunt-may|Aunt May]] walks in on Peter wearing his suit. In prison, Toomes keeps Spider-Man’s identity to himself."
   ],
   "coverAlt": "Spider-Man reclines in his yellow jacket and headphones against the New York skyline.",
   "sceneAlt": "Peter is trapped in the rubble of the warehouse in his homemade suit.",
@@ -17,11 +17,35 @@
   "notes": {
     "peter-parker": {
       "name": "Peter Parker",
-      "text": "A high school student who lives with Aunt May in Queens. Tony Stark called him in for the airport fight and gave him a new suit."
+      "text": "A high school student who lives with his Aunt May. A spider bite gave him superhuman strength and the ability to climb walls."
+    },
+    "happy-hogan": {
+      "name": "Happy Hogan",
+      "text": "Tony’s longtime driver and head of security. Tony put him in charge of keeping in touch with Peter."
+    },
+    "ned-leeds": {
+      "name": "Ned Leeds",
+      "text": "Peter’s classmate. He’s good with computers and wants to help Spider-Man out from behind a screen."
     },
     "adrian-toomes": {
       "name": "Adrian Toomes",
-      "text": "His crew used to clear rubble in New York. Now he turns the alien parts left in the wreckage into weapons."
+      "text": "The former contractor known as the Vulture. His mechanical wings let him carry heavy loads through the air."
+    },
+    "chitauri": {
+      "name": "Chitauri",
+      "text": "The alien army Loki brought to New York. The battle left the city littered with parts from their vehicles and weapons."
+    },
+    "liz-toomes": {
+      "name": "Liz",
+      "text": "Peter’s crush and captain of the school’s academic decathlon team."
+    },
+    "damage-control": {
+      "name": "Damage Control",
+      "text": "A joint operation between Stark Industries and the US government that handles the cleanup after superhero battles."
+    },
+    "aunt-may": {
+      "name": "May Parker",
+      "text": "Peter’s aunt and guardian. She thinks he spends his afternoons interning at Stark Industries."
     }
   }
 }

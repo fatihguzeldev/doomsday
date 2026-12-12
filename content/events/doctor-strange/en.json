@@ -1,13 +1,13 @@
 {
   "title": "Doctor Strange",
   "period": "2016–2017",
-  "summary": "After a crash destroys the use of his hands, Stephen Strange goes to Kathmandu in search of treatment and learns what a doorway can be.",
+  "summary": "After a car crash ends his surgical career, Stephen Strange goes to Kamar-Taj looking for treatment and begins studying magic.",
   "story": [
-    "In an operating room, [[@stephen-strange|Stephen Strange]] never hesitates with his hands. After his car goes off the road at night, he wakes in a hospital with metal pins holding his fingers in place. He goes through one surgery after another. His hand still shakes when he tries to sign his name. When he hears about a paralyzed man who can walk again, he asks where he went. The answer is Kamar-Taj in Kathmandu.",
-    "There, [[@ancient-one|the Ancient One]] strikes him in the chest with her palm. Strange looks back at his own body from across the room. He stays to learn. His hands give him trouble when he tries to open a portal. The Ancient One leaves him on Everest, where he repeats the movement with freezing fingers until he can throw himself through an opening.",
-    "Kaecilius, a former student, attacks the sanctums that protect Earth from the Dark Dimension. He mortally wounds the Ancient One. At the hospital, she and Strange step outside their bodies and go to the window. She wants to stretch the moment out a little longer and watch the lightning in the dark. When Strange returns to the room, she is gone.",
-    "With the Hong Kong Sanctum destroyed, Strange turns back time with [[@eye-of-agamotto|the Eye of Agamotto]]. People walk backward through the collapsing walls. Then Strange steps into Dormammu’s dimension and traps them both in the same moment. Dormammu kills him repeatedly. Each time, Strange returns to the same place and begins to speak again.",
-    "Dormammu agrees to leave Earth and take Kaecilius with him. Strange ends the loop. Wong tells him that the Eye contains an Infinity Stone. At home, Strange puts on his broken watch with hands that still shake. One afternoon he offers Thor a seat at the Sanctum. This visitor has come for help finding his father."
+    "Neurosurgeon [[@stephen-strange|Stephen Strange]] badly injures his hands in a car crash. He spends his fortune on treatments, hoping to operate again. Jonathan Pangborn, a man who learned to walk again after paralysis, directs him to Kamar-Taj in Kathmandu.",
+    "[[@karl-mordo|Mordo]] introduces Strange to the [[@ancient-one|Ancient One]]. She separates his astral form from his body to show him that other dimensions exist. Strange learns to open portals and use the [[@eye-of-agamotto|Eye of Agamotto]] to reverse time.",
+    "A former student, [[@kaecilius|Kaecilius]], wants to merge Earth with the Dark Dimension to gain eternal life. He attacks the three sanctums protecting Earth and reveals that the Ancient One draws on the same dimension to extend her life. She dies from injuries sustained in the fight.",
+    "Strange reverses the destruction in Hong Kong. He enters the Dark Dimension and traps himself and [[@dormammu|Dormammu]] in a time loop. Each time Dormammu kills Strange, they return to the same moment. Dormammu finally agrees to take Kaecilius and his followers away and leave Earth alone.",
+    "[[@wong|Wong]] tells Strange the Eye holds an Infinity Stone. Strange takes charge of the New York Sanctum and agrees to help Thor find Odin. Convinced that sorcerers are violating natural law, Mordo strips Pangborn of his power."
   ],
   "coverAlt": "Stephen Strange uses the Time Stone inside the Eye of Agamotto to restore an apple.",
   "sceneAlt": "The Ancient One knocks Strange’s astral form out of his physical body.",
@@ -17,15 +17,31 @@
   "notes": {
     "stephen-strange": {
       "name": "Stephen Strange",
-      "text": "A neurosurgeon whose work depends on the steadiness of his hands. The crash leaves him a patient with no known route back to surgery."
+      "text": "A New York surgeon who takes on difficult cases. His photographic memory lets him recall what he reads in detail."
+    },
+    "karl-mordo": {
+      "name": "Karl Mordo",
+      "text": "A sorcerer who trains students at Kamar-Taj. He believes magic must respect the laws of nature."
     },
     "ancient-one": {
       "name": "Ancient One",
-      "text": "The sorcerer at Kamar-Taj teaches students to step outside their bodies and open portals to distant places."
+      "text": "The Sorcerer Supreme. She’s spent centuries defending Earth against threats from other dimensions."
     },
     "eye-of-agamotto": {
       "name": "Eye of Agamotto",
-      "text": "An enchanted pendant Strange learns to use to move an object backward or forward through its own history."
+      "text": "An amulet made by Agamotto, the first Sorcerer Supreme. It can turn back time for even a single object."
+    },
+    "kaecilius": {
+      "name": "Kaecilius",
+      "text": "A sorcerer who left Kamar-Taj and stole pages from a forbidden book to contact the Dark Dimension."
+    },
+    "dormammu": {
+      "name": "Dormammu",
+      "text": "Ruler of the Dark Dimension, where time has no meaning. He absorbs other worlds into his realm."
+    },
+    "wong": {
+      "name": "Wong",
+      "text": "The sorcerer in charge of the Kamar-Taj library and its collection of forbidden books."
     }
   }
 }

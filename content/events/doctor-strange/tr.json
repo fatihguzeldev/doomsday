@@ -1,13 +1,13 @@
 {
   "title": "Doctor Strange",
   "period": "2016–2017",
-  "summary": "Bir kazada ellerini kullanamaz hâle gelen Stephen Strange, beklenmedik biçimde iyileşen bir hastanın anlattıklarının peşinden Kamar-Taj’a gider.",
+  "summary": "Bir trafik kazasından sonra ameliyat yapamayan cerrah Stephen Strange, tedavi ararken Kamar-Taj’da büyü öğrenmeye başlar.",
   "story": [
-    "Ameliyathanede [[@stephen-strange|Stephen Strange]]’in elleri bir an bile duraksamaz. Arabası gece yoldan çıkıp aşağı yuvarlandıktan sonra hastanede uyandığında parmakları metal çubuklara bağlıdır. Defalarca ameliyat olur. Yine de imza atarken eli titrer. Bir zamanlar felçli olan bir adamın yürüdüğünü öğrenince ona iyileştiği yeri sorar. Adres Kathmandu’daki Kamar-Taj’dır.",
-    "Orada [[@ancient-one|Ancient One]] avucunu Strange’in göğsüne vurur. Strange, masanın yanındaki kendi bedenine dışarıdan bakar. Kamar-Taj’da kalıp çalışmaya başlar. Parmaklarını kullanmakta zorlandığı için geçit açamaz. Ancient One onu kısa süreliğine Everest’e bırakınca hayatta kalmak için aynı hareketi donan elleriyle tekrar tekrar yapar. Açılan geçitten geriye kendini atar.",
-    "Eski öğrenci Kaecilius dünyayı Dark Dimension’a karşı koruyan tapınakları hedef alır. Ancient One yaralanır. Hastanede kalbi durmak üzereyken Strange’le birlikte astral biçimde pencereye çıkar. Ölmeden önce o anı biraz daha uzatıp karanlıktaki yıldırımı izlemek ister. Strange pencereden geri döndüğünde içeride bir hayat bitmiştir.",
-    "Hong Kong’daki tapınak yıkılınca Strange, [[@eye-of-agamotto|Eye of Agamotto]] ile zamanı geri sarar. İnsanlar çöken duvarların arasından geriye doğru yürür. Sonra Strange, Dormammu’nun bulunduğu boyuta geçip ikisini aynı ana hapseder. Dormammu onu defalarca öldürür. Strange her seferinde aynı noktaya dönüp yeniden konuşmaya başlar.",
-    "Dormammu, Dünya’yı bırakıp Kaecilius’u da yanında götürmeyi kabul eder. Strange döngüyü sona erdirir. Wong ona gözün içinde bir Infinity Stone taşıdığını açıklar. Evindeki kırık saatini bileğine takarken elleri hâlâ titrer. Bir gün Sanctum’a gelen Thor’a oturacak bir yer gösterir. Bu kez biri Strange’e babasını bulmak için gelmiştir."
+    "Beyin cerrahı [[@stephen-strange|Stephen Strange]] bir trafik kazası geçirir. Ellerindeki sinirler ağır hasar görür. Tekrar ameliyat yapabilmek için servetini tedavilere harcar. Felç geçirdikten sonra yeniden yürüyebilen Jonathan Pangborn ona Katmandu’daki Kamar-Taj’ı önerir.",
+    "[[@karl-mordo|Mordo]], Strange’i [[@ancient-one|Ancient One]]’la tanıştırır. Ancient One, Strange’in ruhunu bedeninden ayırarak ona başka boyutların varlığını gösterir. Strange burada geçit açmayı ve [[@eye-of-agamotto|Eye of Agamotto]] ile zamanı geri almayı öğrenir.",
+    "Eski öğrencilerden [[@kaecilius|Kaecilius]], ölümsüz olmak için Dünya’yı Dark Dimension’a bağlamak ister. Bunun için Dünya’yı koruyan üç tapınağa saldırır. Ancient One’ın da ömrünü uzatmak için aynı boyuttan güç aldığını açıklar. Ancient One çatışmada aldığı yaralar yüzünden ölür.",
+    "Strange, Hong Kong’daki yıkımı geri sarar. Ardından Dark Dimension’a girip kendisini ve [[@dormammu|Dormammu]]’yu bir zaman döngüsüne hapseder. Dormammu, Strange’i her öldürdüğünde aynı ana döner. Sonunda Kaecilius’u ve takipçilerini de alıp Dünya’dan uzak durmayı kabul eder.",
+    "[[@wong|Wong]], Strange’e kolyenin içinde bir Infinity Stone olduğunu söyler. Strange, New York’taki tapınağın sorumluluğunu alır. Thor onu ziyarete geldiğinde Odin’i bulmasına yardım etmeyi kabul eder. Büyücülerin doğa yasalarını çiğnediğini düşünen Mordo ise Pangborn’un gücünü elinden alır."
   ],
   "coverAlt": "Stephen Strange, Eye of Agamotto’yu kullanarak bir elmayı eski hâline döndürüyor.",
   "sceneAlt": "Ancient One, Strange’in astral bedenini fiziksel bedeninden ayırıyor.",
@@ -17,15 +17,31 @@
   "notes": {
     "stephen-strange": {
       "name": "Stephen Strange",
-      "text": "Ameliyatları ellerindeki kesinliğe dayanan bir beyin cerrahı. Kaza onu daha önce kimsenin ne yapacağını söyleyemediği bir hasta hâline getiriyor."
+      "text": "New York’ta özellikle zor ameliyatları üstlenen bir cerrah. Fotoğrafik hafızası sayesinde okuduklarını kolayca hatırlıyor."
+    },
+    "karl-mordo": {
+      "name": "Karl Mordo",
+      "text": "Kamar-Taj’da eğitim veren bir büyücü. Büyünün doğanın kurallarına uygun kullanılması gerektiğine inanıyor."
     },
     "ancient-one": {
       "name": "Ancient One",
-      "text": "Kamar-Taj’da öğrencilere bedenin dışında hareket etmeyi ve uzak yerlere geçit açmayı öğreten büyücü."
+      "text": "Sorcerer Supreme unvanını taşıyan büyücü. Yüzyıllardır Dünya’yı diğer boyutlardan gelen tehditlere karşı koruyor."
     },
     "eye-of-agamotto": {
       "name": "Eye of Agamotto",
-      "text": "Kamar-Taj’da saklanan büyülü kolye. Strange, onu kullanınca bir nesnenin geçirdiği zamanı ileri veya geri sarabildiğini görür."
+      "text": "İlk Sorcerer Supreme olan Agamotto’nun yaptığı kolye. Kullanıcısı tek bir nesne için bile zamanı geri alabiliyor."
+    },
+    "kaecilius": {
+      "name": "Kaecilius",
+      "text": "Kamar-Taj’dan ayrılan büyücü. Dark Dimension’la iletişim kurabilmek için yasak bir kitaptan sayfalar çaldı."
+    },
+    "dormammu": {
+      "name": "Dormammu",
+      "text": "Zamanın akmadığı Dark Dimension’ın hâkimi. Başka dünyaları kendi boyutuna katıyor."
+    },
+    "wong": {
+      "name": "Wong",
+      "text": "Kamar-Taj’ın kütüphanesinden ve içindeki yasak kitaplardan sorumlu büyücü."
     }
   }
 }

@@ -1,15 +1,14 @@
 {
   "title": "Black Panther",
   "period": "2016",
-  "summary": "T’Challa tahta çıkmak için Wakanda’ya döner. Yıllar önce Oakland’da yaşananlar, ülkenin sakladığı sırlarla birlikte peşinden gelir.",
+  "summary": "T’Challa’nın tahta çıkmasından kısa süre sonra Amerikalı bir asker Wakanda’ya gelir ve tahtta hak iddia eder.",
   "story": [
-    "1992’de Oakland’da bir avuç çocuk, apartmanların arasında basketbol oynar. Yukarıda Wakanda Kralı T’Chaka, kardeşi N’Jobu’yu ülkesinden vibranyum çalınmasına yardım etmekle suçlar. Aşağıdaki çocuklardan biri N’Jobu’nun oğludur. O gece eve döndüğünde babasını yerde ölü bulur.",
-    "[[civil-war|Viyana’da ölen babasının]] ardından [[@tchalla|T’Challa]], Wakanda’ya döner. Şelalenin kenarında M’Baku ona meydan okur. T’Challa düelloyu kazanır, M’Baku’nun canını bağışlar ve tahta çıkar. Kardeşi [[@shuri|Shuri]], ona vibranyumdan yeni bir kıyafet verir. Wakanda dışında çalışmış Nakia ise elindeki imkânları ülke sınırlarının ötesinde de kullanmasını ister.",
-    "Londra’daki bir müzede [[@erik-killmonger|Erik Killmonger]], [[eyes-of-wakanda|Wakandalı iki ajanın yıllar önce Etiyopya’da bıraktığı baltayı]] tanır. Ulysses Klaue’yle birlikte baltayı çalar. Sonra Klaue’yi öldürür ve cesedini Wakanda’ya götürür. Kralın karşısında soyunu açıklar. O, T’Chaka’nın Oakland’da öldürdüğü N’Jobu’nun oğludur.",
-    "Erik, T’Challa’yı düelloda yenip şelaleden aşağı atar. Tahta geçer geçmez Wakanda’nın silahlarını dünyanın dört bir yanındaki ajanlarına göndermelerini emreder. Black Panther’a gücünü veren kalp biçimindeki otları da yaktırır. Nakia son anda birini kurtarır.",
-    "Bir Jabari balıkçısı T’Challa’yı nehir kıyısında bulmuştur. M’Baku onu dağlarda, karın altında hayatta tutar. Nakia’nın kurtardığı otla gücünü geri kazanan T’Challa, sevkiyatı durdurmak için başkente döner. Dövüşte ağır yaralanan Erik’i gün batımını seyretmeye götürür. Babasının anlattığı manzarayı Erik ilk kez görür. T’Challa onu iyileştirebileceklerini söyler. Erik göğsündeki bıçağı kendi eliyle çıkarır.",
-    "T’Challa, Shuri’yi Oakland’a götürür. N’Jobu’nun öldüğü binayı satın almıştır. Nakia ile Shuri burada bir yardım merkezi açacaktır. Sokakta top oynayan çocuklardan biri, apartmanın yanına inen geminin çevresinde dolaşır. Birkaç adım ötedeki T’Challa’ya başını kaldırır ve kim olduğunu sorar.",
-    "Sonra T’Challa, Birleşmiş Milletler’de Wakanda’nın kapılarını dünyaya açacağını duyurur. Wakanda’da bir köyde Shuri suyun kenarına indiğinde [[civil-war|Wakanda’da uyutulmayı seçen Bucky]] ayağa kalkar. Çocuklar ona White Wolf diye seslenir."
+    "1992’de Wakanda Kralı [[@tchaka|T’Chaka]], Oakland’da yaşayan kardeşi N’Jobu’nun ülkeden vibranyum çalınmasına yardım ettiğini öğrenir. O gece N’Jobu ölür. Küçük oğlu Amerika’da kalır.",
+    "Yıllar sonra [[@tchalla|T’Challa]], [[civil-war|babasının Viyana’da öldürülmesinin]] ardından Wakanda’ya döner. Düelloda [[@mbaku|M’Baku]]’yu yenerek tahta çıkar. Kardeşi [[@shuri|Shuri]] ona yeni bir Black Panther kostümü tasarlar. Wakandalı casus [[@nakia|Nakia]] ise ülkenin imkânlarıyla sınırlarının dışındaki insanlara da yardım etmek ister.",
+    "Londra’da [[@erik-killmonger|Erik Killmonger]] ve kaçakçı [[@klaue|Ulysses Klaue]], bir müzeden [[eyes-of-wakanda|Wakandalı ajanların Etiyopya’da bıraktığı baltayı]] çalar. Erik, Klaue’yi öldürüp cesedini Wakanda’ya getirir. Yıllar önce T’Chaka’nın öldürdüğü N’Jobu’nun oğlu olduğunu açıklar. Kuzeni T’Challa’ya meydan okur.",
+    "Erik düelloyu kazanır ve T’Challa’yı şelaleden aşağı atar. Baskı gören siyahların ayaklanmasını desteklemek için dünyanın dört bir yanına silah göndermeye başlar. Black Panther’a gücünü veren bitkileri yaktırır.",
+    "M’Baku’nun adamları T’Challa’yı sağ bulur. Nakia’nın kurtardığı son bitkiyle gücünü geri kazanan T’Challa sevkiyatı durdurur. Çatışmada ağır yaralanan Erik tedaviyi reddeder ve ölür.",
+    "T’Challa, Oakland’da bir yardım merkezi kurar. BM’de Wakanda’nın bilgisini dünyayla paylaşacağını duyurur. Wakanda’da tedavi gören [[@bucky-barnes-winter|Bucky Barnes]] da uyanır. Köydeki çocuklar ona White Wolf der."
   ],
   "coverAlt": "T’Challa, Black Panther zırhıyla Wakanda’da kollarını açıyor.",
   "sceneAlt": "Nakia ile T’Challa, Wakanda’da gün ışığında konuşuyor.",
@@ -20,15 +19,35 @@
   "notes": {
     "tchalla": {
       "name": "T’Challa",
-      "text": "Wakanda’yı Black Panther olarak koruyan prens, babası T’Chaka’nın ölümünün ardından tahta çıkmak üzere ülkesine döner."
+      "text": "Wakanda’nın koruyucusu Black Panther. Kral olabilmek için kabilelerin çıkardığı rakiplerle güçlerinden vazgeçerek dövüşmesi gerekiyor."
+    },
+    "mbaku": {
+      "name": "M’Baku",
+      "text": "Dağlarda yaşayan Jabari kabilesinin lideri. Kraliyet ailesinin teknolojiyi kullanma biçimine karşı çıkıyor."
     },
     "shuri": {
       "name": "Shuri",
-      "text": "T’Challa’nın kardeşi ve Wakanda laboratuvarının mucidi. Vibranyumla yeni araçlar, zırhlar ve tıbbi aygıtlar yapıyor."
+      "text": "Wakanda’nın teknoloji laboratuvarını yönetiyor. Yeni kostüm darbelerin enerjisini depolayıp geri verebiliyor."
+    },
+    "nakia": {
+      "name": "Nakia",
+      "text": "T’Challa’nın eski sevgilisi. Wakanda dışında gizli görevlerde çalışırken kaçırılan kadınların kurtarılmasına yardım ediyor."
     },
     "erik-killmonger": {
       "name": "Erik Killmonger",
-      "text": "Oakland’da Erik Stevens adıyla büyüyen eski asker. Wakanda’yla bağı, babasından bildiği bir hikâyeye dayanıyor."
+      "text": "Oakland’da yetişen eski Amerikan özel kuvvetler askeri. Killmonger lakabını orduda aldı."
+    },
+    "klaue": {
+      "name": "Ulysses Klaue",
+      "text": "Wakanda’dan çaldığı vibranyumu yıllar sonra Ultron’a sattı. Pazarlık sırasında bir kolunu kaybetti."
+    },
+    "tchaka": {
+      "name": "T’Chaka",
+      "text": "T’Challa’nın babası ve Wakanda’nın o dönemki Black Panther’ı. Kardeşi N’Jobu’yu ABD’ye gizli görevle gönderdi."
+    },
+    "bucky-barnes-winter": {
+      "name": "Bucky Barnes",
+      "text": "T’Challa, Bucky’nin Viyana’daki saldırıda suçsuz olduğunu öğrenince ona Wakanda’da sığınma hakkı verdi."
     }
   }
 }
