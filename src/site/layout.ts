@@ -7,7 +7,7 @@ import { icon } from './icons.js';
 
 export const brand = { lead: 'The Road to', name: 'Doomsday' };
 const siteTitle = `${brand.lead} ${brand.name}`;
-const origin = 'https://doomsday.fatihguzel.dev';
+export const origin = 'https://doomsday.fatihguzel.dev';
 const shareImage = `${origin}/og.png`;
 const github = 'https://github.com/fatihguzeldev/doomsday';
 

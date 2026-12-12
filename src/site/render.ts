@@ -1,9 +1,32 @@
 import { catalog, locales } from '../content/catalog.js';
 import { type World, worlds } from '../content/events.js';
 import { storyPage } from './story.js';
-import { missingPage } from './layout.js';
+import { missingPage, origin } from './layout.js';
 import { escape, plainText } from '../text.js';
 import { timeline } from './timeline.js';
+
+function sitemap(routes: Map<string, Map<string, string>>) {
+  const urls = [];
+  for (const [route, translations] of routes) {
+    const links = [...translations, ['x-default', origin + '/' + route]]
+      .map(
+        ([lang, href]) =>
+          `    <xhtml:link rel="alternate" hreflang="${lang}" href="${escape(href)}"/>`,
+      )
+      .join('\n');
+    for (const url of translations.values()) {
+      urls.push(`  <url>
+    <loc>${escape(url)}</loc>
+${links}
+  </url>`);
+    }
+  }
+  return `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+${urls.join('\n')}
+</urlset>
+`;
+}
 
 export function renderSite() {
   const models = locales.map(catalog);
@@ -11,18 +34,28 @@ export function renderSite() {
   if (!turkish) throw new Error('Legacy event URLs require the Turkish catalog');
 
   const files = new Map<string, string>();
+  const routes = new Map<string, Map<string, string>>();
   for (const model of models) {
     const base = model.base.slice(1);
-    files.set(base + 'index.html', timeline(model));
+    function addPage(route: string, html: string, lang = model.code) {
+      files.set(base + route + 'index.html', html);
+      // Partial translations can display English fallback stories at local URLs.
+      if (lang !== model.code) return;
+      const translations = routes.get(route) ?? new Map<string, string>();
+      translations.set(lang, origin + model.base + route);
+      routes.set(route, translations);
+    }
+
+    addPage('', timeline(model));
     files.set(base + '404.html', missingPage(model));
 
     for (const world of Object.keys(worlds) as World[]) {
-      files.set(`${base}universes/${worlds[world].path}/index.html`, timeline(model, world));
+      addPage(`universes/${worlds[world].path}/`, timeline(model, world));
     }
 
     const search = [];
     for (const entry of model.entries.values()) {
-      files.set(`${base}events/${entry.id}/index.html`, storyPage(model, entry));
+      addPage(`events/${entry.id}/`, storyPage(model, entry), entry.lang);
       search.push({
         id: entry.id,
         title: entry.title,
@@ -38,6 +71,8 @@ export function renderSite() {
     }
     files.set(base + 'search.json', JSON.stringify(search));
   }
+  files.set('sitemap.xml', sitemap(routes));
+  files.set('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${origin}/sitemap.xml\n`);
 
   for (const { id, title } of turkish.entries.values()) {
     const url = `${turkish.base}events/${id}/`;
