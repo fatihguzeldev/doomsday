@@ -1,13 +1,11 @@
 {
   "title": "Wonder Man",
   "period": "After the Blip · Hollywood",
-  "summary": "Simon wants to play the superhero he loved as a kid. Trevor has his own reasons for taking an audition.",
+  "summary": "Simon Williams hides his superpowers to land the lead in a remake of his childhood favorite, Wonder Man.",
   "story": [
-    "A young [[@simon-williams|Simon]] eats fries outside a burger joint with his dad. They’ve just seen Wonder Man. His dad remembers the glasses and the suit, but what he wants to talk about is Simon’s school play. His son was genuinely good in it. Years later, Simon auditions for a remake of the movie they went to see.",
-    "[[@trevor-slattery|Trevor Slattery]] is there. After his time as [[iron-man-3|the fake Mandarin]], Trevor could use a decent part. They rehearse and get cast in the same film. Before shooting, the powers Simon has been hiding catch the attention of Damage Control. The agency leans on Trevor for information about him.",
-    "Finding out what Trevor did makes Simon lose control of his powers. The blast tears up the set. Trevor calls and tells him to stay with the film. Then he turns on a camera and takes the blame. Damage Control takes him away. When filming resumes, the director gives Simon the glasses from the movie he saw as a kid. Where Trevor would have stood, Simon plays to a tennis ball.",
-    "At the premiere, Simon’s mother can’t take her eyes off the screen. His brother Eric quietly wipes his eyes. Outside, his agent tells him he can choose whatever role he wants after this. Simon wants to find Trevor.",
-    "With help from an employee, he gets into Damage Control’s facility out in the desert. Trevor recognizes him through the bars. Simon tears them away and reaches for his friend. Energy gathers around them. A moment later the two of them are high above the desert, out of the guards’ reach."
+    "Hollywood’s Doorman Clause bars actors with superpowers from appearing in movies. [[@simon-williams|Simon Williams]] keeps his abilities secret. At an audition for Wonder Man, he meets [[@trevor-slattery|Trevor Slattery]], the British actor who [[iron-man-3|played the Mandarin]]. They rehearse together and both get parts.",
+    "[[@agent-cleary|Agent Cleary]] of [[@damage-control|Damage Control]] pressures Trevor into reporting on Simon. When Simon finds out, he loses control of his powers and wrecks the set. Trevor takes responsibility for the explosion and is arrested.",
+    "Simon finishes the movie. After the premiere, he befriends a guard at the facility holding Trevor and gets inside. Simon tears the bars off the cell and flies Trevor out of the prison."
   ],
   "coverAlt": "Simon Williams and Trevor Slattery talk face to face in Wonder Man.",
   "sceneAlt": "Simon Williams walks past Grauman’s Chinese Theatre in Hollywood.",
@@ -18,11 +16,19 @@
   "notes": {
     "simon-williams": {
       "name": "Simon Williams",
-      "text": "A Hollywood actor trying to work his way up through little parts. He keeps his powers off the set."
+      "text": "A Los Angeles actor who can generate ionic energy. Trouble controlling his powers has already cost him work."
     },
     "trevor-slattery": {
       "name": "Trevor Slattery",
-      "text": "The English actor who once played a false Mandarin. He’s after a role opposite Wonder Man in the new film."
+      "text": "An actor jailed for impersonating the Mandarin for Aldrich Killian. He later escaped Wenwu’s compound with Shang-Chi."
+    },
+    "agent-cleary": {
+      "name": "P. Cleary",
+      "text": "The federal agent who questioned Peter Parker about Mysterio’s death."
+    },
+    "damage-control": {
+      "name": "Department of Damage Control",
+      "text": "The agency that handled cleanup after the Battle of New York now investigates people with enhanced abilities."
     }
   }
 }
