@@ -1,16 +1,32 @@
 {
   "title": "The Incredible Hulk",
   "period": "2010",
-  "summary": "As Bruce Banner looks for a cure, Emil Blonsky uses Banner’s blood to become the Abomination and attacks Harlem.",
+  "summary": "A drop of blood in a bottle gives away the location of a man who has stayed hidden for years.",
   "story": [
-    "After [[#scene|an experiment with gamma radiation]], scientist Bruce Banner starts turning into the Hulk whenever his heart rate rises. He was working for General Thaddeus Ross, who finds him after an accident at the factory where he is hiding in Brazil. Ross sends soldier Emil Blonsky to bring Banner back and gives him an experimental super-soldier serum.",
-    "Bruce reunites with Betty Ross and turns to scientist Samuel Sterns for help suppressing his transformations. Sterns has produced more of Bruce’s blood for his research. Blonsky demands a dose and emerges in Harlem as the Abomination. The Hulk stops him. During the fighting, a drop of Banner’s blood lands in an open wound on Sterns’s head.",
-    "Bruce goes back into hiding, but he can now turn into the Hulk on purpose. That control helps him fight alongside the Avengers in New York. Ross will later stand in the team’s way with [[civil-war|the Sokovia Accords]]. After years in captivity, Sterns returns to face Sam Wilson in [[brave-new-world|Brave New World]]."
+    "On a bottling line in Rio de Janeiro, [[@bruce-banner|Bruce Banner]] cuts his finger. He stops the line and wipes away the blood. A drop has already landed inside a bottle. It makes it to the United States. When the man who drinks it gets sick, General Ross finally has a lead on the man he’s spent years trying to find.",
+    "Ross sends [[@emil-blonsky|Emil Blonsky]] and a team of soldiers. Bruce tries to flee without letting his heart rate climb. A gamma radiation experiment left him liable to transform whenever his pulse races. The soldiers corner him. After seeing what comes out of the factory, Blonsky wants the Hulk’s strength for himself. He starts with an experimental serum from Ross.",
+    "Back in the United States, Bruce reunites with [[@betty-ross|Betty Ross]], the daughter of the general who is hunting him. She helps him reach Samuel Sterns, a scientist he believes can help him. Sterns has made more of the blood sample Bruce sent him. When soldiers take Bruce away, Blonsky stays behind and demands a dose.",
+    "The Abomination bursts onto a Harlem street, throwing cars and sending people running. Bruce jumps out of a helicopter with Betty still aboard and risks the transformation. The Hulk pins the Abomination down with a chain. He’s about to strangle him when he hears Betty and lets go. Nobody notices Banner’s blood drip into the wound on Sterns’s head.",
+    "Alone in a remote cabin, Bruce steadies his breathing. His eyes turn green. This time he smiles. After the fight in New York, we find Ross at a bar, where Tony Stark comes in to talk to him about a team that’s being put together."
   ],
   "coverAlt": "The Hulk amid flames during his fight with the Abomination in New York.",
   "sceneAlt": "Bruce Banner sits on a platform beneath a gamma-ray machine in the laboratory.",
   "sourceLabels": [
     "Disney+ · Marvel film guide",
     "Marvel · The stories of Ross and Samuel Sterns"
-  ]
+  ],
+  "notes": {
+    "bruce-banner": {
+      "name": "Bruce Banner",
+      "text": "A gamma radiation experiment changed what happens to Banner when his heart races. He has been living under an assumed identity."
+    },
+    "emil-blonsky": {
+      "name": "Emil Blonsky",
+      "text": "An experienced soldier Ross sends after Banner. Once he sees the Hulk’s strength, he wants to be able to match it."
+    },
+    "betty-ross": {
+      "name": "Betty Ross",
+      "text": "A scientist and Bruce’s former partner. Her father is the general sending soldiers after him."
+    }
+  }
 }

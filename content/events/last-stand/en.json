@@ -1,14 +1,33 @@
 {
   "title": "X-Men: The Last Stand",
   "period": "Original timeline, after X2",
-  "summary": "A new treatment can remove mutant powers. When Jean returns as Phoenix, Logan has to kill her to save the others.",
+  "summary": "While a new treatment offers mutants a choice about their powers, Scott returns alone to the lake where he lost Jean.",
   "story": [
-    "[[#scene|Beast]] first learns about the mutant cure through his work in government. For Rogue, it offers a chance to touch someone without hurting them. Magneto sees a weapon and prepares to attack Alcatraz.",
-    "Jean survived [[x2|Alkali Lake]], but she can’t control the part of herself called Phoenix. Scott and Charles die. With no one else able to get close, Logan reaches her and kills her. A scene in the credits suggests that Charles’s consciousness has survived in another body. [[the-wolverine|The Wolverine]] picks up with Logan still grieving Jean."
+    "At [[x2|Alkali Lake]], Scott sees [[@jean-grey|Jean]] again. When she asks him to take off his glasses, she holds back the beam from his eyes. By the time Logan and Storm reach the lake, Scott is gone. Jean is lying on the ground.",
+    "In Washington, the official for mutant affairs, [[@hank-mccoy|Hank McCoy]], is invited to a laboratory. A child comes near, and the blue fur on Hank’s arm recedes. The boy’s ability has been turned into a treatment that can remove mutant powers. When Rogue hears about it, she thinks about what it would be like to touch someone.",
+    "Magneto is sure the people making the treatment will use it by force. At Jean’s old house, he and Charles both try to get through to her. The power Charles has kept shut away in her mind for years comes out. With the house breaking apart around them, Charles vanishes in front of Jean.",
+    "The treatment comes from Alcatraz, so Magneto pulls the Golden Gate Bridge from its foundations to reach the island. The X-Men meet him there. Hank injects Magneto with the cure. Just when they think the fighting is over, Jean begins to tear apart the people and buildings around her.",
+    "[[@logan|Logan]] walks toward her as his skin breaks open and heals. Jean comes back to herself for a moment and asks him to stop her. Logan lets out his claws. She dies in his arms.",
+    "Back at the school, Rogue has taken the cure. She takes Bobby’s hand in her own without a glove. Magneto sits alone at a chessboard in the park. He lifts his hand toward one of the metal pieces. It moves, just a little.",
+    "Later, in the scene after the credits, a patient opens his eyes in a room with Moira. He speaks and she recognizes Charles’s voice."
   ],
   "coverAlt": "The cast of X-Men: The Last Stand in the studio’s promotional artwork.",
   "sceneAlt": "Hank McCoy, also known as Beast, listens during a government meeting.",
   "sourceLabels": [
     "20th Century Studios · X-Men: The Last Stand"
-  ]
+  ],
+  "notes": {
+    "jean-grey": {
+      "name": "Jean Grey",
+      "text": "Jean disappears saving her friends at Alkali Lake. She appears to Scott when he returns there. A part of her power has been held in check since childhood."
+    },
+    "hank-mccoy": {
+      "name": "Hank McCoy",
+      "text": "Also known as Beast, Hank handles relations between mutants and the government. The job takes him to the laboratory developing the cure."
+    },
+    "logan": {
+      "name": "Logan",
+      "text": "Logan heals almost as quickly as he’s injured. He’s one of the few people close to Jean and waits for her in the school infirmary."
+    }
+  }
 }

@@ -1,16 +1,28 @@
 {
   "title": "Iron Man 2",
   "period": "2010",
-  "summary": "As the reactor keeping him alive poisons him, Tony Stark faces an army of armored drones built by Ivan Vanko and Justin Hammer.",
+  "summary": "Everyone wants Iron Man’s armor. Tony is keeping a problem with its power source to himself.",
   "story": [
-    "Washington pressures Tony to turn the Iron Man suit over to the military. The palladium in his chest reactor is also poisoning him. Ivan Vanko knows his father once worked with Howard Stark and builds a weapon using the same technology. After Vanko attacks Tony in Monaco, rival arms manufacturer Justin Hammer hires him to develop military drones.",
-    "Tony creates a new element from a design hidden in a model of Howard’s old expo. Pepper takes over the company, and Tony’s new assistant Natalie turns out to be [[#scene|Natasha Romanoff]], an agent of S.H.I.E.L.D. Rhodey takes one of Stark’s suits and becomes War Machine. Natasha gets into the drones’ systems while Tony and Rhodey stop Vanko.",
-    "Fury brings Tony into the Avengers Initiative as a consultant. Phil Coulson leaves to investigate an object that has fallen from the sky in New Mexico. The hammer he finds in the desert during the credits belongs to [[thor|Thor]]. Bruce Banner’s crisis in Harlem takes place around the same time. Fury tracks all three cases in the days before he brings the first team together."
+    "Tony Stark refuses to turn over the armor to the military at a Senate hearing. In front of the cameras, he seems to be enjoying himself. In private, he checks how much poison is in his blood. The palladium in the reactor he built [[iron-man|to stay alive in the cave]] leaks into his body a little more every time he uses it.",
+    "In Monaco, Tony takes the wheel of a race car. Ivan Vanko walks onto the track and tears the car apart with electrified whips. Tony has to reach the suit Pepper and Happy bring him in a case. Vanko has a reactor in his chest much like Tony’s. His father worked on the technology with Howard Stark. When Justin Hammer gets Vanko out of prison, he hopes to sell it to the military.",
+    "Tony puts Pepper in charge of the company. His friend [[@james-rhodes|James Rhodes]] puts on a silver suit to stop him when he gets out of hand in his armor at a birthday party. Rhodey leaves with the suit. When Fury comes to speak to Tony, Tony’s new assistant Natalie is there. That’s when he learns [[@natasha-romanoff|Natasha Romanoff]] has been watching him for S.H.I.E.L.D.",
+    "Among the things Fury brings are old recordings of Tony’s father. Looking at Howard’s model of the Stark Expo, Tony sees the design for an element hidden in the grounds. He knocks holes through the workshop walls to build the equipment he needs. The element he makes replaces the palladium in his chest.",
+    "At the Expo, Vanko takes control of Hammer’s drones and turns Rhodey’s suit against Tony. Natasha reaches the controls and frees Rhodey to fight alongside his friend. They make it out through the wreckage. After the credits, Phil Coulson reaches the edge of a crater in New Mexico. A hammer is sitting in the dirt."
   ],
   "coverAlt": "Tony Stark faces James Rhodes, who is wearing a silver suit of armor.",
   "sceneAlt": "Natasha Romanoff crouches on the floor in her black suit.",
   "sourceLabels": [
     "Disney+ · MCU film guide",
     "D23 · Thor’s arrival in New Mexico"
-  ]
+  ],
+  "notes": {
+    "james-rhodes": {
+      "name": "James Rhodes",
+      "text": "Tony’s longtime friend and a United States Air Force officer. The military wants the armor for purposes of its own."
+    },
+    "natasha-romanoff": {
+      "name": "Natasha Romanoff",
+      "text": "The S.H.I.E.L.D. agent entered Stark Industries as Natalie Rushman. She’s there to see how Tony might work with a team."
+    }
+  }
 }

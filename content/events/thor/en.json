@@ -1,16 +1,32 @@
 {
   "title": "Thor",
   "period": "2010",
-  "summary": "Banished to Earth, Thor earns back his powers while Loki learns where he came from and takes the throne in Asgard.",
+  "summary": "After Thor is banished to Earth, a team of scientists in New Mexico tries to make sense of the man who fell from the sky.",
   "story": [
-    "On the verge of taking the throne, Thor defies Odin by going to the land of the Frost Giants, putting a fragile peace at risk. Odin strips Thor of his powers and banishes him to Earth. He casts a spell on Mjölnir so that only someone worthy can lift it. In New Mexico, astrophysicist [[#scene|Jane Foster]], Darcy Lewis and Erik Selvig cross paths with Thor.",
-    "Loki learns he was a Frost Giant child Odin took in during the war. When Odin falls into a deep sleep, Loki assumes power and sends the Destroyer after Thor. Thor puts his life on the line to protect the townspeople, and Mjölnir returns to him. He rushes back to Asgard and breaks the Bifröst while Loki is using it to destroy Jotunheim.",
-    "Destroying the bridge separates Thor from Jane, and Loki falls into the void. After the credits, Nick Fury shows Erik Selvig the Tesseract at a S.H.I.E.L.D. facility. Loki appears in Selvig’s reflection, the first hint that he survived and already has his eye on the cube. The next time the brothers meet, [[avengers|the Avengers assemble]]."
+    "Watching the sky at night in New Mexico, [[@jane-foster|Jane Foster]] drives her van into a storm of lights to get a reading. The van hits a man. As soon as he can speak, he demands that someone call Odin. Jane came out to find the source of the lights. Now there’s a man lying in the road.",
+    "A little earlier in Asgard, [[@thor|Thor]] is about to take the throne. Frost Giants break into the palace. Thor defies his father and goes to Jotunheim, where he starts a fight that breaks the peace with its people. Odin brings him home, strips him of his powers and sends him to Earth. Mjölnir lands in the desert. When Thor reaches it, he can’t move it an inch.",
+    "In Asgard, Odin tells [[@loki|Loki]] he found him during the war, the infant son of a Frost Giant. When Odin falls into a deep sleep, Loki takes the throne. He visits Thor on Earth and tells him their father is dead. That night by the fire, Thor draws a tree in Jane’s notebook. Its branches connect the Nine Realms. Earth is one of them. Asgard is another.",
+    "Loki sends the Destroyer into town. Thor sees people running and steps in its path without his hammer. The blow knocks him down. Mjölnir rises from the desert and flies into his hand. With his powers back, Thor returns to Asgard and breaks the Bifröst that Loki has aimed at Jotunheim. Odin catches Thor as he falls. Loki lets himself drop.",
+    "With the bridge gone, Thor’s way back to Jane is gone with it. Jane keeps studying the sky. After the credits, Fury opens a case to show Erik Selvig a blue cube. In the glass, there’s another face beside Selvig’s. Loki is watching."
   ],
   "coverAlt": "Thor and his father Odin face each other in Asgard.",
   "sceneAlt": "Jane Foster and Thor talk beside a fire in New Mexico.",
   "sourceLabels": [
     "D23 · Loki on Asgard and Earth",
     "D23 · The Tesseract in the credits"
-  ]
+  ],
+  "notes": {
+    "jane-foster": {
+      "name": "Jane Foster",
+      "text": "An astrophysicist studying unusual activity in the skies over New Mexico, she goes out to measure the lights herself."
+    },
+    "thor": {
+      "name": "Thor",
+      "text": "Odin’s son and heir to the throne of Asgard. He carries the hammer Mjölnir into battle."
+    },
+    "loki": {
+      "name": "Loki",
+      "text": "Thor’s brother grew up in Odin’s household and has ideas of his own about how Asgard should be ruled."
+    }
+  }
 }

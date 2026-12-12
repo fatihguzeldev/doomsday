@@ -1,14 +1,35 @@
 {
   "title": "X-Men",
   "period": "Original timeline, present day",
-  "summary": "Logan and Rogue find refuge at Xavier’s school just as Magneto sets a plan in motion to stop mutant registration.",
+  "summary": "In the middle of winter, a runaway named Rogue crosses paths with Logan. The school that takes them in has problems of its own.",
   "story": [
-    "Rogue runs away from home after discovering that her touch drains people’s life and powers. She meets Logan, who has lost most of his memories. Both find a place at Xavier’s school, where Cyclops, Jean and Storm have a life outside the classrooms as the X-Men.",
-    "Magneto wants to answer the demand for mutant registration by turning world leaders into mutants themselves. He needs Rogue to power the machine, and Xavier’s students go after her. [[#scene|Charles and Erik]] [[first-class|once fought side by side]]. Here, their belief that they’re protecting the same people is exactly what brings them into conflict."
+    "A boy kisses Rogue. A moment later, he’s on the floor. When [[@rogue|Rogue]] runs away, she still doesn’t know what she’s done. In a bar in Canada, she finds [[@logan|Logan]] making money in a cage fight. She hides in his truck and, once he spots her, talks her way into a ride.",
+    "A tree comes down across the snowy road. Sabretooth attacks them, and Cyclops and Storm drive him off. Logan wakes up in a school infirmary. Children are going to class in the halls. [[@charles-xavier|Charles Xavier]] tells him there’s a place here for both him and Rogue. Logan still has his claws, and very little memory of [[origins-wolverine|where they came from]].",
+    "In Washington, Senator Kelly argues that mutants should be registered. [[@erik-lehnsherr|Magneto]] abducts him and tests a machine that turns humans into mutants. Kelly escapes and makes it to the school, but the changes to his body kill him.",
+    "Magneto plans to do the same thing to the world leaders gathering in New York. The machine takes too much out of the person who powers it, so he kidnaps Rogue and makes her take his power. At the top of the Statue of Liberty, Jean and Storm get Logan close enough to reach her. Cyclops shoots Magneto, Logan breaks the machine, and then he takes Rogue’s hand. His healing is enough to keep her alive.",
+    "Rogue goes back to school. Logan leaves to look for something of his past. Charles visits an old friend in a prison made of plastic. Once again, there’s a chessboard between them."
   ],
   "coverAlt": "Wolverine, Storm, Magneto and Professor Xavier in promotional artwork for X-Men (2000).",
   "sceneAlt": "Charles Xavier and Magneto face each other across a chessboard in Magneto’s plastic prison.",
   "sourceLabels": [
     "Disney+ · Countdown to Doomsday"
-  ]
+  ],
+  "notes": {
+    "rogue": {
+      "name": "Rogue",
+      "text": "When Rogue touches someone, she draws on their life force and temporarily takes their power if they are a mutant."
+    },
+    "logan": {
+      "name": "Logan",
+      "text": "A fighter with metal claws and the ability to heal. He lives alone in Canada with almost no memory of his past."
+    },
+    "charles-xavier": {
+      "name": "Charles Xavier",
+      "text": "A telepath who runs a school where young mutants can learn to live with their abilities."
+    },
+    "erik-lehnsherr": {
+      "name": "Magneto",
+      "text": "Erik can control metal. He has his own response to the pressure building against mutants in Washington."
+    }
+  }
 }

@@ -1,16 +1,38 @@
 {
   "title": "Eyes of Wakanda",
-  "period": "1260 BCE–1896",
-  "summary": "Over the centuries, Wakanda sends agents abroad to recover the vibranium that has slipped beyond its borders.",
+  "period": "1260 BCE – 1896 CE",
+  "summary": "A ship leaves Crete with a hold full of captives. One of them went to considerable trouble to get aboard.",
   "story": [
-    "Vibranium gives Wakanda technology it keeps hidden from the rest of the world. To protect that secret, the country sends its Hatut Zaraze agents beyond its borders. In the opening episode, former Dora Milaje warrior Noni tracks [[#cover|the Lion]], who has stolen Wakandan technology to build a kingdom of his own.",
-    "Later missions take the agents to Troy and K’un-Lun. In Adwa in 1896, agent Kuda and Prince Tafari are recovering a vibranium axe when a Black Panther from the future intercepts them. She shows them a Wakanda that never opened up to the world and was destroyed before it could call for help.",
-    "Kuda and Tafari put the axe back. More than a century later, it turns up in the London museum that [[black-panther|Killmonger robs]]. The axe carries a policy Wakanda has followed for centuries into the story of the king who finally decides to change it."
+    "Of all the prisoners on the ship leaving Crete, only one knows where it’s headed. Getting caught was [[@noni|Noni]]’s way of getting there.",
+    "The man she’s hunting once served the same king she did. Now he calls himself [[@lion|the Lion]]. He personally trained every agent sent to bring him back. None of them returned. He’s never met Noni.",
+    "Out at sea the ships lock together. Before Noni’s eyes a city takes shape, built with technology stolen from Wakanda. The captives are to be the first subjects of the Lion’s new kingdom.",
+    "Noni sets the captives free. She defeats the Lion in his own stronghold, but he blows the place apart before she can bring him home alive. The stolen technology sinks. Noni returns to Wakanda with one eye and an offer to rejoin the royal guard. Her thoughts are still out at sea.",
+    "Whenever a piece of [[@vibranium|vibranium]] slips across Wakanda’s borders, someone has to go after it. Noni joins the people who do that work. They’re called the Hatut Zaraze.",
+    "Sixty years later, one of them rides through the gates of Troy inside a wooden horse. The Greeks know him as Memnon. His name is B’Kai. After nine years undercover, he’s finally within reach of Helen’s necklace. The one man standing between him and a quiet escape is Achilles, the friend who has fought beside him all those years.",
+    "B’Kai brings the necklace home. He’s had to kill Achilles to do it. Sitting across from a much older Noni, he confesses that after nine years away he feels like a stranger in his own country. He asks to be sent straight back out.",
+    "Centuries later, a statue taken from K’un-Lun brings its guardian all the way to Wakanda. Jorani once found the thief, Basha, half frozen in the snow and nursed him back to health. Now she uses the power of the Iron Fist to prise the vibranium out of the statue. Wakanda keeps the metal. Jorani takes the head of the statue home.",
+    "In Adwa, Ethiopia, in 1896, Prince Tafari is nearly through his first assignment. He has the axe he came for. Kuda, the veteran sent to guide him, is at his side. On the way home a Black Panther stops them with a bewildering request. Put it back.",
+    "She’s the queen of Wakanda, five hundred years from now. She shows them what’s left of her country. Ruins. No one came to their aid when the invasion began. Wakanda kept its secret so well that the rest of the world didn’t even know it was there.",
+    "If they take the axe home, the events that open Wakanda to the world will never happen. Tafari and Kuda turn back. For centuries their people have died to bring this metal home. This time they leave it on foreign soil."
   ],
   "coverAlt": "The Lion sits on a throne with his spear in Eyes of Wakanda.",
   "sceneAlt": "Noni, dressed in white, stands beside the Lion in gold armor.",
   "sourceLabels": [
     "Disney+ · Episode guide",
     "Series creator Todd Harris on the finale"
-  ]
+  ],
+  "notes": {
+    "noni": {
+      "name": "Noni",
+      "text": "A former member of the Dora Milaje, the king’s personal guard. The mission in Crete offers her a way back into their ranks."
+    },
+    "lion": {
+      "name": "The Lion",
+      "text": "His given name is Nkati. Once, he worked abroad as one of the agents entrusted with keeping Wakanda’s secrets."
+    },
+    "vibranium": {
+      "name": "Vibranium",
+      "text": "A metal that absorbs the energy of an impact. Much of Wakanda’s technology depends on it. Even a fragment could lead an outsider back to the source."
+    }
+  }
 }

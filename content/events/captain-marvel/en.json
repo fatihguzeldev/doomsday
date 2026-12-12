@@ -1,16 +1,32 @@
 {
   "title": "Captain Marvel",
   "period": "1989 and 1995",
-  "summary": "Carol Danvers takes back the life the Kree hid from her and leaves Nick Fury with an idea for a team that could defend Earth.",
+  "summary": "A Kree soldier falls to Earth and meets people who lost her years ago.",
   "story": [
-    "Carol serves with the Kree under the name Vers. When a mission takes her to Earth, she meets a young [[#scene|Nick Fury]] and gets in touch with her old friend Maria Rambeau, who helps her piece together her past. In 1989, Carol shot Mar-Vell’s Tesseract-powered engine and absorbed the energy when it exploded. Yon-Rogg took her back to the Kree, who told her who she was supposed to be.",
-    "Carol realizes Talos is trying to find the Skrull families Mar-Vell had protected. She switches sides, breaks the limit the Kree put on her powers and drives off Ronan’s ships. She takes on the task of finding the Skrulls a safe home. Maria’s daughter, Monica, is among the people she says goodbye to before she leaves.",
-    "Fury names his Avengers Initiative after Carol’s call sign. She leaves him a pager to use in an emergency. Years later, he activates it just before he vanishes at the end of [[infinity-war|Infinity War]]. The scene of Carol answering the call plays during this film’s credits, long after the events of 1995."
+    "A woman crashes through the roof of a video store at night. She wears a Kree uniform and calls herself Vers. Moments earlier she was escaping from a Skrull ship. The young S.H.I.E.L.D. agent [[@nick-fury|Nick Fury]] tries to keep up with her, long enough to see that a Skrull can take the face of someone standing right in front of them.",
+    "Their search leads through a military installation to a house in Louisiana. Maria Rambeau opens the door to a friend she lost six years ago. Her daughter Monica brings out the old photographs. Vers recognizes her own face in a pilot’s uniform. The pilot’s name is [[@carol-danvers|Carol Danvers]].",
+    "The Skrull leader [[@talos|Talos]] brings a recording of Carol’s last flight. As she listens, the day comes back to her. Flying with her is Dr. Wendy Lawson, a Kree scientist whose real name is Mar-Vell. She’s built an engine powered by [[first-avenger|the Tesseract]] to get Skrull families away from the war. After the crash, Yon-Rogg kills Mar-Vell. Carol shoots the engine to keep it out of his hands and absorbs the energy of the blast.",
+    "That day, Yon-Rogg took Carol back to the Kree. All this time, Talos’s family has been hiding aboard Mar-Vell’s laboratory in orbit around Earth. When Carol finds them, the Kree are close behind. She tears off the device that limits her powers and intercepts the missiles Ronan’s ships have fired at Earth. She decides to go with the Skrulls to find them a home.",
+    "Before she leaves, Carol gives Fury a pager to use in an emergency. Back at his desk, Fury is working on a proposal for a new team when he notices an old photograph of Carol. Painted on the plane is her call sign. Avenger. Fury renames the proposal “The Avengers Initiative.”"
   ],
   "coverAlt": "Carol Danvers back on Earth in Captain Marvel.",
   "sceneAlt": "A young Nick Fury has small bandages across his eyebrow.",
   "sourceLabels": [
     "D23 · Captain Marvel film guide",
     "D23 · Fury’s call and Carol’s return"
-  ]
+  ],
+  "notes": {
+    "nick-fury": {
+      "name": "Nick Fury",
+      "text": "An agent of S.H.I.E.L.D., which handles secret operations on Earth. His work has yet to take him into space."
+    },
+    "carol-danvers": {
+      "name": "Carol Danvers",
+      "text": "She has fragments of memories from a life as a pilot. The Kree unit she serves with calls her Vers."
+    },
+    "talos": {
+      "name": "Talos",
+      "text": "A Skrull leader. His people can take on someone else’s appearance, allowing him to travel on Earth without giving himself away."
+    }
+  }
 }

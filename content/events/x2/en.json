@@ -1,14 +1,31 @@
 {
   "title": "X2",
   "period": "Original timeline, after X-Men",
-  "summary": "Stryker uses an attack on the president to go after mutantkind. Xavier and Magneto briefly find themselves on the same side.",
+  "summary": "After an attack on the White House, armed men reach Xavier’s school before its students know what’s happened.",
   "story": [
-    "A mind-controlled [[#cover|Nightcrawler attacks the president]]. [[#scene|Stryker]] uses the attack as cover for a raid on Xavier’s school and takes Charles prisoner. He plans to make him use Cerebro to kill every mutant. Logan returns to the place where Stryker ran [[origins-wolverine|Weapon X]].",
-    "Magneto helps rescue Charles, then turns the weapon on humans when he gets the chance. Jean stays behind as a dam gives way, making sure the others can escape. What happens at Alkali Lake sets up [[last-stand|Jean’s return as Phoenix]] and the choice Logan will have to make."
+    "A blue man slips in and out of sight in a White House hallway. By the time the guards catch up, he’s at the president’s desk. A bullet wounds [[@nightcrawler|Nightcrawler]], and he vanishes, leaving a note demanding freedom for mutants.",
+    "Jean and Storm find Nightcrawler in a church. He struggles to remember what took him to the White House. The attack gives [[@william-stryker|Stryker]] permission to go into the school, and his soldiers arrive while Charles is away. Logan runs into the officer while getting children out of the building. Stryker recognizes him at once.",
+    "Stryker runs a facility beneath the dam at Alkali Lake. It’s where he had [[origins-wolverine|adamantium bonded to Logan’s bones]]. Now he puts Charles inside a second Cerebro. His son Jason plants images in Charles’s mind and forces him to search for every mutant on Earth. It was Stryker who sent Nightcrawler after the president. The first attack opened the way for this one.",
+    "With Mystique’s help, Magneto escapes his plastic prison. He enters the facility with the X-Men, then changes the target on Cerebro when they reach Charles. Now it’s the humans whose lives are in danger. Nightcrawler teleports in and carries Charles out. The dam above them is beginning to crack.",
+    "The jet won’t lift. [[@jean-grey|Jean]] steps outside before the others understand what she’s doing. She holds back the water and raises the plane. Then the wall of water comes down over her. After the lake goes still, something like fire passes under its surface."
   ],
   "coverAlt": "Nightcrawler lunges at the president in the opening of X2.",
   "sceneAlt": "William Stryker stands between armed guards in the corridors of his facility.",
   "sourceLabels": [
     "Disney+ · Countdown to Doomsday"
-  ]
+  ],
+  "notes": {
+    "nightcrawler": {
+      "name": "Nightcrawler",
+      "text": "Kurt Wagner can teleport. After the White House attack, he takes refuge in a church and has trouble remembering how it started."
+    },
+    "william-stryker": {
+      "name": "William Stryker",
+      "text": "The officer behind the raid knows Logan from years earlier. He runs a facility that targets mutants."
+    },
+    "jean-grey": {
+      "name": "Jean Grey",
+      "text": "A telepath and telekinetic member of Xavier’s team. She goes with Storm to find Nightcrawler."
+    }
+  }
 }

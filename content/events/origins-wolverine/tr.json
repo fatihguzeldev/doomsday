@@ -1,14 +1,31 @@
 {
   "title": "X-Men Origins: Wolverine",
   "period": "İlk zaman çizgisi, 1970’lerin sonu",
-  "summary": "Stryker, Logan’ın iskeletini adamantiumla kaplar. Daha sonra aynı metalle Logan’ın hafızasını siler.",
+  "summary": "Birlikten ayrılan Logan, kardeşi yeniden karşısına çıkınca Stryker’ın teklifini dinlemek zorunda kalır.",
   "story": [
-    "Logan ve kardeşi [[#cover|Victor Creed]] savaş üstüne savaştan sağ çıkar. Stryker ikisini gizli bir birliğe alır. Logan, ekibin yöntemlerine dayanamayınca ayrılır. Victor’la hesaplaşmak istediğinde Stryker’a geri dönüp [[#scene|Weapon X deneyini]] kabul eder.",
-    "Adamantium Logan’ı durdurmayı çok daha zor hâle getirir. Stryker, aynı metalden yapılmış mermilerle Logan’ı başından vurarak hafızasını siler. [[x-men|Xavier’ın X-Men’i]] yıllar sonra onu hâlâ geçmişini ararken bulur. Filmin Wade Wilson’ı da başka bir yerde karşımıza çıkar. [[deadpool-2|Deadpool 2’nin jeneriğinde]] Wade, geçmişe gidip kendi eski sinema hikâyesine müdahale eder."
+    "James, çocukluğunda bir gece kendisini büyüten adamın vurulduğunu görür. Tetiği çeken Thomas Logan’dır. James’in ellerinden kemik pençeler çıkar ve çocuk bunları Thomas’a saplar. Thomas ölmeden önce James’e öz babasının kendisi olduğunu söyler. James evden kaçarken Thomas’ın öteki oğlu [[@victor-creed|Victor]] da onunla gider. Yıllar boyunca aynı savaşlara girerler. Yaraları öyle hızlı kapanır ki savaşlar sona erdiğinde ikisi de hâlâ ayaktadır.",
+    "Yıllar sonra bir idam mangasının karşısından da sağ çıkınca [[@stryker-young|William Stryker]] onlara iş verir. Birlikte gittikleri bir görevde siviller öldürülür. [[@logan|Logan]] silah arkadaşlarını orada bırakır ve Kanada’da Kayla’yla daha sakin bir hayat kurar.",
+    "Victor eski ekibin üyelerini öldürmeye başlar. Logan, Kayla’yı kanlar içinde bulunca Victor’un peşine düşer ve ona yenilir. Stryker, yeniden karşılaştıklarında kazanabilmesi için Logan’a bir yol gösterir. Vücudu işlemi kaldırırsa kemiklerini adamantiumla kaplayacaktır. Logan su dolu tanka kendi isteğiyle girer.",
+    "Tankta kalbi durur. Sonra yeniden atar. Logan kendine gelirken Stryker’ın hafızasını sildirmek istediğini duyar. Sudan sıçradığında pençeleri artık metaldir. Kaçtığı adamın tesisine döndüğünde Kayla’yı sağ bulur. Stryker, kız kardeşini elinde tutarak onu Logan üzerinde kullanmıştır.",
+    "Stryker, eski ekibinden Wade Wilson’ın bedenini farklı mutant güçlerini bir araya getirdiği bir silaha dönüştürür. Logan ile Victor, reaktörün üstünde ona karşı bir kez daha birlikte savaşır. Stryker bu kez adamantium mermiler kullanır. Logan gözlerini açtığında yarası kapanır. Biraz ötede yatan Kayla’nın kim olduğunu hatırlamaz."
   ],
   "coverAlt": "Victor Creed, Wade Wilson ve Logan, X-Men Origins: Wolverine’in tanıtım görselinde.",
   "sceneAlt": "Logan, adamantium pençelerini çıkararak Weapon X tankından doğruluyor.",
   "sourceLabels": [
     "20th Century Studios • Origins"
-  ]
+  ],
+  "notes": {
+    "victor-creed": {
+      "name": "Victor Creed",
+      "text": "Logan’ın kardeşi. Onun gibi iyileşir, pençeleri vardır ve yıllarca onunla birlikte savaşır."
+    },
+    "logan": {
+      "name": "Logan",
+      "text": "Küçük yaşta ortaya çıkan kemik pençeleri ve iyileşme gücüyle kardeşinin yanında uzun yıllar hayatta kalır."
+    },
+    "stryker-young": {
+      "name": "William Stryker",
+      "text": "Mutantları gizli görevlerde kullanan subay. Logan’ın iyileşme gücü, adamantium deneyini yapılabilir kılar."
+    }
+  }
 }

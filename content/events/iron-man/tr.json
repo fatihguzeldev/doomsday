@@ -1,16 +1,28 @@
 {
   "title": "Iron Man",
   "period": "2008",
-  "summary": "Kendi şirketinin silahıyla yaralanan Tony Stark, kaçmak için ilk zırhını yapar ve dönüşte silah üretimini durdurur.",
+  "summary": "Kendi imzasını taşıyan bir silahla vurulan Tony Stark, bir mağarada hayatta kalmak için eline verilen parçaları kullanır.",
   "story": [
-    "Tony Stark, Afganistan’da bir silah tanıtımından dönerken vurulur ve On Yüzük tarafından kaçırılır. Doktor Ho Yinsen göğsündeki şarapnelin kalbine ulaşmasını engeller. İkisi, kendilerinden istenen füzeyi yapmak için verilen parçaları [[#scene|bir enerji kaynağına ve zırha]] dönüştürür. Yinsen, Tony’ye kaçacak zamanı kazandırırken hayatını kaybeder.",
-    "Tony döner dönmez Stark Industries’in silah üretimini durdurur. Ortağı Obadiah Stane’in hem kaçırılmasını ayarladığını hem de mağarada bırakılan zırhı kendi silahına dönüştürdüğünü öğrenir. Pepper, şirketin büyük ark reaktörünü aşırı yükleyerek Stane’i durdurur. Tony daha sonra basının karşısında zırhlı kişinin kendisi olduğunu söyler.",
-    "Jenerik bittiğinde Nick Fury, Tony’nin evinde [[avengers|Avengers Girişimi’ni]] anlatmak için bekliyordur. Tony’nin zırh fikri önce onu mağaradan çıkarır, sonra New York’u kurtarmasına yardım eder. Ultron’u geliştirirken bütün gezegeni korumak ister. [[endgame|Endgame’de]] aynı teknoloji Tony’nin Sonsuzluk Taşları’nı taşımasını sağlar."
+    "Askerler Afganistan’da zırhlı araçta [[@tony-stark|Tony Stark]]’la fotoğraf çektirir. Az önce onun yeni füzesinin tanıtımını izlemişlerdir. Konvoy vurulunca Tony araçtan çıkıp siper arar. Toprağa bir mühimmat düşer. Patlamadan önce üstündeki Stark Industries yazısını okuyacak kadar vakti vardır.",
+    "Mağarada uyandığında göğsünden bir araba aküsüne kablo uzanır. [[@ho-yinsen|Ho Yinsen]], şarapnelin kalbe ulaşmasını mıknatısla önler. On Yüzük, Tony’ye bir füze yaptırmayı planlar. İkisi, verilen parçalarla önce akünün yerini alacak küçük bir arc reactor, sonra metal bir zırh yapar. Zırh çalışana dek Yinsen, koridorda bekleyen adamları oyalamaya gider. Tony mağaradan tek başına çıkar.",
+    "Eve dönünce daha üzerindeki yol yorgunluğu geçmeden gazetecilerin karşısına oturur. Şirketin silah üretimini durduracağını söyler. Sonra atölyesine kapanıp mağaradaki zırhı geliştirir. İlk uçuş denemelerinde kendi evinin duvarlarına çarpacak kadar acemidir. Yine de yeniden dener ve bir süre sonra onu kaçıranların elindeki silahları sökmek için Afganistan’a döner.",
+    "Pepper, Obadiah Stane’in dosyalarında Tony’nin kaçırılmasına dair kaydı bulur. Şirket ortağı, mağarada kalan zırhı da kendine silah yapmıştır. Tony’nin göğsündeki yeni reaktörü alınca Tony, Pepper’ın sakladığı ilk reaktörle ayağa kalkar. Çatıda çarpışırlarken Pepper şirketin büyük reaktörünü aşırı yükler. Stane yanan düzeneğin içine düşer.",
+    "Basın toplantısında Tony’ye okuyacağı bir açıklama verilir. Bir süre kâğıda bakar, sonra gazetecilerin önünde zırhlı adamın kendisi olduğunu söyler. Daha sonra eve döndüğünde karanlıkta bir adamın onu beklediğini görür. Nick Fury, Avengers Girişimi hakkında konuşmaya gelmiştir."
   ],
   "coverAlt": "Tony Stark atölyesinde avucuna taktığı itici sistemi deniyor.",
   "sceneAlt": "Ho Yinsen, Tony Stark’ın ilk zırhını giymesine yardım ediyor.",
   "sourceLabels": [
     "Disney+, Marvel filmleri ve Iron Man",
     "D23, Tony’nin kaçırılması ve On Yüzük"
-  ]
+  ],
+  "notes": {
+    "tony-stark": {
+      "name": "Tony Stark",
+      "text": "Howard Stark’ın oğlu ve Stark Industries’in başındaki mucit. Afganistan’a şirketinin yeni füzesini tanıtmak için gelir."
+    },
+    "ho-yinsen": {
+      "name": "Ho Yinsen",
+      "text": "Tony’yle aynı mağarada tutsak edilen doktor. Göğsündeki şarapnelin kalbine ulaşmasını engeller."
+    }
+  }
 }

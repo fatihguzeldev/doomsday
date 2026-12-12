@@ -1,16 +1,38 @@
 {
   "title": "Eyes of Wakanda",
-  "period": "MÖ 1260–1896",
-  "summary": "Wakanda’nın gizli ajanları, yüzyıllar boyunca ülke dışına çıkan vibranyumu geri toplamaya çalışır.",
+  "period": "MÖ 1260 – MS 1896",
+  "summary": "Girit’te bir gemi dolusu esir denize açılır. İçlerinden biri bu gemiye binebilmek için kendini yakalatmıştır.",
   "story": [
-    "Vibranyum, Wakanda’ya dünyanın geri kalanından sakladığı bir teknoloji sağlıyor. Ülke bu sırrı korumak için Hatut Zaraze adlı ajanlarını sınırlarının ötesine gönderiyor. İlk bölümde eski Dora Milaje üyesi [[#scene|Noni]], Wakanda’dan çaldığı teknolojiyle kendi krallığını kurmak isteyen [[#cover|Lion’ın]] peşine düşüyor.",
-    "Diğer görevler Truva’ya ve K’un-Lun’a uzanıyor. 1896’da, Adwa’da ajan Kuda ile Prens Tafari bir vibranyum baltasını geri alırken gelecekten gelen bir Black Panther yollarını kesiyor. Onlara, Wakanda’nın dünyaya hiç açılmadığı ve yardım isteyemeden yıkıma uğradığı bir gelecek gösteriyor.",
-    "Kuda ile Tafari baltayı geri bırakıyor. Yüz yılı aşkın süre sonra [[black-panther|Black Panther’da Killmonger]] Londra’daki müzeden aynı baltayı çalıyor. Wakanda’nın yüzyıllardır uyguladığı gizlilik kuralı, T’Challa ülkesini dünyaya açana kadar sürüyor."
+    "Girit kıyılarından ayrılan gemideki esirler arasında, nereye götürüldüğünü bilen tek bir kişi vardır. [[@noni|Noni]] tam da oraya gitmek için kendini yakalatmıştır.",
+    "Peşindeki adam bir zamanlar onunla aynı krala hizmet etmiştir. Şimdi kendine [[@lion|The Lion]] der. Onu yakalamak için gönderilen ajanların hepsini bizzat o yetiştirmiştir. Hiçbiri geri dönmemiştir. Noni’yi ise hiç tanımaz.",
+    "Açık denizde gemiler birbirine kenetlenir. Noni’nin gözleri önünde, Wakanda’dan çalınan teknolojiyle bir şehir kurulur. The Lion’ın dört bir yandan kaçırdığı insanlar bu yeni krallığın ilk halkı olacaktır.",
+    "Noni esirleri serbest bırakır. The Lion, yenileceğini anlayınca şehri havaya uçurur. Çaldığı ne varsa denizin dibini boylar. Noni eve tek gözünü kaybetmiş hâlde döner. Saray muhafızlarına yeniden katılabilir artık. Oysa onun aklı hâlâ dışarıdadır.",
+    "Wakanda, sınırlarının dışına çıkan her [[@vibranium|vibranyum]] parçasının peşine birini gönderir. Noni de bu insanların arasına katılır. Adları Hatut Zaraze’dir.",
+    "Altmış yıl sonra Truva kapılarından içeri giren tahta atın içinde onlardan biri vardır. Yunanlar onu Memnon diye tanır. Gerçek adı B’Kai’dir. Dokuz yıldır kimliğini gizler. O gece Helena’nın kolyesini alıp gitmesine tek bir kişi engel olur. Bunca yıl omuz omuza savaştığı dostu Akhilleus.",
+    "B’Kai kolyeyi geri getirir. Akhilleus’u kendi elleriyle öldürmüştür. Artık yaşlanmış olan Noni’nin karşısında, dokuz yıldır dönmeyi beklediği ülkesinde kendini yabancı hissettiğini söyler. Bir an önce başka bir göreve çıkmak ister.",
+    "Yüzyıllar sonra K’un-Lun’dan alınan bir heykelin peşinden bu kez onu korumakla görevli Jorani gelir. Heykeli çalan Basha’yı vaktiyle karda yarı donmuş hâlde bulup iyileştiren de odur. Jorani, Iron Fist’in gücüyle heykelin içindeki vibranyumu çıkarır. Wakanda istediğini alır. Jorani de heykelin başını evine götürür.",
+    "1896’da, Etiyopya’nın Adwa kasabasında, Prens Tafari ilk görevini tamamlamak üzeredir. Aradığı baltayı bulur. Yanında tecrübeli bir ajan olan Kuda vardır. Dönüş yolunu kesen Black Panther ikisinden de akıllarına gelmeyecek bir şey ister. Baltayı aldıkları yere bırakmalarını.",
+    "Karşılarındaki kadın, beş yüz yıl sonrasının Wakanda kraliçesidir. Onlara kendi ülkesinden geriye kalanı gösterir. Yıkıntılar arasında yardım çağrısına cevap verecek kimse yoktur. Wakanda sırrını öyle iyi korumuştur ki saldırı başladığında dünyanın geri kalanı onun varlığından bile habersizdir.",
+    "Baltayı Wakanda’ya götürürlerse bu ülkeyi dış dünyaya açacak olaylar hiç yaşanmayacaktır. Tafari ile Kuda geldikleri yoldan geri döner. Yüzyıllardır uğruna can verdikleri metali bu kez kendi elleriyle yabancı bir ülkede bırakırlar."
   ],
   "coverAlt": "The Lion, Eyes of Wakanda’dan bir karede mızrağıyla bir tahtta oturuyor.",
   "sceneAlt": "Noni, beyaz giysisiyle altın renkli zırh kuşanan The Lion’ın yanında duruyor.",
   "sourceLabels": [
     "Disney+ bölüm rehberi",
     "Dizinin yaratıcısı Todd Harris’in final söyleşisi"
-  ]
+  ],
+  "notes": {
+    "noni": {
+      "name": "Noni",
+      "text": "Kralı koruyan Dora Milaje’nin eski bir üyesi. Girit’teki görevi ona birliğine geri dönme şansı verir."
+    },
+    "lion": {
+      "name": "The Lion",
+      "text": "Asıl adı Nkati. Bir zamanlar Wakanda’nın sırlarını korumak için ülke dışında görev yapan ajanlardan biriydi."
+    },
+    "vibranium": {
+      "name": "Vibranyum",
+      "text": "Wakanda’nın benzersiz teknolojisini mümkün kılan metal. Darbelerin enerjisini emebilir. Küçücük bir parçası bile kaynağını arayan birini Wakanda’ya götürebilir."
+    }
+  }
 }

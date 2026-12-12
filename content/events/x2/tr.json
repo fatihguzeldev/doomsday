@@ -1,14 +1,31 @@
 {
   "title": "X2",
   "period": "İlk zaman çizgisi, X-Men sonrası",
-  "summary": "Stryker, başkana yapılan saldırıyı mutantları hedef almak için kullanır. Xavier ile Magneto kısa bir süreliğine aynı tarafta buluşur.",
+  "summary": "Beyaz Saray saldırısının ardından Logan ve Xavier’ın öğrencileri, okula ulaşmaya çalışan askerlerle karşı karşıya kalır.",
   "story": [
-    "Zihni kontrol edilen [[#cover|Nightcrawler başkana saldırır]]. [[#scene|Stryker]] bu saldırıyı bahane ederek Xavier’ın okuluna baskın düzenler ve onu ele geçirir. Planı, Xavier’a Cerebro’yu kullanarak bütün mutantları öldürtmektir. Logan da [[origins-wolverine|Weapon X’in denendiği tesise]] döner.",
-    "Magneto ekibe Xavier’ı kurtarmakta yardım eder ama fırsatını bulunca silahı insanlara çevirir. Baraj yıkıldığında Jean, diğerlerinin kaçabilmesi için geride kalır. Alkali Lake’te yaşananlar [[last-stand|Jean’in Phoenix olarak dönüşüne]] ve Logan’ın vereceği karara yol açar."
+    "Beyaz Saray’ın koridorunda mavi bir adam bir görünüp bir kaybolur. Güvenlik görevlileri onu durduramadan başkanın masasına ulaşır. Bir kurşun [[@nightcrawler|Nightcrawler]]’ı yaralayınca gözden kaybolur. Arkasında mutant özgürlüğü isteyen bir not bırakır.",
+    "Jean ile Storm, Nightcrawler’ı bir kilisede bulur. Adam, onu Beyaz Saray’a götüren şeyin ne olduğunu hatırlamakta zorlanır. Saldırı sayesinde okula girme izni alan [[@william-stryker|Stryker]], Charles’ın yokluğunda askerleriyle gelir. Logan çocukları binadan çıkarırken subayla karşılaşır. Stryker onu hemen tanır.",
+    "Stryker’ın tesisi Alkali Lake’de, bir barajın altındadır. [[origins-wolverine|Logan’ın kemiklerine adamantium burada işlenir.]] Stryker şimdi Charles’ı ikinci bir Cerebro’nun başına oturtur. Oğlu Jason, Charles’ın zihnine sahte görüntüler yerleştirip onu bütün mutantları aramaya zorlar. Nightcrawler’ı da Beyaz Saray’a Stryker gönderir. İlk saldırı, şimdiki baskını mümkün kılmıştır.",
+    "Magneto, Mystique’in yardımıyla plastik hücresinden çıkar. X-Men’le aynı tesise girer ama Charles’ı bulduğunda Cerebro’nun hedefini değiştirir. Bu kez Charles’ın zihninden geçen tehlike insanlara yönelir. Nightcrawler içeri ışınlanıp Charles’ı çıkarır. Üstlerindeki baraj çatlamaya başlamıştır.",
+    "Jet yerden kalkmaz. [[@jean-grey|Jean]], diğerleri ne yaptığını anlayamadan dışarı çıkar. Bir eliyle gelen suyu tutarken uçağı kaldırır. Sonra su duvarı onun üzerine kapanır. Göl durulduğunda, yüzeyin altında ateşe benzeyen bir şekil geçer."
   ],
   "coverAlt": "Nightcrawler, X2’nin açılışında Beyaz Saray’daki Başkan’a doğru uzanıyor.",
   "sceneAlt": "William Stryker, tesisinin koridorunda silahlı görevlilerin önünde duruyor.",
   "sourceLabels": [
     "Disney+ • Doomsday seçkisi"
-  ]
+  ],
+  "notes": {
+    "nightcrawler": {
+      "name": "Nightcrawler",
+      "text": "Kurt Wagner bir yerden diğerine ışınlanabilir. Beyaz Saray’dan sonra bir kiliseye sığınır ve saldırının nasıl başladığını hatırlamakta zorlanır."
+    },
+    "william-stryker": {
+      "name": "William Stryker",
+      "text": "Okuldaki baskını yöneten subay. Logan’ı yıllar öncesinden tanır ve mutantları hedef alan bir tesis işletir."
+    },
+    "jean-grey": {
+      "name": "Jean Grey",
+      "text": "Xavier’ın ekibinde telepati ve telekinezi yetenekleriyle çalışır. Bu kez Nightcrawler’ı bulmak için Storm’la birlikte gider."
+    }
+  }
 }

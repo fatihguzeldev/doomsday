@@ -1,16 +1,28 @@
 {
   "title": "Iron Man 2",
   "period": "2010",
-  "summary": "Tony Stark, onu hayatta tutan reaktör kendisini zehirlerken Ivan Vanko ve Justin Hammer’ın zırhlı ordusunu durdurur.",
+  "summary": "Herkes Iron Man zırhını isterken Tony, onu çalıştıran şey hakkında kimseye anlatmadığı bir sorunla uğraşır.",
   "story": [
-    "Washington, Iron Man zırhını orduya vermesi için Tony’ye baskı yapar. Göğsündeki reaktörün paladyumu da onu zehirlemeye başlamıştır. Babasının Howard Stark’la çalıştığını bilen Ivan Vanko, aynı teknolojiyle kendine silah yapar. Monaco’daki saldırıdan sonra rakip üretici Justin Hammer onu askeri dronlar geliştirmesi için işe alır.",
-    "Tony, Howard’ın eski fuar maketinde saklı bir modelden yola çıkarak yeni bir element üretir. Pepper şirketi yönetmeye başlarken yeni asistan Natalie’nin S.H.I.E.L.D. ajanı [[#scene|Natasha Romanoff]] olduğu ortaya çıkar. Rhodey Stark zırhlarından birini alıp War Machine olur. Natasha dronların sistemine girer, Tony ve Rhodey birlikte Vanko’yu durdurur.",
-    "Fury, Tony’yi Avengers Girişimi’ne danışman olarak alır. Phil Coulson ise New Mexico’da gökten düşen bir nesneyi incelemek için ayrılır. Jenerikte çölde bulduğu çekiç [[thor|Thor’a aittir]]. [[incredible-hulk|Banner’ın Harlem’deki krizi]] de aynı dönemde yaşanır. Fury’nin kısa aralıklarla izlediği bu üç vaka, ilk Avengers ekibi toplanmadan önce yaşanır."
+    "Tony Stark bir Senato oturumunda zırhını orduya vermeyi reddeder. Kameraların karşısında eğleniyor gibidir. Yalnız kaldığında ise kendi kanındaki zehir oranını ölçer. [[iron-man|Mağarada onu hayatta tutmak için]] yaptığı reaktörün içindeki paladyum, her kullanımda bedenine biraz daha yayılır.",
+    "Monaco’da yarış arabalarından birini sürmek ister. Ivan Vanko pistin ortasına yürüyüp elektrikli kamçılarıyla arabayı parçalayınca Tony, Pepper ile Happy’nin getirdiği zırh çantasına ulaşmaya çalışır. Vanko’nun göğsünde kendisininkine benzeyen bir reaktör vardır. Babası, Howard Stark’la aynı teknoloji üzerinde çalışmıştır. Vanko’yu sonradan hapisten çıkaran Justin Hammer, bu teknolojiyi orduya satmak ister.",
+    "Tony şirketi Pepper’a bırakır. Bir doğum günü partisinde zırhın içindeyken neler yaptığını gören arkadaşı [[@james-rhodes|James Rhodes]], atölyedeki gümüş renkli zırhı giyip onu durdurur. Sonra zırhı alıp gider. Fury ise Tony’yle konuşmaya geldiğinde yeni asistanı Natalie de oradadır. Tony, [[@natasha-romanoff|Natasha Romanoff]]’un S.H.I.E.L.D. adına kendisini izlediğini o zaman öğrenir.",
+    "Fury’nin verdiği eski eşyalar arasında babasının kayıtları vardır. Tony, Howard’ın yıllar önce yaptığı fuar maketine başka bir gözle bakıp yapının içine saklanan element modelini görür. Atölyesindeki duvarları delerek bir düzenek kurar. Ürettiği elementle göğsündeki paladyumu değiştirir.",
+    "Hammer’ın fuarda sergilediği dronları uzaktan Vanko yönetir. Rhodey’nin zırhı da istemeden saldırıya katılır. Natasha kontrol odasına ulaşıp Rhodey’yi sistemden kurtarınca iki arkadaş birlikte savaşır. Fuarı yıkıma uğratan zırhların arasından sağ çıkmayı başarırlar. Jeneriğin sonunda Phil Coulson, New Mexico’da bir kraterin kenarına varır. Gözü, toprakta duran çekice takılır."
   ],
   "coverAlt": "Zırhlı Tony Stark’ın karşısında gümüş renkli zırhıyla James Rhodes.",
   "sceneAlt": "Natasha Romanoff siyah kıyafetiyle yere çömelmiş, karşısına bakıyor.",
   "sourceLabels": [
     "Disney+, MCU film rehberi",
     "D23, Thor’un New Mexico’ya gelişi"
-  ]
+  ],
+  "notes": {
+    "james-rhodes": {
+      "name": "James Rhodes",
+      "text": "Tony’nin uzun zamandır arkadaşı olan bir Hava Kuvvetleri subayı. Ordu, zırha Tony’nin yaptığından farklı bir iş vermek istiyor."
+    },
+    "natasha-romanoff": {
+      "name": "Natasha Romanoff",
+      "text": "Stark Industries’e Natalie Rushman adıyla giren S.H.I.E.L.D. ajanı. Tony’nin ekibe uygun olup olmadığını gözlemliyor."
+    }
+  }
 }

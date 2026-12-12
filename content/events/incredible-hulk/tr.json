@@ -1,16 +1,32 @@
 {
   "title": "The Incredible Hulk",
   "period": "2010",
-  "summary": "Bruce Banner dönüşümlerine çare ararken Emil Blonsky, Banner’ın kanıyla Abomination’a dönüşür ve Harlem’e saldırır.",
+  "summary": "Rio’da kimliğini gizleyerek çalışan Bruce Banner’ın izini, şişeye düşen bir damla kan ele verir.",
   "story": [
-    "General Thaddeus Ross’un ekibinde çalışan Bruce Banner, [[#scene|gama ışınlarıyla yapılan bir deneyden]] sonra kalp atışı yükseldiğinde Hulk’a dönüşmeye başlar. Brezilya’da saklandığı fabrikanın bir kazası yerini ele verir. Ross, Banner’ı geri getirmesi için asker Emil Blonsky’yi gönderir ve ona deneysel bir süper asker serumu verir.",
-    "Bruce, Betty Ross’la buluşur ve dönüşümlerini bastırmak için bilim insanı Samuel Sterns’e ulaşır. Sterns araştırma için Bruce’un kanını çoğaltmıştır. Blonsky bu kandan kendisine verilmesini ister ve Harlem’de Abomination olarak ortaya çıkar. Hulk onu durdurur. Çatışma sırasında Banner’ın kanı Sterns’ün başındaki açık yaraya damlar.",
-    "Bruce uzaklaşır ama Hulk’a isteyerek dönüşebildiğini ilk kez görürüz. Bu denetim, New York’ta Avengers’ın yanında savaşırken işe yarar. Ross yıllar sonra [[civil-war|Sokovia Anlaşmaları’yla]] ekibin karşısına, Samuel Sterns ise yıllarca süren hapsin ardından [[brave-new-world|Brave New World’de]] Sam Wilson’ın karşısına çıkacak."
+    "Rio de Janeiro’da şişeleme bandı akarken [[@bruce-banner|Bruce Banner]] parmağını keser. Bandı durdurup kanı siler. Bir damla çoktan bir şişenin içine düşmüştür. Şişe Amerika’ya kadar gider. İçen adam hastalanınca General Ross, yıllardır aradığı Bruce’un nerede olduğunu bulur.",
+    "Ross’un gönderdiği [[@emil-blonsky|Emil Blonsky]] ve askerleri sokağa girdiğinde Bruce, kalp atışını izleyerek kaçmaya çalışır. Gama ışını deneyinden beri nabzı yükseldiğinde bedeni değişir. Sonunda köşeye sıkışır. Fabrikadan çıkan yaratığı gördükten sonra Blonsky, Banner’ı yakalamaktan çok onun kadar güçlü olmayı düşünür. Ross’un verdiği deneysel serumla ilk adımı atar.",
+    "Bruce Amerika’ya dönüp [[@betty-ross|Betty Ross]]’la buluşur. Onu arayan generalin kızıdır Betty. Bruce’un kendisini iyileştirebileceğini düşündüğü bilim insanı Samuel Sterns’e ulaşmasına yardım eder. Sterns, Bruce’un gönderdiği kan örneğini laboratuvarında çoğaltmıştır. Askerler Bruce’u götürdüğünde Blonsky orada kalıp o kandan ister.",
+    "Harlem’de sokağa çıkan Abomination, arabaları ve önüne gelen insanları savurur. Bruce, Betty’nin de bulunduğu helikopterden aşağı atlayıp dönüşmeyi göze alır. Hulk, Abomination’ı yere yatırıp zincirle boğmak üzereyken Betty’nin sesini duyar. Zinciri bırakır. Sterns’in açık yarasına damlayan kandan ise kimsenin haberi yoktur.",
+    "Uzakta, yeniden yalnız kaldığı bir kulübede Bruce nefesini düzenler. Gözleri yeşile dönerken bu kez gülümser. New York’taki kavganın ardından Ross’u bir barda buluruz. İçeri giren Tony Stark’ın onunla kurulan bir ekip hakkında konuşacakları vardır."
   ],
   "coverAlt": "Hulk, Abomination’la dövüştüğü New York sahnesinde alevlerin arasında.",
   "sceneAlt": "Bruce Banner, laboratuvarda gama ışını düzeneğinin altındaki platformda oturuyor.",
   "sourceLabels": [
     "Disney+, Marvel film rehberi",
     "Marvel, Ross ve Samuel Sterns hikâyeleri"
-  ]
+  ],
+  "notes": {
+    "bruce-banner": {
+      "name": "Bruce Banner",
+      "text": "Bir gama ışını deneyi, kalbi hızlandığında Banner’ın bedenini değiştirmeye başlar. Bir süredir kimliğini gizleyerek yaşıyor."
+    },
+    "emil-blonsky": {
+      "name": "Emil Blonsky",
+      "text": "Ross’un Banner’ı yakalamakla görevlendirdiği deneyimli asker. Hulk’un gücünü gördükten sonra ona yetişmek istiyor."
+    },
+    "betty-ross": {
+      "name": "Betty Ross",
+      "text": "Bilim insanı ve Bruce’un eski sevgilisi. Babası Bruce’u yakalamak için askerlerini gönderiyor."
+    }
+  }
 }

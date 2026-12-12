@@ -1,14 +1,35 @@
 {
   "title": "X-Men: First Class",
   "period": "1944 and 1962",
-  "summary": "Charles Xavier and Erik Lehnsherr build a team during the Cuban Missile Crisis. How they respond to the people who turn on them sets them on separate paths.",
+  "summary": "As two fleets close in off Cuba, Charles and Erik try to build a team out of people who have spent years hiding what they can do.",
   "story": [
-    "Erik first bends metal in a Nazi camp, when he’s torn from his mother. Years later, he’s hunting the man who saw what he could do, Sebastian Shaw, when he meets Charles Xavier. [[#scene|Charles and Erik]] find and train other mutants. When Shaw tries to push the world into nuclear war, Charles and Erik fight side by side to stop him.",
-    "Erik kills Shaw. When the fleets turn their guns on the mutants, he tries to send their fire back at them. Charles is wounded and loses the use of his legs. Raven leaves with Erik. Charles goes back to the school he hopes can show that humans and mutants can live together. When the two meet again in [[x-men|X-Men]], they still care about the same people. Each believes the other is putting them in danger."
+    "The boy reaches for his mother as the soldiers take her away. His hands never touch the iron gate, but it buckles. In the Nazi camp, [[@sebastian-shaw|Sebastian Shaw]] takes notice. He sets a coin on his desk and asks [[@erik-lehnsherr-young|Erik]] to move it. When Erik cannot, Shaw shoots his mother. The metal all around the boy begins to move.",
+    "Years later, Erik catches up with Shaw aboard a yacht. Shaw escapes in a submarine. Erik tries to stop it and is pulled down with it. [[@charles-xavier-young|Charles]] jumps in after him and talks him into letting go. On shore, they find out they’re after the same man.",
+    "[[@raven-darkholme|Raven]], who grew up with Charles, joins them. An early version of Cerebro helps them find other young mutants. Alex practices aiming his blasts. To help Erik turn an enormous satellite dish, Charles brings back a memory of a gentler day with his mother.",
+    "Off Cuba, Shaw tries to push the Americans and Soviets into war. Charles freezes him in place. Erik takes out the coin from the camp and sends it through Shaw’s head while Charles is still inside his mind.",
+    "Both fleets fire on the mutants on the beach. Erik catches the missiles and turns them back. Moira shoots to make him stop, and one of the bullets he deflects hits Charles. The missiles fall as Erik takes Charles in his arms. Raven leaves the beach with Erik. Charles cannot move his legs."
   ],
   "coverAlt": "Young Erik Lehnsherr and Charles Xavier talk on the steps of the Lincoln Memorial.",
   "sceneAlt": "Charles Xavier and Erik Lehnsherr play chess beside a fireplace.",
   "sourceLabels": [
     "20th Century Studios · X-Men: First Class"
-  ]
+  ],
+  "notes": {
+    "sebastian-shaw": {
+      "name": "Sebastian Shaw",
+      "text": "A mutant who can absorb energy. While working for the Nazis, he wants to use the boy Erik’s abilities in his experiments."
+    },
+    "erik-lehnsherr-young": {
+      "name": "Erik Lehnsherr",
+      "text": "Erik can move metal from a distance. He survives the camp and goes looking for the man who murdered his mother."
+    },
+    "charles-xavier-young": {
+      "name": "Charles Xavier",
+      "text": "A young geneticist who can read minds. He meets Raven as a child, and the two grow up in the same house."
+    },
+    "raven-darkholme": {
+      "name": "Raven Darkhölme",
+      "text": "Raven can take on different appearances. Charles has known her since they were children."
+    }
+  }
 }

@@ -1,16 +1,27 @@
 {
   "title": "Marvel One-Shot: Agent Carter",
   "period": "1946",
-  "summary": "Peggy Carter completes a postwar mission on her own and earns a place in the newly formed S.H.I.E.L.D.",
+  "summary": "A year after the war, a late-night call gives Peggy Carter a reason to leave her desk.",
   "story": [
-    "After [[first-avenger|Steve’s plane goes down]], [[#scene|Peggy Carter]] stays with the Strategic Scientific Reserve, the agency they worked for during the war. Her supervisor, John Flynn, keeps her at a desk reviewing data and breaking codes. One night, Peggy is alone in the office when a tip comes in with Zodiac’s location. She goes in without backup and retrieves it.",
-    "When she gets back, Flynn reprimands her for disobeying orders. Then Howard Stark calls. He wants Peggy to help run the agency he’s setting up, S.H.I.E.L.D. Steve finds her still working there during [[endgame|his trip to 1970]]. By 1995, it is the same organization that sends a young Nick Fury after Carol Danvers.",
-    "Peggy’s television series introduces Edwin Jarvis, Howard’s human butler. James D’Arcy returns as Jarvis in the 1970 scene in Endgame. Tony’s J.A.R.V.I.S. is a separate character, an artificial intelligence. D’Arcy’s turn as the AI in [[visionquest|VisionQuest]] brings the two performances together."
+    "A year has passed since [[first-avenger|Steve’s voice fell silent on the radio]]. [[@peggy-carter|Peggy Carter]] still works for the Strategic Scientific Reserve, where she served during the war. There are codes to break and reports to read. Her supervisor, John Flynn, keeps sending the same men out on field assignments. Peggy can remind him what she did in the war, and he can leave her exactly where she is.",
+    "One evening, after everyone else has gone home, the duty phone rings. Someone has located Zodiac, a target the agency has been tracking for some time. The caller recommends three to five agents. Peggy looks around an empty office. She takes down the address and goes.",
+    "At the address, she makes her way through cramped rooms and takes on the men guarding Zodiac. She gets hold of it and makes it out on her own. When Flynn sees her the next morning, she makes no effort to hide what she did.",
+    "Flynn is still reprimanding her when the phone rings again. It’s [[@howard-stark|Howard Stark]], who wants Peggy to help lead the newly formed S.H.I.E.L.D. She can clear out the desk she walked away from the night before. Howard tells Flynn to help her pack."
   ],
   "coverAlt": "Peggy Carter walks down a passage lit in red and blue.",
   "sceneAlt": "Peggy Carter points her gun across a warmly lit room.",
   "sourceLabels": [
     "Disney+ · Agent Carter short film",
     "The Russo brothers on Edwin Jarvis’s return"
-  ]
+  ],
+  "notes": {
+    "peggy-carter": {
+      "name": "Peggy Carter",
+      "text": "The British agent who fought alongside Steve Rogers now breaks codes at the Strategic Scientific Reserve."
+    },
+    "howard-stark": {
+      "name": "Howard Stark",
+      "text": "An inventor who developed technology for the military. He saw what Peggy could do in the field during the war."
+    }
+  }
 }

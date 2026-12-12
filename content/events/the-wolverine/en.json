@@ -1,15 +1,32 @@
 {
   "title": "The Wolverine",
   "period": "Original timeline, after The Last Stand",
-  "summary": "After Jean’s death, Logan goes to Japan. Two years after that trip, Charles and Erik warn him about a new weapon aimed at mutants.",
+  "summary": "An invitation from Japan brings Logan out of the woods and back into the life of a man he once saved.",
   "story": [
-    "Logan has shut himself away since [[last-stand|Jean’s death]]. He goes to Japan to say goodbye to Yashida, whose life he saved in Nagasaki. Yashida wants to use Logan’s healing power to prolong his own life. As that power fails him, the people Logan meets in Japan, Mariko and [[#scene|Yukio]], give him a reason to keep going.",
-    "Two years after Japan, Erik and a still-living Charles stop Logan at an airport. They warn him about a new weapon targeting mutants, and the name Trask Industries appears on a screen. [[days-of-future-past|Days of Future Past]] opens with a future in which the Sentinels have already won."
+    "A prisoner of war sees a flash above Nagasaki and pulls a young Japanese officer into the well where he’s sheltering. He turns his back on the blast. The officer watches the burned skin knit back together. That morning, [[@logan|Logan]] saves Yashida’s life.",
+    "Years later, Logan lives alone in the woods and still sees [[last-stand|Jean]] in his dreams. [[@yukio|Yukio]] finds him there. Yashida wants to say goodbye. When Logan arrives in Japan, the man he saved is near the end of his life. Yashida offers to take the healing power that has kept Logan alive for so long. Logan says no.",
+    "At Yashida’s funeral, armed men go after his granddaughter Mariko. Logan is shot helping her escape, and this time his wounds stay open. They head south together, and he has to get used to needing help. Once he finds the device somebody has planted near his heart and cuts it out, his wounds start to close again.",
+    "Logan goes looking for Mariko and finds out that Yashida is still alive. Inside a suit of armor, the old man begins drawing out Logan’s power. Mariko turns on her grandfather. Logan gets up, extends the bone claws left beneath the adamantium, and sends Yashida over the edge.",
+    "Two years after Japan, the metal around Logan starts to move as he’s walking through an airport. Erik has found him. [[@charles-xavier|Charles]] comes through the crowd in his wheelchair. Erik warns Logan about a new weapon aimed at mutants. Behind them, a screen is playing an ad for Trask Industries."
   ],
   "coverAlt": "Hugh Jackman as Logan in promotional artwork for The Wolverine.",
   "sceneAlt": "Yukio and Logan walk side by side in The Wolverine.",
   "sourceLabels": [
     "20th Century Studios · The Wolverine",
     "The airport scene"
-  ]
+  ],
+  "notes": {
+    "logan": {
+      "name": "Logan",
+      "text": "His healing lets him shield Yashida in Nagasaki. Years later, he travels to Japan at the same man’s invitation."
+    },
+    "yukio": {
+      "name": "Yukio",
+      "text": "A swordswoman who catches glimpses of people’s deaths. Yashida asks her to bring Logan to Japan."
+    },
+    "charles-xavier": {
+      "name": "Charles Xavier",
+      "text": "The telepath who founded the mutant school. Logan thought he had lost him at Jean’s house before the fight on Alcatraz."
+    }
+  }
 }

@@ -1,16 +1,27 @@
 {
   "title": "Marvel One-Shot: Agent Carter",
   "period": "1946",
-  "summary": "Peggy Carter, savaş sonrası bir görevi tek başına tamamlar ve yeni kurulan S.H.I.E.L.D.’a çağrılır.",
+  "summary": "Savaşın ardından masa başına çekilen Peggy Carter’a bir gece sahaya dönme fırsatı çıkar.",
   "story": [
-    "[[first-avenger|Steve’in uçağı denize indikten sonra]] [[#scene|Peggy Carter]], savaşta birlikte çalıştıkları SSR’de görevine devam eder. Amiri John Flynn, onu veri inceleyip şifre çözmesi için masada tutar. Bir gece Zodiac’ın yeri bildirildiğinde ofiste tek başına olan Peggy beklemeden harekete geçer ve hedefi ele geçirir.",
-    "Peggy döndüğünde Flynn onu emri çiğnediği için azarlarken Howard Stark arar. Kurulmakta olan S.H.I.E.L.D.’ın yönetiminde Peggy’yi görmek ister. [[endgame|Endgame’de Steve’in 1970 ziyaretinde]] Peggy’yi hâlâ bu kurumda çalışırken görürüz. Aynı kurum 1995’te genç ajan Nick Fury’yi Carol Danvers’ın peşine gönderir.",
-    "Peggy’nin televizyon dizisinde Howard’ın uşağı Edwin Jarvis’le tanışırız. James D’Arcy, Endgame’in 1970 sahnesinde aynı karakter olarak döner. Tony’nin yapay zekâsı J.A.R.V.I.S. başka bir karakterdir. [[visionquest|VisionQuest’te]] D’Arcy’nin yapay zekâyı canlandırması iki rolü aynı oyuncuda buluşturur."
+    "[[first-avenger|Steve’in telsizdeki sesi]] kesileli bir yıl olur. [[@peggy-carter|Peggy Carter]] hâlâ savaşta görev yaptığı Strategic Scientific Reserve’de çalışır. Masasında çözülecek şifreler, incelenecek raporlar birikir. Saha görevlerini ise amiri John Flynn hep aynı adamlara dağıtır. Savaşta yaptıklarını ne kadar iyi bildiğini söylese de yeri değişmez.",
+    "Bir akşam ötekiler çıktıktan sonra nöbet telefonu çalar. Uzun süredir aranan Zodiac’ın yeri belirlenir. Görev için üç ila beş ajan gerekir. Peggy’nin yanında boş masalar vardır. Adresi alır ve ofisten çıkar.",
+    "Adrese vardığında içerideki adamlarla tek başına uğraşır. Dar odalarda birinden ötekine geçer, peşindekilerden sıyrılır ve sonunda Zodiac’ı alıp çıkar. Flynn’in ertesi sabah karşısında bulduğu Peggy, göreve kendi başına gittiğini saklamaz.",
+    "Flynn onu azarlarken telefon yine çalar. Arayan [[@howard-stark|Howard Stark]]’tır. Yeni kurulan S.H.I.E.L.D.’ın başına Peggy’yi getirmek ister. Bir gece önce yardım beklemeden kalktığı masayı şimdi toplayabilir. Howard, Flynn’e eşyalarını toplamasında ona yardım etmesini söyler."
   ],
   "coverAlt": "Peggy Carter, kırmızı ve mavi ışıkların vurduğu koridorda ilerliyor.",
   "sceneAlt": "Peggy Carter, sıcak ışığın vurduğu bir odada silahını ileriye doğrultuyor.",
   "sourceLabels": [
     "Disney+ kısa film sayfası",
     "Russo kardeşler, Edwin Jarvis’in dönüşü"
-  ]
+  ],
+  "notes": {
+    "peggy-carter": {
+      "name": "Peggy Carter",
+      "text": "Savaşta Steve Rogers’la çalışan İngiliz ajan, savaş sonrasında Strategic Scientific Reserve’de şifre çözüyor."
+    },
+    "howard-stark": {
+      "name": "Howard Stark",
+      "text": "Savaşta ordu için teknoloji geliştiren mucit. Peggy’nin sahada neler yapabildiğini o günlerden biliyor."
+    }
+  }
 }

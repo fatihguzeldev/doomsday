@@ -1,14 +1,33 @@
 {
   "title": "X-Men: The Last Stand",
   "period": "İlk zaman çizgisi, X2 sonrası",
-  "summary": "Mutant güçlerini ortadan kaldıran bir tedavi duyurulur. Jean Phoenix olarak döndüğünde Logan diğerlerini korumak için onu öldürmek zorunda kalır.",
+  "summary": "Mutantlara güçlerinden vazgeçme seçeneği sunulurken Scott, Jean’i kaybettiği göle yalnız döner.",
   "story": [
-    "[[#scene|Beast]], devlet görevi sırasında mutant güçlerini yok eden tedaviyi öğrenir. Rogue için bu, birine zarar vermeden dokunma ihtimalidir. Magneto ise programı bir silah olarak görür ve Alcatraz’a saldırmaya hazırlanır.",
-    "Jean [[x2|Alkali Lake’ten]] sağ çıkmıştır ama Phoenix tarafını dizginleyemez. Scott ve Charles ölür. Başka kimse yanına yaklaşamayınca Logan onu durdurur. Jenerikte Charles’ın bilincinin başka bir bedende hayatta kaldığına işaret edilir. [[the-wolverine|The Wolverine]] başladığında Logan hâlâ Jean’in yasını tutmaktadır."
+    "Scott, [[x2|Alkali Lake]] kıyısında [[@jean-grey|Jean]]’i görür. Yüz yüze geldiklerinde kadın ondan gözlüklerini çıkarmasını ister ve gözlerinden çıkan ışını durdurur. Logan ile Storm göle ulaştığında Scott’ı bulamazlar. Jean yerde yatmaktadır.",
+    "Washington’da mutant işlerinden sorumlu [[@hank-mccoy|Hank McCoy]] bir laboratuvara davet edilir. Oradaki çocuk yakınına gelince Hank’in kolundaki mavi tüyler çekilir. Çocuğun yeteneği, mutant güçlerini ortadan kaldıran bir tedaviye çevrilmiştir. Rogue bunu duyunca bir gün birine dokunabilmenin nasıl olacağını düşünür.",
+    "Magneto ise tedaviyi yapanların onu zorla kullanacağından emindir. Jean’in eski evinde Charles’la karşılaştığında ikisi de onu kendi tarafına çekmeye çalışır. Charles’ın yıllarca zihninde kapalı tuttuğu Phoenix ortaya çıkar. Ev parçalanırken Charles, Jean’in gözlerinin önünde yok olur.",
+    "Tedavinin geliştirildiği Alcatraz’a ulaşmak için Magneto, Golden Gate Köprüsü’nü yerinden söker. X-Men adada onu karşılar. Hank, Magneto’ya tedaviyi enjekte eder. Kavgayı durdurduklarını sandıkları anda Jean çevresindeki insanları ve binaları dağıtmaya başlar.",
+    "[[@logan|Logan]] ilerlerken derisi parçalanır ve yeniden kapanır. Jean’e kadar yürür. Jean bir anlığına kendine gelir ve Logan’dan onu durdurmasını ister. Logan pençelerini çıkarır. Jean onun kollarında ölür.",
+    "Okulda tedaviyi alan Rogue, Bobby’nin elini eldivensiz tutar. Magneto ise parkta bir satranç masasının başında tek başına oturur. Elini metal taşlardan birine doğru kaldırır. Taş hafifçe kıpırdar.",
+    "Daha sonra, jeneriğin sonunda bir hastane odasında Moira’nın yanındaki hasta gözlerini açar. Konuştuğunda Moira, Charles’ın sesini tanır."
   ],
   "coverAlt": "X-Men: The Last Stand’in stüdyo tanıtım görseli.",
   "sceneAlt": "Beast adıyla da bilinen Hank McCoy, bir hükûmet toplantısında konuşulanları dinliyor.",
   "sourceLabels": [
     "20th Century Studios • The Last Stand"
-  ]
+  ],
+  "notes": {
+    "jean-grey": {
+      "name": "Jean Grey",
+      "text": "Alkali Lake’te arkadaşlarını kurtarırken kaybolan Jean, göle dönen Scott’ın karşısına çıkar. Zihninde çocukluğundan beri dizginlenen bir gücü vardır."
+    },
+    "hank-mccoy": {
+      "name": "Hank McCoy",
+      "text": "Beast olarak da bilinen Hank, devletle mutantlar arasındaki ilişkilerden sorumludur. Tedaviyi geliştiren laboratuvara bu görevle gider."
+    },
+    "logan": {
+      "name": "Logan",
+      "text": "Yaraları hızla kapanan Logan, Jean’e yakınlaşmış az sayıda insandan biridir. Gölden getirilen Jean’i okulun revirinde bekler."
+    }
+  }
 }

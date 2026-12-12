@@ -1,14 +1,35 @@
 {
   "title": "X-Men: First Class",
   "period": "1944 ve 1962",
-  "summary": "Charles Xavier ile Erik Lehnsherr, Küba Füze Krizi sırasında aynı ekibi kurar. Ateş kendilerine dönünce verecekleri karşılık yollarını ayırır.",
+  "summary": "Küba açıklarında iki donanma birbirine yaklaşırken Charles ve Erik, kendileri gibi insanlardan bir ekip toplamaya çalışır.",
   "story": [
-    "Erik’in metali bükebildiği, bir Nazi kampında annesinden koparıldığında ortaya çıkar. Yıllar sonra, Sebastian Shaw’un peşindeyken Charles Xavier’la tanışır. [[#scene|Charles ve Erik]], başka mutantları bulup eğitir. Shaw dünyayı nükleer savaşa sürüklemeye çalışınca onu durdurmak için yan yana savaşırlar.",
-    "Erik, Shaw’u öldürür. Donanmalar silahlarını mutantlara çevirince atılan füzeleri geri göndermek ister. Yaralanan Charles, yürüme yetisini kaybeder. Raven, Erik’le gider. Charles, insanların ve mutantların birlikte yaşayabileceğini göstermek için okuluna döner. [[x-men|Yıllar sonra tekrar karşılaştıklarında]] hâlâ aynı insanları korumak isterler. İkisi de diğerinin onları tehlikeye attığını düşünür."
+    "Çocuk, annesini kapının öte tarafına götüren askerlere doğru uzanır. Elleri demire değmez ama kapı eğilir. Bir Nazi kampında buna tanık olan [[@sebastian-shaw|Sebastian Shaw]], çocuğun önüne bir madeni para koyar. Parayı oynatmasını ister. [[@erik-lehnsherr-young|Erik]] başaramayınca annesini vurur. Bu kez metal, Erik’in çevresinde kendiliğinden harekete geçer.",
+    "Yıllar sonra Erik, Shaw’u bir teknede bulur. Shaw denizaltıyla kaçarken Erik onu durdurmaya çalışır ve suya gömülür. [[@charles-xavier-young|Charles]] suya atlar ve Erik’i denizaltıyı bırakmaya ikna eder. Karaya çıktıklarında ikisi de Shaw’un peşindedir.",
+    "Charles’la birlikte büyüyen [[@raven-darkholme|Raven]] da onlara katılır. Cerebro’nun ilk hâlini kullanıp kendileri gibi gençler bulurlar. Alex, gücünü hedefe yöneltmeyi öğrenir. Erik, uydu antenini döndürmek için Charles’ın ona hatırlattığı bir ana, annesiyle geçirdiği mutlu bir güne tutunur.",
+    "Shaw, Küba açıklarında iki tarafı savaşa sokmaya çalışır. Charles onu zihniyle hareketsiz tutar. Erik, çocukken önüne konan parayı çıkarır. Charles, Shaw’un zihnindeyken Erik parayı adamın başından geçirir.",
+    "Amerikan ve Sovyet gemileri sahildeki mutantlara ateş açınca Erik füzeleri havada yakalar ve gemilere doğru çevirir. Moira onu durdurmak için ateş eder. Erik’in saptırdığı mermilerden biri Charles’a isabet eder. Erik, Charles’ı kucağına alınca füzeler düşer. Raven sahilden Erik’le ayrılır. Charles’ın bacakları hareket etmez."
   ],
   "coverAlt": "Genç Erik Lehnsherr ile Charles Xavier, Lincoln Anıtı’nın merdivenlerinde konuşuyor.",
   "sceneAlt": "Charles Xavier ve Erik Lehnsherr şöminenin yanında satranç oynuyor.",
   "sourceLabels": [
     "20th Century Studios • First Class"
-  ]
+  ],
+  "notes": {
+    "sebastian-shaw": {
+      "name": "Sebastian Shaw",
+      "text": "Başkalarının enerjisini emebilen bir mutant. Naziler için çalışırken Erik’in gücünü kendi deneylerinde kullanmak ister."
+    },
+    "erik-lehnsherr-young": {
+      "name": "Erik Lehnsherr",
+      "text": "Metali uzaktan hareket ettirebilen Erik, kamptan sağ çıkar. Annesini öldüren adamın peşindedir."
+    },
+    "charles-xavier-young": {
+      "name": "Charles Xavier",
+      "text": "Başkalarının düşüncelerini okuyabilen genç bir genetikçi. Çocukken tanıştığı Raven’la aynı evde büyür."
+    },
+    "raven-darkholme": {
+      "name": "Raven Darkhölme",
+      "text": "Görünüşünü değiştirebilir ve insanların arasında başka bir yüzle yaşar. Charles onu çocukluğundan beri tanır."
+    }
+  }
 }

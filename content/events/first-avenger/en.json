@@ -1,16 +1,59 @@
 {
   "title": "Captain America: The First Avenger",
-  "period": "1940s",
-  "summary": "Steve Rogers risks his life to stop a HYDRA aircraft armed with the Tesseract, then wakes up decades later.",
+  "period": "1942–1945",
+  "summary": "Five tries at enlisting, five different hometowns on the forms. At last Steve Rogers meets a doctor who wants to know why he keeps trying.",
   "story": [
-    "Steve Rogers, a young man from Brooklyn, keeps trying to enlist. Dr. Abraham Erskine sees a man willing to risk himself for others and chooses him for the super-soldier experiment. With help from [[#scene|Peggy Carter]] and Howard Stark, Steve takes on his first real mission, the rescue of soldiers held by HYDRA. His closest friend, Bucky Barnes, is among the prisoners.",
-    "HYDRA leader Johann Schmidt has found a blue cube in Norway and is using it to power his weapons. Bucky falls from a train during a raid. When Steve catches up with Schmidt, the Tesseract opens a gateway and Schmidt vanishes. As he brings the bomber down into the ocean, Steve says goodbye to Peggy over the radio. They never make it to the dance they planned.",
-    "Howard retrieves the Tesseract from the ocean. Steve stays frozen until he wakes up decades later and meets Nick Fury. The cube sparks [[avengers|the Avengers’ first battle]], while Bucky’s fall leads Steve back to HYDRA years later. The promise he made Peggy will take him all the way to the final scene of [[endgame|Endgame]]."
+    "A grenade lands among the recruits at Camp Lehigh. The men dive for cover. Steve Rogers throws himself on top of it, yelling at the others to get clear.",
+    "A few seconds go by. Nothing happens. Steve lifts his head from between his arms. It was a dummy.",
+    "Colonel Phillips threw it. A moment ago he was trying to talk [[@abraham-erskine|Dr. Abraham Erskine]] out of picking Steve for the super soldier program. The Army turned the kid from Brooklyn down time and again for asthma. It took Erskine to get him into camp. Now the smallest recruit in the unit has made the doctor’s case for him.",
+    "The night before the experiment, Erskine sits down on the edge of Steve’s bunk. He tells him about [[@johann-schmidt|Johann Schmidt]], the first man to take his serum back in Germany. It magnified Schmidt’s cruelty along with his strength. Whatever happens tomorrow, he asks Steve to remember the man he is tonight.",
+    "By now Schmidt has found the [[@tesseract|Tesseract]], hidden in the wall of a church in Norway. He draws enough energy from it to equip his entire army at [[@hydra|HYDRA]].",
+    "Behind a Brooklyn antiques shop, Steve steps into a chamber built by [[@howard-stark|Howard Stark]]. The serum goes in. Light floods the lab. When the doors open, Steve has to look down at [[@peggy-carter|Peggy Carter]] for the first time. A shot cuts through the applause. A HYDRA agent has hit Erskine. Dying in Steve’s arms, the doctor taps a finger against Steve’s chest, right over his heart.",
+    "The Army puts its only super soldier on a stage and bills him as Captain America. Every night, in a different city, Steve knocks out the same fake Hitler. The men at the front in Italy barely let him get through the act. That afternoon he learns that hundreds of soldiers from his best friend [[@bucky-barnes|Bucky]]’s unit are missing.",
+    "Peggy gets a map. Howard flies them over enemy lines. Inside a HYDRA factory, Steve breaks the locks off the cells. In a lab, he finds Bucky strapped to a table, reciting his name and serial number over and over.",
+    "On their way out they come face to face with Schmidt. He peels away a mask, exposing the raw red skull beneath. As the factory comes down around them, the Red Skull escapes by air. Steve walks back into camp with Bucky at his side and hundreds of men behind him.",
+    "Of all the shields in Howard’s workshop, Steve picks a plain, round prototype. It took every ounce of [[eyes-of-wakanda|vibranium]] Howard had to make it. Steve and Bucky recruit a team from the men they brought back. One by one they take down HYDRA’s factories. Then, high in the Alps, a blast tears open the side of a train. Bucky grabs a rail outside the carriage. Steve reaches for him. The rail gives way.",
+    "By the time Steve catches Schmidt aboard his aircraft, he’s on his own again. In the struggle Schmidt picks up the Tesseract. A field of stars opens overhead and swallows him. The Tesseract burns through the floor into the ocean. The plane is still heading for New York.",
+    "With a cargo of bombs he can’t risk getting any closer. Steve points the nose down toward the ice. Over the radio, he and Peggy make plans as if they had all the time in the world. Saturday night, eight o’clock, the Stork Club. He admits he still can’t dance. She’ll show him how.",
+    "The radio goes to static.",
+    "Howard searches the ocean for Steve. The only thing he brings up from the depths is the Tesseract.",
+    "When Steve wakes up, a ball game is playing on the radio. He listens for a moment. May 1941. He was there, in the stands.",
+    "He runs out into Times Square. Beneath the giant screens, Nick Fury tells him he’s been asleep for nearly seventy years. When Fury asks if he’s all right, Steve is still thinking about Saturday night."
   ],
   "coverAlt": "Steve Rogers stands among HYDRA soldiers with Captain America’s shield.",
   "sceneAlt": "Steve Rogers and Peggy Carter sit and talk in a tent.",
   "sourceLabels": [
     "Disney · The First Avenger production notes",
     "D23 · Steve and Bucky’s history"
-  ]
+  ],
+  "notes": {
+    "abraham-erskine": {
+      "name": "Abraham Erskine",
+      "text": "A biochemist who fled Germany. He believes his serum brings out qualities the person taking it already possesses."
+    },
+    "johann-schmidt": {
+      "name": "Johann Schmidt",
+      "text": "The officer in charge of Hitler’s secret research division. Schmidt is convinced that the treasures in Norse myths actually exist."
+    },
+    "hydra": {
+      "name": "HYDRA",
+      "text": "A research organization developing advanced technology for Nazi Germany. Its scientists and soldiers take their orders from Schmidt."
+    },
+    "tesseract": {
+      "name": "Tesseract",
+      "text": "A source of extraordinary energy guarded for centuries in Tønsberg, Norway. The legends Schmidt follows place it among Odin’s treasures."
+    },
+    "howard-stark": {
+      "name": "Howard Stark",
+      "text": "The founder of Stark Industries. He built the equipment that delivers the Vita Rays to activate Erskine’s serum."
+    },
+    "peggy-carter": {
+      "name": "Peggy Carter",
+      "text": "A British agent with the Strategic Scientific Reserve. She oversees the training of prospective super soldiers at Camp Lehigh."
+    },
+    "bucky-barnes": {
+      "name": "James “Bucky” Barnes",
+      "text": "Steve’s closest friend growing up in Brooklyn. While Steve is still trying to enlist, Bucky ships out with the 107th Infantry Regiment."
+    }
+  }
 }
