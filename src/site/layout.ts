@@ -11,7 +11,7 @@ function header({ base, code, ui }: Catalog, route: string) {
   return `<header class="mast">
     <div class="shell topbar">
       <a class="brand" href="${base}" aria-label="${e(ui.home)}"><img src="/art/avengers.webp" alt="Avengers: Doomsday"></a>
-      <nav class="main-nav">
+      <nav class="main-nav" aria-label="${e(ui.home)}">
         <a href="${base}#timeline">${e(ui.timeline)}</a>
         <details class="world-picker">
           <summary><span>${e(ui.universes)}</span>${icon('down')}</summary>
@@ -26,7 +26,7 @@ function header({ base, code, ui }: Catalog, route: string) {
           <i></i><i></i><i></i><i></i><i></i>
         </button>
         <details class="languages">
-          <summary aria-label="${e(ui.language)} (${e(ui.name)})">${icon('globe')}${code.toUpperCase()}${icon('down')}</summary>
+          <summary aria-label="${code.toUpperCase()} · ${e(ui.language)} (${e(ui.name)})">${icon('globe')}${code.toUpperCase()}${icon('down')}</summary>
           <div class="dropdown">${locales.map(lang => `<a href="${lang.base}${route}" lang="${lang.code}" hreflang="${lang.code}" ${lang.code === code ? 'aria-current="true"' : ''}>${e(lang.ui.name)} ${lang.code === code ? icon('check') : ''}</a>`).join('')}</div>
         </details>
         <button class="js-only find" aria-label="${e(ui.search)}" aria-haspopup="dialog" data-search>${icon('search')}</button>

@@ -68,6 +68,7 @@ export function setupSearch(): void {
       return link;
     });
     results.replaceChildren(...options);
+    results.parentElement!.scrollTop = 0;
     input.setAttribute('aria-expanded', String(options.length > 0));
     status.textContent = matches.length ? `${status.dataset.results} · ${matches.length}`
       : input.value.trim() ? status.dataset.none! : '';

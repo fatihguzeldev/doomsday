@@ -13,10 +13,12 @@ const index = indexSearch([
   fixture('loki-1', 'Loki', ''),
   fixture('first-steps', 'The Fantastic Four: First Steps', '', 'Ayrı bir gerçeklik', 'Earth-828'),
   fixture('tva', 'TVA', 'Işık ağaçtan geçer.'),
+  fixture('avengers', 'The Avengers'),
   fixture('thor', 'Thor', 'Ordinary men witness what happened in New Mexico.'),
 ]);
 const ids = (query: string) => rankSearch(index, query).map(hit => hit.id);
 
+assert.deepEqual(ids('Avengers'), ['avengers', 'text']);
 assert.deepEqual(ids('Loki'), ['loki-1', 'loki-2', 'text']);
 assert.deepEqual(ids('WandaVsion'), ['wandavision', 'text']);
 assert.deepEqual(ids('xmen'), ['x-men', 'x2', 'text']);

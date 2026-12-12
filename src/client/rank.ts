@@ -43,7 +43,7 @@ export function rankSearch(index: ReturnType<typeof indexSearch>, rawQuery: stri
     word.startsWith(term) || (fuzzy && Math.min(term.length, word.length) >= 4 && oneEdit(term, word))));
   const ranked = index.flatMap(entry => {
     let score: number;
-    if (entry.title === query || entry.compact === compact) score = 0;
+    if (entry.title === query || entry.title === 'the ' + query || entry.compact === compact) score = 0;
     else if (entry.title.startsWith(query) || entry.compact.startsWith(compact)) score = 1;
     else if (entry.title.includes(query) || entry.compact.includes(compact) || matches(entry.names)) score = 2;
     else if (matches(entry.names, true)) score = 3;

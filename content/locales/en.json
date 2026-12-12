@@ -15,7 +15,7 @@
   "all": "All universes",
   "spoilers": "Contains spoilers",
   "search": "Search",
-  "searchHint": "Search films, characters or events",
+  "searchHint": "Search titles or names",
   "noResults": "No matches. Try a different name or title.",
   "loading": "Searching…",
   "error": "Search couldn’t load.",

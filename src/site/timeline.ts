@@ -64,7 +64,7 @@ export function timeline(model: Catalog, filter?: World) {
     <div class="shell timeline" id="timeline">
       <aside>
         <${heading}>${e(title)}</${heading}>
-        <nav aria-label="${e(ui.chapters)}">
+        <nav aria-label="${e(title)}">
           ${sections.map(c => `<a href="#${c.id}"><span>${c.index}</span>${e(c.label)}</a>`).join('')}
         </nav>
         ${filter ? `<a href="${base}#timeline" class="all">${icon('back')} ${e(ui.all)}</a>` : ''}
