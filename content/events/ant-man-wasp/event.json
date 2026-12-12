@@ -1,0 +1,22 @@
+{
+  "type": "film",
+  "related": [
+    "ant-man",
+    "infinity-war",
+    "endgame"
+  ],
+  "cover": {
+    "credit": "Marvel Studios / Disney",
+    "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+  },
+  "sources": [
+    {
+      "label": "D23, Ant-Man and the Wasp",
+      "url": "https://d23.com/a-to-z/ant-man-and-the-wasp-film/"
+    },
+    {
+      "label": "D23, Snap sırasında Pym ailesi",
+      "url": "https://d23.com/everything-you-need-to-know-before-seeing-marvel-studios-avengers-endgame/"
+    }
+  ]
+}

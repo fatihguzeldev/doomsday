@@ -1,0 +1,18 @@
+{
+  "type": "film",
+  "related": [
+    "ragnarok",
+    "infinity-war",
+    "endgame"
+  ],
+  "cover": {
+    "credit": "Marvel Studios / Disney",
+    "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+  },
+  "sources": [
+    {
+      "label": "D23, Strange’in Kamar-Taj’dan Titan’a hikâyesi",
+      "url": "https://d23.com/doctor-stranges-maddening-journey-through-the-mcu/"
+    }
+  ]
+}

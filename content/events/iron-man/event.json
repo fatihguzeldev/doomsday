@@ -1,0 +1,22 @@
+{
+  "type": "film",
+  "related": [
+    "iron-man-2",
+    "avengers",
+    "endgame"
+  ],
+  "cover": {
+    "credit": "Marvel Studios / Disney",
+    "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+  },
+  "sources": [
+    {
+      "label": "Disney+, Marvel filmleri ve Iron Man",
+      "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+    },
+    {
+      "label": "D23, Tony’nin kaçırılması ve On Yüzük",
+      "url": "https://d23.com/exploring-shang-chis-ties-to-the-larger-mcu/"
+    }
+  ]
+}

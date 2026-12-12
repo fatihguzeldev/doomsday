@@ -1,0 +1,17 @@
+{
+  "type": "film",
+  "related": [
+    "x-men",
+    "days-of-future-past"
+  ],
+  "cover": {
+    "credit": "20th Century Fox",
+    "url": "https://www.looper.com/1130183/james-mcavoy-names-first-class-his-favorite-x-men-movie-but-hasnt-forgotten-days-of-future-past/"
+  },
+  "sources": [
+    {
+      "label": "20th Century Studios • First Class",
+      "url": "https://www.20thcenturystudios.com/movies/x-men-first-class"
+    }
+  ]
+}

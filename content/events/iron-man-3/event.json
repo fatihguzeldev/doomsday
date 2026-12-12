@@ -1,0 +1,22 @@
+{
+  "type": "film",
+  "related": [
+    "avengers",
+    "age-of-ultron",
+    "shang-chi"
+  ],
+  "cover": {
+    "credit": "Marvel Studios / Disney",
+    "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+  },
+  "sources": [
+    {
+      "label": "D23, Iron Man 3 ve Tony’nin zırhları",
+      "url": "https://d23.com/our-15-favorite-iron-man-quotes-from-the-mcu/"
+    },
+    {
+      "label": "D23, Trevor Slattery ve On Yüzük bağlantısı",
+      "url": "https://d23.com/exploring-shang-chis-ties-to-the-larger-mcu/"
+    }
+  ]
+}

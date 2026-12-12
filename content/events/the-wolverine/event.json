@@ -1,0 +1,21 @@
+{
+  "type": "film",
+  "related": [
+    "last-stand",
+    "days-of-future-past"
+  ],
+  "cover": {
+    "credit": "20th Century Fox",
+    "url": "https://www.20thcenturystudios.com/movies/the-wolverine"
+  },
+  "sources": [
+    {
+      "label": "20th Century Studios • The Wolverine",
+      "url": "https://www.20thcenturystudios.com/movies/the-wolverine"
+    },
+    {
+      "label": "Havaalanı sahnesi",
+      "url": "https://www.cinemablend.com/new/What-Going-End-Credits-Wolverine-38743.html"
+    }
+  ]
+}

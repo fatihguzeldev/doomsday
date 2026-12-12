@@ -1,0 +1,22 @@
+{
+  "type": "film",
+  "related": [
+    "first-class",
+    "apocalypse",
+    "dark-phoenix"
+  ],
+  "cover": {
+    "credit": "Alan Markfield / 20th Century Fox",
+    "url": "https://www.inquirer.com/philly/entertainment/20140523__X-Men__Days_of_Future_Past___Trippy_mutant_time-travel.html"
+  },
+  "sources": [
+    {
+      "label": "20th Century Studios • Days of Future Past",
+      "url": "https://www.20thcenturystudios.com/movies/x-men-days-of-future-past"
+    },
+    {
+      "label": "Simon Kinberg’in söyleşisi",
+      "url": "https://www.denofgeek.com/movies/simon-kinberg-interview-writing-x-men-days-of-future-past/"
+    }
+  ]
+}

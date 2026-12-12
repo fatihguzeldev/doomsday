@@ -1,0 +1,21 @@
+{
+  "type": "film",
+  "related": [
+    "endgame",
+    "brave-new-world"
+  ],
+  "cover": {
+    "credit": "Marvel Studios / Disney",
+    "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+  },
+  "sources": [
+    {
+      "label": "Disney · Film ve görseller",
+      "url": "https://movies.disney.com/eternals"
+    },
+    {
+      "label": "Disney · Celestial Island zirvesi",
+      "url": "https://thewaltdisneycompany.com/news/captain-america-brave-new-world-cast/"
+    }
+  ]
+}

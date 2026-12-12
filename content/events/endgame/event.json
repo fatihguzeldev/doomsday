@@ -1,0 +1,22 @@
+{
+  "type": "film",
+  "related": [
+    "first-avenger",
+    "loki-1",
+    "encore"
+  ],
+  "cover": {
+    "credit": "Marvel Studios / Disney",
+    "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+  },
+  "sources": [
+    {
+      "label": "D23, kalkanın Sam’e geçişi ve taşların iadesi",
+      "url": "https://d23.com/the-falcon-and-the-winter-soldiers-mcu-origins-explained/"
+    },
+    {
+      "label": "D23, 2012 sapması ve Loki’nin kaçışı",
+      "url": "https://d23.com/lokis-mcu-origins-explained/"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "type": "film",
+  "related": [
+    "age-of-ultron",
+    "black-widow",
+    "black-panther"
+  ],
+  "cover": {
+    "credit": "Marvel Studios / Disney",
+    "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+  },
+  "sources": [
+    {
+      "label": "D23, Civil War ve Sokovia Anlaşmaları",
+      "url": "https://d23.com/a-to-z/captain-america-civil-war-film/"
+    },
+    {
+      "label": "D23, Zemo ve Bucky’nin hikâyesi",
+      "url": "https://d23.com/the-falcon-and-the-winter-soldiers-mcu-origins-explained/"
+    }
+  ]
+}

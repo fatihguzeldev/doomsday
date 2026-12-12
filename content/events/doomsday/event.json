@@ -1,0 +1,26 @@
+{
+  "type": "preview",
+  "related": [
+    "encore",
+    "first-steps",
+    "brand-new-day-extended"
+  ],
+  "cover": {
+    "credit": "Marvel Studios / Disney",
+    "url": "https://movies.disney.com/avengers-doomsday"
+  },
+  "sources": [
+    {
+      "label": "Disney Türkiye • vizyon ve fragman",
+      "url": "https://www.disney.com.tr/filmler/avengers-doomsday"
+    },
+    {
+      "label": "Marvel • X-Mansion klibi",
+      "url": "https://www.youtube.com/watch?v=qfp8ZMglYvQ"
+    },
+    {
+      "label": "Marvel • Thor ve Steve klibi",
+      "url": "https://www.youtube.com/watch?v=Grd_L0JjeOk"
+    }
+  ]
+}

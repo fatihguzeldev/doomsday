@@ -1,0 +1,22 @@
+{
+  "type": "film",
+  "related": [
+    "avengers",
+    "infinity-war",
+    "endgame"
+  ],
+  "cover": {
+    "credit": "Marvel Studios / Disney",
+    "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+  },
+  "sources": [
+    {
+      "label": "D23, Captain Marvel",
+      "url": "https://d23.com/a-to-z/captain-marvel-film/"
+    },
+    {
+      "label": "D23, Fury’nin çağrısı ve Carol’ın dönüşü",
+      "url": "https://d23.com/everything-you-need-to-know-before-seeing-marvel-studios-avengers-endgame/"
+    }
+  ]
+}

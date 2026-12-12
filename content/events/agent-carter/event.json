@@ -1,0 +1,22 @@
+{
+  "type": "short",
+  "related": [
+    "first-avenger",
+    "captain-marvel",
+    "endgame"
+  ],
+  "cover": {
+    "credit": "Marvel Television / ABC",
+    "url": "https://www.disneyplus.com/en-cc/browse/entity-e4cbebda-a890-4e99-9a29-40d2162f7d46"
+  },
+  "sources": [
+    {
+      "label": "Disney+ kısa film sayfası",
+      "url": "https://www.disneyplus.com/browse/entity-5e7f5aa1-b3ea-4cd3-983f-c5cda970fb0a"
+    },
+    {
+      "label": "Russo kardeşler, Edwin Jarvis’in dönüşü",
+      "url": "https://www.thewrap.com/russo-brothers-agent-carter-edwin-jarvis-avengers-endgame-james-darcy/"
+    }
+  ]
+}

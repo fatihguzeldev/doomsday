@@ -1,0 +1,16 @@
+{
+  "type": "film",
+  "related": [
+    "deadpool-wolverine"
+  ],
+  "cover": {
+    "credit": "20th Century Fox",
+    "url": "https://www.20thcenturystudios.com/movies/logan"
+  },
+  "sources": [
+    {
+      "label": "20th Century Studios • Logan",
+      "url": "https://www.20thcenturystudios.com/movies/logan"
+    }
+  ]
+}

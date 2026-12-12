@@ -1,0 +1,17 @@
+{
+  "type": "film",
+  "related": [
+    "the-wolverine",
+    "days-of-future-past"
+  ],
+  "cover": {
+    "credit": "20th Century Fox",
+    "url": "https://www.20thcenturystudios.com/movies/x-men-the-last-stand"
+  },
+  "sources": [
+    {
+      "label": "20th Century Studios • The Last Stand",
+      "url": "https://www.20thcenturystudios.com/movies/x-men-the-last-stand"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "type": "film",
+  "related": [
+    "avengers",
+    "civil-war",
+    "brave-new-world"
+  ],
+  "cover": {
+    "credit": "Marvel Studios / Universal Pictures",
+    "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+  },
+  "sources": [
+    {
+      "label": "Disney+, Marvel film rehberi",
+      "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+    },
+    {
+      "label": "Marvel, Ross ve Samuel Sterns hikâyeleri",
+      "url": "https://www.youtube.com/watch?v=FtRWaMHrP1I"
+    }
+  ]
+}

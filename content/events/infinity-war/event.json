@@ -1,0 +1,22 @@
+{
+  "type": "film",
+  "related": [
+    "ragnarok",
+    "ant-man-wasp",
+    "endgame"
+  ],
+  "cover": {
+    "credit": "Marvel Studios / Disney",
+    "url": "https://www.disneyplus.com/explore/articles/countdown-to-avengers-doomsday"
+  },
+  "sources": [
+    {
+      "label": "Marvel, Snap sahnesi",
+      "url": "https://www.youtube.com/watch?v=8BLyXCJis_I"
+    },
+    {
+      "label": "D23, Thanos’un zaferinin ardından",
+      "url": "https://d23.com/everything-you-need-to-know-before-seeing-marvel-studios-avengers-endgame/"
+    }
+  ]
+}

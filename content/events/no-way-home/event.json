@@ -1,0 +1,22 @@
+{
+  "type": "film",
+  "related": [
+    "far-from-home",
+    "multiverse-of-madness",
+    "brand-new-day"
+  ],
+  "cover": {
+    "credit": "Sony Pictures / Marvel Studios",
+    "url": "https://www.cinemablend.com/movies/box-office/fall-2022-gets-off-to-a-dismal-start-at-the-box-office-as-spider-man-no-way-home-takes-the-top-spot-again"
+  },
+  "sources": [
+    {
+      "label": "Sony Pictures · Film ve çoklu evren",
+      "url": "https://www.sonypictures.com/movies/spidermannowayhome"
+    },
+    {
+      "label": "Sony Pictures · Brand New Day’deki dört yıllık ara",
+      "url": "https://www.sonypictures.com/movies/spidermanbrandnewday"
+    }
+  ]
+}

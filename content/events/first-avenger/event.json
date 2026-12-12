@@ -1,0 +1,22 @@
+{
+  "type": "film",
+  "related": [
+    "agent-carter",
+    "winter-soldier",
+    "endgame"
+  ],
+  "cover": {
+    "credit": "Marvel Studios / Disney",
+    "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+  },
+  "sources": [
+    {
+      "label": "Disney, The First Avenger yapım sunumu",
+      "url": "https://thewaltdisneycompany.com/app/uploads/ir/2011/events/ic/2011_Investor_Conference_Transcript_FINAL.pdf#page=20"
+    },
+    {
+      "label": "D23, Steve ve Bucky’nin geçmişi",
+      "url": "https://d23.com/the-falcon-and-the-winter-soldiers-mcu-origins-explained/"
+    }
+  ]
+}

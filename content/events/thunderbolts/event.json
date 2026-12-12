@@ -1,0 +1,22 @@
+{
+  "type": "film",
+  "related": [
+    "black-widow",
+    "brave-new-world",
+    "first-steps"
+  ],
+  "cover": {
+    "credit": "Marvel Studios / Disney",
+    "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+  },
+  "sources": [
+    {
+      "label": "Disney+ · New Avengers ekibi",
+      "url": "https://www.disneyplus.com/explore/articles/thunderbolts-movie"
+    },
+    {
+      "label": "GamesRadar+ · Fantastic Four işaretli gemi",
+      "url": "https://www.gamesradar.com/entertainment/marvel-movies/thunderbolts-post-credits-scenes-explained-fantastic-four-new-avengers/"
+    }
+  ]
+}

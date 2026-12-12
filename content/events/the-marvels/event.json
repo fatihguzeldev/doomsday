@@ -1,0 +1,22 @@
+{
+  "type": "film",
+  "related": [
+    "ms-marvel",
+    "wandavision",
+    "hawkeye"
+  ],
+  "cover": {
+    "credit": "Marvel Studios / Disney",
+    "url": "https://www.digitalspy.com/movies/a45789324/the-marvels-beast-x-men/"
+  },
+  "sources": [
+    {
+      "label": "Disney · Film ve görseller",
+      "url": "https://movies.disney.com/the-marvels"
+    },
+    {
+      "label": "GamesRadar+ · Kamala’nın Kate’e teklifi",
+      "url": "https://www.gamesradar.com/the-marvels-ms-marvel-young-avengers-kate-bishop/"
+    }
+  ]
+}

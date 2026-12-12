@@ -1,0 +1,18 @@
+{
+  "type": "film",
+  "related": [
+    "avengers",
+    "infinity-war",
+    "far-from-home"
+  ],
+  "cover": {
+    "credit": "Sony Pictures / Marvel Studios",
+    "url": "https://gigazine.net/gsc_news/en/20161209-spider-man-homecoming-trailer/"
+  },
+  "sources": [
+    {
+      "label": "Sony Pictures, Peter ve Vulture’ın kökeni",
+      "url": "https://www.sonypictures.com/movies/spidermanhomecoming"
+    }
+  ]
+}

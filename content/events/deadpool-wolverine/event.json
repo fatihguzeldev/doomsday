@@ -1,0 +1,18 @@
+{
+  "type": "film",
+  "related": [
+    "logan",
+    "loki-2",
+    "encore"
+  ],
+  "cover": {
+    "credit": "Marvel Studios / Disney",
+    "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+  },
+  "sources": [
+    {
+      "label": "Disney • çekim senaryosu",
+      "url": "https://assets.debut.disney.com/documents/Deadpool_Book_Single_Pages.pdf"
+    }
+  ]
+}

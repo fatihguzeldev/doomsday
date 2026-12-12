@@ -1,0 +1,17 @@
+{
+  "type": "film",
+  "related": [
+    "origins-wolverine",
+    "last-stand"
+  ],
+  "cover": {
+    "credit": "20th Century Studios / Disney",
+    "url": "https://www.denofgeek.com/movies/x2-nightcrawler-opening-still-standout-superhero-movie-scene/"
+  },
+  "sources": [
+    {
+      "label": "Disney+ • Doomsday seçkisi",
+      "url": "https://www.disneyplus.com/explore/articles/countdown-to-avengers-doomsday"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "type": "film",
+  "related": [
+    "x2",
+    "deadpool-2"
+  ],
+  "cover": {
+    "credit": "20th Century Fox",
+    "url": "https://www.20thcenturystudios.com/movies/x-men-origins-wolverine"
+  },
+  "sources": [
+    {
+      "label": "20th Century Studios • Origins",
+      "url": "https://www.20thcenturystudios.com/movies/x-men-origins-wolverine/"
+    }
+  ]
+}

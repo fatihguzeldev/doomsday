@@ -1,0 +1,22 @@
+{
+  "type": "series",
+  "related": [
+    "far-from-home",
+    "the-marvels",
+    "captain-marvel"
+  ],
+  "cover": {
+    "credit": "Marvel / Disney+",
+    "url": "https://press.disneyplus.com/disney-plus/secret-invasion/images"
+  },
+  "sources": [
+    {
+      "label": "Disney+ · Marvel dizi rehberi",
+      "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+    },
+    {
+      "label": "Disney+ · Fury, Talos ve Gravik",
+      "url": "https://press.disneyplus.com/media-kits/secret-invasion"
+    }
+  ]
+}

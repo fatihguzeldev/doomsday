@@ -1,0 +1,22 @@
+{
+  "type": "film",
+  "related": [
+    "guardians-2",
+    "infinity-war",
+    "endgame"
+  ],
+  "cover": {
+    "credit": "Marvel Studios / Disney",
+    "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+  },
+  "sources": [
+    {
+      "label": "D23, Guardians of the Galaxy",
+      "url": "https://d23.com/a-to-z/guardians-of-the-galaxy-film/"
+    },
+    {
+      "label": "D23, Güç Taşı ve Quill’in kökeni",
+      "url": "https://d23.com/what-you-need-to-know-before-you-see-guardians-of-the-galaxy-vol-2/"
+    }
+  ]
+}

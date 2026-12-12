@@ -1,0 +1,22 @@
+{
+  "type": "film",
+  "related": [
+    "no-way-home",
+    "wonder-man",
+    "brand-new-day-extended"
+  ],
+  "cover": {
+    "credit": "Sony Pictures / Marvel Studios",
+    "url": "https://www.youtube.com/watch?v=1YsMIHeOoPo"
+  },
+  "sources": [
+    {
+      "label": "Sony Pictures · Dört yıllık ara, Jean Grey ve Banner",
+      "url": "https://www.sonypictures.com/movies/spidermanbrandnewday"
+    },
+    {
+      "label": "Variety · 4 Aralık uzatılmış kurgunun gösterimi",
+      "url": "https://au.variety.com/2026/film/global/spider-man-brand-new-day-doctor-strange-doom-x-men-43252/"
+    }
+  ]
+}

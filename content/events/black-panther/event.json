@@ -1,0 +1,22 @@
+{
+  "type": "film",
+  "related": [
+    "eyes-of-wakanda",
+    "infinity-war",
+    "wakanda-forever"
+  ],
+  "cover": {
+    "credit": "Marvel Studios / Disney",
+    "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+  },
+  "sources": [
+    {
+      "label": "D23, T’Challa’nın tahta çıkışı",
+      "url": "https://d23.com/a-to-z/black-panther-film/"
+    },
+    {
+      "label": "D23, Wakanda’nın yeni dönemi",
+      "url": "https://d23.com/5-things-you-need-to-know-about-black-panther-wakanda-forever/"
+    }
+  ]
+}

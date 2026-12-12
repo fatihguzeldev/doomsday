@@ -1,0 +1,22 @@
+{
+  "type": "film",
+  "related": [
+    "endgame",
+    "holiday-special",
+    "doomsday"
+  ],
+  "cover": {
+    "credit": "Marvel Studios / Disney",
+    "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+  },
+  "sources": [
+    {
+      "label": "Disney · Film ve görseller",
+      "url": "https://movies.disney.com/thor-love-and-thunder"
+    },
+    {
+      "label": "Disney · Doomsday fragmanları",
+      "url": "https://movies.disney.com/avengers-doomsday"
+    }
+  ]
+}

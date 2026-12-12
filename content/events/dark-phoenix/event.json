@@ -1,0 +1,17 @@
+{
+  "type": "film",
+  "related": [
+    "apocalypse",
+    "last-stand"
+  ],
+  "cover": {
+    "credit": "20th Century Fox",
+    "url": "https://www.20thcenturystudios.com/movies/dark-phoenix"
+  },
+  "sources": [
+    {
+      "label": "20th Century Studios • Dark Phoenix",
+      "url": "https://www.20thcenturystudios.com/movies/dark-phoenix"
+    }
+  ]
+}

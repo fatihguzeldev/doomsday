@@ -1,0 +1,17 @@
+{
+  "type": "film",
+  "related": [
+    "deadpool-2",
+    "deadpool-wolverine"
+  ],
+  "cover": {
+    "credit": "20th Century Fox",
+    "url": "https://www.20thcenturystudios.com/movies/deadpool"
+  },
+  "sources": [
+    {
+      "label": "20th Century Studios • Deadpool",
+      "url": "https://www.20thcenturystudios.com/movies/deadpool"
+    }
+  ]
+}

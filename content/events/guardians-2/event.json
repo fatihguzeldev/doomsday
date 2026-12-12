@@ -1,0 +1,22 @@
+{
+  "type": "film",
+  "related": [
+    "guardians-1",
+    "infinity-war",
+    "guardians-3"
+  ],
+  "cover": {
+    "credit": "Marvel Studios / Disney",
+    "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+  },
+  "sources": [
+    {
+      "label": "D23, Vol. 2 film arşivi",
+      "url": "https://d23.com/a-to-z/guardians-galaxy-vol-2-film/"
+    },
+    {
+      "label": "D23, Ego ve birinci filmle zaman bağı",
+      "url": "https://d23.com/what-we-know-about-star-lords-father-in-guardians-of-the-galaxy-vol-2/"
+    }
+  ]
+}
