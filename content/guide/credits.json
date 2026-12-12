@@ -79,6 +79,10 @@
     "source": "https://www.marvel.com/articles/movies/ghost-story-ava-starr-ant-man-and-the-wasp",
     "image": "https://cdn.marvel.com/content/2x/ghost2.webp"
   },
+  "avengers-missile": {
+    "source": "https://thedirect.com/article/loki-avengers-post-credits-tower",
+    "image": "https://thedirect.s3.amazonaws.com/media/photos/lokitower1.jpg"
+  },
   "ayesha": {
     "source": "https://www.looper.com/237260/the-crown-taps-mcu-star-to-play-princess-diana/",
     "image": "https://www.looper.com/img/gallery/the-crown-taps-mcu-star-to-play-princess-diana/elizabeth-debicki-was-ayesha-in-guardians-of-the-galaxy-vol-2-1597676634.jpg"
@@ -267,6 +271,10 @@
     "source": "https://www.slashfilm.com/1333653/x-men-movies-how-to-watch-chronological-order/",
     "image": "https://www.slashfilm.com/img/gallery/how-to-watch-the-x-men-movies-in-chronological-order/x-men-apocalypse-2016-1688753383.jpg"
   },
+  "endgame-mjolnir": {
+    "source": "https://thedirect.com/article/marvel-mjolnir-wielders-mcu-characters-worthy-thor-hammer-list",
+    "image": "https://images.thedirect.com/media/photos/capmjolnir.png"
+  },
   "erik-killmonger": {
     "source": "https://safehouse.kr/8b17c081-e19d-4284-8df6-bcd2dc8113a1",
     "image": "https://oopy.lazyrockets.com/api/v2/notion/image?blockId=fde24560-b8d7-46ad-905d-0040a65f41aa&src=https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Faf16beda-d5a5-44ad-a0b8-1632f508c8bb%2FUntitled.png"
@@ -286,6 +294,10 @@
   "eye-of-agamotto": {
     "source": "https://www.theodysseyonline.com/eleven-of-doctor-stranges-comics-references",
     "image": "https://4.bp.blogspot.com/-TrWWcdqFtRs/V5OTYIv1ZwI/AAAAAAAAHM8/6Sl_CfI5LHATzz7dFva0Z2LWkKB96iMrQCLcB/s1600/IMG_20160723_094840.jpg"
+  },
+  "fantastic-four-ship": {
+    "source": "https://thedirect.com/article/marvel-studios-avengers-doomsday-ninth-crucial-post-credit-scene",
+    "image": "https://images.thedirect.com/media/photos/rocket.png"
   },
   "frank-castle": {
     "source": "https://www.yahoo.com/entertainment/movies/articles/punisher-direct-conflict-latest-spider-044123892.html",
@@ -354,6 +366,10 @@
   "happy-hogan": {
     "source": "https://www.slashfilm.com/1912206/why-iron-man-2-director-jon-favreau-stopped-directing-marvel-movies/",
     "image": "https://www.slashfilm.com/img/gallery/why-jon-favreau-stopped-directing-marvel-movies-after-iron-man-2/jon-favreau-decided-to-dip-out-of-marvel-movies-after-iron-man-2s-frenzied-production-1752525756.jpg"
+  },
+  "happy-interview": {
+    "source": "https://thedirect.com/article/deadpool-3-cast-characters-cameos-spoilers",
+    "image": "https://images.thedirect.com/media/photos/2happyhogan.png"
   },
   "he-who-remains": {
     "source": "https://www.gamesradar.com/he-who-remains-kang-connected-loki-season-2-ant-man-quantumania/",
@@ -567,6 +583,10 @@
     "source": "https://www.flickeringmyth.com/the-true-story-behind-dougray-scott-playing-wolverine-in-x-men-and-why-hugh-jackman-took-over/",
     "image": "https://www.flickeringmyth.com/2019/06/ranking-x-men-franchise-from-worst-to-best/x-men-2000/"
   },
+  "logan-laura": {
+    "source": "https://thedirect.com/article/wolverine-how-die-logan-deadpool-and-wolverine-recap",
+    "image": "https://images.thedirect.com/media/photos/2logan.png"
+  },
   "logan-old": {
     "source": "https://www.inverse.com/article/28202-how-did-the-mutants-die-in-logan-what-killed-the-xmen",
     "image": "https://imgix.bustle.com/inverse/1c/d9/49/6c/8b1d/43ce/b34a/740896d399e4/patrick-stewart-and-hugh-jackman-as-professor-x-and-logan-in-logan.jpeg"
@@ -578,6 +598,14 @@
   "loki": {
     "source": "https://fandomwire.com/thor-2011-revisited-does-lokis-mcu-debut-still-hold-up/",
     "image": "https://i.pinimg.com/originals/0c/88/31/0c88316c2189a468aec42a2543f5aa08.png"
+  },
+  "loki-escape": {
+    "source": "https://www.menshealth.com/entertainment/a36790966/loki-memes/",
+    "image": "https://hips.hearstapps.com/hmg-prod/images/loki-endgame-1618934546.png"
+  },
+  "loki-gobi": {
+    "source": "https://www.laughingplace.com/w/articles/2021/06/09/tv-recap-loki-is-burdened-with-glorious-purpose-in-the-opening-episode-of-the-new-marvel-series-on-disney/",
+    "image": "https://www.laughingplace.com/uploads/2021/06/tv-recap-loki-is-burdened-with-glorious-purpose-in-the-opening-episode-of-the-new-marvel-series-on-disney.png"
   },
   "loki-tva": {
     "source": "https://y105fm.com/where-do-tva-agents-come-from/",
@@ -646,6 +674,10 @@
   "monica-rambeau": {
     "source": "https://www.epochtimes.com/gb/23/9/12/n14071820.htm",
     "image": "https://i.epochtimes.com/assets/uploads/2023/09/id14071828-20230912-mark-disney06.jpg"
+  },
+  "museum-axe": {
+    "source": "https://thedirect.com/article/michael-b-jordan-mcu-character-returns-disney-plus-2025",
+    "image": "https://images.thedirect.com/media/photos/jordan5.jpg"
   },
   "mysterio": {
     "source": "https://pandaily.com/spiderman-far-from-home-is-a-touching-ode-to-iron-mans-legacy",
@@ -779,6 +811,10 @@
     "source": "https://d23.com/meet-the-characters-of-loki/",
     "image": "https://d23.com/app/uploads/2021/06/780w-463h-Meet-the-Characters-of-Loki_Ravonna.jpg"
   },
+  "reactor-wreath": {
+    "source": "https://thedirect.com/article/avengers-endgame-best-scenes",
+    "image": "https://images.thedirect.com/media/photos/6tonyfuneral.png"
+  },
   "red-room": {
     "source": "https://www.slashfilm.com/582309/black-widow-ending-explained/",
     "image": "https://www.slashfilm.com/img/gallery/black-widow-ending-explained/what-happens-to-the-red-room-import.jpg"
@@ -886,6 +922,10 @@
   "stephen-strange": {
     "source": "https://www.empireonline.com/movies/features/benedict-cumberbatchs-10-greatest-roles-so-far/",
     "image": "https://images.bauerhosting.com/legacy/media/627e/8771/75c5/dc14/fbc8/6088/strange.jpg?auto=format&q=80&w=1440"
+  },
+  "steve-peggy-dance": {
+    "source": "https://nerdist.com/article/avengers-endgame-final-scene-explained/",
+    "image": "https://cdn.nerdist.com/wp-content/uploads/2019/04/14063106/peggy-steve-dancing-avengers-endgame-1.webp"
   },
   "steve-rogers": {
     "source": "https://www.inverse.com/entertainment/falcon-winter-soldier-captain-america-steve-rogers-explained",
@@ -1042,6 +1082,10 @@
   "wade-wilson": {
     "source": "https://time.com/4219431/review-ryan-reynolds-deadpool/",
     "image": "https://gcp-na-images.contentstack.com/v3/assets/bltea6093859af6183b/bltbc47524a40c51c73/69887d723c163902d845c01b/deadpool-still.jpg?auto=webp&branch=production&crop=3%3A2&quality=75&width=3840"
+  },
+  "wakanda-axe": {
+    "source": "https://thedirect.com/article/michael-b-jordan-mcu-character-returns-disney-plus-2025",
+    "image": "https://images.thedirect.com/media/photos/jordan3.jpg"
   },
   "wanda-maximoff": {
     "source": "https://www.cinemablend.com/news/2568357/following-wandavision-scarlet-witch-return-avengers-age-of-ultron-roots-doctor-strange-2-elizabeth-olsen",
