@@ -1,46 +1,64 @@
 // The player lives outside the part of the document replaced by navigation.
 const score = document.querySelector<HTMLAudioElement>('#score')!;
-const storageKey = 'doomsday.audio';
+const positionKey = 'doomsday.audio';
+const preferenceKey = 'doomsday.music';
+let enabled = true;
+let needsGesture = false;
 score.volume = .55;
 
 export function syncAudio() {
   const control = document.querySelector<HTMLButtonElement>('[data-music]')!;
   const label = score.error ? control.dataset.error : score.paused ? control.dataset.play : control.dataset.pause;
-  control.setAttribute('aria-pressed', String(!score.paused));
+  control.setAttribute('aria-pressed', String(!score.paused && !score.error));
   control.setAttribute('aria-label', label!);
   control.title = label!;
 }
 
 async function play() {
+  needsGesture = false;
   try {
     await score.play();
-  } catch {
-    // A full reload can require a new gesture. Keep the position for the next click.
+  } catch (error) {
+    // A blocked start isn't a request to turn music off.
+    needsGesture = error instanceof DOMException && error.name === 'NotAllowedError';
     syncAudio();
   }
 }
 
 for (const type of ['play', 'pause', 'error']) score.addEventListener(type, syncAudio);
-document.addEventListener('click', event => {
-  if (!(event.target as Element).closest('[data-music]')) return;
-  if (score.paused) void play();
-  else score.pause();
-});
+function onInteraction(event: Event) {
+  if (event.target instanceof Element && event.target.closest('[data-music]')) {
+    // Button taps and keyboard activation also dispatch a click. Toggle only once.
+    if (event.type !== 'click') return;
+    enabled = score.paused;
+    try {
+      localStorage.setItem(preferenceKey, String(enabled));
+    } catch { /* Keep the choice in this document. */ }
+    if (enabled) void play();
+    else score.pause();
+  } else if (needsGesture && enabled && score.paused && event.isTrusted) {
+    void play();
+  }
+}
+
+for (const type of ['click', 'keydown', 'touchend']) document.addEventListener(type, onInteraction);
 
 function remember() {
   try {
-    sessionStorage.setItem(storageKey, JSON.stringify({ time: score.currentTime, playing: !score.paused }));
+    sessionStorage.setItem(positionKey, String(score.currentTime));
   } catch { /* Storage may be unavailable. */ }
 }
 
 function restore() {
   try {
-    const saved = JSON.parse(sessionStorage.getItem(storageKey) || 'null');
-    if (!saved) return;
-    if (Number.isFinite(saved.time)) score.currentTime = saved.time;
-    if (saved.playing) void play();
-    else score.pause();
-  } catch { /* Start with audio off. */ }
+    enabled = localStorage.getItem(preferenceKey) !== 'false';
+  } catch { /* Storage may be unavailable. */ }
+  try {
+    const position = Number(sessionStorage.getItem(positionKey));
+    if (Number.isFinite(position) && position > 0) score.currentTime = position;
+  } catch { /* Playback can start without a saved position. */ }
+  if (!enabled) score.pause();
+  else if (score.paused) void play();
 }
 
 window.addEventListener('pagehide', remember);
