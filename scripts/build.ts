@@ -29,7 +29,11 @@ export function renderSite() {
         period: entry.period,
         world: model.ui.worlds[entry.world],
         summary: entry.summary,
-        text: [...entry.story.map(plainText), ...Object.values(entry.notes).flatMap(n => [n.name, n.text])].join(' '),
+        text: [
+          ...entry.story.map(plainText),
+          ...Object.values(entry.notes).flatMap(n => [n.name, n.text]),
+          ...(entry.searchYears ?? []),
+        ].join(' '),
       });
     }
     files.set(base + 'search.json', JSON.stringify(search));

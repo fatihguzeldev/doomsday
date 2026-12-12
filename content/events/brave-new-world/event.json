@@ -1,5 +1,6 @@
 {
   "type": "film",
+  "searchYears": [2027],
   "related": [
     "falcon-winter-soldier",
     "eternals",

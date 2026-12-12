@@ -1,5 +1,6 @@
 {
   "type": "film",
+  "searchYears": [2018],
   "related": [
     "ragnarok",
     "ant-man-wasp",

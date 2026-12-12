@@ -1,5 +1,6 @@
 {
   "type": "film",
+  "searchYears": [2027],
   "related": [
     "black-widow",
     "brave-new-world",

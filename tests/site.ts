@@ -51,6 +51,8 @@ test('renders local timelines, stories, universe routes, search, and Turkish red
   for (const base of ['', 'tr/']) {
     const search: Record<string, string>[] = JSON.parse(file(base + 'search.json'));
     assert.deepEqual(search.map(entry => entry.id), eventIds);
+    // A relative caption still needs to match a calendar year in search.
+    assert.match(search.find(entry => entry.id === 'thor')!.text, /\b2010\b/);
     for (const entry of search) {
       assert.deepEqual(Object.keys(entry), ['id', 'title', 'period', 'world', 'summary', 'text']);
       assert.ok(Object.values(entry).every(value => typeof value === 'string' && value.trim()));

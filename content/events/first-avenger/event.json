@@ -1,5 +1,6 @@
 {
   "type": "film",
+  "searchYears": [1945],
   "related": [
     "agent-carter",
     "winter-soldier",

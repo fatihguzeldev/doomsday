@@ -1,5 +1,6 @@
 {
   "type": "film",
+  "searchYears": [2017, 2018],
   "related": [
     "dark-world",
     "infinity-war",

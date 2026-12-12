@@ -10,6 +10,7 @@ export type Locale = { code: string; base: string; ui: UI };
 type Credit = { url: string; credit: string };
 type EventMeta = {
   type: keyof UI['types'];
+  searchYears?: number[];
   related: string[];
   cover: Credit & { focal?: [number, number]; fit?: 'contain' };
   sources: { url: string }[];
@@ -125,6 +126,9 @@ export function catalog(locale: Locale): Catalog {
         if (entries.has(id) || !/^[a-z0-9-]+$/.test(id)) throw new Error(`Invalid or duplicate event: ${id}`);
         const dir = `content/events/${id}/`;
         const meta = read<EventMeta>(dir + 'event.json');
+        if (meta.searchYears !== undefined && (!Array.isArray(meta.searchYears) || !meta.searchYears.every(Number.isInteger))) {
+          throw new Error(`Invalid search years: ${dir}`);
+        }
         const lang = locale.code === 'tr' || existsSync(dir + locale.code + '.json') ? locale.code : 'en';
         const copy = read<Story>(dir + lang + '.json');
         for (const key of ['title','period','summary','coverAlt','sceneAlt'] as const) {
