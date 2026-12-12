@@ -1,14 +1,14 @@
 {
   "title": "The Fantastic Four: First Steps",
   "period": "Earth-828, a world modeled on the 1960s",
-  "summary": "The four astronauts New York calls its own are about to welcome someone new into the family when a visitor arrives from space.",
+  "summary": "Galactus offers to spare Earth in exchange for Sue and Reed’s unborn child.",
   "story": [
-    "On television, New York is reliving the flight that made four astronauts famous. At home, [[@sue-storm|Sue]] and [[@reed-richards|Reed]] have some news of their own. They’re expecting a baby. Johnny and Ben get to imagine another chair at a dinner table they’ve shared for years. This is Earth-828, and the city is on a first-name basis with the people who look after it.",
-    "A woman on a silver surfboard descends into the city. [[@shalla-bal|Shalla-Bal]] tells the people gathered below that they have little time left to spend as they please. She takes off again. The four astronauts head into space to meet the being who sent her.",
-    "[[@galactus|Galactus]] offers to leave Earth alone in exchange for Sue’s unborn child. She and Reed refuse. Sue goes into labor while they’re trying to get the ship away. Franklin makes his first approach to Earth from inside a spacecraft, in his family’s arms.",
-    "Reed sets out to move the entire planet before Galactus arrives. Shalla-Bal destroys the machinery they’ve built across the world. Johnny stops her at the last gateway in Times Square. From transmissions he picked up in space, he’s learned her language and found out why she serves Galactus. It was the price of saving her home, Zenn-La. Once she leaves, the team tries to lure Galactus into the last gateway. He sees that the capsule is empty and finds Franklin in the Baxter Building.",
-    "Reed pulls Franklin away while Sue uses every ounce of her strength to push Galactus toward the gateway. When Galactus comes back through, Johnny is about to throw himself at him. Shalla-Bal gets there first and disappears through the gateway with Galactus. On the ground, Sue stops breathing. Franklin reaches out to touch her, and she takes another breath.",
-    "Four years later, Sue is reading to Franklin at home. She gets up to fetch the next book. When she comes back, someone in a green cloak is kneeling by her son. He has a silver mask in his hand."
+    "On Earth-828, cosmic rays give [[@sue-storm|Sue Storm]], [[@reed-richards|Reed Richards]], [[@johnny-storm|Johnny Storm]] and [[@ben-grimm|Ben Grimm]] powers during a spaceflight. They’ve spent four years protecting New York as the Fantastic Four.",
+    "After Sue and Reed announce they’re expecting a baby, the [[@shalla-bal|Silver Surfer]] arrives in New York. She warns that [[@galactus|Galactus]] is coming to consume Earth. The team heads into space to meet him.",
+    "Galactus says the baby has enough power to take on his cosmic hunger. He offers to spare Earth in exchange for the child. The team refuses and escapes. Sue gives birth to [[@franklin-richards|Franklin]] on the way home.",
+    "Reed builds portals to move Earth to another star system. The Silver Surfer starts destroying them. Johnny deciphers her language and learns her name is Shalla-Bal. She serves Galactus to save her own planet. He persuades her to leave the last portal intact.",
+    "The team uses Franklin to lure Galactus to the last portal in Times Square. He captures Franklin, but Reed rescues his son as Sue pushes Galactus toward the portal. Johnny flies in to give Galactus a final push. Shalla-Bal knocks Johnny aside and drives Galactus through the portal, disappearing with him. The effort kills Sue, but Franklin brings her back to life.",
+    "Four years later, Sue finds a [[@doctor-doom|man in a green cloak]] beside Franklin at home. He’s holding a metal mask."
   ],
   "coverAlt": "Ben Grimm, Sue Storm, Reed Richards and Johnny Storm onstage beneath a giant 4 emblem.",
   "sceneAlt": "Shalla-Bal, the Silver Surfer, hovers in the haze above the street.",
@@ -17,21 +17,37 @@
     "Marvel · From First Steps to Doomsday"
   ],
   "notes": {
-    "sue-storm": {
-      "name": "Sue Storm",
-      "text": "An astronaut and founding member of the Fantastic Four. She can turn invisible and create force fields."
+    "ben-grimm": {
+      "name": "Ben Grimm · The Thing",
+      "text": "Reed’s longtime friend and the team’s pilot. The spaceflight gave him rocky skin and immense strength."
+    },
+    "johnny-storm": {
+      "name": "Johnny Storm · Human Torch",
+      "text": "Sue’s younger brother. He can engulf himself in flames and fly. He also has a talent for languages."
     },
     "reed-richards": {
-      "name": "Reed Richards",
-      "text": "The scientist who leads the team’s first spaceflight. He comes home with the ability to stretch his body."
+      "name": "Reed Richards · Mister Fantastic",
+      "text": "The scientist who led the team’s space mission. He can stretch and reshape his body."
     },
-    "shalla-bal": {
-      "name": "Shalla-Bal",
-      "text": "A silver-skinned messenger who travels on a surfboard. She comes to Earth to say that Galactus is on his way."
+    "sue-storm": {
+      "name": "Sue Storm · Invisible Woman",
+      "text": "An astronaut who can turn invisible and create force fields. She heads the Future Foundation, bringing nations together on joint projects."
     },
     "galactus": {
       "name": "Galactus",
-      "text": "A giant who lives out in space and feeds on planets."
+      "text": "A cosmic being who survives by draining the energy of entire planets, destroying all life on them."
+    },
+    "shalla-bal": {
+      "name": "Shalla-Bal · Silver Surfer",
+      "text": "The herald of Galactus. She travels between planets on a silver surfboard."
+    },
+    "franklin-richards": {
+      "name": "Franklin Richards",
+      "text": "Sue Storm and Reed Richards’ son. Galactus senses his cosmic power before he’s even born."
+    },
+    "doctor-doom": {
+      "name": "Doctor Doom",
+      "text": "Victor von Doom, recognizable by his green cloak and metal mask. His reason for visiting Franklin is still unknown."
     }
   }
 }

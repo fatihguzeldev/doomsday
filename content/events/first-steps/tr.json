@@ -1,14 +1,14 @@
 {
   "title": "The Fantastic Four: First Steps",
   "period": "Earth-828, 1960’ları andıran bir dünya",
-  "summary": "New York’un tanıdığı dört astronot, ailelerine yeni birini katmaya hazırlanır. Tam o sırada uzaydan gelen bir haberci şehrin üstünde belirir.",
+  "summary": "Galactus, Sue ve Reed’in henüz doğmamış çocuğu karşılığında Dünya’yı bağışlamayı teklif eder.",
   "story": [
-    "Televizyonda dört astronotun yıllar önce uzaya nasıl çıktığı anlatılırken [[@sue-storm|Sue]] ve [[@reed-richards|Reed]] evde bir haber verir. Bebek bekliyorlardır. Johnny ile Ben de yıllardır aynı masada yer açtıkları bu ailenin büyüyeceğini öğrenir. Burası Earth-828’dir. Şehir, kendisini koruyan dört kişiyi isimleriyle tanır.",
-    "Gümüş bir sörf tahtasının üzerinde bir kadın New York’a iner. [[@shalla-bal|Shalla-Bal]] sokaklarda toplanan insanlara artık kendilerine ayırabilecekleri kadar az vakit kaldığını bildirir. Ardından havalanır ve dört astronot, haberini getirdiği varlıkla konuşmak için uzaya çıkar.",
-    "[[@galactus|Galactus]] Dünya’yı bırakmak karşılığında Sue’nun henüz doğmamış çocuğunu ister. Reed ile Sue çocuğu vermeyi reddeder. Gemiyi kurtarmaya uğraştıkları kaçışta Sue doğurur. Franklin, Dünya’ya ilk kez ailesinin onu kucağında tuttuğu geminin içinden yaklaşır.",
-    "Reed, Galactus gelmeden Dünya’yı başka bir yere taşımak ister. Shalla-Bal, dünyanın dört yanına kurulan düzenekleri parçalar. Shalla-Bal, Times Square’deki son geçidi yıkmaya geldiğinde Johnny onu durdurur. Uzaydan yakaladığı yayınları dinleyerek onun dilini çözmüş ve Galactus’a kendi gezegeni Zenn-La’yı kurtarmak için hizmet ettiğini öğrenmiştir. Shalla-Bal gidince ekip kalan geçidi Galactus’a karşı kullanmaya karar verir. Onu çekmek için hazırladıkları kapsül boş kalır. Galactus, Franklin’i Baxter Binası’nda bulur.",
-    "Reed bebeği çekip alırken Sue bütün gücünü Galactus’u geçide doğru itmeye verir. Galactus geçidin ağzından geri çıkınca Johnny onun üzerine atılmaya hazırlanır. Shalla-Bal ondan önce yetişir ve Galactus’la birlikte geçidin içinde kaybolur. Sue yere yığılır ve nefesi durur. Franklin ona dokunduğunda Sue yeniden nefes alır.",
-    "Dört yıl geçer. Evde Franklin’e kitap okuyan Sue, bir sonraki kitabı almaya kalkar. Geri geldiğinde yeşil pelerinli birinin oğlunun önünde diz çöktüğünü görür. Adamın elinde gümüş bir maske vardır."
+    "Earth-828’de [[@sue-storm|Sue Storm]], [[@reed-richards|Reed Richards]], [[@johnny-storm|Johnny Storm]] ve [[@ben-grimm|Ben Grimm]] uzayda kozmik ışınlara maruz kalarak güç kazanır. Dört yıldır Fantastic Four olarak New York’u korurlar.",
+    "Sue ve Reed bebek beklediklerini açıkladıktan sonra [[@shalla-bal|Silver Surfer]] New York’a gelir. [[@galactus|Galactus]]’un Dünya’yı tüketmeye hazırlandığını duyurur. Ekip onunla görüşmek için uzaya çıkar.",
+    "Galactus, Sue’nun bebeğinde büyük bir kozmik güç hisseder. Hiç dinmeyen açlığını bebeğe aktarabileceğine inanır. Çocuğu verirlerse Dünya’ya dokunmayacaktır. Ekip teklifi reddedip kaçar. Sue dönüş yolunda [[@franklin-richards|Franklin]]’i doğurur.",
+    "Reed, Dünya’yı başka bir yıldız sistemine taşımak için ışınlanma geçitleri kurar. Silver Surfer geçitleri yıkmaya başlar. Johnny onun dilini çözer, adının Shalla-Bal olduğunu ve gezegenini kurtarmak için Galactus’a hizmet ettiğini öğrenir. Onu son geçidi yıkmaktan vazgeçirir.",
+    "Ekip, Franklin’i kullanarak Galactus’u Times Square’deki son geçide çeker. Galactus, Franklin’i yakalar. Reed oğlunu kurtarırken Sue, Galactus’u geçide doğru iter. Johnny, Galactus’u geçitten geçirmek için ona doğru uçar. Shalla-Bal, Johnny’yi kurtarır ve Galactus’u geçide iterek onunla birlikte kaybolur. Sue ölür ama Franklin onu hayata döndürür.",
+    "Dört yıl sonra Sue, evinde Franklin’in yanında [[@doctor-doom|yeşil pelerinli bir adam]] görür. Adamın elinde metal bir maske vardır."
   ],
   "coverAlt": "Ben Grimm, Sue Storm, Reed Richards ve Johnny Storm, dev 4 ambleminin önünde sahnede.",
   "sceneAlt": "Silver Surfer olarak bilinen Shalla-Bal, sokağın üzerindeki dumanın içinde süzülüyor.",
@@ -17,21 +17,37 @@
     "Marvel • First Steps ve Doomsday"
   ],
   "notes": {
-    "sue-storm": {
-      "name": "Sue Storm",
-      "text": "Astronot ve Fantastic Four’un kurucularından. Görünmez olabilir ve çevresinde güç alanları oluşturabilir."
+    "ben-grimm": {
+      "name": "Ben Grimm · The Thing",
+      "text": "Reed’in eski arkadaşı ve ekibin pilotu. Uzay yolculuğu sırasında derisi kayaya dönüştü ve büyük bir fiziksel güç kazandı."
+    },
+    "johnny-storm": {
+      "name": "Johnny Storm · Human Torch",
+      "text": "Sue’nun erkek kardeşi. Vücudunu alevlerle kaplayıp uçabilir. Dil öğrenmeye de yeteneği var."
     },
     "reed-richards": {
-      "name": "Reed Richards",
-      "text": "Fantastic Four’un uzay yolculuğuna öncülük eden bilim insanı. Yolculuktan vücudunu esnetebilme gücüyle döner."
+      "name": "Reed Richards · Mister Fantastic",
+      "text": "Ekibin uzay görevini yöneten bilim insanı. Vücudunu esnetip istediği şekle sokabiliyor."
     },
-    "shalla-bal": {
-      "name": "Shalla-Bal",
-      "text": "Uzayda sörf tahtasıyla yol alan gümüş tenli haberci. Galactus’un yaklaştığını bildirmek için Dünya’ya gelir."
+    "sue-storm": {
+      "name": "Sue Storm · Invisible Woman",
+      "text": "Görünmez olabilen ve güç alanları oluşturabilen astronot. Ülkeleri ortak projelerde buluşturan Future Foundation’ı yönetiyor."
     },
     "galactus": {
       "name": "Galactus",
-      "text": "Gezegenleri tüketerek beslenen, Dünya’nın dışında yaşayan dev bir varlık."
+      "text": "Hayatta kalmak için gezegenlerin enerjisini tüketen kozmik varlık. Bir gezegeni tükettiğinde üzerindeki yaşam da sona eriyor."
+    },
+    "shalla-bal": {
+      "name": "Shalla-Bal · Silver Surfer",
+      "text": "Galactus’un habercisi. Gezegenler arasında gümüş bir sörf tahtasıyla yolculuk ediyor."
+    },
+    "franklin-richards": {
+      "name": "Franklin Richards",
+      "text": "Sue Storm ve Reed Richards’ın oğlu. Galactus daha Franklin doğmadan onun kozmik gücünü hissediyor."
+    },
+    "doctor-doom": {
+      "name": "Doctor Doom",
+      "text": "Yeşil pelerini ve metal maskesiyle tanınan Victor von Doom. Franklin’in yanına neden geldiği henüz bilinmiyor."
     }
   }
 }
