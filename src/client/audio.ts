@@ -70,9 +70,14 @@ function restore() {
     /* Playback can start without a saved position. */
   }
   if (!enabled) score.pause();
-  else if (score.paused) void play();
+  else if (score.paused && document.readyState === 'complete') void play();
+  else if (score.paused) needsGesture = true;
 }
 
+// Leave the network to the cover until load, unless the reader interacts sooner.
+window.addEventListener('load', () => {
+  if (enabled && needsGesture && score.paused) void play();
+});
 window.addEventListener('pagehide', remember);
 window.addEventListener('pageshow', (event) => {
   if (event.persisted) restore();

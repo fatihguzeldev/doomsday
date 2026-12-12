@@ -89,6 +89,7 @@ export function page(
   ${code === 'en' ? `<script>(${openPreferredPage})(${JSON.stringify(languageKey)})</script>` : ''}
   <link rel="icon" type="image/svg+xml" href="/art/avengers.svg">
   <link rel="preload" href="/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+  ${route.startsWith('events/') ? '<link rel="preload" href="/fonts/sourceserif4-latin.woff2" as="font" type="font/woff2" crossorigin>' : ''}
   <link rel="stylesheet" href="/fonts/fonts.css">
   <link rel="stylesheet" data-site href="/site.css?v=${styleVersion}">
   <script type="module" src="/client/main.js"></script>
