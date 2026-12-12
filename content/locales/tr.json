@@ -29,10 +29,8 @@
   "top": "Başa dön",
   "next": "Sıradaki",
   "previous": "Önceki",
-  "sources": "Kaynaklar ve görseller",
   "credits": "Görsel kaynakları",
-  "filmStill": "Sahne",
-  "preview": "Önizleme",
+  "preview": "Görsel ve kısa bilgi",
   "fan": "Bağımsız hayran rehberi",
   "trailer": "Fragmanı izle",
   "trailerUrl": "https://www.youtube.com/watch?v=3Eid8TbO6gQ",
@@ -41,10 +39,10 @@
   "copyError": "Bağlantı kopyalanamadı",
   "chapterTitles": {
     "origins": "Başlangıç",
-    "civil-war": "İç Savaş",
-    "infinity-war": "Sonsuzluk Savaşı",
+    "civil-war": "Civil War",
+    "infinity-war": "Infinity War",
     "multiverse": "Çoklu Evren",
-    "new-avengers": "Yeni Avengers",
+    "new-avengers": "New Avengers",
     "doomsday": "Doomsday"
   },
   "worlds": {

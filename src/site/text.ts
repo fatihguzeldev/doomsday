@@ -10,7 +10,7 @@ export type Segment = { text: string; target?: string };
 export function segments(paragraph: string): Segment[] {
   const parts: Segment[] = [];
   let from = 0;
-  for (const match of paragraph.matchAll(/\[\[(#scene|#cover|[a-z0-9-]+)\|([^\[\]|]+)\]\]/g)) {
+  for (const match of paragraph.matchAll(/\[\[(@?[a-z0-9-]+)\|([^\[\]|]+)\]\]/g)) {
     const [token, target, text] = match;
     if (match.index > from) parts.push({ text: paragraph.slice(from, match.index) });
     parts.push({ target, text });

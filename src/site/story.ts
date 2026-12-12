@@ -6,26 +6,17 @@ import { escape as e, segments } from './text.js';
 function paragraph(model: Catalog, entry: Entry, text: string) {
   return segments(text).map(({ text, target }) => {
     if (!target) return e(text);
-    if (target === '#cover' || target === '#scene') {
-      const alt = target === '#cover' ? entry.coverAlt : entry.sceneAlt;
-      const image = `/events/${entry.id}/${target.slice(1)}.webp`;
-      const split = text.lastIndexOf(' ') + 1;
+    if (target.startsWith('@')) {
+      const slug = target.slice(1);
+      const note = entry.notes[slug];
+      const image = `/guide/${slug}.webp`;
       return `<a href="${image}" class="reference photo" data-preview="${image}"
-        data-caption="${e(alt)}" aria-label="${e(text)} · ${e(model.ui.preview)}">${e(text.slice(0,split))}<span>${e(text.slice(split))}${icon('photo')}</span></a>`;
+        data-caption="${e(note.name)}" data-note="${e(note.text)}" aria-label="${e(text)} · ${e(model.ui.preview)}">${e(text)}</a>`;
     }
     const other = model.entries.get(target)!;
     return `<a class="reference" href="${model.base}events/${target}/" data-preview="/events/${target}/cover.webp"
-      data-caption="${e(other.title)}" data-alt="${e(other.coverAlt)}">${e(text)}</a>`;
+      data-caption="${e(other.title)}" data-note="${e(other.summary)}" data-alt="${e(other.coverAlt)}">${e(text)}</a>`;
   }).join('');
-}
-
-function sources({ui}: Catalog, entry: Entry) {
-  const link = (label: string, url: string) => `<a href="${e(url)}" target="_blank" rel="noopener noreferrer">${e(label)} ${icon('external')}</a>`;
-  return `<details class="sources">
-    <summary>${e(ui.sources)}${icon('down')}</summary>
-    ${entry.sources.map(({url}, i) => link(entry.sourceLabels[i], url)).join('')}
-    ${[entry.cover, entry.scene].map(({credit,url},i) => link(`${ui.filmStill} ${i+1} · ${credit}`, url)).join('')}
-  </details>`;
 }
 
 function turnPage({ui,base,entries}: Catalog, id: string) {
@@ -44,10 +35,10 @@ function turnPage({ui,base,entries}: Catalog, id: string) {
 
 export function storyPage(model: Catalog, entry: Entry) {
   const {ui, base} = model;
-  const {id, world, title} = entry;
+  const {id, world, title, scene} = entry;
   const [x,y] = entry.cover.focal ?? [50,32];
   return page(model, `events/${id}/`, title, entry.summary, `
-    <article lang="${entry.lang}">
+    <article lang="${entry.lang}" data-event="${id}">
       <div class="still${entry.cover.fit ? ' poster' : ''}" style="--focal:${x}% ${y}%">
         <img src="/events/${id}/cover.webp" alt="${e(entry.coverAlt)}" fetchpriority="high">
       </div>
@@ -62,11 +53,10 @@ export function storyPage(model: Catalog, entry: Entry) {
         <h1>${e(title)}</h1>
         <div class="period">${e(ui.types[entry.type])} <span>·</span> ${e(entry.period)}</div>
         <div class="prose">
-          ${entry.story.map((p,i) => `<p>${paragraph(model,entry,p)}</p>` + (i === 0 ?
-            `<figure><img src="/events/${id}/scene.webp" alt="${e(entry.sceneAlt)}" loading="lazy">
-              <figcaption>${e(entry.sceneAlt)}</figcaption></figure>` : '')).join('')}
+          ${entry.story.map((p,i) => `<p id="p-${i+1}">${paragraph(model,entry,p)}</p>` + (i + 1 === scene.after ?
+            `<figure><img src="/events/${id}/scene.webp" alt="${e(entry.sceneAlt)}" loading="lazy"
+              width="${scene.width}" height="${scene.height}"></figure>` : '')).join('')}
         </div>
-        ${sources(model, entry)}
         ${turnPage(model,id)}
       </div>
     </article>`);

@@ -4,13 +4,13 @@ import { renderSite } from '../scripts/build.js';
 import { escape, plainText, segments } from '../src/site/text.js';
 
 test('inline links preserve the reading text, punctuation, and suffixes', () => {
-  const paragraph = '[[#scene|Peggy Carter]], [[endgame|1970 ziyaretinde]]; [[#cover|S.H.I.E.L.D.]]’da.';
+  const paragraph = '[[@peggy-carter|Peggy Carter]], [[endgame|1970 ziyaretinde]]; [[@shield|S.H.I.E.L.D.]]’da.';
   assert.deepEqual(segments(paragraph), [
-    { target: '#scene', text: 'Peggy Carter' },
+    { target: '@peggy-carter', text: 'Peggy Carter' },
     { text: ', ' },
     { target: 'endgame', text: '1970 ziyaretinde' },
     { text: '; ' },
-    { target: '#cover', text: 'S.H.I.E.L.D.' },
+    { target: '@shield', text: 'S.H.I.E.L.D.' },
     { text: '’da.' },
   ]);
   assert.equal(plainText(paragraph), 'Peggy Carter, 1970 ziyaretinde; S.H.I.E.L.D.’da.');
@@ -18,7 +18,7 @@ test('inline links preserve the reading text, punctuation, and suffixes', () => 
 });
 
 test('malformed inline markers fail instead of appearing in the story', () => {
-  for (const marker of ['[[#other|A]]', '[[endgame|]]', '[[endgame|A|B]]', '[[endgame|A', 'A]]']) {
+  for (const marker of ['[[#scene|A]]', '[[#cover|A]]', '[[@|A]]', '[[#other|A]]', '[[endgame|]]', '[[endgame|A|B]]', '[[endgame|A', 'A]]']) {
     assert.throws(() => segments(marker), /Malformed link/);
   }
 });
@@ -38,7 +38,10 @@ test('renders local timelines, stories, universe routes, search, and Turkish red
   assert.match(file('universes/x-men/index.html'), /hreflang="tr" href="\/tr\/universes\/x-men\/"/);
   assert.match(file('tr/universes/x-men/index.html'), /hreflang="en" href="\/universes\/x-men\/"/);
   assert.match(file('events/first-avenger/index.html'), /\/events\/first-avenger\/scene\.webp/);
-  assert.match(file('tr/events/first-avenger/index.html'), /href="\/tr\/events\/avengers\/"/);
+  assert.match(file('tr/events/agent-carter/index.html'), /href="\/tr\/events\/first-avenger\/"/);
+  assert.doesNotMatch(file('tr/events/first-avenger/index.html'), /Endgame|Kaynaklar ve görseller|Görsel kaynakları|\/tr\/events\/avengers\//);
+  assert.match(file('tr/events/first-avenger/index.html'), /data-caption="Abraham Erskine" data-note="Almanya/);
+  assert.match(file('tr/index.html'), />Infinity War</);
   assert.match(file('olay/first-avenger/index.html'), /http-equiv="refresh" content="0; url=\/tr\/events\/first-avenger\/"/);
 
   for (const base of ['', 'tr/']) {
@@ -48,6 +51,14 @@ test('renders local timelines, stories, universe routes, search, and Turkish red
       assert.deepEqual(Object.keys(entry), ['id', 'title', 'period', 'world', 'summary', 'text']);
       assert.ok(Object.values(entry).every(value => typeof value === 'string' && value.trim()));
       assert.doesNotMatch(entry.text, /\[\[|\]\]/);
+      const html = file(`${base}events/${entry.id}/index.html`);
+      const prose = html.split('<div class="prose">')[1].split('</div>')[0];
+      assert.doesNotMatch(html, /class="sources"|<figcaption>|\[\[|\]\]/);
+      assert.match(prose, /data-preview="\/guide\/[a-z0-9-]+\.webp"[^>]+data-note="[^"]+"/);
+      assert.match(prose, /<figure><img [^>]*width="[1-9]\d+" height="[1-9]\d+"/);
+      for (const [, target] of prose.matchAll(/href="\/(?:tr\/)?events\/([a-z0-9-]+)\/"/g)) {
+        assert.ok(eventIds.slice(0, eventIds.indexOf(entry.id)).includes(target), `${entry.id} → ${target}`);
+      }
     }
   }
   assert.notEqual(

@@ -29,7 +29,7 @@ export function renderSite() {
         period: entry.period,
         world: model.ui.worlds[entry.world],
         summary: entry.summary,
-        text: entry.story.map(plainText).join(' '),
+        text: [...entry.story.map(plainText), ...Object.values(entry.notes).flatMap(n => [n.name, n.text])].join(' '),
       });
     }
     files.set(base + 'search.json', JSON.stringify(search));
@@ -54,6 +54,7 @@ async function publish({ files, eventIds }: ReturnType<typeof renderSite>) {
     await cp('public/site.css', join(stage, 'site.css'));
     await cp('.build/src/client', join(stage, 'client'), { recursive: true });
     await cp('content/art', join(stage, 'art'), { recursive: true });
+    await cp('content/guide', join(stage, 'guide'), { recursive: true });
     await cp('content/audio', join(stage, 'audio'), { recursive: true });
 
     for (const id of eventIds) {

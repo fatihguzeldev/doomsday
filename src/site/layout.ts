@@ -85,10 +85,10 @@ export function page(model: Catalog, route: string, title: string, description: 
     <main id="main" tabindex="-1">${content}</main>
     <footer class="shell">
       <span>${e(ui.fan)}</span>
-      <details>
+      ${route.startsWith('events/') ? '' : `<details>
         <summary>${e(ui.credits)}</summary>
         <div>${chapterCredits.map(c => `<a href="${e(c.source)}">${e(c.name)} ${icon('external')}</a>`).join('')}</div>
-      </details>
+      </details>`}
       <a href="#main" data-top aria-label="${e(ui.top)}">${icon('top')}</a>
     </footer>
     ${search(model)}

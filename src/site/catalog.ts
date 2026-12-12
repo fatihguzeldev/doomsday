@@ -19,6 +19,7 @@ type Story = {
   period: string;
   summary: string;
   story: string[];
+  notes: Record<string, { name: string; text: string }>;
   coverAlt: string;
   sceneAlt: string;
   sourceLabels: string[];
@@ -28,7 +29,7 @@ export type Entry = Story & EventMeta & {
   lang: string;
   chapter: ChapterId;
   world: World;
-  scene: Credit;
+  scene: Credit & { after: number; width: number; height: number };
 };
 export type Catalog = Locale & { entries: Map<string, Entry> };
 
@@ -71,6 +72,33 @@ export const chapters = read<Chapter[]>('content/timeline.json');
 export const chapterCredits = ['content/art/credits.json', 'content/art/chapters/credits.json']
   .flatMap(path => read<{name: string; source: string}[]>(path));
 
+const guide = read<Record<string, { source: string; image: string }>>('content/guide/credits.json');
+
+function checkStory(copy: Story, scene: Entry['scene'], previous: Map<string, Entry>, file: string) {
+  // The same scene can land on a different line in each translation.
+  if (![scene.after, scene.width, scene.height].every(n => Number.isInteger(n) && n > 0)
+      || scene.after > copy.story.length) throw new Error(`Invalid scene placement: ${file}`);
+
+  const used = new Set<string>();
+  for (const { target } of copy.story.flatMap(segments)) {
+    if (!target) continue;
+    if (!target.startsWith('@')) {
+      if (!previous.has(target)) throw new Error(`Unknown or future story in ${file}: ${target}`);
+      continue;
+    }
+    const slug = target.slice(1);
+    const note = copy.notes?.[slug];
+    const credit = guide[slug];
+    if (!note?.name?.trim() || !note.text?.trim() || !credit ||
+        [credit.source, credit.image].some(url => new URL(url).protocol !== 'https:') ||
+        !statSync(`content/guide/${slug}.webp`).size) throw new Error(`Invalid note in ${file}: ${slug}`);
+    used.add(slug);
+  }
+  if (!used.size || Object.keys(copy.notes).length !== used.size) {
+    throw new Error(`Missing or unused notes in ${file}`);
+  }
+}
+
 export function catalog(locale: Locale): Catalog {
   const entries = new Map<string, Entry>();
   for (const [index, { id: chapter, tracks }] of chapters.entries()) {
@@ -82,7 +110,7 @@ export function catalog(locale: Locale): Catalog {
         if (entries.has(id) || !/^[a-z0-9-]+$/.test(id)) throw new Error(`Invalid or duplicate event: ${id}`);
         const dir = `content/events/${id}/`;
         const meta = read<EventMeta>(dir + 'event.json');
-        const scene = read<Credit>(dir + 'scene.json');
+        const scene = read<Entry['scene']>(dir + 'scene.json');
         const lang = locale.code === 'tr' || existsSync(dir + locale.code + '.json') ? locale.code : 'en';
         const copy = read<Story>(dir + lang + '.json');
         for (const key of ['title','period','summary','coverAlt','sceneAlt'] as const) {
@@ -110,6 +138,7 @@ export function catalog(locale: Locale): Catalog {
             throw new Error(`Invalid credit: ${dir}`);
           }
         }
+        checkStory(copy, scene, entries, dir + lang);
         entries.set(id, { ...meta, ...copy, id, lang, scene, world, chapter });
       }
     }
@@ -118,12 +147,7 @@ export function catalog(locale: Locale): Catalog {
     if (!entries.has(id)) throw new Error(`Event missing from timeline: ${id}`);
   }
   for (const event of entries.values()) {
-    const links = event.story.flatMap(segments).flatMap(part => part.target ? [part.target] : []);
-    const references = links.filter(id => !id.startsWith('#'));
-    if (!references.length || references.length === links.length) {
-      throw new Error(`Missing inline photo or story reference: ${event.id} (${event.lang})`);
-    }
-    for (const id of [...event.related, ...references]) {
+    for (const id of event.related) {
       if (id === event.id || !entries.has(id)) throw new Error(`Invalid link: ${event.id} → ${id}`);
     }
   }
