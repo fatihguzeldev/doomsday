@@ -1,6 +1,6 @@
 # contributing
 
-found a mistake? edit the story in [english](locales/en/stories) or [turkish](locales/tr/stories). for example, `/events/iron-man/` maps to [`iron-man.json`](locales/en/stories/iron-man.json).
+found a mistake? open the folder for that language in [locales](locales) and edit the matching file in `stories/`.
 
 if you’re correcting a detail, link your source in the pull request.
 
