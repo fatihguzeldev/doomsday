@@ -139,7 +139,7 @@ export function page(
   <script type="module" src="/client/main.js"></script>
 </head>
 <body>
-  <audio id="score" src="/audio/borrowed-time.m4a" loop preload="none"></audio>
+  <audio id="score" src="/audio/borrowed-time.mp4" loop preload="none"></audio>
   <div id="page">
     <a class="skip" href="#main">${e(ui.skip)}</a>
     ${header(model, route)}

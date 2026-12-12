@@ -10,8 +10,12 @@
 /*.woff2
   Cache-Control: public, max-age=2592000
 
-/*.m4a
+/audio/borrowed-time.mp4
+  Content-Type: audio/mp4
   Cache-Control: public, max-age=604800
+
+/client/*.js
+  Cache-Control: public, max-age=0, must-revalidate
 
 /site.css
   Cache-Control: public, max-age=604800
