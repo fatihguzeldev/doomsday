@@ -1,16 +1,33 @@
 {
   "title": "Captain America: The Winter Soldier",
   "period": "2014",
-  "summary": "Steve Rogers learns that HYDRA infiltrated S.H.I.E.L.D. and turned Bucky into its most effective assassin.",
+  "summary": "A drive Nick Fury leaves with Steve leads to a secret buried in S.H.I.E.L.D.’s own files.",
   "story": [
-    "After an attack on Nick Fury, [[#scene|Steve]] and Natasha Romanoff investigate the history of S.H.I.E.L.D. Arnim Zola, who transferred his consciousness to a computer, explains that HYDRA has been growing inside the agency since the war. Alexander Pierce is overseeing Project Insight, a plan to use three flying warships to kill people the system identifies as threats before they can act.",
-    "With help from Sam Wilson, Steve and Natasha stop the attack. HYDRA’s masked assassin, [[#cover|the Winter Soldier]], turns out to be [[first-avenger|Bucky Barnes]], whom Steve believed had died during the war. HYDRA wiped his memory and used him on missions. Steve stops fighting him in their final confrontation, and Bucky saves him from drowning before leaving.",
-    "Natasha makes HYDRA’s and S.H.I.E.L.D.’s files public. The agency falls apart, but another branch of HYDRA is still at work. In the mid-credits scene, Baron Strucker’s facility holds Loki’s scepter and the twins who survived his experiments, Wanda and Pietro. Raiding that facility is the Avengers’ first mission in [[age-of-ultron|Age of Ultron]]."
+    "On a morning run in Washington, [[@sam-wilson|Sam Wilson]] is passed by Steve Rogers at the same spot yet again. They stop to talk. Sam spends his days helping veterans find their feet after service. Steve knows what it’s like to [[first-avenger|come home years late]] and find that the life he left behind is gone.",
+    "On assignment, Steve boards a ship hijacked by pirates. He’s there to get the hostages out. In another room he finds Natasha copying the ship’s files and realizes Fury sent her aboard with a different set of orders.",
+    "One night, a wounded Nick Fury turns up at Steve’s apartment. Before everyone is led to believe he’s dead, Fury leaves Steve a drive. Natasha and Steve follow it to a room below the base where Steve first trained. Arnim Zola transferred his mind to a bank of computers. He tells them how [[@hydra|HYDRA]] grew inside S.H.I.E.L.D. Project Insight will let three warships kill people the organization considers a threat before they can act.",
+    "Steve and Natasha are closing in on Alexander Pierce when a masked assassin stops them on a highway. The mask falls off during the fight. Steve recognizes [[@bucky-barnes-winter|Bucky Barnes]], the friend he watched fall from a train. Bucky looks at him like he’s seeing a stranger. HYDRA has wiped his memory again and again.",
+    "Fury, who’s been keeping himself hidden, comes back. Sam takes to the air while Steve boards the warships. Natasha releases HYDRA’s and S.H.I.E.L.D.’s files to the public. After changing the ships’ targets, Steve stops fighting Bucky. As the ship breaks apart, Steve falls into the river. Someone pulls him out and leaves him on the bank.",
+    "The credits take us briefly to two siblings in a HYDRA laboratory, with [[avengers|Loki’s scepter]] behind glass. Then we see Bucky in a museum, looking at his own face and name in an exhibit about the years he spent fighting alongside Steve."
   ],
   "coverAlt": "The Winter Soldier wields Captain America’s shield after disarming Steve Rogers.",
   "sceneAlt": "Steve Rogers wears his Captain America uniform beside rows of cargo containers.",
   "sourceLabels": [
     "D23 · Bucky and Sam’s MCU history",
     "D23 · Strucker and the Maximoffs in the credits"
-  ]
+  ],
+  "notes": {
+    "sam-wilson": {
+      "name": "Sam Wilson",
+      "text": "A former Air Force serviceman who now works with veterans in Washington. He meets Steve on a morning run."
+    },
+    "hydra": {
+      "name": "HYDRA",
+      "text": "The organization Steve fought during the war. It survived by growing inside S.H.I.E.L.D. after World War II."
+    },
+    "bucky-barnes-winter": {
+      "name": "Bucky Barnes",
+      "text": "Steve’s closest friend since their Brooklyn days. During the war, Steve saw him fall from a train."
+    }
+  }
 }

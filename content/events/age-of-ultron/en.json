@@ -1,16 +1,33 @@
 {
   "title": "Avengers: Age of Ultron",
   "period": "2015",
-  "summary": "Ultron awakens through the Mind Stone and turns Tony and Bruce’s plan to defend Earth into an attempt to wipe out humanity.",
+  "summary": "Tony sees a future in which his friends are dead. He asks Bruce to help him build a program that could keep it from happening.",
   "story": [
-    "The Avengers recover Loki’s scepter from [[winter-soldier|Baron Strucker’s HYDRA facility]] in Sokovia. Wanda Maximoff makes Tony see his friends dead. Tony and Bruce use what they find inside the scepter to finish a program meant to protect the planet. The resulting Ultron decides humanity is the threat. Wanda and Pietro, who lost their family in an attack with Stark weapons, join him.",
-    "Ultron makes Helen Cho build him a new body with vibranium. When Wanda sees that he means to kill everyone, she and Pietro switch sides. The Avengers take the body, Tony and Bruce upload what remains of J.A.R.V.I.S., and Thor uses lightning to bring it online. [[#scene|Vision]] wakes up with the Mind Stone from the scepter in his forehead.",
-    "Ultron lifts part of Sokovia into the sky to drop it back onto Earth. The Avengers get people out, but the city is destroyed. Pietro dies saving Clint and a child, and Vision destroys the last Ultron body. The deaths in Sokovia fuel demands for [[civil-war|outside oversight of the Avengers]]. Wanda and Vision join the team’s new roster."
+    "In Sokovia, the Avengers fight their way to the walls of a HYDRA facility in the woods. Tony goes in for [[winter-soldier|Strucker’s scepter]]. [[@wanda-maximoff|Wanda Maximoff]] comes up behind him. When he looks up, his friends are lying still at the edge of an opening to Earth. He’s on his feet, with nothing left to do. The vision fades. He takes the scepter with him.",
+    "Tony and Bruce try to use the intelligence inside the scepter to finish a program designed to protect Earth. They go downstairs to celebrate with the others. Upstairs, [[@ultron|Ultron]] wakes. He shows up at the party in the remains of a Stark robot. To do the job Tony made him for, he believes he has to wipe out humanity.",
+    "Wanda and Pietro listen. As children, they spent days trapped near an unexploded bomb with Stark’s name on it. Ultron has Helen Cho build him a new body with vibranium. Wanda touches the body and sees what he intends to do, and the twins leave him. The Avengers take the body. Tony and Bruce upload J.A.R.V.I.S., and Thor strikes the chamber with lightning. [[@vision|Vision]] rises with the Mind Stone in his forehead and hands Thor his hammer.",
+    "Ultron tears part of Sokovia out of the ground so he can drop it back onto Earth. Fury brings an old carrier to evacuate the city. Clint sees a child in the street and goes back for him. Pietro runs in front of them and takes Ultron’s gunfire. When Wanda realizes her brother is dead, she finds Ultron and tears out what’s inside his chest.",
+    "Thor and Tony break up the city before it hits. Vision finds Ultron’s last body in the woods and destroys it. Later, at the Avengers compound, Wanda stands in line with the new team. Beside her is Vision, born in the body Ultron commissioned for himself.",
+    "During the credits, a vault opens. Thanos pulls a gold-colored glove onto his hand and closes its metal fingers."
   ],
   "coverAlt": "The Avengers get ready to face Ultron in Sokovia.",
   "sceneAlt": "Vision with the Mind Stone in his forehead, with Steve Rogers behind him.",
   "sourceLabels": [
     "D23 · Wanda and Vision’s origins",
     "D23 · The Battle of Sokovia and Pietro"
-  ]
+  ],
+  "notes": {
+    "wanda-maximoff": {
+      "name": "Wanda Maximoff",
+      "text": "Wanda grew up in Sokovia and survived HYDRA’s experiments with her brother Pietro. She can make people see what they fear."
+    },
+    "ultron": {
+      "name": "Ultron",
+      "text": "Tony set out to build a program that could defend the planet. Once it wakes, it takes over Stark robots and uses them as bodies."
+    },
+    "vision": {
+      "name": "Vision",
+      "text": "J.A.R.V.I.S. is uploaded into the body Ultron commissioned. Vision wakes with the Mind Stone in his forehead."
+    }
+  }
 }

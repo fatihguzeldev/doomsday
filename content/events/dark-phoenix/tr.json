@@ -1,14 +1,31 @@
 {
   "title": "Dark Phoenix",
   "period": "Değişen zaman çizgisi, 1992",
-  "summary": "Uzayda yapılan bir kurtarma görevi Jean Grey’in güçlerini değiştirir. Bu kez o güçle ne yapacağına Jean karar verir.",
+  "summary": "Bir uzay mekiğiyle bağlantı kesilince Xavier’ın ekibi yörüngeye çıkar. Jean, aracı son astronot çıkana kadar bir arada tutmaya çalışır.",
   "story": [
-    "[[#scene|X-Men uzay mekiğini kurtarmaya giderken]] Jean kendisine doğru gelen enerjiyi içine çeker. Gücü büyüdükçe Charles’ın ondan sakladığı çocukluk anıları geri gelir. Jean kontrolünü kaybedince Raven hayatını kaybeder. Jean’e nasıl yardım edecekleri konusunda ekip bölünür.",
-    "[[last-stand|İlk zaman çizgisinde]] Jean’i nasıl durduracağına Logan karar vermek zorundaydı. Bu hikâyede Jean kendi gücünün sonuçlarını üstlenir ve diğerlerini uzaylı saldırısından korur. Değişen tarih aynı kişileri bir araya getirir. Bu kez hayatlarını belirleyen kararlar farklıdır."
+    "Küçük bir kız, otomobilin arka koltuğunda radyonun sesini değiştirir. Parmakları düğmeye değmez. Araba yoldan çıktığında kız hayatta kalır. Hastanede onu Charles karşılar. [[@jean-grey-young|Jean]], yıllarca o günden önceki hayatının bittiğini düşünür.",
+    "1992’de başkan, uzayda arızalanan bir mekiğe ulaşmaları için X-Men’i arar. Ekip astronotları taşırken Jean mekiği bir arada tutar. Son astronotu çıkarmaya çalıştıkları sırada parlak bir enerji dalgası mekiğe ulaşır. Jean enerjiyi içine çeker. Arkadaşları onu gemiye geri aldıklarında hayattadır.",
+    "Dünya’ya döndüğünde Jean eskiden duymadığı şeyleri duymaya başlar. Babasının hayatta olduğunu öğrenip çocukluğundaki eve gider. Arkadaşları onu almaya geldiğinde [[@raven-darkholme|Raven]] yaklaşmayı dener. Jean, kontrol edemediği bir darbeyle onu fırlatır. Raven ölür. Jean, Raven’ın yere düştüğü bahçeden uzaklaşır.",
+    "Vuk ona uzaydaki gücün peşinde olduğunu söyler ve enerjinin bir bölümünü almaya çalışır. Jean, kimin yardım ettiğini anlamaya çalışırken iki taraf da onu kendi yanına çekmek ister. Hayatta kalan mutantlar bir yük trenine bindirilir. Vuk’un adamları vagonlara saldırınca Jean diğerlerini korur.",
+    "Jean, Vuk’u yukarı taşır ve gökyüzü aydınlanır. Bir süre sonra Charles Paris’te bir masada otururken [[@erik-lehnsherr-young|Erik]] karşısına geçer. Erik, Charles’a kalacak bir yer teklif eder. Önlerinde bir satranç tahtası vardır."
   ],
   "coverAlt": "Jean Grey’in yüzü, Dark Phoenix’ten bir sahnede Phoenix gücüyle parlıyor.",
   "sceneAlt": "Kurtarma görevi sırasında uzay giysili Nightcrawler ve yanında Jean Grey.",
   "sourceLabels": [
     "20th Century Studios • Dark Phoenix"
-  ]
+  ],
+  "notes": {
+    "jean-grey-young": {
+      "name": "Jean Grey",
+      "text": "Çocukluğunda geçirdiği kazadan sonra Xavier onu okuluna alır. 1992’de uzaydaki kurtarma görevine katılacak kadar deneyimlidir."
+    },
+    "raven-darkholme": {
+      "name": "Raven Darkhölme",
+      "text": "Şekil değiştirebilen Raven, Charles’ı çocukluğundan beri tanır. Jean kendi gücünden korktuğunda ona yaklaşmayı göze alır."
+    },
+    "erik-lehnsherr-young": {
+      "name": "Erik Lehnsherr",
+      "text": "Metali yöneten Erik, mutantların dışarıdan karışan kimse olmadan yaşayabileceği bir yer kurmuştur."
+    }
+  }
 }

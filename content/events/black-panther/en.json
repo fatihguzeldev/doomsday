@@ -1,16 +1,34 @@
 {
   "title": "Black Panther",
   "period": "2016",
-  "summary": "After Killmonger takes the throne, T’Challa has to decide whether protecting Wakanda still means keeping it hidden from the world.",
+  "summary": "T’Challa succeeds his father as king of Wakanda. A man whose family history has been buried arrives to claim the throne.",
   "story": [
-    "After losing his father in [[civil-war|the attack in Vienna]], T’Challa returns to Wakanda to take the throne. Vibranium has made his country technologically advanced, and Wakanda has kept the metal and everything it makes possible hidden from the world. His sister Shuri designs his suit and understands what that technology can do. [[#scene|Nakia]], who works outside Wakanda, knows what its wealth could change for its neighbors.",
-    "Erik Killmonger reveals that T’Chaka killed his father, N’Jobu, years earlier and claims the throne. He beats T’Challa in a duel, throws him over a cliff and sets out to send Wakandan weapons to his forces abroad. T’Challa survives. With help from the Jabari, the heart-shaped herb Nakia saved and Shuri’s technology, he takes back the throne.",
-    "T’Challa wounds Erik and offers to save him. Erik refuses the treatment. T’Challa then opens an outreach center in Oakland, where Erik grew up, and announces that Wakanda will work with the rest of the world. In Infinity War, Wakanda fights to protect Vision. The country’s open borders and its vibranium also shape Shuri’s conflict with Namor in [[wakanda-forever|Wakanda Forever]]."
+    "In Oakland in 1992, a handful of kids play basketball between apartment buildings. Upstairs, King T’Chaka of Wakanda accuses his brother N’Jobu of helping a thief steal vibranium from their country. One of the boys on the court is N’Jobu’s son. That night he comes home to find his father dead on the floor.",
+    "After [[civil-war|his father’s death in Vienna]], [[@tchalla|T’Challa]] returns to Wakanda. M’Baku challenges him at the waterfall. T’Challa wins, spares his life and takes the throne. His sister [[@shuri|Shuri]] gives him a new suit made of vibranium. Nakia, who has worked outside Wakanda, asks him to put some of the country’s wealth and technology to work beyond its borders.",
+    "In a London museum, [[@erik-killmonger|Erik Killmonger]] recognizes [[eyes-of-wakanda|the axe two Wakandan agents left behind in Ethiopia]]. He steals it with Ulysses Klaue, then kills Klaue and brings his body to Wakanda. Standing before the king, Erik reveals who he is. He’s the son of N’Jobu, the man T’Chaka killed in Oakland.",
+    "Erik defeats T’Challa in a duel and throws him over the waterfall. His first orders as king are to send Wakanda’s weapons to its agents around the world and burn the heart-shaped herbs that give the Black Panther his strength. Nakia manages to save one.",
+    "A Jabari fisherman found T’Challa on the riverbank. High in the mountains, M’Baku has kept him alive in the snow. The herb Nakia saved restores his strength, and he returns to stop the shipments. After wounding Erik in the fight, T’Challa takes him up the hillside to see the sunset his father used to describe. T’Challa offers to have the wound treated. Erik pulls the blade out himself.",
+    "T’Challa takes Shuri to Oakland. He’s bought the building where N’Jobu died. Nakia and Shuri will open an outreach center there. A child from the basketball court walks around the ship that lands beside the building. He looks up at T’Challa and asks who he is.",
+    "T’Challa goes to the United Nations and tells the delegates that Wakanda will open its doors to the world. After the credits, Shuri comes down to the water in a Wakandan village. [[civil-war|Bucky, whom we last saw choosing to go back to sleep]], gets to his feet. The children call him White Wolf."
   ],
   "coverAlt": "T’Challa spreads his arms in his Black Panther armor in Wakanda.",
   "sceneAlt": "Nakia and T’Challa talk outside in Wakanda.",
   "sourceLabels": [
     "D23 · T’Challa takes the throne",
     "D23 · Wakanda after T’Challa"
-  ]
+  ],
+  "notes": {
+    "tchalla": {
+      "name": "T’Challa",
+      "text": "The prince already protects Wakanda as the Black Panther. After his father T’Chaka dies, he returns home to claim the throne."
+    },
+    "shuri": {
+      "name": "Shuri",
+      "text": "T’Challa’s sister is an inventor in Wakanda’s laboratory. She uses vibranium to build new vehicles, armor and medical equipment."
+    },
+    "erik-killmonger": {
+      "name": "Erik Killmonger",
+      "text": "A former soldier who grew up in Oakland as Erik Stevens. It’s through his father’s stories that he knows Wakanda."
+    }
+  }
 }

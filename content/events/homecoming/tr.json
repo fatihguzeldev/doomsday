@@ -1,15 +1,27 @@
 {
   "title": "Spider-Man: Homecoming",
   "period": "2016 sonbaharı",
-  "summary": "Peter Parker, Queens’te New York savaşından kalma uzaylı silahlarını satan Vulture’ın peşine düşer.",
+  "summary": "Peter Parker, Avengers’tan gelecek bir sonraki çağrıyı beklerken Queens sokaklarında bir silah satışına rastlar.",
   "story": [
-    "Peter Parker, [[civil-war|Civil War’daki havaalanı çatışmasından]] sonra Queens’e dönüp okuluna devam eder. Tony’nin bir sonraki görevi vermesini beklerken Adrian Toomes’un ekibini yakalar. Toomes’un temizlik şirketi, New York savaşı sonrasında Damage Control’a işini kaybetmiştir. Adamları o günden kalan Chitauri parçalarından silah yapıp satmaktadır.",
-    "Peter bir silah satışına müdahale edince [[#cover|feribot ikiye ayrılır]]. Tony gemiyi kurtarır ve Peter’dan geliştirdiği kostümü geri alır. Peter okul dansına giderken hoşlandığı Liz’in babasının Toomes olduğunu fark eder. [[#scene|Ev yapımı kostümüyle]] Toomes’un Avengers’a ait yük uçağını soyma girişimini engeller ve enkazdan onu kurtarır.",
-    "Tony, Peter’a daha güçlü bir zırh ve Avengers üyeliği teklif eder. Peter şimdilik Queens’e dönmeyi seçer. İlişkileri Infinity War’da uzaya çıktıklarında değişir. Tony, mahallede kalmasını istediği Peter’la Titan’da Thanos’a karşı savaşır. [[far-from-home|Far From Home’da]] Peter, Endgame’de kaybettiği akıl hocasının ardından kendi yolunu bulmak zorunda kalır."
+    "[[civil-war|Leipzig’deki çatışmanın]] ardından [[@peter-parker|Peter Parker]] evine döner. Queens’te okul başlamıştır. Her gün mesajlarına bakar, Happy’ye arada ne zaman göreve çağrılacağını sorar. Tony’nin verdiği kıyafetle sokakta gezdiğinde karşısına çıkan en büyük iş bir bisiklet hırsızıdır. Sonra bir gece, bir banka soygununda duvarı delip geçen bir silah görür.",
+    "Silahı satanlar, [[avengers|New York savaşının]] ardından yıkıntıları temizlemek için tutulan [[@adrian-toomes|Adrian Toomes]]’un adamlarıdır. Damage Control işi ellerinden aldığında enkazdan ayırdıkları Chitauri parçalarıyla çalışmaya devam ederler. Peter onları takip ederken Staten Island feribotuna kadar gider. Bir silah ateş alır ve gemi ortadan ayrılır. Peter iki yana ağ atıp arayı kapatmaya uğraşır. Tony yolcuları kurtarır ve Peter’ın kostümünü geri alır.",
+    "Okul dansında birlikte gideceği Liz’i almaya gelen Peter’a kapıyı Toomes açar. Liz arabadan indikten sonra Toomes, Peter’ın kim olduğunu anladığını belli eder. Peter dans salonuna kadar yürür. Orada bir süre kalması yeterlidir, fakat Toomes’un Avengers’a ait yük uçağını soymaya gittiğini bilir. Evde yaptığı eski kıyafeti giyip peşine düşer.",
+    "Toomes’un kanatları deponun kolonlarını yerinden oynatır. Peter betonun altında kalır. Elini çıkaramadığı anda yardım ister. Sonunda kendi gücüyle ayağa kalkar ve uçağa yetişir. Çatışma sahildeki enkaza kadar sürer. Toomes’un zırhı alev alınca Peter onu da enkazdan çekip çıkarır.",
+    "Tony onu tesise çağırıp daha güçlü bir zırh ve Avengers’ta bir yer teklif eder. Peter Queens’e dönmeyi seçer. Odasına çıkıp geri aldığı kıyafeti denerken May kapıyı açar. May, Peter’ı ondan bunca zamandır sakladığı kostümle ilk kez görür."
   ],
   "coverAlt": "Spider-Man, ikiye ayrılan Staten Island feribotunun ortasında ağlarına tutunuyor.",
   "sceneAlt": "Peter, ev yapımı kostümüyle bir depoda Vulture’ın metal kanatlarının üstünden sıçrıyor.",
   "sourceLabels": [
     "Sony Pictures, Peter ve Vulture’ın kökeni"
-  ]
+  ],
+  "notes": {
+    "peter-parker": {
+      "name": "Peter Parker",
+      "text": "Queens’te teyzesi May’le yaşayan lise öğrencisi. Tony Stark onu havaalanındaki çatışmaya çağırmış ve yeni bir kıyafet vermişti."
+    },
+    "adrian-toomes": {
+      "name": "Adrian Toomes",
+      "text": "New York’taki yıkıntıları temizleyen bir şirketin sahibiydi. Artık oradan kalan uzaylı parçalarını silaha dönüştürüyor."
+    }
+  }
 }

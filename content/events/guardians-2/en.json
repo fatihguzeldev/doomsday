@@ -1,16 +1,32 @@
 {
   "title": "Guardians of the Galaxy Vol. 2",
   "period": "Fall 2014",
-  "summary": "Quill discovers what his Celestial father, Ego, intends to do, and Yondu gives his life to save the boy he raised.",
+  "summary": "Peter Quill follows a man who says he’s his father and has to reckon with the man who raised him.",
   "story": [
-    "A few months after [[guardians-1|the Guardians save Xandar]], [[#cover|Rocket]] steals some of the Sovereign batteries the team is hired to protect. Ego saves the Guardians as they flee and tells Quill he is his father. He takes Quill to his planet, where Mantis realizes Peter is in danger and helps the others.",
-    "Ego has planted pieces of himself across many worlds. To make them grow, he needs the power of a child like him. When his other children couldn’t give him that power, he killed them. Quill learns that Ego also caused his mother’s illness. The Guardians reach the planet’s core, where Rocket gives Baby Groot the bomb that destroys Ego.",
-    "As the planet collapses, [[#scene|Yondu]] gives Peter the only set of protective gear he has, keeping him alive in space. Gamora and Nebula reckon with the way Thanos raised them to fight each other. Nebula leaves to kill him. During the credits, the Sovereign prepare Adam, who will cross paths with the Guardians in [[guardians-3|Vol. 3]]."
+    "Baby Groot dances in front of a little speaker while the others fight an enormous creature. The team has been hired to protect the Sovereign’s batteries. Rocket pockets a few, and a fleet comes after them. A man named [[@ego|Ego]] saves them. He says he’s Peter’s father and invites him to his planet. Peter has kept [[guardians-1|the tape his mother left]] all these years. This is his first look at his father.",
+    "Ego shows Peter that the planet is an extension of himself. When Peter draws the light from its core into his hands, Ego explains that together they can make the seeds he planted on other worlds grow. [[@mantis|Mantis]], who lives with Ego, tells Gamora and Nebula what they’ve found in a cave. The bones belong to children Ego brought there before Peter.",
+    "Ego tells Peter that he loved Meredith and that he gave her a brain tumor so he wouldn’t abandon his purpose. Peter stops listening and shoots him. Gamora and Nebula set aside their fight to warn the others. Mantis puts the mind holding the planet together to sleep. Rocket hands Baby Groot a bomb for the core and shows him, several times, which button to press.",
+    "[[@yondu|Yondu]] and Rocket have been held captive on a Ravager ship. When they escape and reach the others, Yondu fastens his only piece of life-support gear onto Peter and carries him into space as the planet breaks apart. Peter tries to hold on to him as frost spreads over his face. At the funeral, Ravager ships appear in the distance and send colored lights across the stars. Peter puts on the headphones from the music player Yondu left him. A song he’s never heard before starts.",
+    "During the credits, Ayesha of the Sovereign stands before a cocoon she’s commissioned and names the being inside Adam."
   ],
   "coverAlt": "Rocket and Baby Groot in Guardians of the Galaxy Vol. 2.",
   "sceneAlt": "Yondu and Rocket speak face to face aboard a spaceship.",
   "sourceLabels": [
     "D23 · Guardians of the Galaxy Vol. 2 film guide",
     "D23 · Ego and when Vol. 2 takes place"
-  ]
+  ],
+  "notes": {
+    "ego": {
+      "name": "Ego",
+      "text": "The stranger who rescues Peter from the Sovereign fleet claims to have known Meredith and says he’s Peter’s father."
+    },
+    "mantis": {
+      "name": "Mantis",
+      "text": "She lives with Ego and can feel another person’s emotions through touch. She also helps Ego sleep."
+    },
+    "yondu": {
+      "name": "Yondu",
+      "text": "The Ravager captain who took Peter from Earth as a child and raised him. The two have spent years fighting with each other."
+    }
+  }
 }

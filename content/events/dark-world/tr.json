@@ -1,16 +1,32 @@
 {
   "title": "Thor: The Dark World",
   "period": "2013 sonbaharı",
-  "summary": "Jane Foster’ın bedenine giren Aether dokuz âlemi tehlikeye atar ve Gerçeklik Taşı’nın yeri ortaya çıkar.",
+  "summary": "Londra’da yerçekiminin tuhaf davrandığı bir binaya giren Jane Foster, Asgard’ın uzun süredir sakladığı bir şeyi bulur.",
   "story": [
-    "Âlemlerin hizalanması Dünya’da geçitler açınca Jane Foster, yıllar önce Karanlık Elflerden saklanmış Aether’e dokunur. Aether bedenine girince Thor onu Asgard’a götürür. Aether’i hisseden Malekith, Asgard’a saldırır. Jane’i koruyan Frigga öldürülünce Thor, Jane’i Asgard’dan çıkarmak için [[#scene|hapisteki Loki’den]] yardım ister.",
-    "Loki çatışmada ölmüş görünür. Malekith, Aether’i Jane’den alıp hizalanmanın merkezindeki Greenwich’e ilerler. Thor ve arkadaşları, âlemler arasındaki geçitleri Malekith’e karşı kullanarak onu durdurur. Thor babasının karşısında tahta geçmeyi reddeder. Son karede tahtta Odin kılığında oturan kişinin hayatta kalan Loki olduğunu görürüz.",
-    "Jenerikte Sif ve Volstagg, Aether’i Collector’a teslim eder. Tesseract zaten Asgard’da olduğu için ikinci bir Sonsuzluk Taşı’nı orada tutmak istemezler. Thanos [[infinity-war|Gerçeklik Taşı’nı daha sonra Knowhere’de ele geçirir]]. Endgame’in ekibi ise Aether henüz Jane’in bedenindeyken [[endgame|2013 Asgard’ına döner]]."
+    "Londra’da boş bir binada çocuklar merdiven boşluğuna eşya bırakır. Aşağı düşen şey, bir an sonra başlarının üstünden geri gelir. Olayı inceleyen [[@jane-foster|Jane Foster]], görünmeyen bir geçitten geçer ve kendini taşların arasında bulur. Kayaların ortasındaki koyu kırmızı madde ona dokununca bedenine girer. Jane döndüğünde dışarıda saatler geçmiştir.",
+    "Thor, Jane’i Asgard’a götürür. Odin maddenin [[@aether|Aether]] olduğunu, çağlar önce Karanlık Elflerin elinden alınıp saklandığını anlatır. Malekith onu yeniden hisseder. Asgard’a saldırdığında Frigga, Jane’i bir yanılsamayla gizler. Malekith’in yanında gelen Kurse, Jane’in yerini söylemeyen Frigga’yı öldürür. O gece Asgard’da nehre bırakılan cenaze kayığı uzaklaşırken Thor annesini seyreder.",
+    "Thor, Jane’i gizlice çıkarmak için [[@loki|Loki]]’nin hücresine gider. Loki, Frigga’yı kaybettiğini görünmez kılmak için odasını büyüyle düzenli gösterir. Thor yanılsamayı görür. Annelerinin ölümünden sonra aynı tarafta durabilmeleri için Odin’in emrine karşı çıkarlar. Loki bildiği bir geçitten onları Karanlık Elflerin eski dünyasına götürür.",
+    "Malekith, Jane’in içinden Aether’i çeker. Thor şimşekle maddeyi dağıtır ama parçaları yeniden bir araya gelir. Loki, Kurse’yi durdururken ağır yaralanır ve Thor’un kollarında kımıldamaz olur. Malekith kaçıp âlemlerin hizalandığı Greenwich’e gider. Jane ve arkadaşları açılıp kapanan geçitlere aygıtlar yerleştirir. Thor’u ve Malekith’i ayrı dünyalara düşüren bu geçitler sonunda Malekith’i kendi gemisinin altında bırakır.",
+    "Thor Asgard’da tahttan vazgeçtiğini söyler. O gittikten sonra tahtta oturan ihtiyarın yüzü değişir. Loki’dir. Jenerikte Sif ile Volstagg, Aether’i Collector’a götürür. [[avengers|New York’tan getirilen Tesseract]] zaten Asgard’dadır. İki Infinity Stone’u aynı kasaya kaldırmak istemezler. Misafirleri çıkınca Collector elindeki kutuya bir kez daha bakar."
   ],
   "coverAlt": "Thor, Dokuz Âlem’den birinde savaşırken Mjölnir’i kaldırıyor.",
   "sceneAlt": "Loki, Asgard’daki hücresinde oturmuş kitap okuyor.",
   "sourceLabels": [
     "D23, Loki ve Asgard’daki olaylar",
     "D23, Aether’in Collector’a teslimi"
-  ]
+  ],
+  "notes": {
+    "jane-foster": {
+      "name": "Jane Foster",
+      "text": "Thor Dünya’dan ayrıldığından beri gökyüzündeki geçitleri araştırmayı sürdürüyor. Londra’daki ölçümleri onu boş bir binaya getiriyor."
+    },
+    "aether": {
+      "name": "Aether",
+      "text": "Katı bir taş biçiminde görünmeyen, kırmızı ve hareketli bir güç. Asgardlılar onu Karanlık Elflerden saklamış."
+    },
+    "loki": {
+      "name": "Loki",
+      "text": "New York’a yaptığı saldırıdan sonra Asgard’da hapse atılan Thor’un kardeşi. Frigga hücresini ziyaret etmeye devam ediyor."
+    }
+  }
 }

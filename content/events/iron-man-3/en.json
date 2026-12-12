@@ -1,16 +1,28 @@
 {
   "title": "Iron Man 3",
   "period": "Christmas 2013",
-  "summary": "As Tony copes with panic attacks after New York, he discovers that Aldrich Killian is behind the Mandarin’s attacks.",
+  "summary": "With Christmas approaching, Tony Stark spends his nights building suits. When Happy is injured, Tony tells the man responsible where to find him.",
   "story": [
-    "Ever since Tony came back through [[avengers|the Chitauri portal over New York]], he has barely been able to sleep and keeps building new suits. An attack broadcast in the Mandarin’s name injures Happy Hogan. Tony challenges him in public, and his home comes under fire. Stranded in Tennessee with one barely functioning suit, he follows the trail of earlier explosions.",
-    "The Mandarin is an actor named Trevor Slattery, hired by [[#scene|Aldrich Killian]]. Killian has been passing off the deadly failures of his Extremis experiments as terrorist attacks. Tony and Rhodey derail his plan to kill the president and put a friendly vice president in power. Pepper, who has been given Extremis herself, stops Killian for good.",
-    "Tony cures Pepper and has a surgeon remove the shrapnel that could reach his heart. Then he destroys the suits he built. When he returns to the Avengers, though, the urge to protect the planet still drives him. Trevor, the actor who played the Mandarin, eventually falls into the hands of [[shang-chi|Wenwu]], the real leader of the Ten Rings."
+    "Tony falls asleep beside Pepper and sees [[avengers|the portal closing over New York]] again. In his sleep, he summons a suit from the workshop. When [[@pepper-potts|Pepper Potts]] reaches over to wake him, the armor is already at her side.",
+    "Someone calling himself the Mandarin claims responsibility for a series of attacks. Happy is badly injured in an explosion outside a theater. After seeing him in the hospital, Tony gives reporters his home address. Helicopters attack the house in Malibu. Tony sends his suit to get Pepper out. The armor saves him from the ocean and carries him as far as snowy Tennessee before it shuts down.",
+    "Tony meets a boy named Harley and takes the suit to his garage. While he tries to get it working, he investigates an earlier explosion in town. Some of the victims couldn’t have been near a bomb. Extremis, a treatment meant to let the body repair itself, is what’s exploding. Tony tracks the Mandarin to Miami, where he finds [[@trevor-slattery|Trevor Slattery]], an actor who’s been reading someone else’s script.",
+    "Aldrich Killian staged the attacks to cover up deaths from his experiments. He intends to kill the president and put a friendly vice president in his place. Tony and Rhodey fight to get the president out of a shipyard. Pepper, who has been given Extremis, survives a long fall. When Killian comes at Tony again, Pepper is the one who stops him.",
+    "Tony treats Pepper and has the shrapnel removed from his chest. Over the shipyard, he orders the suits he’s spent years making to explode. When he returns to Malibu for his things, there’s little left of the house but concrete looking out to sea. He throws the reactor into the water."
   ],
   "coverAlt": "Pepper Potts stands face to face with an Iron Man suit.",
   "sceneAlt": "Aldrich Killian sits at a table with a phone to his ear.",
   "sourceLabels": [
     "D23 · Iron Man 3 and Tony’s suits",
     "D23 · Trevor Slattery and the Ten Rings"
-  ]
+  ],
+  "notes": {
+    "pepper-potts": {
+      "name": "Pepper Potts",
+      "text": "Pepper has taken charge of the company and knows Tony well. She can see he hasn’t been sleeping since New York."
+    },
+    "trevor-slattery": {
+      "name": "Trevor Slattery",
+      "text": "An actor who plays the Mandarin, the man shown on television threatening the country."
+    }
+  }
 }

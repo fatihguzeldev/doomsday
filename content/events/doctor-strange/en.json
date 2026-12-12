@@ -1,15 +1,31 @@
 {
   "title": "Doctor Strange",
   "period": "2016–2017",
-  "summary": "After a crash costs him the use of his hands, surgeon Stephen Strange learns to bend time and uses it to keep Dormammu away from Earth.",
+  "summary": "After a crash destroys the use of his hands, Stephen Strange goes to Kathmandu in search of treatment and learns what a doorway can be.",
   "story": [
-    "A car crash causes severe nerve damage in Stephen Strange’s hands. The surgeon goes to Kamar-Taj in Kathmandu looking for treatment. [[#scene|The Ancient One]] teaches him to see and act beyond his body and the world he knows. Her former student Kaecilius wants immortality from Dormammu and starts attacking the sanctums that protect Earth from the Dark Dimension.",
-    "The Ancient One dies in the conflict. When Kaecilius brings down the Hong Kong Sanctum, Strange reverses time with the Eye of Agamotto. He enters Dormammu’s dimension and traps them both in a single moment. Dormammu kills Strange over and over. Strange ends the loop only after Dormammu agrees to leave Earth alone and take Kaecilius with him.",
-    "Wong reveals that the Eye of Agamotto contains an Infinity Stone. It is the Time Stone Thanos wants when he meets Strange on Titan in [[infinity-war|Infinity War]]. Strange uses it to see possible futures, setting up the Avengers’ last move in Endgame. The portals he learned to open at Kamar-Taj will also matter when [[no-way-home|visitors from other worlds]] arrive."
+    "In an operating room, [[@stephen-strange|Stephen Strange]] never hesitates with his hands. After his car goes off the road at night, he wakes in a hospital with metal pins holding his fingers in place. He goes through one surgery after another. His hand still shakes when he tries to sign his name. When he hears about a paralyzed man who can walk again, he asks where he went. The answer is Kamar-Taj in Kathmandu.",
+    "There, [[@ancient-one|the Ancient One]] strikes him in the chest with her palm. Strange looks back at his own body from across the room. He stays to learn. His hands give him trouble when he tries to open a portal. The Ancient One leaves him on Everest, where he repeats the movement with freezing fingers until he can throw himself through an opening.",
+    "Kaecilius, a former student, attacks the sanctums that protect Earth from the Dark Dimension. He mortally wounds the Ancient One. At the hospital, she and Strange step outside their bodies and go to the window. She wants to stretch the moment out a little longer and watch the lightning in the dark. When Strange returns to the room, she is gone.",
+    "With the Hong Kong Sanctum destroyed, Strange turns back time with [[@eye-of-agamotto|the Eye of Agamotto]]. People walk backward through the collapsing walls. Then Strange steps into Dormammu’s dimension and traps them both in the same moment. Dormammu kills him repeatedly. Each time, Strange returns to the same place and begins to speak again.",
+    "Dormammu agrees to leave Earth and take Kaecilius with him. Strange ends the loop. Wong tells him that the Eye contains an Infinity Stone. At home, Strange puts on his broken watch with hands that still shake. In the credits, he offers Thor a seat at the Sanctum. This visitor has come for help finding his father."
   ],
   "coverAlt": "Stephen Strange uses the Time Stone inside the Eye of Agamotto to restore an apple.",
   "sceneAlt": "The Ancient One knocks Strange’s astral form out of his physical body.",
   "sourceLabels": [
     "D23 · Strange’s journey from Kamar-Taj to Titan"
-  ]
+  ],
+  "notes": {
+    "stephen-strange": {
+      "name": "Stephen Strange",
+      "text": "A neurosurgeon whose work depends on the steadiness of his hands. The crash leaves him a patient with no known route back to surgery."
+    },
+    "ancient-one": {
+      "name": "Ancient One",
+      "text": "The sorcerer at Kamar-Taj teaches students to step outside their bodies and open portals to distant places."
+    },
+    "eye-of-agamotto": {
+      "name": "Eye of Agamotto",
+      "text": "An enchanted pendant Strange learns to use to move an object backward or forward through its own history."
+    }
+  }
 }

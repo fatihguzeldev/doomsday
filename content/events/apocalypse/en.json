@@ -1,14 +1,31 @@
 {
   "title": "X-Men: Apocalypse",
   "period": "Revised timeline, 1983",
-  "summary": "In the history that changed in 1973, Jean, Scott and the other young mutants face their first major threat together.",
+  "summary": "In 1983, the newest students at Xavier’s school are still learning what they can do when trouble reaches them from outside its gates.",
   "story": [
-    "The ancient mutant [[#scene|En Sabah Nur]] awakens and recruits Erik. He wants Xavier, and the school’s younger mutants step in to stop him. Jean unleashes a power that turns the fight. It’s an early look at a team whose past now leads somewhere different from the original trilogy.",
-    "There’s a Weapon X in this history too. At Stryker’s facility, Jean helps Logan escape and gives him back a memory. The people involved are familiar from [[origins-wolverine|Logan’s original history]], but the encounter takes a different course after [[days-of-future-past|the events of 1973]]."
+    "An old ruler lies on a stone altar to take possession of a new body. Some of his guards bring the pyramid down on him. That ruler is [[@en-sabah-nur|En Sabah Nur]], and he survives. In Cairo in 1983, sunlight reaches him through the stone and he opens his eyes.",
+    "In Poland, Erik has spent years working in a factory and coming home to his family. He uses his power over metal to save a coworker, giving himself away. When men come to take him, a single arrow kills his wife and daughter. By the time En Sabah Nur finds Erik, the family he was trying to protect is gone.",
+    "Meanwhile, Scott Summers arrives at Xavier’s school. [[@jean-grey-young|Jean]] knows what it’s like to be frightened of hurting someone by accident. En Sabah Nur takes Xavier. As the school comes down, Stryker and his men seize Raven, Hank, Peter and Moira. Jean, Scott and Kurt slip aboard their helicopter. At the facility, they let [[@logan|Logan]] out of his cell so they can get their friends out too. Before he runs, Jean touches his head and returns a piece of his past to him.",
+    "In Cairo, En Sabah Nur tries to move into Xavier’s body and take his mental power. Xavier fights him inside his own mind. Erik pulls the streets apart and sends pieces of them flying at En Sabah Nur. When Xavier calls out to Jean, she lets go of the power she’s been holding in. Something like wings made of fire opens around her.",
+    "The school is being rebuilt when the students return. They take their places next to each other in a new training room. Later, in Stryker’s deserted facility, men put a vial of blood labeled Weapon X into a briefcase marked Essex Corp."
   ],
   "coverAlt": "Mystique, Professor Xavier and Magneto in promotional artwork for X-Men: Apocalypse.",
   "sceneAlt": "En Sabah Nur, also known as Apocalypse, raises both hands against a rocky landscape.",
   "sourceLabels": [
     "20th Century Studios · X-Men: Apocalypse"
-  ]
+  ],
+  "notes": {
+    "en-sabah-nur": {
+      "name": "En Sabah Nur",
+      "text": "A mutant from ancient Egypt. By moving into new bodies, he can accumulate the powers of their former owners."
+    },
+    "jean-grey-young": {
+      "name": "Jean Grey",
+      "text": "A young telepath at Xavier’s school who worries about what her abilities can do. She recognizes that fear in Scott when he arrives."
+    },
+    "logan": {
+      "name": "Logan",
+      "text": "The man Stryker is holding as Weapon X. In this history, he meets Jean inside the facility."
+    }
+  }
 }

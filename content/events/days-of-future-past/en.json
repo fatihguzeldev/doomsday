@@ -1,15 +1,36 @@
 {
   "title": "X-Men: Days of Future Past",
   "period": "1973 and two versions of 2023",
-  "summary": "From a future ruled by Sentinels, Logan’s mind travels back to 1973. History turns on a choice Raven makes at the White House.",
+  "summary": "As the Sentinels close in on their shelter, Kitty sends Logan’s mind half a century into the past.",
   "story": [
-    "In 2023, the Sentinels hunt mutants and the humans who help them. In this version of history, Raven killed Bolivar Trask in 1973 and was captured. The people who studied her biology built Sentinels that could adapt to the mutants they faced. [[#scene|Kitty sends Logan’s consciousness back into his younger body]].",
-    "Logan tries to get a younger Charles and Erik to work together again. At the White House, Raven saves the president and decides to let Trask live. Logan wakes up in a different 2023, where Scott and Jean are alive. The Fox films now have a revised history, the one we follow in [[apocalypse|Apocalypse]] and [[dark-phoenix|Dark Phoenix]]."
+    "Sentinels tear through the walls of a shelter. Inside, [[@kitty-pryde|Kitty Pryde]] sends a friend’s mind back a few days. He wakes up before the attack and warns the others. They move on. This is how they’ve survived so far.",
+    "By 2023, Sentinels hunt mutants and anyone who helps them. Charles and Erik ask Kitty to go back much further this time. In the history they know, Raven kills [[@bolivar-trask|Bolivar Trask]] in 1973 and is captured. The people who study her body build Sentinels that can adapt to any mutant they encounter. Only Logan’s continually healing mind can survive a jump of fifty years.",
+    "Kitty puts her hands to Logan’s head. He opens his eyes on a waterbed in 1973. [[@charles-xavier-young|Charles]] can walk. The drug he takes quiets the voices in his head. To find Raven, they need to get [[@erik-lehnsherr-young|Erik]] out of a prison beneath the Pentagon. Once he’s out, [[first-class|their old quarrel in Cuba]] comes back into the open.",
+    "In Paris, Raven gets behind Trask and prepares to pull the trigger. Logan and the others stop her, but then Erik tries to kill her himself. She gets away. At a new demonstration outside the White House, Erik turns the Sentinels on the people in attendance. Raven saves the president. She still has a shot at Trask. Charles leaves the decision with her, and she lowers the gun.",
+    "When Logan opens his eyes again, there are students in the halls. He stops and stares when he sees Scott. Jean is there too. The deaths Logan remembers never happened in their lives. Charles calls him over so Logan can tell him what happened."
   ],
   "coverAlt": "In a room ringed with stained glass, the young Charles Xavier faces his older self.",
   "sceneAlt": "Kitty Pryde holds her hands to Logan’s temples as he lies down.",
   "sourceLabels": [
     "20th Century Studios · Days of Future Past",
     "Interview with Simon Kinberg"
-  ]
+  ],
+  "notes": {
+    "kitty-pryde": {
+      "name": "Kitty Pryde",
+      "text": "Kitty can walk through solid matter. Under the siege, she can also send someone’s mind back into their own body in the past."
+    },
+    "bolivar-trask": {
+      "name": "Bolivar Trask",
+      "text": "The scientist behind the Sentinel program in 1973. Raven finds evidence of the mutants killed in his experiments."
+    },
+    "charles-xavier-young": {
+      "name": "Charles Xavier",
+      "text": "In 1973, Charles has closed his school and withdrawn from the minds he used to hear. Logan asks him to help one more time."
+    },
+    "erik-lehnsherr-young": {
+      "name": "Erik Lehnsherr",
+      "text": "Erik is held in a cell without metal beneath the Pentagon in 1973. He knows Raven as well as Charles does."
+    }
+  }
 }

@@ -1,16 +1,33 @@
 {
   "title": "Captain America: The Winter Soldier",
   "period": "2014",
-  "summary": "Steve Rogers, HYDRA’nın S.H.I.E.L.D.’a sızdığını ve örgütün en etkili suikastçısının Bucky olduğunu öğrenir.",
+  "summary": "Nick Fury’nin Steve’e bıraktığı küçük bir bellek, S.H.I.E.L.D.’ın kendi dosyalarında saklanan bir sırrı açar.",
   "story": [
-    "Nick Fury’ye yapılan saldırının ardından [[#scene|Steve]], Natasha Romanoff’la S.H.I.E.L.D.’ın geçmişini araştırır. Arnim Zola’nın bir bilgisayara aktardığı bilinci, savaş sonrasında HYDRA’nın kurumun içinde büyüdüğünü açıklar. Alexander Pierce’ın yürüttüğü Project Insight, tehlike sayılan insanları üç uçan savaş gemisiyle önceden hedef alacaktır.",
-    "Steve ve Natasha, eski asker Sam Wilson’ın yardımıyla saldırıyı engeller. Örgütün yüzü maskeli suikastçısı [[#cover|Winter Soldier’ın]] savaşta öldü sandıkları Bucky olduğu ortaya çıkar. HYDRA onun hafızasını silmiş ve onu görevlerde kullanmıştır. Steve son çatışmada Bucky’yle dövüşmeyi bırakır. Bucky, Steve’i boğulmaktan kurtarır ve gider.",
-    "Natasha, HYDRA’nın ve S.H.I.E.L.D.’ın dosyalarını yayımlar. Ana kurum çökerken başka bir HYDRA kolu perde arkasında çalışmaktadır. İlk jenerik ekinde Baron Strucker’ın tesisinde Loki’nin asası ve deneylerden sağ çıkan Wanda ile Pietro görülür. Avengers’ın [[age-of-ultron|Age of Ultron’daki ilk görevi]] bu tesise baskındır."
+    "Washington’da sabah koşusuna çıkan [[@sam-wilson|Sam Wilson]], parkurun aynı yerinde Steve Rogers’ın onu bir kez daha geçtiğini görür. İkisi sonradan konuşacak zamanı bulur. Sam, askerlikten dönenlerin sivil hayata alışmasına yardım eder. Steve ise [[first-avenger|yıllar sonra geri döndüğünde]] onu bekleyen bir hayatın kalmadığını bilmektedir.",
+    "Bir görevde Steve, korsanların ele geçirdiği bir gemiye çıkar. Rehineleri kurtarmaya çalışırken Natasha’yı başka bir odada geminin dosyalarını kopyalarken bulur. Fury’nin ikisine iki ayrı görev verdiğini orada anlar.",
+    "Bir gece Nick Fury, vurulduktan sonra Steve’in evine sığınır. Öldü sanılmadan önce ona küçük bir bellek bırakır. Natasha’yla kaynağını araştırdıklarında izler, Steve’in askere başladığı üssün altındaki eski bir odaya çıkar. Arnim Zola yıllar önce zihnini bilgisayarlara aktarmıştır. Şimdi onlara [[@hydra|HYDRA]]’nın S.H.I.E.L.D. içinde nasıl büyüdüğünü anlatır. Project Insight devreye girince gökteki üç gemi, örgütün ileride karşısına çıkabilecek insanları daha harekete geçmeden vuracaktır.",
+    "Steve ile Natasha, gemileri yönetmek isteyen Alexander Pierce’ın izini sürerken yüzü maskeli suikastçı otoyolda önlerini keser. Kavganın ortasında maske yere düşer. Steve, karşısında trenden düştüğünü gördüğü [[@bucky-barnes-winter|Bucky Barnes]]’ı tanır. Bucky ona yabancı birine bakar gibi bakar. HYDRA aradan geçen yıllarda hafızasını defalarca silmiştir.",
+    "Hayatta olduğunu gizleyen Fury geri döner. Sam, kanatlarını alıp Steve’le birlikte gemilere çıkar. Natasha, S.H.I.E.L.D. ile HYDRA’nın dosyalarını dünyaya açar. Steve vurulacak hedefleri değiştirdikten sonra Bucky’yle dövüşmeyi bırakır. Gemi parçalanırken nehre düşer. Kıyıya ulaştığında onu sudan çıkaranın kim olduğunu göremez.",
+    "Jenerikte bir HYDRA laboratuvarındaki iki kardeşe ve camın ardında duran [[avengers|Loki’nin asasına]] kısa bir bakış atarız. Sonra müzeye geçeriz. Bucky, Steve’le birlikte savaştığı yıllara ayrılan bölümde bu kez kendi yüzüne ve adına bakar."
   ],
   "coverAlt": "Winter Soldier, Steve Rogers’tan aldığı Captain America kalkanını tutuyor.",
   "sceneAlt": "Steve Rogers, Captain America üniformasıyla yük konteynerlerinin yanında.",
   "sourceLabels": [
     "D23, Bucky ve Sam’in MCU geçmişi",
     "D23, Strucker ve Maximoff jenerik sahnesi"
-  ]
+  ],
+  "notes": {
+    "sam-wilson": {
+      "name": "Sam Wilson",
+      "text": "Hava Kuvvetleri’nden ayrıldıktan sonra Washington’da gazilerle çalışan eski bir asker. Steve’le sabah koşusunda tanışıyor."
+    },
+    "hydra": {
+      "name": "HYDRA",
+      "text": "Steve’in savaşta karşısına çıkan örgüt. İkinci Dünya Savaşı’ndan sonra S.H.I.E.L.D. içinde varlığını sürdürüyor."
+    },
+    "bucky-barnes-winter": {
+      "name": "Bucky Barnes",
+      "text": "Steve’in Brooklyn’den beri en yakın arkadaşı. Steve, savaş sırasında bir trenden düşüşünü görür."
+    }
+  }
 }

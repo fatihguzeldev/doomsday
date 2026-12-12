@@ -1,16 +1,32 @@
 {
   "title": "Ant-Man",
   "period": "2015",
-  "summary": "Hank Pym trains ex-thief Scott Lang as Ant-Man to keep his shrinking technology from becoming a weapon for sale.",
+  "summary": "Scott Lang is trying to get back into his daughter’s life when an old suit becomes the only thing worth taking from a safe.",
   "story": [
-    "Scott Lang gets out of prison and tries to reconnect with his daughter Cassie. The only thing he takes from a safe on his next job is an old suit. Hank Pym, its owner, arranged for Scott to find it. When Scott puts it on, he shrinks. Pym’s former student, Darren Cross, has already made a rival Yellowjacket suit and plans to sell it as a weapon.",
-    "Hank and his daughter Hope teach Scott to use his strength at tiny sizes and [[#cover|work with ants]]. When Cross goes after Cassie, Scott drops below the size of an atom to stop him. Hank’s wife, Janet, disappeared the same way on a mission. Scott changes a setting on his suit and makes it out of the Quantum Realm alive.",
-    "Scott’s return means [[ant-man-wasp|Janet might still be rescued]]. In the mid-credits scene, Hank shows Hope the Wasp suit. Scott has also met [[#scene|Sam Wilson]] at the new Avengers facility. That encounter brings Scott onto Steve’s side in Civil War. What he learned about the Quantum Realm will put him at the center of [[endgame|Endgame]]’s time-travel plan."
+    "Fresh out of prison, [[@scott-lang|Scott Lang]] shows up at his daughter’s birthday party. Cassie hugs him and likes the ugly toy he brought her. Scott doesn’t have a steady job or regular time with his daughter. When his old friends tell him about a safe, he agrees to crack it. The only thing inside worth carrying out is a strange old suit.",
+    "Scott tries it on in the bathroom. The press of a button leaves him the size of an insect at the bottom of the tub. Someone turning on the water nearly does him in. [[@hank-pym|Hank Pym]], who owns the suit, has been watching. He knew Scott could get into the safe. His former student Darren Cross is getting ready to sell the shrinking technology as a weapon called Yellowjacket.",
+    "Hank’s daughter Hope teaches Scott how to land and how to throw a punch at that size. Scott gets used to working with ants. On a practice job, he has to retrieve a device from an old Stark warehouse. He finds out it’s now an Avengers facility when Falcon catches him. Scott gets away with the device. With help from his friends, he’s ready to break into Pym Technologies. Cross puts on the Yellowjacket suit and goes to Cassie’s house.",
+    "The fight continues among Cassie’s toy trains. Scott has to shrink far enough to damage Cross’s armor from the inside. He changes the setting on his suit and falls into [[@quantum-realm|the Quantum Realm]]. Hank’s wife Janet went there and never made it back. Scott fits a regulator to make himself grow. Cassie sees him again in her room, at his own size.",
+    "Scott can come to his daughter’s home as more than a guest. Hank has something he’s been keeping to himself for years, too. As the credits roll, he opens a panel in the wall and shows Hope the Wasp suit he made for her mother."
   ],
   "coverAlt": "A shrunken Scott Lang rides on an ant’s back.",
   "sceneAlt": "Sam Wilson wears his Falcon suit and goggles at the Avengers facility.",
   "sourceLabels": [
     "D23 · Ant-Man film guide",
     "D23 · Scott and the Quantum Realm"
-  ]
+  ],
+  "notes": {
+    "scott-lang": {
+      "name": "Scott Lang",
+      "text": "A skilled burglar just out of prison, looking for a way back into his young daughter Cassie’s life."
+    },
+    "hank-pym": {
+      "name": "Hank Pym",
+      "text": "A scientist who learned how to change the size of matter and became the first Ant-Man. He has kept his suit locked away for years."
+    },
+    "quantum-realm": {
+      "name": "Quantum Realm",
+      "text": "The place reached by shrinking below the size of an atom. Hank’s wife Janet went there on a mission and never returned."
+    }
+  }
 }

@@ -1,16 +1,32 @@
 {
   "title": "Black Widow",
   "period": "Civil War sonrası, 2016",
-  "summary": "Kaçak olan Natasha Romanoff, Yelena ve eski ailesiyle yeniden bir araya gelip Red Room’u dağıtır.",
+  "summary": "Avengers dağıldığında saklanacak yer arayan Natasha’nın karşısına, yıllar önce kardeşi gibi büyüyen Yelena çıkar.",
   "story": [
-    "1995’te Ohio’da kardeş gibi büyüyen Natasha ve Yelena, gizli görevdeki Alexei ve Melina’yla birlikte kaçmak zorunda kalır. Yıllar sonra Natasha, [[civil-war|Avengers bölünürken]] Steve’in kaçmasına yardım ettiği için aranır. Yelena’dan gelen tüpler onu, ikisinin de suikastçı olarak eğitildiği Red Room’a geri götürür.",
-    "Tüplerdeki panzehir, General Dreykov’un Black Widow ajanlarını denetlemek için kullandığı kimyasalın etkisini kırar. Natasha, Yelena, Alexei ve Melina havadaki üsse ulaşır. Dreykov ölür, kontrol edilen ajanlar özgür kalır. Natasha, yıllar önce babasını öldürmeye çalışırken yaralanmasına yol açtığı Antonia’yı da [[#scene|Taskmaster]] kimliğindeki kontrolden çıkarır.",
-    "Natasha, Steve ve diğer kaçak Avengers’a yardım etmek için geri döner. Filmin jeneriği ise [[endgame|Endgame’den sonra]] geçer. Yelena, Natasha’nın mezarını ziyaret ederken Valentina ona Clint Barton’ın fotoğrafını gösterir ve kız kardeşinin ölümünden onu sorumlu tutar. Yelena, [[hawkeye|Hawkeye’da]] Clint’in peşine New York’ta düşer."
+    "Ohio’da bir akşam küçük Yelena, ablası Natasha’yla eve döner. Kendilerini anne babaları olarak tanıtan Melina ile Alexei, onları toparlayıp gizli bir uçakla ülkeden çıkarır. Görevin süresi dolmuştur. Küba’ya indiklerinde iki kız birbirinden ayrılır. O ana dek evde anne baba diye seslendikleri insanların kimler olduğunu öğrenmek için zamanları bile kalmaz.",
+    "[[civil-war|Steve’in kaçmasına yardım ettiği için]] aranan [[@natasha-romanoff|Natasha Romanoff]], yıllar sonra kendi saklanma yerine doğru araba sürerken biri önünü keser. Maskeli saldırganın peşinde olduğu küçük çanta onu Budapeşte’de [[@yelena-belova|Yelena Belova]]’ya götürür. Karşılaştıklarında mutfakta birbirlerine ne bulurlarsa fırlatırlar. Sonra Yelena ona çantadaki kırmızı tüpleri gösterir. Kadınları denetim altında tutan maddenin etkisini kırarlar.",
+    "Bu kadınları yetiştiren yerin adı [[@red-room|Red Room]]’dur. Natasha, yıllar önce General Dreykov’la birlikte onu yok ettiğini sanmıştır. Yelena kendisine yapılanlardan söz edince Natasha, uçan üssü bulmak için eski ailesini bir araya getirir. Alexei’yi hapisten çıkarırlar ve Melina’ya giderler. Aynı masaya tekrar oturduklarında Yelena, çocukken yaşadıklarını sahte saymaya yanaşmaz.",
+    "Dreykov’un kokusu Natasha’nın ona saldırmasını engeller. Natasha yüzünü masaya vurup burnunu kırar. Artık Dreykov’a karşı elini kaldırabilir. Üsteki ajanlar, arkadaşlarının yaydığı panzehirle kendilerine gelir. Natasha ayrıca yıllar önce Dreykov’u öldürmeye çalışırken yaralanan kızı Antonia’yı maskesinin ardında tanır. Üs düşerken Natasha Antonia’yı da kırmızı panzehirle özgür bırakır.",
+    "Natasha yerde Yelena’yı bulur ve ona geriye kalan panzehiri verir. Yelena diğer kadınları aramaya gider. Natasha da eski arkadaşlarını bulmak için bir uçağa biner. Jenerikte yıllar sonraki Yelena’nın karşısına Valentina çıkar ve ona Clint Barton’ın fotoğrafını uzatır."
   ],
   "coverAlt": "Natasha Romanoff ve Yelena Belova, Budapeşte’de bir motosikletin üzerinde.",
   "sceneAlt": "Maskeli Taskmaster, Budapeşte’de yayını geriyor.",
   "sourceLabels": [
     "D23, Feige’nin Black Widow kronolojisi",
     "D23, Yelena’nın mezarlık sahnesi"
-  ]
+  ],
+  "notes": {
+    "natasha-romanoff": {
+      "name": "Natasha Romanoff",
+      "text": "S.H.I.E.L.D.’a ve Avengers’a katılmadan önce Red Room’da yetiştirilen bir suikastçıydı. Şimdi Steve’e yardım ettiği için aranıyor."
+    },
+    "yelena-belova": {
+      "name": "Yelena Belova",
+      "text": "Ohio’daki gizli görev sırasında Natasha’nın küçük kardeşi olarak büyür. Red Room, ikisini ülkeden kaçtıktan sonra ayırır."
+    },
+    "red-room": {
+      "name": "Red Room",
+      "text": "Dreykov’un kız çocuklarını alıp Black Widow ajanlarına dönüştürdüğü gizli eğitim programı."
+    }
+  }
 }

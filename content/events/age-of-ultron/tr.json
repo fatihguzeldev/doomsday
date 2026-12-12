@@ -1,16 +1,33 @@
 {
   "title": "Avengers: Age of Ultron",
   "period": "2015",
-  "summary": "Tony ve Bruce’un koruma programı Ultron, Zihin Taşı’yla uyanır ve Sokovia’yı kullanarak insanlığı yok etmeye çalışır.",
+  "summary": "Tony, arkadaşlarını kaybettiği bir gelecek görür. Gördüklerini önlemek için Bruce’la birlikte bir programı çalıştırmaya uğraşır.",
   "story": [
-    "Avengers, [[winter-soldier|Strucker’ın Sokovia’daki HYDRA tesisinden]] Loki’nin asasını alır. Wanda Maximoff, Tony’ye arkadaşlarının öldüğü bir görüntü gösterir. Tony ve Bruce, asanın içindeki yapıyı gezegeni koruyacak bir programa ekler. Ortaya çıkan Ultron insanlığı Dünya’ya tehdit sayar. Ailelerini Stark yapımı mühimmatla yapılan bir saldırıda kaybeden Wanda ve Pietro’yu da kendi tarafına çeker.",
-    "Ultron, Helen Cho’ya vibranyumla yeni bir beden yaptırır. Wanda, Ultron’un bütün insanları öldürme niyetini anlayınca Pietro’yla taraf değiştirir. Avengers bedeni ele geçirir. Tony ve Bruce hayatta kalan J.A.R.V.I.S.’i bedene yükler, Thor şimşekle işlemi tamamlar. Alnında asadan çıkarılan Zihin Taşı’yla [[#scene|Vision]] doğar.",
-    "Ultron, Sokovia’nın bir bölümünü havaya kaldırıp yeryüzüne düşürmeye çalışır. Avengers tahliyeye yetişir ama şehir yıkılır. Pietro, Clint ile bir çocuğu kurtarırken ölür. Vision son Ultron bedenini ortadan kaldırır. Sokovia’daki can kaybı ekibe [[civil-war|dışarıdan denetim talebini]] büyütür. Wanda ve Vision ise savaşın ardından yeni Avengers kadrosuna katılır."
+    "Sokovia’da Avengers, HYDRA tesisinin ormana bakan duvarına kadar ilerler. Tony, [[winter-soldier|Strucker’ın elindeki asayı]] almaya girdiğinde [[@wanda-maximoff|Wanda Maximoff]] arkasına gelir. Tony başını kaldırdığında arkadaşlarını yerde, Dünya’ya açılan geçidin kıyısında görür. Kendisi ayaktadır ve yapabileceği hiçbir şey kalmamıştır. Görüntü kaybolur. O ise yanına asayı alır.",
+    "Tony ile Bruce, asanın içindeki zekâyı Dünya’yı koruması için geliştirdikleri programa aktarmayı dener. Onlar arkadaşlarıyla kutlamaya indiğinde [[@ultron|Ultron]] uyanır. Sonra kapıda, hasarlı bir Stark robotunun bedeninde belirir. Tony’nin kendisine verdiği görevi yerine getirmek için insanlığı ortadan kaldırması gerektiğini düşünür.",
+    "Wanda ile Pietro onu dinler. Çocukken evlerine düşen ve günlerce patlamasını bekledikleri mühimmatın üzerinde Stark yazıyordur. Ultron, Helen Cho’ya kendisi için vibranyumdan bir beden yaptırır. Wanda bu bedene dokunup Ultron’un ne yapacağını görünce kardeşiyle birlikte ondan ayrılır. Avengers bedeni ele geçirir. Tony ile Bruce, J.A.R.V.I.S.’i bedene yükler. Thor şimşekle düzeneği çalıştırır. Gözlerini açan [[@vision|Vision]], alnında Mind Stone’la kalkar ve Thor’un çekicini ona uzatır.",
+    "Ultron, Sokovia’nın bir bölümünü yerinden söküp havaya kaldırır. Geri düştüğünde çarpmanın bütün Dünya’yı vurmasını ister. Fury halkı çıkarmak için eski gemilerden biriyle gelir. Clint sokakta bir çocuk görünce geri koşar. Pietro, ikisinin önüne atlayıp Ultron’un ateşini üzerine alır. Wanda kardeşinin öldüğünü anladığında, Ultron’un göğsünü yarıp içindeki parçayı sökmeye gider.",
+    "Thor ile Tony şehri düşmeden parçalar. Ormanda son Ultron bedeniyle karşılaşan Vision, gitmesine izin vermez. Bir süre sonra Avengers tesisinde Wanda yeni ekiple aynı çizgide durur. Yanında, Ultron’un kendisi için hazırlattığı bedende doğan Vision vardır.",
+    "Jenerikte Thanos bir kasayı açar ve içinden altın renkli bir eldiven çıkarır. Metal parmaklar avucuna kapanır."
   ],
   "coverAlt": "Avengers, Ultron’a karşı savaşmaya hazırlanıyor.",
   "sceneAlt": "Vision’ın alnında Zihin Taşı duruyor. Steve Rogers arkasında.",
   "sourceLabels": [
     "D23, Wanda ve Vision’ın kökeni",
     "D23, Sokovia savaşı ve Pietro"
-  ]
+  ],
+  "notes": {
+    "wanda-maximoff": {
+      "name": "Wanda Maximoff",
+      "text": "Sokovia’da büyüyen Wanda, HYDRA tesisindeki deneylerden kardeşi Pietro’yla sağ çıkar. İnsanların zihnine korkularını gösterebilir."
+    },
+    "ultron": {
+      "name": "Ultron",
+      "text": "Tony’nin Dünya’yı savunmak üzere geliştirmeye çalıştığı program. Uyanınca eline geçen Stark robotlarını kendi bedeni olarak kullanıyor."
+    },
+    "vision": {
+      "name": "Vision",
+      "text": "Ultron’un hazırlattığı sentetik bedene J.A.R.V.I.S. yüklenir. Vision uyandığında alnında Mind Stone vardır."
+    }
+  }
 }

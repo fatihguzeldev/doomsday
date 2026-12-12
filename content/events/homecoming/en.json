@@ -1,15 +1,27 @@
 {
   "title": "Spider-Man: Homecoming",
   "period": "Fall 2016",
-  "summary": "In Queens, Peter Parker pursues the Vulture, who is selling weapons made from alien technology left behind after the Battle of New York.",
+  "summary": "While Peter Parker waits for the Avengers to call again, he discovers an arms deal on the streets of Queens.",
   "story": [
-    "After [[civil-war|the airport fight in Germany]], Peter Parker goes back to school in Queens. While waiting for another assignment from Tony, he catches Adrian Toomes’s crew with alien weapons. Toomes ran a cleanup company until Damage Control took over the site after the Battle of New York. His crew has been selling weapons built from the Chitauri wreckage ever since.",
-    "Peter interrupts an arms deal and [[#cover|the ferry splits in two]]. Tony saves the ship and takes back the suit he gave Peter. On his way to the school dance, Peter discovers that Toomes is the father of Liz, the girl he likes. Wearing [[#scene|his homemade suit]], Peter stops Toomes from robbing an Avengers cargo plane and pulls him from the wreckage.",
-    "Tony offers Peter a more powerful suit and a spot on the Avengers. For now, Peter chooses to stay in Queens. That changes when they head into space in Infinity War and the boy Tony wanted to keep close to home fights Thanos beside him on Titan. In [[far-from-home|Far From Home]], Peter has to find his own way after losing his mentor in Endgame."
+    "After [[civil-war|the fight in Leipzig]], [[@peter-parker|Peter Parker]] goes home to Queens. School is back in session. He checks his messages every day and asks Happy when he’ll get another assignment. Out in Tony’s suit, the biggest job he can find is a bicycle thief. Then he interrupts a bank robbery and sees a weapon punch through a wall.",
+    "The weapons come from [[@adrian-toomes|Adrian Toomes]] and the crew he took on to clear rubble after [[avengers|the Battle of New York]]. Damage Control took their contract, and they kept the Chitauri parts they’d already salvaged. Peter follows them onto the Staten Island Ferry. A weapon goes off and the ferry splits. Peter tries to hold it together with webs. Tony saves the passengers and takes the suit away from him.",
+    "Peter goes to pick Liz up for the school dance, and Toomes opens the door. After Liz gets out of the car at school, Toomes lets Peter know he’s worked out who he is. Peter walks as far as the dance. He could stay there, but he knows Toomes plans to rob a plane carrying Avengers equipment. He puts on the old suit he made himself and goes after him.",
+    "Toomes’s wings knock out the pillars of a warehouse. Peter is pinned under concrete. When he can’t pull a hand free, he cries out for help. He gets himself out and catches up with the plane. The fight ends in the wreckage on the beach. When Toomes’s rig catches fire, Peter pulls him clear too.",
+    "Tony brings Peter to the compound to offer him a better suit and a place on the Avengers. Peter chooses to go back to Queens. When he gets to his room, he tries on the suit Tony returned. Aunt May opens the door and finds him standing there in it."
   ],
   "coverAlt": "Spider-Man hangs onto his webs between the two halves of the Staten Island Ferry.",
   "sceneAlt": "Peter leaps over the Vulture’s mechanical wings in a warehouse, wearing his homemade suit.",
   "sourceLabels": [
     "Sony Pictures · Peter Parker and the Vulture"
-  ]
+  ],
+  "notes": {
+    "peter-parker": {
+      "name": "Peter Parker",
+      "text": "A high school student who lives with Aunt May in Queens. Tony Stark called him in for the airport fight and gave him a new suit."
+    },
+    "adrian-toomes": {
+      "name": "Adrian Toomes",
+      "text": "His crew used to clear rubble in New York. Now he turns the alien parts left in the wreckage into weapons."
+    }
+  }
 }

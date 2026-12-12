@@ -1,14 +1,31 @@
 {
   "title": "Dark Phoenix",
   "period": "Revised timeline, 1992",
-  "summary": "A rescue in space changes Jean Grey’s powers. This time, she makes her own choice about what to do with them.",
+  "summary": "A shuttle loses contact in orbit. Jean has to hold it together until the last astronaut gets out.",
   "story": [
-    "[[#scene|The X-Men set out to rescue a space shuttle]]. A surge of energy heads straight for Jean and she absorbs it. As her power grows, childhood memories Charles had kept from her come back. Raven is killed when Jean loses control, and the team splits over how to help her, or whether they still can.",
-    "In [[last-stand|the original timeline]], Logan had to decide how to stop Jean. Here, Jean takes responsibility for what her power can do and protects the others from an alien attack. The people are familiar, but the choices that shape their lives in the revised history are their own."
+    "A girl in the back seat changes the station on the car radio without touching it. When the car goes off the road, she survives. Charles meets her at the hospital. For years, [[@jean-grey-young|Jean]] believes the life she had before that day is gone.",
+    "In 1992, the president asks the X-Men to reach a stranded shuttle. Jean holds it together while the others bring the astronauts out. As they’re getting the last one off, a wave of energy hits. Jean takes it into herself. When her friends get her back aboard their ship, she’s alive.",
+    "Back on Earth, Jean starts hearing things she never used to hear. She learns that her father is alive and goes back to her childhood home. The team follows, and [[@raven-darkholme|Raven]] goes out to speak to her. Jean lets out a burst of power she can’t control and knocks her back. Raven dies. Jean leaves her lying in the yard.",
+    "Vuk tells Jean that she came for the power from space and tries to take some of it. Jean has to decide who is there to help her while both groups are trying to bring her over to their side. The surviving mutants are put aboard a freight train. When Vuk’s people attack the cars, Jean protects the others.",
+    "Jean carries Vuk up into the sky, and it lights up. Some time later, Charles is sitting outside in Paris. [[@erik-lehnsherr-young|Erik]] takes the seat across from him and offers him a place to stay. There’s a chessboard on the table."
   ],
   "coverAlt": "Phoenix power lights up Jean Grey’s face in Dark Phoenix.",
   "sceneAlt": "Nightcrawler in a spacesuit next to Jean Grey during the rescue mission.",
   "sourceLabels": [
     "20th Century Studios · Dark Phoenix"
-  ]
+  ],
+  "notes": {
+    "jean-grey-young": {
+      "name": "Jean Grey",
+      "text": "Xavier takes her in after a childhood accident. By 1992, she has enough experience to join the X-Men on a rescue in orbit."
+    },
+    "raven-darkholme": {
+      "name": "Raven Darkhölme",
+      "text": "A shapeshifter and Charles’s oldest friend. When the team comes to get Jean, Raven is willing to go up and talk to her."
+    },
+    "erik-lehnsherr-young": {
+      "name": "Erik Lehnsherr",
+      "text": "Erik can manipulate metal. He has set up a place for mutants to live where outsiders leave them alone."
+    }
+  }
 }

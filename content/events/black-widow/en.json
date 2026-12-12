@@ -1,16 +1,32 @@
 {
   "title": "Black Widow",
   "period": "After Civil War, 2016",
-  "summary": "Natasha Romanoff, now a fugitive, reunites with Yelena and their former family to dismantle the Red Room.",
+  "summary": "With the Avengers split and Natasha on the run, she crosses paths with the girl she once called her sister.",
   "story": [
-    "In Ohio in 1995, Natasha and Yelena are raised as sisters in a family led by deep-cover agents Alexei and Melina. They’re forced to flee. Years later, Natasha is wanted for helping Steve escape when [[civil-war|the Avengers split]]. Vials sent by Yelena lead her back to the Red Room, where both of them were trained to kill.",
-    "The vials contain an antidote to the chemical General Dreykov uses to control his Black Widows. Natasha, Yelena, Alexei and Melina reach his airborne base. Dreykov dies, and the agents under his control are freed. Natasha also frees Antonia, who was injured years earlier when Natasha tried to kill her father and has since been controlled as [[#scene|Taskmaster]].",
-    "Natasha goes back to help Steve and the other fugitive Avengers. The credits scene takes place after [[endgame|Endgame]]. While Yelena visits Natasha’s grave, Valentina shows her a photo of Clint Barton and blames him for her sister’s death. Yelena follows him to New York in [[hawkeye|Hawkeye]]."
+    "One evening in Ohio, a young Yelena comes home with her big sister Natasha. Melina and Alexei, the people the girls know as their parents, get them onto a plane out of the country. The assignment is over. The girls are separated after they land in Cuba, before they’ve had a chance to understand who they’ve been calling Mom and Dad.",
+    "Wanted for [[civil-war|helping Steve get away]], [[@natasha-romanoff|Natasha Romanoff]] is driving to a hiding place when a masked attacker ambushes her. The bag the attacker wants leads Natasha to [[@yelena-belova|Yelena Belova]] in Budapest. The two throw whatever they can reach around a kitchen before Yelena shows Natasha the red vials. They contain an antidote to the chemical used to control women like them.",
+    "They were trained by [[@red-room|the Red Room]]. Natasha believed she destroyed it when she went after General Dreykov years ago. When Yelena tells her what’s happened since, Natasha brings their former family together to find the airborne base. They break Alexei out of prison and go to Melina. Around the same table again, Yelena refuses to treat the childhood they shared as make-believe.",
+    "Dreykov’s scent makes it impossible for Natasha to attack him. She smashes her nose against the desk until she can fight back. The others spread the antidote and free the agents on the base. Beneath a mask, Natasha recognizes Antonia, Dreykov’s daughter, whom she injured trying to kill him years earlier. As the base falls apart, Natasha frees Antonia too.",
+    "On the ground, Natasha finds Yelena and gives her the last of the antidote. Yelena goes after the remaining women. Natasha boards a plane to find her old friends. The credits take us forward to Yelena with Valentina, who hands her a photograph of Clint Barton."
   ],
   "coverAlt": "Natasha Romanoff and Yelena Belova escape through Budapest on a motorcycle.",
   "sceneAlt": "A masked Taskmaster draws a bow in Budapest.",
   "sourceLabels": [
     "D23 · Kevin Feige on the Black Widow timeline",
     "D23 · Yelena at Natasha’s grave"
-  ]
+  ],
+  "notes": {
+    "natasha-romanoff": {
+      "name": "Natasha Romanoff",
+      "text": "An assassin trained by the Red Room before she joined S.H.I.E.L.D. and the Avengers. She’s wanted for helping Steve escape."
+    },
+    "yelena-belova": {
+      "name": "Yelena Belova",
+      "text": "She grew up as Natasha’s little sister during the undercover assignment in Ohio. The Red Room separated them when they fled the country."
+    },
+    "red-room": {
+      "name": "Red Room",
+      "text": "Dreykov’s covert program takes girls from their homes and trains them to become Black Widow agents."
+    }
+  }
 }

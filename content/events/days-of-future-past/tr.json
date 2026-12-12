@@ -1,15 +1,36 @@
 {
   "title": "X-Men: Days of Future Past",
   "period": "1973 ve iki ayrı 2023",
-  "summary": "Sentineller’in kazandığı gelecekten Logan’ın bilinci 1973’e gider. Beyaz Saray’daki çatışmada Raven’ın kararı tarihin yönünü değiştirir.",
+  "summary": "Sentineller sığınaklarına yaklaşırken Kitty, Logan’ın bilincini yarım yüzyıl geriye gönderir.",
   "story": [
-    "2023’te Sentineller mutantları ve onlara yardım eden insanları avlar. Bu geleceğe uzanan tarihte Raven, 1973’te Bolivar Trask’ı öldürdükten sonra yakalanmıştır. Raven’ın biyolojisini inceleyenler, karşılaştıkları mutantlara uyum sağlayabilen Sentineller üretir. [[#scene|Kitty, Logan’ın bilincini genç bedenine gönderir]].",
-    "Logan, genç Charles ile Erik’i yeniden yan yana getirmeye çalışır. Raven, Beyaz Saray’da başkanı kurtarır ve Trask’ı öldürmekten vazgeçer. Logan başka bir 2023’e uyanır. Scott ile Jean bu gelecekte hayattadır. Fox filmleri [[apocalypse|Apocalypse]] ve [[dark-phoenix|Dark Phoenix]]’te bu değişen tarihi takip eder."
+    "Sentineller sığınağın duvarlarını yarıp geçer. İçeride [[@kitty-pryde|Kitty Pryde]], bir arkadaşının zihnini birkaç gün geriye gönderir. Adam saldırı gerçekleşmeden uyanıp herkesi uyarır. Grup yer değiştirir. Bu yöntem onları şimdiye dek hayatta tutmuştur.",
+    "2023’te Sentineller mutantları ve onlara yardım eden insanları avlar. Charles ile Erik, Kitty’den bu kez çok daha geriye gitmesini ister. Bu dünyanın geçmişinde Raven, 1973’te [[@bolivar-trask|Bolivar Trask]]’ı öldürünce yakalanır. Vücudunu inceleyenler sonradan karşılaştıkları mutantlara uyum sağlayan Sentineller yapar. Elli yıllık bir sıçramaya ancak Logan’ın sürekli iyileşen zihni dayanabilir.",
+    "Kitty ellerini Logan’ın başına yaklaştırır. Logan 1973’te, bir su yatağında gözlerini açar. [[@charles-xavier-young|Charles]] yürüyebilir. Kullandığı ilaç zihnindeki sesleri susturur. Raven’a ulaşmak için [[@erik-lehnsherr-young|Erik]]’i Pentagon’un altındaki hapishaneden çıkarmaları gerekir. Erik kurtulunca [[first-class|Küba’da yarım kalan kavgaları]] yol boyunca yeniden alevlenir.",
+    "Paris’te Trask’ın arkasına geçen Raven tetiği çekmeye hazırdır. Logan ve diğerleri onu durdurur ama bu kez Erik, Raven’ı öldürmeye çalışır. Raven kaçar. Beyaz Saray’daki yeni bir gösteride Erik, Sentineller’i insanlara çevirince Raven, başkanın hayatını kurtarır. Trask’ı vurabilecek durumdadır. Charles, kararı ona bırakır. Raven silahını indirir.",
+    "Logan gözlerini yeniden açtığında okulun koridorunda öğrenciler vardır. Scott’ı görünce bakakalır. Jean de oradadır. Yıllar boyunca hatırladığı ölümler bu insanların geçmişinde yaşanmamıştır. Charles, neler olduğunu anlatabilmesi için Logan’ı yanına çağırır."
   ],
   "coverAlt": "Genç Charles Xavier, renkli camlarla çevrili bir odada yaşlı hâliyle karşı karşıya.",
   "sceneAlt": "Logan uzanırken Kitty Pryde ellerini onun şakaklarında tutuyor.",
   "sourceLabels": [
     "20th Century Studios • Days of Future Past",
     "Simon Kinberg’in söyleşisi"
-  ]
+  ],
+  "notes": {
+    "kitty-pryde": {
+      "name": "Kitty Pryde",
+      "text": "Katı cisimlerin içinden geçebilen Kitty, bu kuşatmada bir insanın bilincini geçmişteki bedenine gönderebiliyor."
+    },
+    "bolivar-trask": {
+      "name": "Bolivar Trask",
+      "text": "1973’te mutantlara karşı kullanılacak Sentinel programını savunan bilim insanı. Raven, deneylerinde öldürülen mutantların izine ulaşır."
+    },
+    "charles-xavier-young": {
+      "name": "Charles Xavier",
+      "text": "1973’te okulunu kapatmış, yıllardır duymak zorunda kaldığı zihinlerden uzaklaşmıştır. Logan ondan yeniden yardım ister."
+    },
+    "erik-lehnsherr-young": {
+      "name": "Erik Lehnsherr",
+      "text": "1973’te Pentagon’un altındaki metal içermeyen bir hücrede tutulan Erik’e ihtiyaç vardır. Raven’ı Charles kadar iyi tanır."
+    }
+  }
 }

@@ -1,15 +1,31 @@
 {
   "title": "Doctor Strange",
   "period": "2016–2017",
-  "summary": "Ellerini kullanamaz hale gelen cerrah Stephen Strange, zaman büyüsüyle Dormammu’yu Dünya’dan uzak tutmayı başarır.",
+  "summary": "Elleri bir kazada ağır yaralanan Stephen Strange, tedavi arayışı onu Kathmandu’ya götürünce bir kapının nereye açılabileceğini yeniden öğrenir.",
   "story": [
-    "Cerrah Stephen Strange, bir trafik kazası ellerindeki sinirleri ağır hasara uğratınca tedavi için Kathmandu’daki Kamar-Taj’a gider. [[#scene|Ancient One]] ona bedenin ve görünen dünyanın ötesinde çalışmayı öğretir. Eski öğrencisi Kaecilius ise Dormammu’dan ölümsüzlük ummaktadır. Dünya’yı Karanlık Boyut’tan koruyan tapınakları birer birer hedef alır.",
-    "Ancient One çatışmada ölür. Kaecilius Hong Kong’daki tapınağı yıkınca Strange, Agamotto’nun Gözü’yle zamanı geri sarar. Dormammu’nun boyutuna gidip ikisini tekrar eden bir ana hapseder. Strange defalarca ölür, döngü her seferinde başlar. Dormammu ancak Dünya’dan vazgeçip Kaecilius’u beraberinde götürmeyi kabul edince döngü kırılır.",
-    "Wong, Agamotto’nun Gözü içinde bir Sonsuzluk Taşı olduğunu açıklar. Zaman Taşı daha sonra [[infinity-war|Thanos’un Titan’da istediği]] şeydir. Strange’in Taş’la olası gelecekleri görmesi, Avengers’ın Endgame’deki son hamlesine yön verir. Kamar-Taj’da öğrendiği geçitler de [[no-way-home|başka dünyalardan gelen ziyaretçilerin]] hikâyesinde önemli olacak."
+    "Ameliyathanede [[@stephen-strange|Stephen Strange]]’in elleri bir an bile duraksamaz. Arabası gece yoldan çıkıp aşağı yuvarlandıktan sonra hastanede uyandığında parmakları metal çubuklara bağlıdır. Defalarca ameliyat olur. Yine de imza atarken eli titrer. Bir zamanlar felçli olan bir adamın yürüdüğünü öğrenince ona iyileştiği yeri sorar. Adres Kathmandu’daki Kamar-Taj’dır.",
+    "Orada [[@ancient-one|Ancient One]] avucunu Strange’in göğsüne vurur. Strange, masanın yanındaki kendi bedenine dışarıdan bakar. Kamar-Taj’da kalıp çalışmaya başlar. Parmaklarını kullanmakta zorlandığı için geçit açamaz. Ancient One onu kısa süreliğine Everest’e bırakınca hayatta kalmak için aynı hareketi donan elleriyle tekrar tekrar yapar. Açılan geçitten geriye kendini atar.",
+    "Eski öğrenci Kaecilius dünyayı Karanlık Boyut’a karşı koruyan tapınakları hedef alır. Ancient One yaralanır. Hastanede kalbi durmak üzereyken Strange’le birlikte astral biçimde pencereye çıkar. Ölmeden önce o anı biraz daha uzatıp karanlıktaki yıldırımı izlemek ister. Strange pencereden geri döndüğünde içeride bir hayat bitmiştir.",
+    "Hong Kong’daki tapınak yıkılınca Strange, [[@eye-of-agamotto|Eye of Agamotto]] ile zamanı geri sarar. İnsanlar çöken duvarların arasından geriye doğru yürür. Sonra Strange, Dormammu’nun bulunduğu boyuta geçip ikisini aynı ana hapseder. Dormammu onu defalarca öldürür. Strange her seferinde aynı noktaya dönüp yeniden konuşmaya başlar.",
+    "Dormammu, Dünya’yı bırakıp Kaecilius’u da yanında götürmeyi kabul eder. Strange döngüyü sona erdirir. Wong ona gözün içinde bir Infinity Stone taşıdığını açıklar. Evindeki kırık saatini bileğine takarken elleri hâlâ titrer. Jenerikte Sanctum’a gelen Thor’a oturacak bir yer gösterir. Bu kez biri Strange’e babasını bulmak için gelmiştir."
   ],
   "coverAlt": "Stephen Strange, Agamotto’nun Gözü içindeki Zaman Taşı’yla bir elmayı eski hâline döndürüyor.",
   "sceneAlt": "Ancient One, Strange’in astral bedenini fiziksel bedeninden ayırıyor.",
   "sourceLabels": [
     "D23, Strange’in Kamar-Taj’dan Titan’a hikâyesi"
-  ]
+  ],
+  "notes": {
+    "stephen-strange": {
+      "name": "Stephen Strange",
+      "text": "Ameliyatları ellerindeki kesinliğe dayanan bir beyin cerrahı. Kaza onu daha önce kimsenin ne yapacağını söyleyemediği bir hasta hâline getiriyor."
+    },
+    "ancient-one": {
+      "name": "Ancient One",
+      "text": "Kamar-Taj’da öğrencilere bedenin dışında hareket etmeyi ve uzak yerlere geçit açmayı öğreten büyücü."
+    },
+    "eye-of-agamotto": {
+      "name": "Eye of Agamotto",
+      "text": "Kamar-Taj’da saklanan büyülü kolye. Strange, onu kullanınca bir nesnenin geçirdiği zamanı ileri veya geri sarabildiğini görür."
+    }
+  }
 }

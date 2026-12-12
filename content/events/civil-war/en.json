@@ -1,16 +1,34 @@
 {
   "title": "Captain America: Civil War",
   "period": "2016",
-  "summary": "The Sokovia Accords divide the Avengers, and Zemo uses Bucky’s past to turn Steve and Tony against each other.",
+  "summary": "As the Avengers argue over who should give them orders, a bomb in Vienna pulls Steve and Tony into a more personal fight.",
   "story": [
-    "During an operation in Lagos, Wanda tries to move Crossbones’s explosion away from a crowd, but the blast hits a building. After the deaths [[avengers|in New York]] and [[age-of-ultron|in Sokovia]], governments want a United Nations panel to oversee the Avengers. [[#scene|Tony]] backs the Accords. Steve refuses to let governments decide where and when the team can act. A bomb at the signing in Vienna kills Wakanda’s King T’Chaka.",
-    "Zemo arranged the evidence that makes it look as if Bucky planted the bomb. He lost his family in Sokovia and wants to destroy the team from within. He reactivates Bucky’s HYDRA programming and draws the Avengers to an old base. There, Tony watches a recording from 1991 in which Bucky kills Howard and Maria Stark under HYDRA’s control.",
-    "Tony attacks, and Steve defends Bucky. When it’s over, Steve leaves behind the shield Howard made him. T’Challa captures Zemo and offers Bucky refuge in Wakanda. Natasha goes on the run and is forced to face [[black-widow|the Red Room]] again. When Thanos arrives on Earth, Tony and Steve will face him on separate fronts with their fight unresolved."
+    "In Lagos, Steve has Crossbones on the ground when the man sets off the bomb he’s wearing. Wanda lifts the explosion away from the street, and it hits a building. Soon the Avengers are looking at pictures of the dead and the text of [[@sokovia-accords|the Sokovia Accords]]. Tony wants to sign. Steve can’t agree to let other people decide which calls they answer.",
+    "A bomb goes off at the meeting in Vienna. Wakanda’s King T’Chaka dies. His son [[@tchalla|T’Challa]] goes after the man on the security footage. Steve is looking for him too. It’s [[@bucky-barnes-winter|Bucky Barnes]], the friend [[winter-soldier|HYDRA held for years]], and Steve doesn’t believe he planted the bomb. While Bucky is being held in Berlin, Tony sits down with Steve and asks him to sign. Steve gets up when he hears that Wanda is confined to the Avengers compound. Meanwhile Helmut Zemo gets in to see Bucky and uses the old HYDRA words that put him under its control.",
+    "When Bucky comes to, he knows where Zemo is headed. Five more soldiers like him are frozen in a HYDRA facility in Siberia. He and Steve need to get there before Zemo wakes them. Sam thinks of [[ant-man|Scott Lang, the man he fought at the Avengers compound]]. Tony pays a visit to a high school student in Queens named Peter Parker.",
+    "At Leipzig Airport, Peter snatches Steve’s shield with a web. Scott grows to the size of a giant and draws everyone’s attention. Natasha lets Steve and Bucky reach the jet. Rhodey gives chase and takes a blast Vision meant for Sam. Tony can’t catch his friend before he hits the ground.",
+    "When Tony learns that Zemo planted the bomb in Vienna, he follows his friends to Siberia to help. They find all five soldiers dead. Ever since [[age-of-ultron|his family died in Sokovia]], Zemo has been looking for a way to turn the Avengers against each other. He plays them a recording from 1991. They watch Bucky kill Tony’s parents.",
+    "Tony asks Steve if he knew. Finally, Steve admits he did. When Tony goes after Bucky, Steve steps between them. At the end of the fight Steve leaves his shield at Tony’s feet and helps Bucky out. Outside, T’Challa catches up with the man who killed his father and stops Zemo from taking his own life.",
+    "In Wakanda, Bucky asks to go back into cryogenic sleep until someone can undo HYDRA’s conditioning. Steve watches through the glass as his friend closes his eyes."
   ],
   "coverAlt": "Steve Rogers and his team charge toward Tony Stark’s team at Leipzig Airport.",
   "sceneAlt": "Tony Stark and Steve Rogers sit across from one another in front of a bank of security monitors.",
   "sourceLabels": [
     "D23 · Civil War and the Sokovia Accords",
     "D23 · Zemo and Bucky’s story"
-  ]
+  ],
+  "notes": {
+    "sokovia-accords": {
+      "name": "Sokovia Accords",
+      "text": "An agreement to put a United Nations panel in charge of when and where the Avengers can operate. Their actions were already under scrutiny before Lagos."
+    },
+    "tchalla": {
+      "name": "T’Challa",
+      "text": "The son of Wakanda’s King T’Chaka. He wears the Black Panther armor of his people."
+    },
+    "bucky-barnes-winter": {
+      "name": "Bucky Barnes",
+      "text": "Steve’s old friend was turned into an assassin by HYDRA. A set of trigger words can put him under the organization’s control again."
+    }
+  }
 }

@@ -1,16 +1,34 @@
 {
   "title": "Captain America: Civil War",
   "period": "2016",
-  "summary": "Sokovia Anlaşmaları Avengers’ı böler, Zemo da Bucky’nin geçmişini kullanarak Steve ile Tony’yi karşı karşıya getirir.",
+  "summary": "Avengers’ın emirleri kimden alacağı tartışılırken, Viyana’da patlayan bomba Steve ile Tony’yi kavganın içine çeker.",
   "story": [
-    "Lagos’ta Wanda, Crossbones’un patlamasını kalabalıktan uzaklaştırmaya çalışırken bir bina vurulur. New York ve [[age-of-ultron|Sokovia’daki kayıplardan]] sonra devletler Avengers’ı bir Birleşmiş Milletler kuruluna bağlamak ister. [[#scene|Tony anlaşmaları destekler]]. Steve ekibin kimin emriyle hareket edeceğini devletlere bırakmayı reddeder. Viyana’daki imza toplantısında bomba patlar ve Wakanda Kralı T’Chaka ölür.",
-    "Bombayı Bucky’nin koyduğunu düşündüren görüntüleri Zemo hazırlamıştır. Sokovia’da ailesini kaybeden Zemo, ekibi içeriden yıkmak için Bucky’yi yeniden HYDRA’nın emrine sokar ve Avengers’ı eski bir üsse çeker. Tony, oradaki 1991 kaydında Howard ile Maria Stark’ın şartlandırılmış Bucky tarafından öldürüldüğünü görür.",
-    "Tony saldırınca Steve Bucky’yi savunur ve sonunda Howard’ın yaptığı kalkanı bırakır. Zemo’yu yakalayan T’Challa, Bucky’ye Wakanda’da sığınma hakkı verir. Natasha kaçak durumuna düşer ve [[black-widow|geçmişindeki Red Room’la]] yeniden karşılaşır. Thanos Dünya’ya geldiğinde Tony ile Steve ayrı cephelerde, aralarını düzeltmeden savaşacaktır."
+    "Lagos’ta Steve, Crossbones’u yere yatırdığında adam üzerindeki bombayı patlatır. Wanda patlamayı sokaktaki insanlardan uzaklaştırmak için yukarı kaldırır. Ateş bu kez bir binaya çarpar. Bir süre sonra Avengers, ölenlerin fotoğraflarına ve önlerine konan [[@sokovia-accords|Sokovia Accords]] metnine bakar. Tony bunu imzalamak ister. Steve, görevlerini artık başka insanların seçmesini kabul edemez.",
+    "Viyana’daki toplantıyı bir bomba keser. Wakanda Kralı T’Chaka ölür. Oğlu [[@tchalla|T’Challa]] güvenlik kaydında görünen adamı bulmaya gider. Steve de aynı adamın, [[@bucky-barnes-winter|Bucky Barnes]]’ın, peşindedir. [[winter-soldier|HYDRA’nın yıllarca elinde tuttuğu arkadaşının]] bu saldırıyı yapmadığına inanır. Tony, Berlin’de Bucky sorgulanırken Steve’i bir odada imzaya ikna etmeye çalışır. Steve, Wanda’nın Avengers tesisinde gözetim altında tutulduğunu öğrenince ayağa kalkar. O sırada Bucky’yle konuşmaya giden Helmut Zemo, HYDRA’nın eski tetikleyici kelimelerini bilir ve onları yeniden kullanır.",
+    "Bucky kendine geldiğinde Zemo’nun nereye gittiğini bilir. Sibirya’daki bir HYDRA üssünde kendisi gibi beş asker daha uyutulmaktadır. Steve’le Bucky, Zemo onları uyandırmadan oraya varmak ister. Sam’in aklına [[ant-man|Avengers tesisinde karşılaştığı Scott Lang]] gelir. Tony ise Queens’te bir lise öğrencisinin, Peter Parker’ın kapısını çalar.",
+    "Leipzig Havalimanı’nda Peter, Steve’in kalkanını ağıyla çekip alır. Scott dev boyutlara ulaşınca herkesin gözü ona döner. Natasha, Steve’le Bucky’nin uçağa binmesine izin verir. Peşlerinden giden Rhodey, Vision’ın Sam’e yönelttiği ışının önünde kalır. Tony, arkadaşını yere çarpmadan yakalayamaz.",
+    "Tony, Viyana’daki saldırıyı Zemo’nun düzenlediğini öğrenince arkadaşlarına yardıma gider. Sibirya’da beş askeri de ölü bulurlar. Zemo, [[age-of-ultron|Sokovia’da ailesini kaybettiği]] günden beri Avengers’ı birbirine düşürmenin yolunu aramıştır. Şimdi onlara 1991’den bir kayıt izletir. Görüntülerde Bucky, Tony’nin anne ve babasını öldürür.",
+    "Tony, Steve’e bunu bilip bilmediğini sorar. Steve sonunda bildiğini kabul eder. Tony Bucky’ye saldırınca Steve aralarına girer. Kavga bittiğinde Howard Stark’ın yaptığı kalkanı Tony’nin yanında bırakıp Bucky’yle gider. Dışarıda T’Challa, babasının ölümünden sorumlu Zemo’yu yakalar ve kendini öldürmesine engel olur.",
+    "Wakanda’ya sığınan Bucky, HYDRA’nın zihnine yerleştirdiği komutlar silinene kadar yeniden uyutulmayı ister. Steve camın ardından arkadaşının gözlerini kapatışını izler."
   ],
   "coverAlt": "Steve Rogers ve ekibi, Leipzig Havalimanı’nda Tony Stark’ın ekibine doğru koşuyor.",
   "sceneAlt": "Tony Stark ile Steve Rogers, güvenlik ekranlarının önünde karşılıklı oturuyor.",
   "sourceLabels": [
     "D23, Civil War ve Sokovia Anlaşmaları",
     "D23, Zemo ve Bucky’nin hikâyesi"
-  ]
+  ],
+  "notes": {
+    "sokovia-accords": {
+      "name": "Sokovia Accords",
+      "text": "Avengers’ın nerede ve ne zaman görev yapacağını bir Birleşmiş Milletler kuruluna bağlayan anlaşma. Lagos’tan önce de ekibin müdahaleleri tartışılıyor."
+    },
+    "tchalla": {
+      "name": "T’Challa",
+      "text": "Wakanda Kralı T’Chaka’nın oğlu. Halkının Black Panther zırhını giyiyor."
+    },
+    "bucky-barnes-winter": {
+      "name": "Bucky Barnes",
+      "text": "Steve’in eski arkadaşı, hafızası silinerek HYDRA’nın suikastçısı yapılır. Örgüt, belirli kelimelerle kontrolü yeniden ele geçirebiliyor."
+    }
+  }
 }

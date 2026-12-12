@@ -1,16 +1,32 @@
 {
   "title": "Ant-Man",
   "period": "2015",
-  "summary": "Hank Pym, küçülme teknolojisinin askerî amaçla satılmasını önlemek için eski hırsız Scott Lang’i Ant-Man olarak eğitir.",
+  "summary": "Bir kasadan çaldığı eski kıyafet, kızına yeniden yaklaşmaya çalışan Scott Lang’ın elinde beklenmedik bir işe yarar.",
   "story": [
-    "Cezaevinden yeni çıkan Scott Lang, kızı Cassie’yle yeniden yakınlaşmaya çalışır. Bir kasadan çaldığı tek eşya eski bir kıyafettir. Kıyafeti deneyince küçülür. Sahibi Hank Pym, Scott’ın onu bulmasını özellikle sağlamıştır. Eski öğrencisi Darren Cross, aynı teknolojiyi Yellowjacket zırhına dönüştürmüş ve silah olarak satmaya hazırlanmaktadır.",
-    "Hank ve kızı Hope, Scott’a küçülürken gücünü nasıl kullanacağını ve [[#cover|karıncaları nasıl yönlendireceğini]] öğretir. Scott, Cassie’yi hedef alan Cross’u durdurmak için atomaltı boyuta iner. Pym’in eşi Janet bir görevde oraya indikten sonra geri dönememiştir. Scott, kıyafetinin ayarını değiştirerek Kuantum Âlemi’nden çıkmayı başarır.",
-    "Scott’ın dönüşü, [[ant-man-wasp|Janet’i kurtarmanın]] hâlâ mümkün olabileceğini gösterir. Hank ilk jenerik ekinde Hope’a Wasp kıyafetini gösterir. Scott ise görev sırasında yeni Avengers tesisinde [[#scene|Sam Wilson’la]] karşılaşmıştır. Bu tanışıklık onu Civil War’da Steve’in ekibine, Kuantum Âlemi deneyimi de [[endgame|Endgame’de zaman yolculuğu planının]] merkezine götürür."
+    "Cezaevinden çıkan [[@scott-lang|Scott Lang]], kızının doğum gününe gelir. Cassie ona sarılır ve getirdiği çirkin oyuncağı beğenir. Scott’ın düzenli bir işi ve kızına ayırabileceği günleri yoktur. Eve eli boş dönmemek için eski arkadaşlarından duyduğu bir kasayı soymaya karar verir. Kasayı açtığında alacağı bir tek şey vardır. Eski bir kıyafet.",
+    "Scott onu evin banyosunda giyer. Düğmeye basmasıyla küvetin dibinde küçücük kalır. Birinin suyu açması neredeyse yeter de artar. Kıyafetin sahibi [[@hank-pym|Hank Pym]] her şeyi izlemiştir. Scott’ın kasayı açabileceğini bilmek onu bu işe çağırmasının ilk nedenidir. Eski öğrencisi Darren Cross, küçülme teknolojisini Yellowjacket adıyla silah olarak satmaya hazırlanmaktadır.",
+    "Hank’in kızı Hope, Scott’a küçüldüğünde yere nasıl düşeceğini ve darbeyi nasıl vuracağını öğretir. Scott karıncalarla çalışmaya alışır. Deneme görevi için eski bir Stark deposundan bir aygıt almaya gider. Buranın artık Avengers tesisi olduğunu, karşısına Falcon çıkınca anlar. Parçayı alıp geri döner. Arkadaşlarının da yardımıyla Pym Technologies’e girmeye hazırdır. Cross, Yellowjacket’ı giyer ve Cassie’nin kaldığı eve kadar gider.",
+    "Kavga Cassie’nin oyuncak trenlerinin üzerinde devam eder. Scott, Cross’un zırhını içeriden bozabilmek için kıyafetinin ayarını değiştirir. Birden fazla kez küçülür ve [[@quantum-realm|Quantum Realm]]’e düşer. Hank’in eşi Janet aynı şeyi yaptığında geri dönememiştir. Scott, kıyafetine büyütücü ayarı takar. Cassie onu yeniden odasında, kendi boyunda görür.",
+    "Scott bu sefer kızının evine dışarıdan uğrayan biri gibi gelmek zorunda kalmaz. Hank de yıllardır elinde tuttuğu başka bir şeyi gösterir. Jenerik arasında duvarın arkasındaki cam açılır, Hope annesi için geliştirilen Wasp kıyafetini ilk kez görür."
   ],
   "coverAlt": "Küçülen Scott Lang, bir karıncanın sırtında.",
   "sceneAlt": "Sam Wilson, Avengers tesisinde Falcon kıyafeti ve gözlüğüyle.",
   "sourceLabels": [
     "D23, Ant-Man",
     "D23, Scott ve Kuantum Âlemi"
-  ]
+  ],
+  "notes": {
+    "scott-lang": {
+      "name": "Scott Lang",
+      "text": "Kasaları açmayı bilen bir hırsız. Cezaevinden sonra küçük kızı Cassie’nin hayatında yeniden yer bulmaya çalışıyor."
+    },
+    "hank-pym": {
+      "name": "Hank Pym",
+      "text": "Maddenin boyutunu değiştirebilen teknolojiyi geliştiren bilim insanı ve ilk Ant-Man. Kıyafeti yıllardır kilit altında tutuyor."
+    },
+    "quantum-realm": {
+      "name": "Quantum Realm",
+      "text": "Atomların altına kadar küçüldüğünde ulaşılan yer. Hank’in eşi Janet bir görev sırasında oraya iner ve geri dönemez."
+    }
+  }
 }

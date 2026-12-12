@@ -1,16 +1,32 @@
 {
   "title": "Thor: The Dark World",
   "period": "Fall 2013",
-  "summary": "The Aether enters Jane Foster’s body, putting the Nine Realms in danger and revealing the location of the Reality Stone.",
+  "summary": "An empty London building where gravity behaves strangely leads Jane Foster to something Asgard has kept hidden for centuries.",
   "story": [
-    "When the realms align and portals begin opening on Earth, Jane Foster touches the Aether, a substance long hidden from the Dark Elves. It enters her body. Thor takes her to Asgard, where Malekith follows the Aether and attacks. After Frigga dies protecting Jane, Thor turns to [[#scene|the imprisoned Loki]] to help him get Jane out.",
-    "Loki appears to die in battle. Malekith takes the Aether from Jane and heads to Greenwich, the center of the alignment. Thor and his friends turn the portals between the realms against Malekith and stop him. When Thor returns to his father, he refuses the throne. The final shot reveals that the man on the throne is Loki, alive and disguised as Odin.",
-    "In the credits, Sif and Volstagg give the Aether to the Collector. Asgard already holds the Tesseract, and they want to keep the two Infinity Stones apart. Thanos later acquires the Reality Stone on Knowhere. The Avengers return to Asgard in 2013 in [[endgame|Endgame]], while the Aether is still inside Jane."
+    "Children in an empty London building drop things into a stairwell. Whatever they let go falls out of sight and comes back down from above their heads. [[@jane-foster|Jane Foster]] goes to investigate and walks through a passage she can’t see. She finds herself among rocks, beside something dark red and moving. It enters her body when they touch. When she comes back, hours have passed outside.",
+    "Thor takes Jane to Asgard. Odin recognizes [[@aether|the Aether]], which was taken from the Dark Elves and hidden long ago. Malekith senses it again. When he attacks Asgard, Frigga uses an illusion to hide Jane. Kurse kills her when she refuses to say where Jane is. That night, Thor watches his mother’s funeral boat drift away.",
+    "To get Jane out of Asgard, Thor goes to [[@loki|Loki]]’s cell. Loki has lost Frigga too. He uses an illusion to make his room look as though nothing has happened, and Thor sees through it. The brothers disobey Odin and leave by a route Loki knows, taking Jane to the old home of the Dark Elves.",
+    "Malekith draws the Aether out of Jane. Thor scatters it with lightning, but the pieces come together again. Kurse stabs Loki in the fight, and Loki goes still in Thor’s arms. Malekith escapes to Greenwich, where the realms are aligning. Jane and her friends put instruments around the portals. The openings drop Thor and Malekith into different worlds as they fight. In the end, Malekith is crushed beneath his own ship.",
+    "Thor returns to Asgard to decline the throne. When he leaves, the old man seated there changes faces. It’s Loki. In the credits, Sif and Volstagg take the Aether to the Collector. Asgard already has [[avengers|the Tesseract from New York]], and they want to keep the Infinity Stones apart. After they leave, the Collector looks down at his new acquisition."
   ],
   "coverAlt": "Thor raises Mjölnir in battle in one of the Nine Realms.",
   "sceneAlt": "Loki sits reading in his prison cell in Asgard.",
   "sourceLabels": [
     "D23 · Loki and the fight for Asgard",
     "D23 · The Aether goes to the Collector"
-  ]
+  ],
+  "notes": {
+    "jane-foster": {
+      "name": "Jane Foster",
+      "text": "She has continued looking for openings in the sky since Thor left Earth. Her readings bring her to an abandoned building in London."
+    },
+    "aether": {
+      "name": "Aether",
+      "text": "A mobile, red force that doesn’t look like a solid stone. The Asgardians hid it from the Dark Elves."
+    },
+    "loki": {
+      "name": "Loki",
+      "text": "Thor’s brother is in an Asgardian cell after his attack on New York. Frigga still comes to see him."
+    }
+  }
 }

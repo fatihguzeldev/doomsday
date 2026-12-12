@@ -1,16 +1,32 @@
 {
   "title": "Guardians of the Galaxy",
   "period": "2014 yazı",
-  "summary": "Peter Quill’in Morag’da bulduğu küre, beş kaçağı Thanos ve Ronan’ın peşindeki Güç Taşı’nı korumak için bir araya getirir.",
+  "summary": "Morag’da bir küre çalan Peter Quill, kimin malını aldığını öğrenene kadar peşine düşenlerle aynı hapishaneye girer.",
   "story": [
-    "Peter Quill, annesinin öldüğü gece Dünya’dan Ravager’lar tarafından kaçırılır. Yıllar sonra Morag’da bir küre çalar ve Kree savaşçısı Ronan ile Thanos’un dikkatini çeker. Kürenin peşindeki Gamora, Rocket ve Groot’la birlikte hapse düşünce [[#cover|Drax’ı da yanlarına alarak kaçarlar]]. Drax’ın ailesini Ronan öldürmüştür.",
-    "Knowhere’de [[#scene|Collector]], kürenin içindeki taşın gücünü gösterir. Ronan taşı ele geçirince onu Thanos’a götürmek yerine Xandar’ı yok etmek için kullanır. Groot arkadaşlarını düşen gemiden korurken parçalanır. Quill, Gamora, Rocket ve Drax birbirlerinin elini tutarak Güç Taşı’nın yükünü paylaşır ve Ronan’ı durdurur.",
-    "Ekip taşı Xandar’daki Nova Corps’a teslim eder. Quill’in taşa dokunduktan sonra sağ kalabilmesi, babasının Dünya dışından olduğuna dair ilk ipucudur. [[guardians-2|Vol. 2]] bu sorunun peşine düşer. Xandar’a bıraktıkları taş ise [[infinity-war|Infinity War açıldığında]] Thanos’un eldivenindeki ilk taştır."
+    "Bir çocuk hastane yatağında annesinin kendisine uzattığı eli tutamaz. Koridora, oradan dışarı koşar. Gökyüzünden gelen ışık onu alır. Yıllar sonra [[@peter-quill|Peter Quill]], annesinden kalan kaseti dinleyerek Morag’daki harabelerde yürür. Bulduğu metal küreyi çantasına atar ve onu bekleyen silahlı adamlardan kaçar.",
+    "Xandar’da [[@gamora|Gamora]] küreyi Peter’dan almaya çalışır. Rocket ile [[@groot|Groot]] ise Peter’ın başına konan ödülün peşindedir. Dördü de Kyln hapishanesine düşer. Orada Ronan’ın öldürdüğü ailesinin yasını tutan Drax’la karşılaşırlar. Ronan’ın Gamora’nın da peşinde olmasına güvenen Drax, kaçışlarında onlara katılır. Rocket plan yaparken Groot, çıkarılması gereken parçayı çoktan duvardan sökmüştür.",
+    "Knowhere’de Collector küreyi açıp içindeki Power Stone’u gösterir. Taşa çıplak elle dokunan hizmetçisi patlamada ölür. Ronan’ın adamları çıkış yollarını kapatınca Gamora taşı alıp küçük bir araçla kaçar. Nebula aracını vurur. Peter, uzayda nefessiz kalan Gamora’ya kendi maskesini takar. Ronan ise taşı ele geçirip Thanos’un emrinden çıkar ve doğruca Xandar’a yönelir.",
+    "Arkadaşları Ronan’ın gemisine girer. Gemi düşerken Groot dallarını uzatıp etraflarına kapatır. Enkazdan onu çıkaramazlar. Peter, Ronan’ın dikkatini dağıtıp taşa uzandığında gücü tek başına taşıyamaz. Gamora elini uzatır. Bu kez Peter uzatılan eli tutar. Drax ile Rocket da katılınca taşı birlikte kullanıp Ronan’ı durdururlar.",
+    "Taşı Xandar’ın Nova Corps’una bırakırlar. Rocket, enkazdan aldığı küçük bir dal parçasını saksıya diker. Gemi yeniden havalandığında saksının içinden taze dallar çıkar. Drax bıçaklarını temizlerken küçük Groot, Peter’ın çalan müziğine ayak uydurur."
   ],
   "coverAlt": "Peter Quill, Gamora, Drax, Rocket ve Groot, Kyln hapishanesinden birlikte kaçıyor.",
   "sceneAlt": "Collector, Knowhere’de metal küreyi iki eliyle kaldırıyor.",
   "sourceLabels": [
     "D23, Guardians of the Galaxy",
-    "D23, Güç Taşı ve Quill’in kökeni"
-  ]
+    "D23, Power Stone ve Quill’in kökeni"
+  ],
+  "notes": {
+    "peter-quill": {
+      "name": "Peter Quill",
+      "text": "Dünya’da doğan ama Ravager’ların arasında büyüyen hırsız. Yanında annesinin kaydettiği şarkılar var."
+    },
+    "gamora": {
+      "name": "Gamora",
+      "text": "Thanos’un yanında yetişen savaşçı. Ronan’ın aradığı küreyi kendi hesabına almak istiyor."
+    },
+    "groot": {
+      "name": "Groot",
+      "text": "Rocket’la dolaşan, dallarını uzatıp biçimlendirebilen canlı bir ağaç. Konuştuğunda hep aynı üç kelimeyi kullanıyor."
+    }
+  }
 }
