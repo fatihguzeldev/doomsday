@@ -1,8 +1,9 @@
 import { catalog, locales } from '../content/catalog.js';
 import { type World, worlds } from '../content/events.js';
-import { storyPage } from './story.js';
-import { missingPage, origin } from './layout.js';
 import { escape, plainText } from '../text.js';
+import { storyPage } from './story.js';
+import { missingPage } from './layout.js';
+import { origin } from './metadata.js';
 import { timeline } from './timeline.js';
 
 function sitemap(routes: Map<string, Map<string, string>>) {

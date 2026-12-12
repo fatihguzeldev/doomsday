@@ -1,9 +1,10 @@
 import type { Catalog, Entry } from '../content/catalog.js';
 import { chapters, type World, worlds } from '../content/events.js';
-import { brand, page } from './layout.js';
+import { page } from './layout.js';
+import { brand } from './metadata.js';
 import { icon } from './icons.js';
 import { srcset } from './images.js';
-import { escape as e } from '../text.js';
+import { escape as e, plainText, segments } from '../text.js';
 
 const number = (value: number) => String(value + 1).padStart(2, '0');
 
@@ -56,8 +57,21 @@ function row(model: Catalog, entry: Entry) {
   </li>`;
 }
 
+function readingGuide(model: Catalog, guide: Catalog['ui']['readingGuide']['all']) {
+  const answer = segments(guide.answer).map(({ text, target }) => {
+    if (!target) return e(text);
+    if (!model.entries.has(target)) throw new Error(`Unknown guide link: ${target}`);
+    return `<a class="reference" href="${model.base}events/${target}/">${e(text)}</a>`;
+  });
+  return `<details class="reading-guide">
+    <summary>${e(guide.question)} ${icon('down')}</summary>
+    <p>${answer.join('')}</p>
+  </details>`;
+}
+
 export function timeline(model: Catalog, filter?: World) {
   const { ui, base, entries } = model;
+  const guide = ui.readingGuide[filter ?? 'all'];
   const title = filter ? ui.worlds[filter] : ui.timeline;
   const route = filter ? 'universes/' + worlds[filter].path + '/' : '';
   const sections = chapters.flatMap((chapter, i) => {
@@ -89,8 +103,11 @@ export function timeline(model: Catalog, filter?: World) {
   return page(
     model,
     route,
-    title,
-    ui.description,
+    {
+      title: guide.title,
+      description: filter ? plainText(guide.answer) : ui.description,
+      world: filter,
+    },
     `
     ${filter ? '' : cover(model)}
     <div class="shell timeline" id="timeline">
@@ -105,7 +122,10 @@ export function timeline(model: Catalog, filter?: World) {
             : `<small class="spoilers">${icon('eye')} ${e(ui.spoilers)}</small>`
         }
       </aside>
-      <div class="flow">${sections.map((c) => c.html).join('')}</div>
+      <div class="flow">
+        ${readingGuide(model, guide)}
+        ${sections.map((c) => c.html).join('')}
+      </div>
     </div>`,
   );
 }

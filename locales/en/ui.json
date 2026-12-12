@@ -1,6 +1,38 @@
 {
   "name": "English",
-  "description": "Follow the Avengers, X-Men and Fantastic Four through the events leading up to Avengers: Doomsday.",
+  "description": "Catch up before Avengers: Doomsday with MCU movie and series recaps in story order, post-credits scenes and separate timelines for the X-Men and Fantastic Four.",
+  "storyTitles": {
+    "recap": "recap",
+    "credits": "post-credits scene",
+    "preview": "preview"
+  },
+  "readingGuide": {
+    "all": {
+      "title": "MCU timeline and recaps",
+      "question": "What should I watch before Avengers: Doomsday?",
+      "answer": "If you’ve already seen [[endgame|Avengers: Endgame]], my short list starts with both seasons of [[loki-1|Loki]] for the TVA. For the X-Men, try [[days-of-future-past|Days of Future Past]] and [[deadpool-wolverine|Deadpool & Wolverine]]. Then watch [[thunderbolts|Thunderbolts*]] and [[first-steps|The Fantastic Four: First Steps]], including the credits."
+    },
+    "earth": {
+      "title": "MCU timeline on Earth-616",
+      "question": "Why does the MCU timeline start before Iron Man?",
+      "answer": "[[iron-man|Iron Man]] opened the MCU in theaters. [[eyes-of-wakanda|Eyes of Wakanda]] goes back to the Bronze Age, and [[first-avenger|The First Avenger]] follows Steve Rogers in World War II."
+    },
+    "fox": {
+      "title": "X-Men timeline and movie order",
+      "question": "Where does the X-Men timeline split?",
+      "answer": "In [[days-of-future-past|X-Men: Days of Future Past]], Logan travels back to 1973. Read the original trilogy first, then follow the revised timeline through [[apocalypse|Apocalypse]] and [[dark-phoenix|Dark Phoenix]]."
+    },
+    "tva": {
+      "title": "Loki and the TVA timeline",
+      "question": "When does Loki take place?",
+      "answer": "[[loki-1|Loki]] starts in 2012, during the Avengers’ trip back to New York in [[endgame|Endgame]]. The TVA operates outside time. Watch both seasons after Endgame."
+    },
+    "fantastic": {
+      "title": "The Fantastic Four on Earth-828",
+      "question": "Do the Fantastic Four live on the Avengers’ Earth?",
+      "answer": "[[first-steps|The Fantastic Four: First Steps]] takes place on Earth-828. The Avengers live on Earth-616. Look for a link in the [[thunderbolts|Thunderbolts*]] post-credits scene."
+    }
+  },
   "heroAlt": "Doctor Doom spreads his arms as two Sentinels tower behind him.",
   "skip": "Skip to content",
   "start": "Start reading",

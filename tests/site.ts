@@ -71,7 +71,7 @@ await test('renders local timelines, stories, universe routes, search, and Turki
   const style = file('index.html').match(/href="(\/site\.css\?v=[a-f0-9]+)"/)?.[1];
   assert.ok(style);
   for (const home of ['index.html', 'tr/index.html']) {
-    assert.match(file(home), /<title>The Road to Doomsday<\/title>/);
+    assert.match(file(home), /<title>The Road to Doomsday \| MCU [^<]+<\/title>/);
     assert.match(
       file(home),
       /<h1 lang="en" translate="no">\s*<span class="lead">The Road to<\/span>\s*<img [^>]*src="\/art\/doomsday\.webp"[^>]*alt="Doomsday"/,

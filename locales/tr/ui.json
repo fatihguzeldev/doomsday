@@ -1,6 +1,38 @@
 {
   "name": "Türkçe",
-  "description": "Avengers, X-Men ve Fantastic Four’un yollarının Doomsday’e kadar nerelerde kesiştiğini takip et.",
+  "description": "Avengers: Doomsday öncesi MCU filmlerini ve dizilerini olay sırasıyla hatırla. Jenerik sonrası sahneleri, X-Men ve Fantastic Four’un hikâyelerini takip et.",
+  "storyTitles": {
+    "recap": "özeti",
+    "credits": "jenerik sonrası sahnesi",
+    "preview": "ön izlemesi"
+  },
+  "readingGuide": {
+    "all": {
+      "title": "MCU zaman çizgisi ve film özetleri",
+      "question": "Avengers: Doomsday öncesi ne izlemeli?",
+      "answer": "[[endgame|Avengers: Endgame]]’i izlediysen TVA’yı tanımak için [[loki-1|Loki]]’nin iki sezonuyla başla. X-Men için [[days-of-future-past|Days of Future Past]] ve [[deadpool-wolverine|Deadpool & Wolverine]]’i öneririm. Sonra [[thunderbolts|Thunderbolts*]] ve [[first-steps|The Fantastic Four: First Steps]]’i izle. İkisinde de jeneriğin sonuna kadar kal."
+    },
+    "earth": {
+      "title": "Earth-616 ve MCU zaman çizgisi",
+      "question": "MCU zaman çizgisi neden Iron Man’le başlamıyor?",
+      "answer": "Sinemaya ilk gelen MCU filmi [[iron-man|Iron Man]]’di. Oysa [[eyes-of-wakanda|Eyes of Wakanda]] Tunç Çağı’na, [[first-avenger|The First Avenger]] da İkinci Dünya Savaşı yıllarına uzanıyor."
+    },
+    "fox": {
+      "title": "X-Men zaman çizgisi ve izleme sırası",
+      "question": "X-Men’in zaman çizgisi nerede ikiye ayrılıyor?",
+      "answer": "[[days-of-future-past|Days of Future Past]]’te Logan 1973’e dönüyor. İlk üçlemeden sonra bu filmi izle. Yeni zaman çizgisini [[apocalypse|Apocalypse]] ve [[dark-phoenix|Dark Phoenix]]’te takip edebilirsin."
+    },
+    "tva": {
+      "title": "Loki ve TVA zaman çizgisi",
+      "question": "Loki dizisi ne zaman geçiyor?",
+      "answer": "[[loki-1|Loki]], Avengers ekibinin [[endgame|Endgame]]’de 2012’ye döndüğü sırada başlıyor. TVA zamanın dışında. İki sezonu da Endgame’den sonra izlemeni öneririm."
+    },
+    "fantastic": {
+      "title": "Fantastic Four ve Earth-828",
+      "question": "Fantastic Four ve Avengers aynı evrende mi?",
+      "answer": "[[first-steps|The Fantastic Four: First Steps]] Earth-828’de geçiyor. Avengers ise Earth-616’da. İlk bağlantı için [[thunderbolts|Thunderbolts*]]’ın jenerik sonrası sahnesine bak."
+    }
+  },
   "heroAlt": "Doctor Doom kollarını açıyor. Arkasında iki dev Sentinel var.",
   "skip": "İçeriğe geç",
   "start": "Okumaya başla",

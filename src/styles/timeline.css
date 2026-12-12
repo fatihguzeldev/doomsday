@@ -53,6 +53,34 @@
   width: 26px;
   height: 26px;
 }
+.reading-guide {
+  margin-bottom: 32px;
+  border-bottom: 1px solid var(--line);
+}
+.reading-guide summary {
+  justify-content: space-between;
+  min-height: 44px;
+  padding-block: 6px 16px;
+  gap: 12px;
+  font-weight: 650;
+}
+.reading-guide summary:is(:hover, :focus-visible) {
+  color: var(--accent);
+}
+.reading-guide summary svg {
+  width: 18px;
+  color: var(--green);
+  transition: transform 0.25s var(--ease);
+}
+.reading-guide[open] svg {
+  transform: rotate(180deg);
+}
+.reading-guide p {
+  max-width: 68ch;
+  margin-bottom: 22px;
+  color: #dedfd9;
+  line-height: 1.7;
+}
 .era + .era {
   margin-top: 96px;
 }

@@ -62,12 +62,16 @@ function turnPage({ ui, base, entries }: Catalog, id: string) {
 export function storyPage(model: Catalog, entry: Entry) {
   const { ui, base } = model;
   const { id, world, title, stills } = entry;
+  const suffix = entry.type === 'credits' || entry.type === 'preview' ? entry.type : 'recap';
   const [x, y] = entry.cover.focal ?? [50, 32];
   return page(
     model,
     `events/${id}/`,
-    title,
-    entry.summary,
+    {
+      title: entry.searchTitle ?? `${title} ${ui.storyTitles[suffix]}`,
+      description: entry.summary,
+      entry,
+    },
     `
     <article lang="${entry.lang}" data-event="${id}" aria-label="${e(title)} (${e(ui.types[entry.type])})">
       <div class="still${entry.cover.fit ? ' poster' : ''}" style="--focal:${x}% ${y}%;--preview:url(${coverPreviews.get(id)})">

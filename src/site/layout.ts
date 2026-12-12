@@ -4,11 +4,8 @@ import { type Catalog, locales } from '../content/catalog.js';
 import { type World, worlds } from '../content/events.js';
 import { escape as e } from '../text.js';
 import { icon } from './icons.js';
+import { metadata, siteTitle, type PageInfo } from './metadata.js';
 
-export const brand = { lead: 'The Road to', name: 'Doomsday' };
-const siteTitle = `${brand.lead} ${brand.name}`;
-export const origin = 'https://doomsday.fatihguzel.dev';
-const shareImage = `${origin}/og.png`;
 const github = 'https://github.com/fatihguzeldev/doomsday';
 
 export function missingPage({ code, base, ui }: Catalog) {
@@ -91,45 +88,14 @@ function search({ ui, base }: Catalog) {
   </dialog>`;
 }
 
-export function page(
-  model: Catalog,
-  route: string,
-  title: string,
-  description: string,
-  content: string,
-) {
+export function page(model: Catalog, route: string, info: PageInfo, content: string) {
   const { code, ui } = model;
-  const headTitle = route ? e(title) + ' | ' + siteTitle : siteTitle;
-  const summary = e(description);
-  const canonical = origin + model.base + route;
-  const { language, region } = new Intl.Locale(code).maximize();
   return `<!doctype html>
 <html lang="${code}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>${headTitle}</title>
-  <meta name="description" content="${summary}">
-  <meta name="theme-color" content="#080b0b">
-  <link rel="canonical" href="${canonical}">
-  <meta property="og:site_name" content="${siteTitle}">
-  <meta property="og:type" content="${route.startsWith('events/') ? 'article' : 'website'}">
-  <meta property="og:locale" content="${language}_${region}">
-  <meta property="og:url" content="${canonical}">
-  <meta property="og:title" content="${headTitle}">
-  <meta property="og:description" content="${summary}">
-  <meta property="og:image" content="${shareImage}">
-  <meta property="og:image:type" content="image/png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="${siteTitle}">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="${headTitle}">
-  <meta name="twitter:description" content="${summary}">
-  <meta name="twitter:image" content="${shareImage}">
-  <meta name="twitter:image:alt" content="${siteTitle}">
-  ${locales.map((l) => `<link rel="alternate" hreflang="${l.code}" href="${origin}${l.base}${route}">`).join('\n  ')}
-  <link rel="alternate" hreflang="x-default" href="${origin}/${route}">
+  ${metadata(model, route, info)}
   ${code === 'en' ? `<script>(${openPreferredPage})(${JSON.stringify(languageKey)})</script>` : ''}
   <link rel="icon" type="image/svg+xml" href="/art/avengers.svg">
   <link rel="preload" href="/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>

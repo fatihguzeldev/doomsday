@@ -6,6 +6,7 @@ import { read } from './json.js';
 
 type Story = {
   title: string;
+  searchTitle?: string;
   period: string;
   summary: string;
   story: string[];
@@ -54,9 +55,13 @@ function checkStory(copy: Story, previous: Map<string, Entry>, file: string) {
   }
 }
 
+export function hasStory(code: string, id: string) {
+  return code === 'en' || code === 'tr' || existsSync(storyPath(code, id));
+}
+
 function translate(event: EventData, code: string, previous: Map<string, Entry>): Entry {
   const { id } = event;
-  const lang = code === 'tr' || existsSync(storyPath(code, id)) ? code : 'en';
+  const lang = hasStory(code, id) ? code : 'en';
   const file = storyPath(lang, id);
   const copy = read<Story>(file);
   for (const key of ['title', 'period', 'summary', 'coverAlt'] as const) {
