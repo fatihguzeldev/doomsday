@@ -30,6 +30,11 @@ await test('reader images offer smaller sources and keep the original at native 
   for (const asset of images) {
     const dir = asset.slice(0, asset.lastIndexOf('/'));
     const html = files.get(`${dir}/index.html`)!;
+    if (asset.endsWith('/cover.webp')) {
+      const preview = html.match(/--preview:url\(data:image\/webp;base64,([^)]+)\)/)?.[1];
+      assert.ok(preview && preview.length < 1024, asset);
+      assert.equal((await sharp(Buffer.from(preview, 'base64')).metadata()).width, 40);
+    }
     const tag = html.split(`<img src="/${asset}"`)[1]?.split('>')[0];
     const sources = tag?.match(/srcset="([^"]+)"/)?.[1].split(', ');
     assert.ok(sources && tag.includes('sizes="'), asset);

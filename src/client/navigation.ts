@@ -26,7 +26,7 @@ async function prepare(page: HTMLElement, focus?: string) {
   });
   await Promise.race([
     Promise.allSettled(decoded),
-    new Promise((resolve) => setTimeout(resolve, 400)),
+    new Promise((resolve) => setTimeout(resolve, page.querySelector('.still') ? 200 : 400)),
   ]);
 }
 

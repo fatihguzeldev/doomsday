@@ -4,10 +4,15 @@ import { events } from '../content/catalog.js';
 type Candidate = { path: string; width: number };
 
 export const eventImages = new Map<string, { reader: Candidate[]; thumbnails: Candidate[] }>();
+export const coverPreviews = new Map<string, string>();
 
 for (const { id, stills } of events.values()) {
   const dir = `events/${id}`;
-  const cover = await sharp(`content/${dir}/cover.webp`).metadata();
+  const source = sharp(`content/${dir}/cover.webp`);
+  const cover = await source.metadata();
+  // A few hundred inline bytes keep the frame filled even before the first network image.
+  const preview = await source.resize(40).blur(1).webp({ quality: 55 }).toBuffer();
+  coverPreviews.set(id, 'data:image/webp;base64,' + preview.toString('base64'));
   for (const { name, width } of [{ name: 'cover', width: cover.width }, ...stills]) {
     const base = `${dir}/${name}`;
     const reader = [900, 1440]

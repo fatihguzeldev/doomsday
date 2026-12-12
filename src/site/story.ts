@@ -2,7 +2,7 @@ import type { Catalog, Entry } from '../content/catalog.js';
 import { worlds } from '../content/events.js';
 import { page } from './layout.js';
 import { icon } from './icons.js';
-import { srcset } from './images.js';
+import { coverPreviews, srcset } from './images.js';
 import { escape as e, segments } from '../text.js';
 
 function paragraph(model: Catalog, entry: Entry, text: string) {
@@ -52,7 +52,7 @@ export function storyPage(model: Catalog, entry: Entry) {
     entry.summary,
     `
     <article lang="${entry.lang}" data-event="${id}" aria-label="${e(title)} (${e(ui.types[entry.type])})">
-      <div class="still${entry.cover.fit ? ' poster' : ''}" style="--focal:${x}% ${y}%">
+      <div class="still${entry.cover.fit ? ' poster' : ''}" style="--focal:${x}% ${y}%;--preview:url(${coverPreviews.get(id)})">
         <img src="/events/${id}/cover.webp" srcset="${srcset(`events/${id}/cover.webp`, 'reader')}"
           sizes="(max-width: 760px) max(100vw, min(55svh, 480px)), min(100vw, 1900px)" alt="${e(entry.coverAlt)}" fetchpriority="high">
       </div>

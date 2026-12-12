@@ -35,6 +35,7 @@
 }
 .still img {
   height: 100%;
+  background: var(--preview) var(--focal) / cover no-repeat;
   object-fit: cover;
   object-position: var(--focal);
   mask-image: linear-gradient(transparent, black 14%);
@@ -45,6 +46,7 @@
 }
 .still.poster img,
 .event img.contain {
+  background-size: contain;
   object-fit: contain;
   mask-image: none;
 }
