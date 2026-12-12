@@ -55,7 +55,6 @@ main:focus { outline: none }
 }
 .topbar { height: var(--bar); gap: clamp(32px, 4vw, 70px); font-size: 15px; font-weight: 650 }
 .brand { display: grid; place-items: center; min-width: 44px; min-height: 44px }
-.brand img { width: auto; height: clamp(38px, calc(var(--bar) - 32px), 50px) }
 .main-nav { gap: 35px }
 .main-nav > a, .topbar summary, .tools button { min-height: 44px; transition: color .22s }
 .main-nav > a { display: grid; align-items: center }

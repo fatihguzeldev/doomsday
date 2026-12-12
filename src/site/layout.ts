@@ -10,7 +10,9 @@ function header({ base, code, ui }: Catalog, route: string) {
   }).join('');
   return `<header class="mast">
     <div class="shell topbar">
-      <a class="brand" href="${base}" aria-label="${e(ui.home)}"><img src="/art/avengers.svg" alt="Avengers"></a>
+      <a class="brand" href="${base}" aria-label="${e(ui.home)}">
+        <img src="/art/avengers.svg" alt="Avengers" style="width: auto; height: clamp(38px, calc(var(--bar) - 32px), 50px)">
+      </a>
       <nav class="main-nav" aria-label="${e(ui.home)}">
         <a href="${base}#timeline">${e(ui.timeline)}</a>
         <details class="world-picker">
