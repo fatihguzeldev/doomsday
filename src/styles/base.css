@@ -58,6 +58,8 @@ summary::-webkit-details-marker {
 }
 img {
   display: block;
+}
+img:where(:not([width])) {
   width: 100%;
 }
 svg {

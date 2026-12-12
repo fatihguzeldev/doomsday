@@ -129,6 +129,8 @@
   margin: 46px max(-100px, (670px - 100vw + 2 * var(--pad)) / 2);
 }
 .prose img {
+  max-width: 100%;
+  margin-inline: auto;
   height: auto;
   border-radius: 5px;
 }
