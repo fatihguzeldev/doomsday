@@ -23,7 +23,7 @@ function showPreview(ref: HTMLElement) {
   picture.src = preview!;
   picture.alt = alt ?? '';
   caption.textContent = text!;
-  const content = document.createElement(ref instanceof HTMLAnchorElement ? 'a' : 'div');
+  const content = document.createElement(ref.classList.contains('photo') ? 'div' : 'a');
   if (content instanceof HTMLAnchorElement) {
     content.href = (ref as HTMLAnchorElement).href;
     content.tabIndex = -1;
@@ -45,7 +45,7 @@ function showPreview(ref: HTMLElement) {
 
 export function setupPreviews() {
   const box = popup();
-  const later = () => { dismiss = window.setTimeout(hidePreview, 180); };
+  const later = () => { clearTimeout(dismiss); dismiss = window.setTimeout(hidePreview, 180); };
   box.addEventListener('pointerenter', () => clearTimeout(dismiss));
   box.addEventListener('pointerleave', later);
 
@@ -57,12 +57,14 @@ export function setupPreviews() {
       if (event.pointerType === 'mouse') later();
     });
     ref.addEventListener('focus', () => {
-      if (ref.matches(':focus-visible')) showPreview(ref);
+      requestAnimationFrame(() => {
+        if (ref.matches(':focus-visible')) showPreview(ref);
+      });
     });
     ref.addEventListener('blur', later);
     ref.addEventListener('click', event => {
       if (event.ctrlKey || event.metaKey || event.altKey || event.shiftKey) return;
-      const link = ref instanceof HTMLAnchorElement;
+      const link = !ref.classList.contains('photo');
       if (link && (!event.detail || trigger === ref || matchMedia('(hover:hover)').matches)) return;
       event.preventDefault();
       if (trigger === ref) hidePreview();

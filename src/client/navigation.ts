@@ -74,7 +74,7 @@ export function navigate(setup: () => void) {
   document.addEventListener('click', event => {
     if (event.defaultPrevented || event.button || event.metaKey || event.shiftKey || event.ctrlKey || event.altKey) return;
     const link = (event.target as Element).closest<HTMLAnchorElement>('a[href]');
-    if (!link || link.target || link.hasAttribute('download') || link.origin !== location.origin) return;
+    if (!link || link.target || link.hasAttribute('download') || link.origin !== location.origin || !link.pathname.endsWith('/')) return;
     event.preventDefault();
     const url = new URL(link.href);
     const language = link.hasAttribute('hreflang');

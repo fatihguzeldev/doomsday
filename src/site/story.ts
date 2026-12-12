@@ -8,8 +8,10 @@ function paragraph(model: Catalog, entry: Entry, text: string) {
     if (!target) return e(text);
     if (target === '#cover' || target === '#scene') {
       const alt = target === '#cover' ? entry.coverAlt : entry.sceneAlt;
-      return `<button type="button" class="reference photo" data-preview="/events/${entry.id}/${target.slice(1)}.webp"
-        data-caption="${e(alt)}" aria-label="${e(text)} · ${e(model.ui.preview)}">${e(text)}${icon('photo')}</button>`;
+      const image = `/events/${entry.id}/${target.slice(1)}.webp`;
+      const split = text.lastIndexOf(' ') + 1;
+      return `<a href="${image}" class="reference photo" data-preview="${image}"
+        data-caption="${e(alt)}" aria-label="${e(text)} · ${e(model.ui.preview)}">${e(text.slice(0,split))}<span>${e(text.slice(split))}${icon('photo')}</span></a>`;
     }
     const other = model.entries.get(target)!;
     return `<a class="reference" href="${model.base}events/${target}/" data-preview="/events/${target}/cover.webp"
