@@ -272,6 +272,46 @@ footer p:first-child {
   .tools {
     gap: 12px;
   }
+
+  footer {
+    flex-direction: column;
+    gap: 12px;
+    padding-block: 0 24px;
+    text-align: center;
+    text-wrap: balance;
+    line-height: 1.55;
+    overflow-wrap: anywhere;
+  }
+  footer::before {
+    content: '';
+    width: 64px;
+    height: 32px;
+    margin-block-start: -16px;
+    background: var(--bg) url('/art/avengers.svg') center / auto 100% no-repeat;
+  }
+  footer p {
+    max-width: 46ch;
+    margin-inline: auto;
+  }
+  footer p:first-child {
+    margin-bottom: 4px;
+    font-size: inherit;
+  }
+  .contribute {
+    gap: 8px;
+    max-width: 100%;
+  }
+  .contribute .prompt {
+    display: none;
+  }
+  .contribute > svg {
+    width: 18px;
+    height: 18px;
+  }
+  .contribute > svg,
+  .contribute strong {
+    color: var(--green);
+  }
 }
 
 @media (max-width: 680px) {
@@ -307,13 +347,6 @@ footer p:first-child {
   .world-list .compact {
     display: flex;
     padding: 12px;
-  }
-}
-
-@media (max-width: 680px) {
-  footer {
-    gap: 22px;
-    padding-block: 26px 36px;
   }
 }
 

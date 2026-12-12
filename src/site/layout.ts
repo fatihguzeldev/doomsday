@@ -118,7 +118,7 @@ export function page(model: Catalog, route: string, info: PageInfo, content: str
       </div>
       <a class="contribute" href="${github}/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer">
         ${icon('github')}
-        <span>${e(ui.missing)}<strong>${e(ui.contribute)} ${icon('external')}</strong></span>
+        <span><span class="prompt">${e(ui.missing)}</span><strong>${e(ui.contribute)} ${icon('external')}</strong></span>
       </a>
     </footer>
     ${search(model)}
