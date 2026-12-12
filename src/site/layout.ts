@@ -38,7 +38,7 @@ function header({ base, code, ui }: Catalog, route: string) {
           <summary aria-label="${code.toUpperCase()}, ${e(ui.language)} (${e(ui.name)})">${icon('globe')}${code.toUpperCase()}${icon('down')}</summary>
           <div class="dropdown">
             ${locales.map((lang) => `<a href="${lang.base}${route}" lang="${lang.code}" hreflang="${lang.code}" ${lang.code === code ? 'aria-current="true"' : ''}>${e(lang.ui.name)} ${lang.code === code ? icon('check') : ''}</a>`).join('')}
-            <a class="translate" href="${github}" target="_blank" rel="noopener noreferrer"
+            <a class="translate" href="${github}/blob/main/CONTRIBUTING.md#translation" target="_blank" rel="noopener noreferrer"
               aria-label="${e(ui.translate)} (GitHub)">${e(ui.translate)} ${icon('github')}</a>
           </div>
         </details>
@@ -102,7 +102,7 @@ export function page(
         <p>${e(ui.unofficial)}</p>
         <p>${e(ui.rights)}</p>
       </div>
-      <a class="contribute" href="${github}" target="_blank" rel="noopener noreferrer">
+      <a class="contribute" href="${github}/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer">
         ${icon('github')}
         <span>${e(ui.missing)}<strong>${e(ui.contribute)} ${icon('external')}</strong></span>
       </a>

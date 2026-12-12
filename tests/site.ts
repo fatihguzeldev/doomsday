@@ -111,9 +111,9 @@ await test('renders local timelines, stories, universe routes, search, and Turki
     if (!path.endsWith('.html')) continue;
     if (!path.startsWith('olay/')) {
       assert.ok(html.includes(style), path);
-      const repo = 'https://github.com/fatihguzeldev/doomsday';
-      assert.ok(html.includes(`class="translate" href="${repo}"`), path);
-      assert.ok(html.includes(`class="contribute" href="${repo}"`), path);
+      const guide = 'https://github.com/fatihguzeldev/doomsday/blob/main/CONTRIBUTING.md';
+      assert.ok(html.includes(`class="translate" href="${guide}#translation"`), path);
+      assert.ok(html.includes(`class="contribute" href="${guide}"`), path);
       assert.doesNotMatch(html, /data-top|Image credits|Görsel kaynakları/);
       assert.equal(html.includes('class="spoilers"'), html.includes('class="hero"'), path);
     }
