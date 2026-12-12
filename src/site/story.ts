@@ -23,6 +23,24 @@ function paragraph(model: Catalog, entry: Entry, text: string) {
     .join('');
 }
 
+function glossary({ ui, code }: Catalog, { story, notes }: Entry) {
+  const terms = new Map<string, string>();
+  for (const [index, text] of story.entries()) {
+    for (const { target } of segments(text)) {
+      if (!target?.startsWith('@') || terms.has(target)) continue;
+      const note = notes[target.slice(1)];
+      terms.set(
+        target,
+        `<dt><a class="reference" href="#p-${index + 1}">${e(note.name)}</a></dt><dd>${e(note.text)}</dd>`,
+      );
+    }
+  }
+  return `<details class="glossary">
+    <summary lang="${code}">${e(ui.glossary)} ${icon('down')}</summary>
+    <dl>${[...terms.values()].join('')}</dl>
+  </details>`;
+}
+
 function turnPage({ ui, base, entries }: Catalog, id: string) {
   const order = Array.from(entries.values());
   const index = order.findIndex((story) => story.id === id);
@@ -80,6 +98,7 @@ export function storyPage(model: Catalog, entry: Entry) {
             })
             .join('')}
         </div>
+        ${glossary(model, entry)}
         ${turnPage(model, id)}
       </div>
     </article>`,

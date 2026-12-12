@@ -117,7 +117,7 @@
   font-weight: 650;
 }
 .prose {
-  margin-block: 42px 66px;
+  margin-block: 42px 30px;
   font:
     400 clamp(19px, 1.5vw, 22px)/1.68 'Source Serif 4',
     'Reader fallback',
@@ -234,6 +234,31 @@
     margin-bottom: 12px;
   }
 }
+.glossary {
+  font-size: 15px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+.glossary summary {
+  min-height: 44px;
+  gap: 8px;
+  font-weight: 650;
+}
+.glossary summary svg {
+  width: 16px;
+  transition: transform 0.25s var(--ease);
+}
+.glossary[open] svg {
+  transform: rotate(180deg);
+}
+.glossary dt {
+  font-weight: 650;
+}
+.glossary dd {
+  margin: 4px 0 16px;
+  color: var(--muted);
+}
+.glossary summary:is(:hover, :focus-visible),
 .turn a:is(:hover, :focus-visible) {
   color: var(--accent);
 }
@@ -241,7 +266,7 @@
   display: flex;
   gap: 26px;
   align-items: center;
-  margin-top: 40px;
+  margin-top: 18px;
   border-top: 1px solid var(--line);
   padding-top: 34px;
 }
