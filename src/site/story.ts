@@ -71,7 +71,7 @@ export function storyPage(model: Catalog, entry: Entry) {
               return still
                 ? prose +
                     `<figure><img src="/events/${id}/${still.name}.webp" alt="${e(still.alt)}"
-              loading="lazy" width="${still.width}" height="${still.height}"></figure>`
+              loading="lazy" width="${still.width}" height="${still.height}" style="--native-width:${still.width}px"></figure>`
                 : prose;
             })
             .join('')}

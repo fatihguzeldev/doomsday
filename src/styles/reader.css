@@ -134,6 +134,11 @@
   height: auto;
   border-radius: 5px;
 }
+@media (min-resolution: 2dppx) {
+  .prose img {
+    max-width: min(100%, var(--native-width) / 2);
+  }
+}
 .reference {
   text-decoration: underline;
   text-decoration-color: color-mix(in srgb, currentColor, transparent 38%);
