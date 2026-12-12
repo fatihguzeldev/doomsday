@@ -24,11 +24,11 @@
     "infinity-war": {
       "then": {
         "paragraph": 1,
-        "image": "guide/thanos"
+        "image": "guide/loki-thanos"
       },
       "now": {
         "paragraph": 3,
-        "image": "guide/mobius"
+        "image": "guide/loki-recording"
       }
     }
   }
