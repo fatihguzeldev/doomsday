@@ -1,13 +1,12 @@
 {
   "title": "Hawkeye",
   "period": "Blip sonrası Noel · New York",
-  "summary": "Kate, bir yeraltı müzayedesinde Clint’in eski kostümünü giyer. Clint, Noel için eve dönmeden önce kostümün peşindekileri durdurmak zorunda kalır.",
+  "summary": "Kate Bishop bir müzayededen kaçarken Ronin’in kostümünü giyer. Clint Barton’ın eski düşmanları Kate’in peşine düşer.",
   "story": [
-    "Küçük [[@kate-bishop|Kate]], [[avengers|New York Savaşı’nda]] evinin yıkılan duvarından sokağa bakar. Karşı binanın çatısındaki Clint Barton, Kate’e yaklaşan Chitauri’yi bir okla vurur. Yıllar sonra Noel için New York’a döndüğünde, Kate’in bir yeraltı müzayedesinde kendi eski kıyafetini giydiğinden habersizdir.",
-    "Kıyafet, [[endgame|Blip yıllarında Ronin olarak dolaştığı]] günlerdendir. Tracksuit Mafia onu giyen kişinin peşine düşer. Clint, Kate’i kurtarıp kıyafeti geri almaya çalışırken Kate, annesi Eleanor’un Kingpin’le ilişkisini araştırır. Clint bir yandan çocuklarını arayıp eve döneceği günü erteler. Evde yapacakları şeyleri telefonda konuşurlar.",
-    "Clint’in fotoğrafı [[@yelena-belova|Yelena]]’nın eline [[black-widow|ablası Natasha]]’nın mezarı başında geçer. Fotoğrafı getiren Valentina’ya göre Natasha’nın ölümünden o sorumludur. Yelena, Clint’i Rockefeller Center’da bulur. Clint’i buzun üstüne düşürüp Vormir’de ne olduğunu sorar. Clint, Natasha’nın onun yerine ölmeye karar verdiğini anlatır. Sonra kız kardeşlerin birbirine seslenmek için kullandıkları ıslığı çalar. Yelena geri çekilir.",
-    "Kate, annesinin zor durumda olduğunu görür. Yine de Eleanor’un yaptıklarını saklamasına izin vermez. Kingpin’le karşılaştıktan sonra annesi polis arabasına götürülürken arkasından bakar. Clint o gece Kate’i kendi ailesinin Noel’ine davet eder.",
-    "Çiftlikte Clint, Ronin kıyafetini barbekü ateşine bırakır. Kate yanında durup kendine kahraman adı bulmaya çalışır. Clint’in aklına bir isim gelir. Kate merakla ona döner."
+    "[[@kate-bishop|Kate Bishop]], [[avengers|New York Savaşı’nda]] [[@clint-barton|Clint Barton]]’ı gördükten sonra okçuluğa başlar. Yıllar sonra kaçak eşyaların satıldığı bir müzayedeye baskın düzenlenince yüzünü gizlemek için bir kostüm giyer. Clint bu kostümü [[endgame|Blip sırasında Ronin olarak]] kullanmıştır.",
+    "Tracksuit Mafia, Kate’i Ronin sanıp peşine düşer. Clint, Kate’i kurtarır. İkisi baskını araştırırken Kate, annesi Eleanor’un yıllardır [[@kingpin|Kingpin]] için çalıştığını ve Clint’i öldürtmek istediğini öğrenir.",
+    "Eleanor bu iş için [[@yelena-belova|Yelena]]’yı tutar. Yelena, [[black-widow|ablası Natasha]]’nın mezarını ziyaret ettiğinde [[@valentina-allegra-de-fontaine|Valentina]] ona Natasha’nın ölümünden Clint’in sorumlu olduğunu söylemiştir. Clint, Natasha’nın Vormir’de kendisini kurtarmak için ne yaptığını anlatır. Kardeşlerin birbirine seslenmek için kullandığı ıslığı çalınca Yelena onu öldürmekten vazgeçer.",
+    "Kate, Kingpin’i alt eder ve annesini polise teslim eder. Clint’le birlikte Noel’i Barton ailesinin çiftliğinde geçirir. İkisi Ronin’in kostümünü yakar."
   ],
   "coverAlt": "Kate Bishop ve Clint Barton, Hawkeye dizisinden bir karede yan yana.",
   "sceneAlt": "Kate Bishop yayını gerip nişan alıyor.",
@@ -18,11 +17,23 @@
   "notes": {
     "kate-bishop": {
       "name": "Kate Bishop",
-      "text": "Çocukken New York Savaşı sırasında Clint’i bir çatıda ok atarken görür. O günden sonra kendisi de okçuluğa başlar."
+      "text": "Üniversite öğrencisi ve yarışmalara katılan bir okçu. Annesi New York’ta bir güvenlik şirketini yönetiyor."
+    },
+    "clint-barton": {
+      "name": "Clint Barton",
+      "text": "Avengers’ın okçusu Hawkeye. Ailesini kaybettiği beş yılda Ronin adıyla suç örgütlerinin peşine düştü."
+    },
+    "kingpin": {
+      "name": "Wilson Fisk",
+      "text": "New York’ta Tracksuit Mafia dahil birçok suç örgütünü yöneten Kingpin. Kate’in babası Fisk’e borçluydu."
     },
     "yelena-belova": {
       "name": "Yelena Belova",
-      "text": "Red Room’da yetişmiş bir Black Widow. Natasha’nın ölümünden bu yana kime güveneceğine kendi başına karar verir."
+      "text": "Natasha’yla birlikte Ohio’da büyüyen eski bir Black Widow. Blip’ten döndüğünde ablasının öldüğünü öğrendi."
+    },
+    "valentina-allegra-de-fontaine": {
+      "name": "Valentina Allegra de Fontaine",
+      "text": "John Walker’a U.S. Agent adını veren Valentina, Yelena’ya da hedeflerini bildiriyor."
     }
   }
 }

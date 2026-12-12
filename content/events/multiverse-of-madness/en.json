@@ -1,13 +1,14 @@
 {
   "title": "Doctor Strange in the Multiverse of Madness",
   "period": "After Westview · Across multiple universes",
-  "summary": "At a wedding in New York, Strange looks out the window and sees a girl trying to escape a monster.",
+  "summary": "America Chavez can open portals between universes. Strange helps her find out who sent the creatures hunting her.",
   "story": [
-    "At Christine’s wedding, [[@stephen-strange|Stephen Strange]] looks out over the street. A one-eyed creature is throwing vehicles aside to reach a girl. Strange goes down to help. Her name is [[@america-chavez|America Chavez]]. When she panics, star-shaped doors open onto other universes.",
-    "Strange finds [[@wanda-westview|Wanda]] in an orchard. He’s careful not to mention America by name. When he realizes Wanda already knows it, the trees around them fall away. The boys [[wandavision|she lost in Westview]] are alive elsewhere, and Wanda wants America’s power to reach them. She’s been working out how with the Darkhold.",
-    "America takes Strange to Earth-838. Reed Richards, Professor Xavier and the other Illuminati question him there. Their own Strange had caused the destruction of a universe. An incursion is what they call it when two realities collide. Wanda uses the mind and body of her counterpart in that world to get into the building and kills most of them.",
-    "Stranded in another universe, Strange opens the Darkhold and uses the body of the Strange they buried to reach America. She finally gets to choose where her own portal leads and takes Wanda to the boys’ house. Billy and Tommy see Wanda and hide behind their mother. The other Wanda kneels beside them.",
-    "At Wundagore, Wanda brings down the temple. The Darkhold and its copies across other worlds are destroyed. As the walls close over her, America can open her own way home. Later, Clea opens a tear in front of Strange on a New York street. She says he started an incursion and asks him to help put it right. He steps through."
+    "[[@stephen-strange|Doctor Strange]] and [[@wong|Wong]] rescue [[@america-chavez|America Chavez]] from a creature in New York. Strange asks [[@wanda-westview|Wanda]] for help identifying the runes on its body.",
+    "Wanda sent the creature. She wants America’s power so she can live with the sons [[wandavision|she lost in Westview]] in another universe. Taking that power would kill America, so Strange shelters her at Kamar-Taj.",
+    "When Wanda attacks, the two escape to Earth-838. The Illuminati, a council that includes [[@reed-838|Reed Richards]] and [[@charles-xavier|Professor Xavier]], question Strange. Their own Strange caused an incursion, a collision between two universes that destroyed one of them.",
+    "Using a spell from the [[@darkhold|Darkhold]], Wanda takes over her counterpart’s body and kills most of the council. Strange uses the same spell to reach America through the body of a dead version of himself.",
+    "America opens a portal to Billy and Tommy’s home. Seeing how frightened the boys are of her, Wanda lets them go. She destroys the temple on Mount Wundagore and every copy of the Darkhold.",
+    "Back in New York, Strange develops a third eye. [[@clea|Clea]] tells him he’s caused an incursion. They enter the Dark Dimension together to stop it."
   ],
   "coverAlt": "Stephen Strange casts a spell to protect America Chavez in New York.",
   "sceneAlt": "Wanda levitates in meditation above a ring of candles.",
@@ -18,15 +19,35 @@
   "notes": {
     "stephen-strange": {
       "name": "Stephen Strange",
-      "text": "A former surgeon who learned magic at Kamar-Taj. Years before that, he imagined a life with Christine."
+      "text": "Guardian of New York’s Sanctum. He’s dreamed of another version of himself trying to save America."
+    },
+    "wong": {
+      "name": "Wong",
+      "text": "The sorcerer who leads Kamar-Taj. He became Sorcerer Supreme when Strange vanished in the Blip."
     },
     "america-chavez": {
       "name": "America Chavez",
-      "text": "She can open star-shaped gateways to other worlds. She can’t yet choose when they open or where they’ll lead."
+      "text": "She opens star-shaped portals between universes when she’s frightened. She can’t choose a destination yet."
     },
     "wanda-westview": {
       "name": "Wanda Maximoff",
-      "text": "She takes Agatha’s Darkhold with her when she leaves Westview. In the days she spends with the book, she begins to hear her sons’ voices."
+      "text": "She learned she was the Scarlet Witch in Westview and took Agatha’s spellbook with her when she left."
+    },
+    "reed-838": {
+      "name": "Reed Richards · Earth-838",
+      "text": "The leader of Earth-838’s Fantastic Four. He explains to Strange that an incursion can destroy both universes."
+    },
+    "darkhold": {
+      "name": "Darkhold",
+      "text": "A book of dark magic. Its dreamwalking spell lets a sorcerer control a version of themselves in another universe."
+    },
+    "clea": {
+      "name": "Clea",
+      "text": "A sorceress who tracks Strange down in New York and cuts a passage into the Dark Dimension."
+    },
+    "charles-xavier": {
+      "name": "Charles Xavier · Professor X",
+      "text": "A telepath on Earth-838’s Illuminati council. He can enter other people’s minds and see their memories."
     }
   }
 }

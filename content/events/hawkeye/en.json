@@ -1,13 +1,12 @@
 {
   "title": "Hawkeye",
   "period": "Christmas after the Blip · New York",
-  "summary": "Clint’s plans for Christmas run into a black-market auction and a painfully familiar piece of clothing.",
+  "summary": "Kate Bishop escapes an auction wearing Ronin’s suit. Clint Barton’s old enemies come looking for her.",
   "story": [
-    "During [[avengers|the Battle of New York]], a young [[@kate-bishop|Kate]] looks out through a hole where the wall of her home used to be. Across the street, Clint Barton shoots the Chitauri closing in on her. Years later he comes back for Christmas, unaware that Kate has put on his old suit at an underground auction.",
-    "He wore it [[endgame|as Ronin during the Blip]]. Now the Tracksuit Mafia is after whoever is wearing it. Clint pulls Kate out of trouble and tries to take the suit back. Kate follows a trail between her mother Eleanor and Kingpin. Clint keeps calling his children to move his trip home back by another day. They talk through what they’ll do when he gets there.",
-    "At the grave of [[black-widow|her sister Natasha]], [[@yelena-belova|Yelena]] receives a photograph from Valentina. It shows the man Valentina blames for Natasha’s death. Yelena finds Clint at Rockefeller Center. She knocks him down on the ice and asks him what happened on Vormir. Clint tells her Natasha let go and chose to die in his place. Then he makes the whistle the sisters used to call each other. Yelena backs away.",
-    "Kate knows that her mother is in trouble. She still can’t help Eleanor cover up what she’s done. After facing Kingpin, Kate watches the police walk Eleanor to their car. Clint asks Kate to come back with him to his family for Christmas.",
-    "At the farm, Clint drops the Ronin suit on the barbecue. Kate stands beside him, trying out names for herself. Clint says he has an idea. Kate turns to hear it."
+    "Watching [[@clint-barton|Clint Barton]] fight in [[avengers|the Battle of New York]] inspires [[@kate-bishop|Kate Bishop]] to take up archery. Years later, during a raid on a black-market auction, she hides her face in the suit Clint wore [[endgame|as Ronin during the Blip]].",
+    "The Tracksuit Mafia mistake Kate for Ronin. Clint rescues her, and they investigate the raid together. Kate learns that her mother Eleanor has worked for the [[@kingpin|Kingpin]] for years and has put a hit on Clint.",
+    "[[@yelena-belova|Yelena]] takes the job. At [[black-widow|her sister Natasha]]’s grave, [[@valentina-allegra-de-fontaine|Valentina]] told Yelena that Clint was responsible for Natasha’s death. Clint explains how Natasha saved his life on Vormir. When he whistles the sisters’ private signal, Yelena spares him.",
+    "Kate defeats Fisk and turns her mother in to the police. She joins Clint’s family for Christmas at their farm, where she and Clint burn the Ronin suit."
   ],
   "coverAlt": "Kate Bishop and Clint Barton stand side by side in Hawkeye.",
   "sceneAlt": "Kate Bishop draws her bow and takes aim.",
@@ -18,11 +17,23 @@
   "notes": {
     "kate-bishop": {
       "name": "Kate Bishop",
-      "text": "She saw Clint shoot from a rooftop during the Battle of New York. It made her want to become an archer herself."
+      "text": "A college student and competitive archer. Her mother runs a security company in New York."
+    },
+    "clint-barton": {
+      "name": "Clint Barton",
+      "text": "The Avengers’ archer, Hawkeye. During the five years his family was gone, he hunted criminal gangs as Ronin."
+    },
+    "kingpin": {
+      "name": "Wilson Fisk",
+      "text": "Known as the Kingpin, Fisk runs criminal groups across New York, including the Tracksuit Mafia. Kate’s father owed him money."
     },
     "yelena-belova": {
       "name": "Yelena Belova",
-      "text": "A Black Widow raised by the Red Room. Since Natasha died, she’s had to work out for herself who to believe."
+      "text": "A former Black Widow who grew up with Natasha in Ohio. She came back from the Blip to find her sister had died."
+    },
+    "valentina-allegra-de-fontaine": {
+      "name": "Valentina Allegra de Fontaine",
+      "text": "She gave John Walker the name U.S. Agent and assigns targets to Yelena."
     }
   }
 }

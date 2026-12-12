@@ -1,20 +1,13 @@
 {
   "title": "Spider-Man: No Way Home",
   "period": "New York · After the unmasking",
-  "summary": "Peter asks Doctor Strange to make the world forget who Spider-Man is. Just as the spell begins, he thinks of an exception.",
+  "summary": "The fallout from Spider-Man’s unmasking costs Peter and his friends a place at MIT. Peter asks Doctor Strange for help.",
   "story": [
-    "On a giant screen in New York, [[far-from-home|Mysterio’s last recording]] plays. A moment ago [[@peter-parker|Peter]] could hold MJ’s hand in the middle of a crowd. Now there’s a phone in his face every way he turns. Cameras follow him down the school hallway. They can see right into his apartment.",
-    "The day all three college rejection letters arrive, Peter thinks of a way to give MJ and Ned their lives back. Doctor Strange can make everyone forget who Spider-Man is. Just as the spell gets underway, something occurs to Peter. Does everyone include MJ? What about Ned? Aunt May?",
-    "Strange barely manages to contain the spell. Some people have already slipped through. On a bridge, Otto Octavius pins Peter down with his metal arms and gets a good look under the mask. He knows a different Peter Parker.",
-    "Sending the visitors home is easy. For some of them, it means sending them to their deaths. All Norman Osborn wants when he turns up at May’s shelter is to quiet the voice in his head. Peter traps Strange in the Mirror Dimension and takes the visitors to Happy’s apartment to work on a cure.",
-    "The new chip at the base of Otto’s neck comes online. For the first time in years the voices of the arms fall silent. Then the hairs rise on Peter’s skin. Something has changed in the room. Looking out at him through Norman’s eyes is the [[@green-goblin|Green Goblin]].",
-    "The fight tears through floor after floor, all the way to the lobby. May runs in to help. When the dust settles she’s still standing. She has time to tell Peter he did the right thing. Then her knees give way. Peter holds her hand to his cheek and waits for an ambulance.",
-    "Ned slips on Strange’s ring and tries to find Peter. Neither he nor MJ recognizes the [[@andrew-garfield|first Peter]] who steps through the portal and takes off his mask. Ned tries again. In walks [[@tobey-maguire|another Peter]].",
-    "The three meet on the school roof. One tells the others how he lost Gwen. Another remembers his fury after Uncle Ben died. They spend the night working side by side in the school lab, finishing the cures.",
-    "At the Statue of Liberty, MJ falls from the scaffolding. Peter dives after her. The Goblin knocks him out of the air. Someone else goes over the edge. The Peter who couldn’t save Gwen lands with MJ safe in his arms. He asks if she’s okay. She nods, looks at his face and asks him the same thing.",
-    "The Peter who lost May is about to drive the Goblin’s glider through him. The eldest steps in and catches it with both hands. Peter relents and gives Norman the cure. Above them the sky is splitting open. Strange can’t hold back the people coming through.",
-    "This time Peter knows exactly how the spell should go. Everyone will forget Peter Parker. Even MJ and Ned.",
-    "Some time later, Peter walks into the coffee shop where MJ works. He has written out how he’ll introduce himself. Ned is there too. As the two talk about college, Peter notices a healing cut on MJ’s forehead. He leaves the paper in his pocket, takes his coffee and goes."
+    "After [[far-from-home|Mysterio exposes Spider-Man’s identity]], MIT turns down [[@peter-parker|Peter]], [[@mj|MJ]] and [[@ned-leeds|Ned]]. Peter asks [[@stephen-strange|Doctor Strange]] to make everyone forget who Spider-Man is.",
+    "Midway through the spell, Peter asks for exceptions for his friends and family. The changes bring people who know Spider-Man’s identity into New York from other universes, including [[@otto-octavius|Otto Octavius]] and Norman Osborn.",
+    "Some of the visitors face certain death back home. At [[@aunt-may|May]]’s suggestion, Peter tries to cure them first. He restores Otto’s control over his mechanical arms, but Norman’s other personality, the [[@green-goblin|Green Goblin]], takes over and kills May.",
+    "Looking for Peter with Strange’s ring, Ned finds [[@andrew-garfield|the Peter who lost Gwen]] and then [[@tobey-maguire|the Peter Otto knows]]. All three work together on the cures. The Peter who lost Gwen catches MJ as she falls from the Statue of Liberty. The oldest Peter stops the youngest from killing the Goblin. Peter gives Norman the antidote.",
+    "With the spell pulling in more visitors, Peter asks Strange to make everyone forget Peter Parker. The visitors go home. MJ and Ned no longer recognize Peter, and he decides against introducing himself again."
   ],
   "coverAlt": "Spider-Man looks out at the illuminated screens of Times Square.",
   "sceneAlt": "The Green Goblin laughs against an orange sky.",
@@ -25,19 +18,39 @@
   "notes": {
     "peter-parker": {
       "name": "Peter Parker",
-      "text": "When Spider-Man’s identity becomes public, the friends Peter trusted with his secret have to live with the consequences, too."
+      "text": "The Spider-Man of this universe. Mysterio used his final recording to blame Peter for the London attack."
+    },
+    "mj": {
+      "name": "MJ",
+      "text": "Peter’s girlfriend. She worked out Spider-Man’s identity on their trip to Europe."
+    },
+    "ned-leeds": {
+      "name": "Ned Leeds",
+      "text": "Peter’s best friend. He helps Peter from behind a computer while Spider-Man is out on patrol."
+    },
+    "stephen-strange": {
+      "name": "Doctor Strange",
+      "text": "The sorcerer who protects New York’s Sanctum. He and Peter fought Thanos on Titan."
+    },
+    "otto-octavius": {
+      "name": "Otto Octavius",
+      "text": "A physicist known as Doctor Octopus in his world. A lab accident left his mechanical arms in control of him."
+    },
+    "aunt-may": {
+      "name": "May Parker",
+      "text": "Peter’s aunt and guardian. She works at F.E.A.S.T., the shelter where Norman goes for help."
     },
     "green-goblin": {
       "name": "Green Goblin",
-      "text": "The personality brought out by the experiment that changed Norman Osborn. They share a body and have very different ideas about Peter’s offer of help."
+      "text": "The personality that emerged after Oscorp founder Norman Osborn tested an experimental formula on himself."
     },
     "andrew-garfield": {
       "name": "Peter Parker · Andrew Garfield",
-      "text": "The Spider-Man from the world of The Amazing Spider-Man. His first task in Ned’s kitchen is to prove himself by crawling across the ceiling."
+      "text": "The Peter from The Amazing Spider-Man. He couldn’t save his girlfriend Gwen Stacy from a fall. He comes through Ned’s first portal."
     },
     "tobey-maguire": {
       "name": "Peter Parker · Tobey Maguire",
-      "text": "The Spider-Man who knew Otto Octavius back home. This is the face Otto expected to see on the bridge."
+      "text": "The Spider-Man who knows Otto and Norman from his world. He’s the oldest of the three Peters."
     }
   },
   "extraAlt": "The three Peters work on the cures in the school lab."

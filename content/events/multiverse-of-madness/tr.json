@@ -1,13 +1,14 @@
 {
   "title": "Doctor Strange in the Multiverse of Madness",
   "period": "Westview’den sonra · Birden çok evren",
-  "summary": "Strange, Christine’in düğününde pencereden bakar. Aşağıda tek gözlü bir yaratık genç bir kızı kovalar.",
+  "summary": "America Chavez evrenler arasında geçit açabiliyor. Peşindeki yaratıkları kimin gönderdiğini öğrenmek için Strange’den yardım ister.",
   "story": [
-    "[[@stephen-strange|Stephen Strange]], Christine’in düğününde pencereden sokağa bakar. Tek gözlü bir yaratık, araçları yerinden söküp bir kızı yakalamaya çalışır. Strange sokağa iner. Kızın adı [[@america-chavez|America Chavez]]’dir. Korkuya kapıldığında başka evrenlere açılan yıldız biçimli geçitler oluşur.",
-    "Strange bir meyve bahçesinde [[@wanda-westview|Wanda]]’yı bulur. America’dan adını vermeden söz eder. Wanda’nın kızı adıyla çağırdığını duyunca bahçenin bir yanılsama olduğunu anlar. [[wandavision|Westview’de yitirdiği oğulları]] başka evrenlerde yaşar. Wanda, Darkhold’un yardımıyla onlara ulaşmak için America’nın gücünü almaya karar vermiştir.",
-    "America ve Strange, Earth-838’e kaçar. Orada Reed Richards, Profesör Xavier ve diğer Illuminati üyeleri Strange’i sorgular. Kendi Strange’leri bir evrenin yıkılmasına yol açmıştır. Onlar böyle iki gerçekliğin çarpışmasına incursion der. Wanda, o dünyanın Wanda’sının zihnine girip bedenini kullanarak binaya ulaşır ve üyelerin çoğunu öldürür.",
-    "Başka bir evrende mahsur kalan Strange, Darkhold’u açar ve gömdükleri Strange’in bedenine girerek America’ya ulaşır. America nihayet kendi açtığı geçidin nereye varacağını seçer ve Wanda’yı çocukların evine götürür. Billy ile Tommy onu görür görmez annelerine sığınır. Öteki Wanda onların yanında diz çöker.",
-    "Wanda, Wundagore’da Darkhold’un tapınağını yıkar. Kitabın başka evrenlerdeki kopyaları da yok olur. Duvarlar onun üstüne kapanırken America kendi açtığı geçitten döner. New York’ta bir gün Clea, Strange’in önünde başka bir yarık açar. Açılmasına sebep olduğunu söylediği incursion’ı kapatmak için onunla gelmesini ister. Strange yarığın içine adım atar."
+    "New York’ta [[@stephen-strange|Doctor Strange]] ve [[@wong|Wong]], [[@america-chavez|America Chavez]]’i bir yaratıktan kurtarır. Strange, yaratığın üzerindeki büyü işaretlerini araştırmak için [[@wanda-westview|Wanda]]’ya danışır.",
+    "Yaratığı Wanda göndermiştir. Başka bir evrende [[wandavision|Westview’de kaybettiği oğullarıyla]] yaşayabilmek için America’nın gücünü almak ister. Bu işlem America’yı öldüreceği için Strange onu Kamar-Taj’da korumaya alır.",
+    "Wanda saldırınca ikisi Earth-838’e kaçar. Burada [[@reed-838|Reed Richards]] ve [[@charles-xavier|Profesör Xavier]]’ın da üye olduğu Illuminati, Strange’i sorgular. Kendi evrenlerindeki Strange bir incursion’a yol açmıştır. İki evren çarpışmış ve biri yok olmuştur.",
+    "Wanda, [[@darkhold|Darkhold]]’daki bir büyüyle Earth-838’deki bedenini kontrol eder ve kurulun çoğunu öldürür. Strange de aynı büyüyü ölmüş bir versiyonunun bedeninde kullanarak America’ya ulaşır.",
+    "America, Billy ve Tommy’nin yaşadığı eve bir geçit açar. Çocukların kendisinden korktuğunu gören Wanda, America’nın gücünü almaktan vazgeçer. Wundagore’daki tapınağı ve Darkhold’un bütün kopyalarını yok eder.",
+    "New York’ta Strange’in alnında üçüncü bir göz açılır. [[@clea|Clea]], Strange’in bir incursion’a yol açtığını söyler. İkisi bunu durdurmak için Dark Dimension’a geçer."
   ],
   "coverAlt": "Stephen Strange, New York’ta America Chavez’i korumak için büyü yapıyor.",
   "sceneAlt": "Wanda, mumların üzerinde havada durarak meditasyon yapıyor.",
@@ -18,15 +19,35 @@
   "notes": {
     "stephen-strange": {
       "name": "Stephen Strange",
-      "text": "Eskiden cerrahtı. Kamar-Taj’da büyü öğrendi. Christine, o yıllardan önce birlikte bir hayat kurmayı düşündüğü kadındır."
+      "text": "New York’taki Sanctum’un koruyucusu. Başka bir evrendeki halinin America’yı kurtarmaya çalıştığını rüyasında gördü."
+    },
+    "wong": {
+      "name": "Wong",
+      "text": "Strange, Blip sırasında ortadan kaybolunca Sorcerer Supreme görevini üstlenen büyücü. Kamar-Taj’ı yönetiyor."
     },
     "america-chavez": {
       "name": "America Chavez",
-      "text": "Yıldız biçimli geçitlerle başka evrenlere ulaşabilir. Şimdilik bir geçidin ne zaman açılacağına ya da nereye varacağına karar veremez."
+      "text": "Korktuğunda evrenler arasında yıldız şeklinde geçitler açıyor. Nereye gideceğini henüz kontrol edemiyor."
     },
     "wanda-westview": {
       "name": "Wanda Maximoff",
-      "text": "Westview’den ayrıldığında Agatha’nın Darkhold’unu yanında götürür. Kitapla çalıştığı günlerde oğullarının sesini duymaya başlar."
+      "text": "Westview’de Scarlet Witch olduğunu öğrendi. Kasabadan ayrılırken Agatha’nın büyü kitabını yanına aldı."
+    },
+    "reed-838": {
+      "name": "Reed Richards · Earth-838",
+      "text": "Earth-838’de Fantastic Four’un lideri. Strange’e bir incursion’ın iki evreni de yok edebileceğini anlatıyor."
+    },
+    "darkhold": {
+      "name": "Darkhold",
+      "text": "İçindeki dreamwalking büyüsü, bir büyücünün başka bir evrendeki bedenini uzaktan yönetmesini sağlıyor."
+    },
+    "clea": {
+      "name": "Clea",
+      "text": "New York’ta Strange’i bulup Dark Dimension’a geçit açan büyücü."
+    },
+    "charles-xavier": {
+      "name": "Charles Xavier · Professor X",
+      "text": "Earth-838’de Illuminati’ye katılan telepat. Başkalarının zihinlerine girip anılarını görebilir."
     }
   }
 }

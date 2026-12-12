@@ -1,20 +1,13 @@
 {
   "title": "Spider-Man: No Way Home",
   "period": "New York · Kimliği açığa çıktıktan sonra",
-  "summary": "Peter, Spider-Man’in kim olduğunu herkese unutturmak için Doctor Strange’e gider. Büyü başladığında aklına ilk istisna gelir.",
+  "summary": "Spider-Man’in kimliği ortaya çıkınca Peter’ın arkadaşları da üniversiteye kabul edilmez. Peter, Doctor Strange’den yardım ister.",
   "story": [
-    "New York’ta dev bir ekranda [[far-from-home|Mysterio’nun son kaydı]] oynar. Birkaç saniye öncesine kadar kalabalığın içinde MJ’le el ele yürüyebilen [[@peter-parker|Peter]], şimdi nereye dönse yüzüne tutulan bir telefon görür. Okul koridorları da evinin önü de kameralarla doludur.",
-    "Üniversiteden üçünün de ret cevabı aldığı gün Peter, MJ’le Ned’in hayatını nasıl geri verebileceğini bulduğunu sanır. Doctor Strange, Spider-Man’in kim olduğunu herkese unutturabilir. Büyü daha yeni başlamışken Peter duraksar. MJ de mi unutacak? Peki ya Ned? May yenge?",
-    "Strange büyüyü güçlükle durdurur. Çoktan birileri gelmiştir bile. Köprüde metal kollarıyla Peter’a saldıran Otto Octavius, maskenin altındaki yüzü görünce şaşırır. Onun tanıdığı Peter başka biridir.",
-    "Başka dünyalardan gelen bu insanları geri yollamak kolaydır. Ama bazılarını evlerinde bekleyen şey ölümdür. May’in yardım merkezine sığınan Norman Osborn’un tek istediği, kafasının içindeki sesi susturmaktır. Peter, hepsini iyileştirmek için Strange’i Mirror Dimension’da bırakıp misafirlerini Happy’nin dairesine götürür.",
-    "Otto’nun ensesindeki yeni çip çalışır. Yıllardır ilk kez kolların sesini duymaz. Tam o sırada Peter’ın tüyleri diken diken olur. Odada bir şey değişmiştir. Norman’ın yüzünden ona bakan artık [[@green-goblin|Green Goblin]]’dir.",
-    "Kavga apartmanın katlarını birer birer delip lobiye kadar iner. May, Peter’a yardım etmek için araya girer. Toz duman dağıldığında hâlâ ayaktadır. Peter’a doğru olanı yaptığını söyleyecek kadar vakti olur. Sonra dizleri çözülür. Peter, May’in elini yanağına bastırıp ambulansı bekler.",
-    "Ned, Strange’in yüzüğünü takıp Peter’ı bulmaya çalışır. Açtığı geçitten çıkıp maskesini indiren [[@andrew-garfield|ilk Peter]]’ı ne o tanır ne MJ. Bir daha dener. Bu kez de kapıdan [[@tobey-maguire|başka bir Peter]] girer.",
-    "Üçü okulun çatısında buluşur. Biri Gwen’i nasıl kaybettiğini anlatır. Diğeri, Ben amca öldüğünde duyduğu öfkeyi. Sabaha kadar okulun laboratuvarında yan yana çalışıp tedavileri tamamlarlar.",
-    "Özgürlük Heykeli’nin iskelesinden MJ düşer. Peter atlar ama Goblin onu havada yakalar. Aşağıya doğru bir başkası dalar. Gwen’i kurtaramayan Peter, MJ’i kollarında yere indirir. İyi olup olmadığını sorar. MJ başını sallar, sonra aynı soruyu ona sorar.",
-    "May’i kaybeden Peter, Goblin’i kendi planörüyle öldürmek üzeredir. En yaşlıları önüne geçip planörü iki eliyle durdurur. Peter öfkesini yenip Norman’a panzehri verir. Yukarıda gökyüzü yarılır. Strange artık diğer dünyalardan gelenleri tutamaz.",
-    "Bu kez büyüyü Peter tarif eder. Herkes Peter Parker’ı unutacaktır. MJ ve Ned de dahil.",
-    "Bir süre sonra Peter, MJ’in çalıştığı kafeye girer. Kendini nasıl tanıtacağını bir kâğıda yazmıştır. Ned de oradadır. İkisi üniversiteden söz ederken Peter, MJ’in alnında iyileşmekte olan yarayı görür. Kâğıdı cebinde bırakır. Bir kahve alıp çıkar."
+    "[[far-from-home|Mysterio’nun videosu]] yüzünden MIT, [[@peter-parker|Peter]], [[@mj|MJ]] ve [[@ned-leeds|Ned]]’in başvurularını reddeder. Peter, [[@stephen-strange|Doctor Strange]]’den Spider-Man’in kimliğini herkese unutturmasını ister.",
+    "Strange büyüye başladıktan sonra Peter, arkadaşlarının ve ailesinin sırrını unutmamasını ister. Bu değişiklik büyüyü bozar. Başka evrenlerden Spider-Man’in kimliğini bilen kişiler New York’a gelir. Aralarında [[@otto-octavius|Otto Octavius]] ve Norman Osborn da vardır.",
+    "Bazıları geri dönerse ölecektir. [[@aunt-may|May]]’in önerisiyle Peter onları tedavi etmeye çalışır. Otto’nun mekanik kollarını yeniden kontrol etmesini sağlar. Ancak Norman’ın diğer kişiliği [[@green-goblin|Green Goblin]] ortaya çıkar ve saldırıda May’i öldürür.",
+    "Ned, Strange’in yüzüğüyle Peter’ı ararken önce [[@andrew-garfield|Gwen’i kaybeden Peter]]’ı, sonra [[@tobey-maguire|Otto’nun tanıdığı Peter]]’ı bulur. Üç Spider-Man tedavileri birlikte hazırlar. Gwen’i kaybeden Peter, Özgürlük Heykeli’nden düşen MJ’i yakalar. Üçünün en yaşlısı, en genç Peter’ın Goblin’i öldürmesini engeller. Genç Peter, Norman’a panzehri verir.",
+    "Büyü kontrolden çıkınca Peter, Strange’den bu kez herkese Peter Parker’ı unutturmasını ister. Ziyaretçiler evlerine döner. MJ ve Ned artık Peter’ı tanımaz. Peter da onlara kim olduğunu anlatmamaya karar verir."
   ],
   "coverAlt": "Spider-Man, Times Meydanı’nın ışıklı ekranlarına bakıyor.",
   "sceneAlt": "Green Goblin, turuncu gökyüzünün altında gülüyor.",
@@ -25,19 +18,39 @@
   "notes": {
     "peter-parker": {
       "name": "Peter Parker",
-      "text": "Spider-Man’in kimliği açığa çıkınca Peter’ın kararları, sırrını koruyan arkadaşlarının hayatını da değiştirir."
+      "text": "Bu evrenin Spider-Man’i. Mysterio, ölmeden önce kaydettiği videoda Londra’daki saldırıdan onu sorumlu tuttu."
+    },
+    "mj": {
+      "name": "MJ",
+      "text": "Peter’ın kız arkadaşı. Avrupa gezisinde Spider-Man’in kimliğini kendi başına çözdü."
+    },
+    "ned-leeds": {
+      "name": "Ned Leeds",
+      "text": "Peter’ın en yakın arkadaşı. Peter sahadayken bilgisayar başında ona destek veriyor."
+    },
+    "stephen-strange": {
+      "name": "Doctor Strange",
+      "text": "New York’taki Sanctum’u koruyan büyücü. Peter’la birlikte Titan’da Thanos’a karşı savaştı."
+    },
+    "otto-octavius": {
+      "name": "Otto Octavius",
+      "text": "Bir laboratuvar kazasında mekanik kollarının kontrolünü kaybeden fizikçi. Kendi dünyasında Doctor Octopus olarak tanınıyor."
+    },
+    "aunt-may": {
+      "name": "May Parker",
+      "text": "Peter’ı büyüten yengesi. Norman’ın yardım istemek için gittiği F.E.A.S.T. merkezinde çalışıyor."
     },
     "green-goblin": {
       "name": "Green Goblin",
-      "text": "Norman Osborn’u değiştiren deneyin ardından ortaya çıkan kişilik. Norman ile aynı bedende yaşar ve Peter’ın yardım teklifine başka türlü bakar."
+      "text": "Oscorp’un kurucusu Norman Osborn’un kendi üzerinde yaptığı bir deneyden sonra ortaya çıkan kişilik."
     },
     "andrew-garfield": {
       "name": "Peter Parker · Andrew Garfield",
-      "text": "The Amazing Spider-Man’in New York’undan gelir. Ned’in mutfağında kimliğini kanıtlamak için tavana tırmanması gerekir."
+      "text": "The Amazing Spider-Man’de Gwen Stacy’yi düşerken kurtaramayan Peter. Ned’in açtığı ilk geçitten o geliyor."
     },
     "tobey-maguire": {
       "name": "Peter Parker · Tobey Maguire",
-      "text": "Kendi dünyasında Otto Octavius’la tanışan Spider-Man. Otto’nun Peter’ı köprüde neden tanıyamadığı şimdi anlaşılır."
+      "text": "Otto ve Norman’ın dünyasındaki Spider-Man. Üç Peter’ın en büyüğü."
     }
   },
   "extraAlt": "Üç Peter okulun laboratuvarında tedavileri hazırlıyor."
