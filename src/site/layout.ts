@@ -83,7 +83,7 @@ export function page(model: Catalog, route: string, title: string, description: 
   <div id="page">
     <a class="skip" href="#main">${e(ui.skip)}</a>
     ${header(model, route)}
-    <main id="main" tabindex="-1">${content}</main>
+    <main id="main" tabindex="-1">${content}<div id="preview" hidden></div></main>
     <footer class="shell">
       <span>${e(ui.fan)}</span>
       ${route.startsWith('events/') ? '' : `<details>
@@ -93,7 +93,6 @@ export function page(model: Catalog, route: string, title: string, description: 
       <a href="#main" data-top aria-label="${e(ui.top)}">${icon('top')}</a>
     </footer>
     ${search(model)}
-    <div id="preview" hidden></div>
   </div>
 </body>
 </html>`;

@@ -5,7 +5,8 @@ const popup = () => document.getElementById('preview')!;
 export function hidePreview() {
   clearTimeout(dismiss);
   if (!trigger) return;
-  trigger.removeAttribute('aria-describedby');
+  if (trigger.hasAttribute('aria-expanded')) trigger.setAttribute('aria-expanded', 'false');
+  trigger.removeAttribute('data-open');
   trigger = null;
   popup().hidden = true;
   popup().replaceChildren();
@@ -35,7 +36,8 @@ function showPreview(ref: HTMLElement) {
   box.lang = ref.closest('[lang]')!.getAttribute('lang')!;
   box.replaceChildren(content);
   box.hidden = false;
-  ref.setAttribute('aria-describedby', 'preview');
+  if (ref.hasAttribute('aria-expanded')) ref.setAttribute('aria-expanded', 'true');
+  ref.setAttribute('data-open', '');
 
   const rect = ref.getBoundingClientRect();
   const column = ref.closest('.prose')!.getBoundingClientRect();
@@ -66,6 +68,18 @@ export function setupPreviews() {
   box.addEventListener('pointerleave', event => { if (event.pointerType === 'mouse') later(); });
 
   for (const ref of document.querySelectorAll<HTMLElement>('[data-preview]')) {
+    const link = !ref.classList.contains('photo');
+    ref.setAttribute('aria-description', ref.dataset.caption + '. ' + ref.dataset.note);
+    if (!link) {
+      ref.setAttribute('role', 'button');
+      ref.setAttribute('aria-controls', 'preview');
+      ref.setAttribute('aria-expanded', 'false');
+      ref.addEventListener('keydown', event => {
+        if (event.key !== ' ') return;
+        event.preventDefault();
+        if (!event.repeat) ref.click();
+      });
+    }
     ref.addEventListener('pointerenter', event => {
       if (event.pointerType === 'mouse') showPreview(ref);
     });
@@ -80,10 +94,8 @@ export function setupPreviews() {
     ref.addEventListener('blur', later);
     ref.addEventListener('click', event => {
       if (event.ctrlKey || event.metaKey || event.altKey || event.shiftKey) return;
-      const link = !ref.classList.contains('photo');
       if (link && (!event.detail || trigger === ref || matchMedia('(hover:hover)').matches)) return;
       event.preventDefault();
-      if (trigger === ref && !event.detail) return;
       if (trigger === ref) hidePreview();
       else showPreview(ref);
     });

@@ -434,7 +434,7 @@ footer a:hover, footer summary:hover { color: var(--white) }
   .tools button { width: 39px }
 }
 @media (max-height: 725px) and (max-width: 900px) {
-  .intro { padding-bottom: 42px }
+  .intro { padding-bottom: 48px }
   .sky img { top: 0; width: max(110%,135svh) }
 }
 
@@ -515,7 +515,7 @@ footer a:hover, footer summary:hover { color: var(--white) }
   text-decoration-style: dotted;
   cursor: help;
 }
-.reference:hover, .reference:focus-visible, .reference[aria-describedby] {
+.reference:hover, .reference:focus-visible, .reference[data-open] {
   color: white;
   text-decoration-color: var(--gold);
 }
