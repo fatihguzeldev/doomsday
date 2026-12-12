@@ -72,7 +72,13 @@ test('renders local timelines, stories, universe routes, search, and Turkish red
 
   for (const [path, html] of files) {
     if (!path.endsWith('.html')) continue;
-    if (!path.startsWith('olay/')) assert.ok(html.includes(style), path);
+    if (!path.startsWith('olay/')) {
+      assert.ok(html.includes(style), path);
+      const repo = 'https://github.com/fatihguzeldev/doomsday';
+      assert.ok(html.includes(`class="translate" href="${repo}"`), path);
+      assert.ok(html.includes(`class="contribute" href="${repo}"`), path);
+      assert.doesNotMatch(html, /data-top|Image credits|Görsel kaynakları/);
+    }
     for (const [, href] of html.matchAll(/\bhref="(\/[^"?#]*)/g)) {
       if (href.endsWith('/') && !href.startsWith('//')) {
         assert.ok(files.has(href.slice(1) + 'index.html'), `${path} → ${href}`);

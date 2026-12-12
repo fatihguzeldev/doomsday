@@ -68,7 +68,7 @@ main:focus { outline: none }
 .tools button { width: 44px; justify-content: center }
 .tools .find { margin-right: -10px }
 .tools .find svg { width: 24px; height: 24px }
-.tools .languages svg:first-child { width: 19px }
+.languages summary svg:first-child { width: 19px }
 .music { gap: 3px }
 .music i { width: 2px; height: 6px; background: currentColor; border-radius: 3px }
 .music i:nth-child(2) { height: 13px; animation-delay: -.6s }
@@ -88,7 +88,7 @@ main:focus { outline: none }
   position: absolute;
   right: 0;
   top: calc(100% + 10px);
-  width: 170px;
+  width: min(270px, 90vw);
   border-radius: 14px;
   padding: 7px;
   animation: reveal .25s var(--ease);
@@ -101,6 +101,14 @@ main:focus { outline: none }
 .dropdown a:is(:hover,:focus-visible) { color: var(--accent); background: #8cf29e12 }
 .dropdown a[aria-current], .topbar :is(summary,button,a):is(:hover,:focus-visible) { color: var(--accent) }
 .dropdown a svg { width: 17px; margin-left: auto }
+.languages .translate {
+  margin-top: 5px;
+  border-top: 1px solid var(--line);
+  border-radius: 0 0 9px 9px;
+  gap: 10px;
+  color: var(--muted);
+  font-size: 13px;
+}
 .world-list { left: -16px; right: auto; width: 308px; transform-origin: top left }
 .world-list a { gap: 15px; padding: 8px }
 .world-list img { width: 88px; height: 52px; object-fit: cover; border-radius: 5px }
@@ -341,18 +349,23 @@ main:focus { outline: none }
 
 footer {
   display: flex;
-  align-items: baseline;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
   gap: 28px;
   border-top: 1px solid var(--line);
   padding-block: 32px 46px;
-  font-size: 14px;
+  font-size: 13px;
+  line-height: 1.7;
   color: var(--muted);
 }
-footer details div { display: grid; gap: 6px; margin-top: 12px }
-footer svg { width: 15px }
-footer [data-top] { margin-left: auto }
-footer [data-top] svg { width: 22px }
-footer :is(a,summary):is(:hover,:focus-visible) { color: var(--accent) }
+footer p:first-child { color: var(--white); font-size: 14px }
+.contribute { display: flex; align-items: center; gap: 14px; min-height: 44px }
+.contribute > svg { width: 28px; height: 28px }
+.contribute strong { display: block; font-size: 14px }
+.contribute strong svg { width: 16px; height: 16px }
+.contribute > svg, .contribute strong { color: var(--white); transition: color .2s }
+.contribute:is(:hover,:focus-visible) :is(svg,strong) { color: var(--accent) }
 
 @media (min-width: 901px) and (max-height: 810px) {
   .intro { padding-bottom: 60px }
@@ -395,7 +408,7 @@ footer :is(a,summary):is(:hover,:focus-visible) { color: var(--accent) }
 @media (max-width: 680px) {
   :root { --bar: 66px; --pad: 5vw }
   .topbar { gap: 14px; font-size: 13px }
-  .main-nav > a, .tools .languages svg:first-child { display: none }
+  .main-nav > a, .languages summary svg:first-child { display: none }
   .tools { gap: 8px; font-size: 13px }
   .tools .find { margin-right: -9px }
   .topbar summary { gap: 4px }
@@ -424,7 +437,7 @@ footer :is(a,summary):is(:hover,:focus-visible) { color: var(--accent) }
   .event img { width: 33%; aspect-ratio: 1.45 }
   .era h2 { font-size: 28px; margin-bottom: 24px }
   .era + .era { margin-top: 62px }
-  footer { gap: 12px; font-size: 12px }
+  footer { gap: 22px; padding-block: 26px 36px }
 }
 @media (max-width: 400px) {
   .tools { gap: 3px }

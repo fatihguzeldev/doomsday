@@ -72,8 +72,6 @@ export const locales = readdirSync('content/locales').filter(file => file.endsWi
 });
 
 export const chapters = read<Chapter[]>('content/timeline.json');
-export const chapterCredits = ['content/art/credits.json', 'content/art/chapters/credits.json']
-  .flatMap(path => read<{name: string; source: string}[]>(path));
 
 const guide = read<Record<string, { source: string; image: string }>>('content/guide/credits.json');
 

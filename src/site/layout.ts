@@ -1,11 +1,12 @@
 import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
-import { type Catalog, type World, chapterCredits, locales, worlds } from './catalog.js';
+import { type Catalog, type World, locales, worlds } from './catalog.js';
 import { escape as e } from './text.js';
 import { icon } from './icons.js';
 
 export const brand = { lead: 'The Road to', name: 'Doomsday' };
 const siteTitle = `${brand.lead} ${brand.name}`;
+const github = 'https://github.com/fatihguzeldev/doomsday';
 const styleVersion = createHash('sha256').update(readFileSync('public/site.css')).digest('hex').slice(0, 12);
 
 function header({ base, code, ui }: Catalog, route: string) {
@@ -34,8 +35,12 @@ function header({ base, code, ui }: Catalog, route: string) {
           <i></i><i></i><i></i><i></i><i></i>
         </button>
         <details class="languages">
-          <summary aria-label="${code.toUpperCase()} · ${e(ui.language)} (${e(ui.name)})">${icon('globe')}${code.toUpperCase()}${icon('down')}</summary>
-          <div class="dropdown">${locales.map(lang => `<a href="${lang.base}${route}" lang="${lang.code}" hreflang="${lang.code}" ${lang.code === code ? 'aria-current="true"' : ''}>${e(lang.ui.name)} ${lang.code === code ? icon('check') : ''}</a>`).join('')}</div>
+          <summary aria-label="${code.toUpperCase()}, ${e(ui.language)} (${e(ui.name)})">${icon('globe')}${code.toUpperCase()}${icon('down')}</summary>
+          <div class="dropdown">
+            ${locales.map(lang => `<a href="${lang.base}${route}" lang="${lang.code}" hreflang="${lang.code}" ${lang.code === code ? 'aria-current="true"' : ''}>${e(lang.ui.name)} ${lang.code === code ? icon('check') : ''}</a>`).join('')}
+            <a class="translate" href="${github}" target="_blank" rel="noopener noreferrer"
+              aria-label="${e(ui.translate)} (GitHub)">${e(ui.translate)} ${icon('github')}</a>
+          </div>
         </details>
         <button class="js-only find" aria-label="${e(ui.search)}" aria-haspopup="dialog" data-search>${icon('search')}</button>
       </div>
@@ -87,12 +92,14 @@ export function page(model: Catalog, route: string, title: string, description: 
     ${header(model, route)}
     <main id="main" tabindex="-1">${content}<div id="preview" hidden></div></main>
     <footer class="shell">
-      <span>${e(ui.fan)}</span>
-      ${route.startsWith('events/') ? '' : `<details>
-        <summary>${e(ui.credits)}</summary>
-        <div>${chapterCredits.map(c => `<a href="${e(c.source)}">${e(c.name)} ${icon('external')}</a>`).join('')}</div>
-      </details>`}
-      <a href="#main" data-top aria-label="${e(ui.top)}">${icon('top')}</a>
+      <div>
+        <p>${e(ui.unofficial)}</p>
+        <p>${e(ui.rights)}</p>
+      </div>
+      <a class="contribute" href="${github}" target="_blank" rel="noopener noreferrer">
+        ${icon('github')}
+        <span>${e(ui.missing)}<strong>${e(ui.contribute)} ${icon('external')}</strong></span>
+      </a>
     </footer>
     ${search(model)}
   </div>
