@@ -2,10 +2,11 @@ import { cp, mkdir, mkdtemp, rename, rm, writeFile } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import { styles } from '../src/site/styles.js';
 import sharp from 'sharp';
+import { eventImages } from '../src/site/images.js';
 import { renderSite } from '../src/site/render.js';
 import { locales } from '../src/content/catalog.js';
 
-async function publish({ files, images, eventIds }: ReturnType<typeof renderSite>) {
+async function publish({ files, images }: ReturnType<typeof renderSite>) {
   const stage = await mkdtemp('.doomsday-dist-');
   try {
     await cp('public', stage, { recursive: true });
@@ -16,14 +17,17 @@ async function publish({ files, images, eventIds }: ReturnType<typeof renderSite
     await cp('content/audio', join(stage, 'audio'), { recursive: true });
 
     for (const asset of images) await cp(`content/${asset}`, join(stage, asset));
-    // Only the story hero needs the full cover. Menus, rows and previews share one smaller copy.
     await Promise.all(
-      eventIds.map((id) => {
-        const dir = join(stage, 'events', id);
-        return sharp(join(dir, 'cover.webp'))
-          .resize({ width: 720, height: 410, fit: 'outside', withoutEnlargement: true })
-          .webp({ quality: 87 })
-          .toFile(join(dir, 'thumb.webp'));
+      images.flatMap((asset) => {
+        const { reader, thumbnails } = eventImages.get(asset)!;
+        return [...reader, ...thumbnails]
+          .filter(({ path }) => path !== asset)
+          .map(({ path, width }) =>
+            sharp(join(stage, asset))
+              .resize({ width, withoutEnlargement: true })
+              .webp({ quality: 86 })
+              .toFile(join(stage, path)),
+          );
       }),
     );
     for (const [path, html] of files) {

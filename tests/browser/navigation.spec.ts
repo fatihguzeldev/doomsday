@@ -73,11 +73,11 @@ test('a delayed cover never replaces a newer page', async ({ page }) => {
   const blocked = new Promise<void>((resolve) => {
     release = resolve;
   });
-  await page.route('**/iron-man-2/cover.webp', async (route) => {
+  await page.route('**/iron-man-2/cover*.webp', async (route) => {
     await blocked;
     await route.continue();
   });
-  const request = page.waitForRequest('**/iron-man-2/cover.webp');
+  const request = page.waitForRequest('**/iron-man-2/cover*.webp');
   await page.locator('.next').click();
   const image = await request;
   expect(await page.locator('article').getAttribute('data-event')).toBe('iron-man');

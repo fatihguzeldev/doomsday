@@ -2,6 +2,7 @@ import type { Catalog, Entry } from '../content/catalog.js';
 import { chapters, type World, worlds } from '../content/events.js';
 import { brand, page } from './layout.js';
 import { icon } from './icons.js';
+import { srcset } from './images.js';
 import { escape as e } from '../text.js';
 
 const number = (value: number) => String(value + 1).padStart(2, '0');
@@ -39,7 +40,9 @@ export function cover({ ui, base, entries }: Catalog) {
 function row(model: Catalog, entry: Entry) {
   return `<li id="event-${entry.id}">
     <a href="${model.base}events/${entry.id}/" class="event" lang="${entry.lang}">
-      <img class="${entry.cover.fit ?? ''}" loading="lazy" decoding="async" src="/events/${entry.id}/thumb.webp" alt="">
+      <img class="${entry.cover.fit ?? ''}" loading="lazy" decoding="async" src="/events/${entry.id}/thumb.webp"
+        srcset="${srcset(`events/${entry.id}/cover.webp`, 'thumbnails')}"
+        sizes="(max-width: 680px) 38vw, clamp(146px, 17vw, 230px)" alt="">
       <span><small>${e(entry.period)}</small><strong>${e(entry.title)}</strong></span>
       ${icon('arrow')}
     </a>

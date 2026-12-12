@@ -24,7 +24,7 @@ export type Entry = Story &
   };
 export type Catalog = Locale & { entries: Map<string, Entry> };
 
-const events = loadEvents();
+export const events = loadEvents();
 export const locales = loadLocales(new Set(events.keys()));
 const guide = read<Record<string, { source: string; image: string }>>('content/guide/credits.json');
 

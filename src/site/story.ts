@@ -2,6 +2,7 @@ import type { Catalog, Entry } from '../content/catalog.js';
 import { worlds } from '../content/events.js';
 import { page } from './layout.js';
 import { icon } from './icons.js';
+import { srcset } from './images.js';
 import { escape as e, segments } from '../text.js';
 
 function paragraph(model: Catalog, entry: Entry, text: string) {
@@ -32,7 +33,8 @@ function turnPage({ ui, base, entries }: Catalog, id: string) {
     ${
       next
         ? `<a class="next" href="${base}events/${next.id}/">
-      <img src="/events/${next.id}/thumb.webp" alt="" loading="lazy">
+      <img src="/events/${next.id}/thumb.webp" srcset="${srcset(`events/${next.id}/cover.webp`, 'thumbnails')}"
+        sizes="(max-width: 760px) 28vw, 122px" alt="" loading="lazy" decoding="async">
       <span><small>${e(ui.next)}</small>${e(next.title)}</span> ${icon('next')}</a>`
         : `<a class="next" href="${e(ui.trailerUrl)}" target="_blank" rel="noopener noreferrer">${e(ui.trailer)} ${icon('external')}</a>`
     }
@@ -51,7 +53,8 @@ export function storyPage(model: Catalog, entry: Entry) {
     `
     <article lang="${entry.lang}" data-event="${id}" aria-label="${e(title)} (${e(ui.types[entry.type])})">
       <div class="still${entry.cover.fit ? ' poster' : ''}" style="--focal:${x}% ${y}%">
-        <img src="/events/${id}/cover.webp" alt="${e(entry.coverAlt)}" fetchpriority="high">
+        <img src="/events/${id}/cover.webp" srcset="${srcset(`events/${id}/cover.webp`, 'reader')}"
+          sizes="(max-width: 760px) max(100vw, min(55svh, 480px)), min(100vw, 1900px)" alt="${e(entry.coverAlt)}" fetchpriority="high">
       </div>
       <div class="column">
         <div class="byline">
@@ -71,7 +74,8 @@ export function storyPage(model: Catalog, entry: Entry) {
               return still
                 ? prose +
                     `<figure><img src="/events/${id}/${still.name}.webp" alt="${e(still.alt)}"
-              loading="lazy" width="${still.width}" height="${still.height}" style="--native-width:${still.width}px"></figure>`
+              srcset="${srcset(`events/${id}/${still.name}.webp`, 'reader')}" sizes="auto, min(100vw, 870px)"
+              loading="lazy" decoding="async" width="${still.width}" height="${still.height}" style="--native-width:${still.width}px"></figure>`
                 : prose;
             })
             .join('')}
