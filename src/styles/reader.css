@@ -1,4 +1,13 @@
 /* Reader */
+/* Match Source Serif 4's line breaks and baseline while it downloads. */
+@font-face {
+  font-family: 'Reader fallback';
+  src: local('Georgia');
+  size-adjust: 107.5%;
+  ascent-override: 97%;
+  descent-override: 32%;
+  line-gap-override: 0%;
+}
 .progress {
   position: absolute;
   inset: auto 0 0;
@@ -109,6 +118,7 @@
   margin-block: 42px 66px;
   font:
     400 clamp(19px, 1.5vw, 22px)/1.68 'Source Serif 4',
+    'Reader fallback',
     Georgia,
     serif;
   color: #dedfd9;
@@ -183,6 +193,7 @@
   margin: 16px 19px 5px;
   font:
     600 21px/1.18 'Source Serif 4',
+    'Reader fallback',
     Georgia,
     serif;
 }
