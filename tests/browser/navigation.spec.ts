@@ -2,6 +2,15 @@ import { expect, test, type Page } from '@playwright/test';
 
 const offset = (page: Page) => page.evaluate(() => scrollY);
 
+test('a missing reader cover falls back to the same story’s thumbnail', async ({ page }) => {
+  await page.route('**/iron-man/cover*.webp', (route) => route.abort());
+  await page.goto('/events/iron-man/');
+  const cover = page.locator('.still img');
+  await expect(cover).toHaveAttribute('src', '/events/iron-man/thumb.webp');
+  await cover.evaluate((img) => (img as HTMLImageElement).decode());
+  await expect(cover).not.toHaveAttribute('srcset');
+});
+
 test('turn the page and return to the same timeline row in one paint', async ({ page }) => {
   await page.goto('/tr/');
   const row = page.locator('#event-iron-man a');

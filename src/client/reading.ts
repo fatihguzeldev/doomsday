@@ -26,6 +26,14 @@ export function setupReading() {
   if (link) restore(link);
   const article = document.querySelector<HTMLElement>('article[data-event]');
   if (!article) return;
+  const cover = article.querySelector<HTMLImageElement>('.still img')!;
+  const useThumbnail = () => {
+    cover.src = `/events/${article.dataset.event}/thumb.webp`;
+    cover.removeAttribute('srcset');
+  };
+  if (cover.complete && !cover.naturalWidth) useThumbnail();
+  else if (!cover.complete) cover.addEventListener('error', useThumbnail, { once: true });
+
   const paragraphs = [...article.querySelectorAll('.prose p')];
   const meter = document.querySelector<HTMLElement>('.progress')!;
   let last = '';
