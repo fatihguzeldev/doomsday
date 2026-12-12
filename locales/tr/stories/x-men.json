@@ -43,8 +43,8 @@
   },
   "connections": {
     "first-class": {
-      "question": "Satranç masasında hangi tartışma sürüyor?",
-      "answer": "Charles ve Erik, insanların mutantları kabul edip etmeyeceğini yıllar önce satranç oynarken tartışmıştı. Erik’in plastik hücresinde yine satranç tahtasının başındalar. Tartışma da kaldığı yerden sürüyor."
+      "question": "Charles ile Erik hâlâ neyi tartışıyor?",
+      "answer": "Charles, insanların bir gün mutantları kabul edeceğine inanıyor. Erik ise onlara güvenmiyor. Yıllar önce Charles’ın evinde satranç oynarken başladıkları tartışma, şimdi Erik’in plastik hücresinde sürüyor."
     }
   }
 }

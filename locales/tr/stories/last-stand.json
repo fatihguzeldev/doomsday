@@ -49,8 +49,8 @@
   "connections": {
     "x2": {
       "topic": "Alkali Lake",
-      "question": "Gölün içinde parlayan kuş neydi?",
-      "answer": "Jean, uçak havalanana kadar sel sularını durdurmuştu. Gözden kaybolduğunda suyun altında ateşten bir kuş belirmişti. Scott aynı gölde Jean’i sağ buluyor. Ardından Jean’in diğer kişiliği Phoenix kontrolü ele alıyor."
+      "question": "Phoenix’in ilk işaretini nerede gördük?",
+      "answer": "Jean, uçağı kurtarmak için sel sularını durdurduktan sonra gözden kaybolmuştu. O sırada suyun altında ateşten bir kuş belirdi. Scott aynı gölde Jean’i sağ bulduğunda diğer kişiliği Phoenix ortaya çıkıyor."
     },
     "x-men": {
       "topic": "Rogue",
