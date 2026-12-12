@@ -5,6 +5,7 @@ export type SearchRecord = {
   world: string;
   summary: string;
   text: string;
+  connections?: Record<string, string>;
 };
 
 const normalize = (text: string) =>
@@ -16,19 +17,28 @@ const normalize = (text: string) =>
     .replace(/[^\p{L}\p{N}]+/gu, ' ')
     .trim();
 
+function words(text: string) {
+  const joined = text.replace(/([\p{L}\p{N}])['’.\p{Pd}](?=[\p{L}\p{N}])/gu, '$1');
+  return [...new Set(normalize(text + ' ' + joined).split(' '))];
+}
+
 export function indexSearch(records: SearchRecord[]) {
   return records.map((record) => {
     const title = normalize(record.title);
     const details = [record.title, record.period, record.world, record.summary, record.text].join(
       ' ',
     );
-    const joined = details.replace(/([\p{L}\p{N}])['’.\p{Pd}](?=[\p{L}\p{N}])/gu, '$1');
+    const story = words(details);
     return {
       record,
       title,
       compact: title.replaceAll(' ', ''),
       names: title.split(' '),
-      words: [...new Set(normalize(details + ' ' + joined).split(' '))],
+      words: story,
+      connections: Object.entries(record.connections ?? {}).map(([from, text]) => ({
+        from,
+        words: [...story, ...words(text)],
+      })),
     };
   });
 }
@@ -50,7 +60,7 @@ function oneEdit(left: string, right: string) {
 export function rankSearch(
   index: ReturnType<typeof indexSearch>,
   rawQuery: string,
-): SearchRecord[] {
+): (SearchRecord & { connection?: string })[] {
   const query = normalize(rawQuery);
   if (!query) return [];
   const compact = query.replaceAll(' ', '');
@@ -75,9 +85,16 @@ export function rankSearch(
     else if (entry.title.includes(query) || entry.compact.includes(compact) || matches(entry.names))
       score = 2;
     else if (matches(entry.names, true)) score = 3;
-    else if (matches(entry.words)) score = 4;
-    else if (matches(entry.words, true)) score = 5;
-    else return [];
+    else {
+      // Prefer the story itself. A detail unique to a connection should open that panel.
+      for (const fuzzy of [false, true]) {
+        score = fuzzy ? 5 : 4;
+        if (matches(entry.words, fuzzy)) return [{ record: entry.record, score }];
+        const pair = entry.connections.find((pair) => matches(pair.words, fuzzy));
+        if (pair) return [{ record: { ...entry.record, connection: pair.from }, score }];
+      }
+      return [];
+    }
     return [{ record: entry.record, score }];
   });
   return ranked.sort((left, right) => left.score - right.score).map((entry) => entry.record);

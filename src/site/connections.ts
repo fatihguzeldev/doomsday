@@ -29,10 +29,8 @@ export function connections({ entries, ui, code, base }: Catalog, entry: Entry) 
     : '';
   const panels = pairs.map(({ from, then, now, question, answer }, i) => {
     const earlier = entries.get(from)!;
-    const panel = multiple
-      ? `role="tabpanel" id="pair-${from}" aria-labelledby="topic-${from}"`
-      : '';
-    return `<div class="moment-pair" ${panel} ${i === 0 ? 'data-active' : ''}>
+    const panel = multiple ? `role="tabpanel" aria-labelledby="topic-${from}"` : '';
+    return `<div class="moment-pair" id="pair-${from}" ${panel} ${i === 0 ? 'data-active' : ''}>
       <div class="moment-frames">${still(then.image)}${still(now.image)}</div>
       <h3>${e(question)}</h3>
       <p>${e(answer)}</p>

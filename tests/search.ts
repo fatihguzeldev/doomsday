@@ -45,3 +45,15 @@ assert.deepEqual(ids(' … '), []);
 
 const japanese = indexSearch([fixture('loki', 'ロキ', 'ロキが多元宇宙を救う。')]);
 assert.equal(rankSearch(japanese, '多元宇宙')[0]?.id, 'loki');
+
+const withScenes = indexSearch([
+  {
+    ...fixture('endgame', 'Avengers: Endgame', 'Steve returned the stones'),
+    connections: { 'first-avenger': 'Steve and Peggy dance', 'iron-man': 'the engraved reactor' },
+  },
+]);
+assert.equal(rankSearch(withScenes, 'Endgame')[0]?.connection, undefined);
+assert.equal(rankSearch(withScenes, 'Steve')[0]?.connection, undefined);
+assert.equal(rankSearch(withScenes, 'Endgame engraved')[0]?.connection, 'iron-man');
+assert.equal(rankSearch(withScenes, 'Peggy')[0]?.connection, 'first-avenger');
+assert.deepEqual(rankSearch(withScenes, 'Peggy engraved'), []);

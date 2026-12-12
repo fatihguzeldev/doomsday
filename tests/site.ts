@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { locales } from '../src/content/catalog.js';
 import { renderSite } from '../src/site/render.js';
+import type { SearchRecord } from '../src/client/rank.js';
 import { escape, plainText, segments } from '../src/text.js';
 
 await test('inline links preserve the reading text, punctuation, and suffixes', () => {
@@ -107,18 +108,22 @@ await test('renders local timelines, stories, universe routes, search, and Turki
 
   for (const locale of locales) {
     const base = locale.base.slice(1);
-    const search: Record<string, string>[] = JSON.parse(file(base + 'search.json'));
+    const search: SearchRecord[] = JSON.parse(file(base + 'search.json'));
     assert.deepEqual(
       search.map((entry) => entry.id),
       eventIds,
     );
     // A relative caption still needs to match a calendar year in search.
     assert.match(search.find((entry) => entry.id === 'thor')!.text, /\b2010\b/);
-    for (const entry of search) {
+    for (const { connections, ...entry } of search) {
       assert.deepEqual(Object.keys(entry), ['id', 'title', 'period', 'world', 'summary', 'text']);
       assert.ok(Object.values(entry).every((value) => typeof value === 'string' && value.trim()));
       assert.doesNotMatch(entry.text, /\[\[|\]\]/);
       const html = file(`${base}events/${entry.id}/index.html`);
+      assert.ok(connections);
+      for (const [from, text] of Object.entries(connections)) {
+        assert.ok(text.trim() && html.includes(`id="pair-${from}"`), entry.id);
+      }
       const prose = html.split('<div class="prose">')[1].split('</div>')[0];
       assert.doesNotMatch(html, /class="sources"|<figcaption>|\[\[|\]\]/);
       assert.match(prose, /data-preview="\/guide\/[a-z0-9-]+\.webp"[^>]+data-note="[^"]+"/);

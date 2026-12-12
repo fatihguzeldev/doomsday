@@ -57,6 +57,10 @@
 /* Stack panels to reserve the space of the longest translation when switching topics. */
 .js .moment-pair {
   grid-area: 1 / 1;
+  scroll-margin-top: 54px;
+}
+.js .moment-pair[role='tabpanel'] {
+  scroll-margin-top: 112px;
 }
 .js .moment-pair:not([data-active]) {
   opacity: 0;

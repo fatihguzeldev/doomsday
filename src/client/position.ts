@@ -61,7 +61,7 @@ export function place(url: URL, restore: Position, smooth: boolean, offset?: num
   else scrollTo({ top: 0, behavior });
 
   // A later tab choice can hide the link recorded on the first visit.
-  const focus = row?.closest('.moment-pair:not([data-active])') ? selectedTopic() : row ?? target;
+  const focus = row?.closest('.moment-pair:not([data-active])') ? selectedTopic() : (row ?? target);
   const destination = focus?.matches('li') ? focus.querySelector('a') : focus;
   if (destination && !destination.matches('a, [tabindex]')) destination.tabIndex = -1;
   (destination ?? document.querySelector('main'))?.focus({ preventScroll: true });

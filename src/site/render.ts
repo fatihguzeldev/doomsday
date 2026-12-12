@@ -65,14 +65,15 @@ export function renderSite() {
         summary: entry.summary,
         text: [
           ...entry.story.map(plainText),
-          ...entry.connections.flatMap(({ topic, question, answer }) => [
-            topic ?? '',
-            question,
-            answer,
-          ]),
           ...Object.values(entry.notes).flatMap((n) => [n.name, n.text]),
           ...(entry.searchYears ?? []),
         ].join(' '),
+        connections: Object.fromEntries(
+          entry.connections.map(({ from, topic, question, answer }) => [
+            from,
+            [topic, question, answer].filter(Boolean).join(' '),
+          ]),
+        ),
       });
     }
     files.set(base + 'search.json', JSON.stringify(search));

@@ -8,9 +8,15 @@ function activate(selected: HTMLButtonElement) {
       .getElementById(tab.getAttribute('aria-controls')!)!
       .toggleAttribute('data-active', active);
   }
+  // Keep a shared or searched scene link on the visible topic without adding Back steps.
+  const hash = '#' + selected.getAttribute('aria-controls');
+  if (location.hash.startsWith('#pair-') && location.hash !== hash)
+    history.replaceState(history.state, '', hash);
 }
 
-export function restoreConnection(from: string) {
+export function restoreConnection(from?: string) {
+  if (!from && location.hash.startsWith('#pair-')) from = location.hash.slice(6);
+  if (!from) return;
   const selected = document.getElementById('topic-' + from);
   if (selected instanceof HTMLButtonElement) activate(selected);
 }

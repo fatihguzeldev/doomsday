@@ -5,6 +5,16 @@ const fields = ['id', 'title', 'period', 'world', 'summary', 'text'] as const;
 function validate(record: unknown): record is SearchRecord {
   if (!record || typeof record !== 'object') return false;
   const row = record as Partial<SearchRecord>;
+  if (
+    row.connections !== undefined &&
+    (!row.connections ||
+      typeof row.connections !== 'object' ||
+      Array.isArray(row.connections) ||
+      !Object.entries(row.connections).every(
+        ([from, text]) => /^[a-z0-9-]+$/.test(from) && typeof text === 'string',
+      ))
+  )
+    return false;
   return fields.every((field) => typeof row[field] === 'string') && /^[a-z0-9-]+$/.test(row.id!);
 }
 
@@ -44,10 +54,10 @@ export function setupSearch(): void {
     select(-1);
     if (!index) return;
     const matches = rankSearch(index, input.value);
-    options = matches.map(({ id, title, period, world }) => {
+    options = matches.map(({ id, title, period, world, connection }) => {
       const link = document.createElement('a');
       link.className = 'match';
-      link.href = `${base}events/${id}/`;
+      link.href = `${base}events/${id}/${connection ? '#pair-' + connection : ''}`;
       link.id = 'match-' + id;
       link.tabIndex = -1;
       link.setAttribute('role', 'option');

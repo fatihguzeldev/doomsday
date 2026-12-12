@@ -74,3 +74,22 @@ test('a single connection has a question and no link to the current story', asyn
   );
   await expect(section.getByRole('link')).toHaveAttribute('href', '/tr/events/infinity-war/#p-5');
 });
+
+test('a detail only in a secondary connection opens the right tab, even on reload', async ({
+  page,
+}) => {
+  await page.goto('/');
+  await page.locator('[data-search]').click();
+  await page.locator('#search input').fill('inscription');
+  const hit = page.locator('#match-endgame');
+  await expect(hit).toHaveAttribute('href', '/events/endgame/#pair-iron-man');
+  await hit.click();
+  await expect(page.getByRole('tab', { selected: true })).toHaveText('The arc reactor');
+  await expect(page.getByRole('tabpanel')).toBeInViewport();
+  await page.reload();
+  await expect(page.getByRole('tab', { selected: true })).toHaveText('The arc reactor');
+  await expect(page.getByRole('tabpanel')).toBeInViewport();
+  await expect(page.getByRole('tablist')).toBeInViewport();
+  await page.getByRole('tab', { name: 'Five hours' }).click();
+  await expect(page).toHaveURL('/events/endgame/#pair-ant-man-wasp');
+});

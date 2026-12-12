@@ -53,6 +53,10 @@ export function navigate(setup: () => void) {
   let rendered = location.pathname;
   let pending: AbortController | undefined;
   history.replaceState(active, '');
+  if (location.hash.startsWith('#pair-')) {
+    restoreConnection();
+    place(new URL(location.href), {}, false);
+  }
 
   async function visit(url: URL, restore?: Visit, language = false) {
     pending?.abort();
@@ -93,7 +97,7 @@ export function navigate(setup: () => void) {
         replacePage(incoming, page);
         rendered = url.pathname;
       }
-      if (connection) restoreConnection(connection);
+      restoreConnection(connection);
       const destination = language ? translatedPosition(translated) : (restore ?? origin ?? {});
       const smooth = !incoming && !restore && !language;
       place(url, destination, smooth, origin?.offset);
