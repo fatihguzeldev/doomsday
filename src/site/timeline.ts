@@ -24,6 +24,7 @@ export function cover({ ui, base, entries }: Catalog) {
           srcset="/art/doomsday-small.webp 1200w, /art/doomsday.webp 2198w"
           sizes="(max-width: 900px) 90vw, min(72vw, 108svh, 1200px)" fetchpriority="high">
       </h1>
+      <div class="hero-clock"></div>
       <a class="begin" href="${base}events/${entries.keys().next().value}/">${e(ui.start)} ${icon('next')}</a>
       <a class="resume" hidden>${e(ui.resume)} ${icon('next')} <strong></strong></a>
     </div>

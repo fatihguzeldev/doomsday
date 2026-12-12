@@ -29,7 +29,7 @@ export function missingPage({ code, base, ui }: Catalog) {
 </html>`;
 }
 
-function header({ base, code, ui }: Catalog, route: string) {
+function header({ base, code, ui, entries }: Catalog, route: string) {
   const sections = (Object.keys(worlds) as World[])
     .map((key) => {
       const { path, image } = worlds[key];
@@ -38,6 +38,7 @@ function header({ base, code, ui }: Catalog, route: string) {
     })
     .join('');
   return `<header class="mast">
+    <div class="countdown js-only" role="timer" data-film="${e(entries.get('doomsday')!.title)}" data-released="${e(ui.inTheaters)}"></div>
     <div class="shell topbar">
       <a class="brand" href="${base}" aria-label="${e(ui.home)}">
         <img src="/art/avengers.svg" alt="Avengers" style="width: auto; height: clamp(38px, calc(var(--bar) - 32px), 50px)">

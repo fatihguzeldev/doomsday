@@ -1,4 +1,5 @@
 import { syncAudio } from './audio.js';
+import { setupCountdown } from './countdown.js';
 import { navigate } from './navigation.js';
 import { hidePreview, setupPreviews } from './preview.js';
 import { setupReading } from './reading.js';
@@ -57,6 +58,7 @@ function copyLink(button: HTMLButtonElement) {
 let update: (remember?: boolean) => void;
 function setup() {
   hidePreview();
+  setupCountdown();
   setupSearch();
   setupPreviews();
   syncAudio();

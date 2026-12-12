@@ -80,6 +80,17 @@
   height: auto;
   clip-path: polygon(1.7% 0, 100% 0, 100% 100%, 0 100%);
 }
+@media (max-width: 1000px) {
+  .hero-clock {
+    display: grid;
+    place-items: center;
+    min-height: 26px;
+    margin-block-start: clamp(16px, 2.8svh, 26px);
+  }
+  .intro .begin {
+    margin-block-start: clamp(18px, 2.8svh, 28px);
+  }
+}
 .begin {
   display: inline-flex;
   align-items: center;

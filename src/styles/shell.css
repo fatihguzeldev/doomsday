@@ -19,6 +19,52 @@
 .mast:has(details[open])::before {
   opacity: 1;
 }
+.countdown {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  direction: ltr;
+  gap: 0.76em;
+  color: #b9f6c5;
+  text-shadow: 0 0 16px #82f49442;
+  font:
+    600 20px/1.2 Manrope,
+    sans-serif;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.06em;
+}
+.countdown span {
+  position: relative;
+  min-width: 1.5em;
+  text-align: center;
+}
+.countdown span + span::before {
+  content: ':';
+  position: absolute;
+  left: -0.38em;
+  transform: translateX(-50%);
+  color: var(--green);
+  opacity: 0.65;
+}
+.countdown.released {
+  direction: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  text-align: center;
+}
+.mast .countdown {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  max-width: 24%;
+}
+.mast:has(.progress) .countdown:not(.released) {
+  font-size: 17px;
+  color: var(--green);
+}
 .topbar,
 .main-nav,
 .tools,
