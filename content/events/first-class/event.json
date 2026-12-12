@@ -1,16 +1,10 @@
 {
   "type": "film",
-  "related": [
-    "x-men",
-    "days-of-future-past"
-  ],
+  "related": ["x-men", "days-of-future-past"],
   "cover": {
     "credit": "20th Century Fox",
     "url": "https://www.themoviedb.org/movie/49538-x-men-first-class/images/backdrops",
-    "focal": [
-      52,
-      12
-    ]
+    "focal": [52, 12]
   },
   "sources": [
     {

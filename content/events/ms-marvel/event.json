@@ -1,17 +1,10 @@
 {
   "type": "series",
-  "related": [
-    "the-marvels",
-    "hawkeye",
-    "doomsday"
-  ],
+  "related": ["the-marvels", "hawkeye", "doomsday"],
   "cover": {
     "credit": "Marvel / Disney+",
     "url": "https://press.disneyplus.com/disney-plus/ms-marvel/images",
-    "focal": [
-      66,
-      0
-    ]
+    "focal": [66, 0]
   },
   "sources": [
     {

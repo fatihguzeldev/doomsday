@@ -1,17 +1,10 @@
 {
   "type": "series",
-  "related": [
-    "far-from-home",
-    "the-marvels",
-    "captain-marvel"
-  ],
+  "related": ["far-from-home", "the-marvels", "captain-marvel"],
   "cover": {
     "credit": "Marvel / Disney+",
     "url": "https://press.disneyplus.com/disney-plus/secret-invasion/images",
-    "focal": [
-      56,
-      16
-    ]
+    "focal": [56, 16]
   },
   "sources": [
     {

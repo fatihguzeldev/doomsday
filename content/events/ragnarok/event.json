@@ -1,18 +1,11 @@
 {
   "type": "film",
   "searchYears": [2017, 2018],
-  "related": [
-    "dark-world",
-    "infinity-war",
-    "endgame"
-  ],
+  "related": ["dark-world", "infinity-war", "endgame"],
   "cover": {
     "credit": "Marvel Studios / Disney via TMDB",
     "url": "https://image.tmdb.org/t/p/original/jY0bDIfFAXzL7hiieqLtr2ec1Gs.jpg",
-    "focal": [
-      62,
-      31
-    ]
+    "focal": [62, 31]
   },
   "sources": [
     {

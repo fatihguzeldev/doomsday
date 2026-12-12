@@ -13,10 +13,7 @@
   ],
   "coverAlt": "Thanos, Wakanda’da mavi bir geçitten çıkıyor.",
   "sceneAlt": "Vormir’de Thanos ve Gamora’nın önüne çıkan Red Skull.",
-  "sourceLabels": [
-    "Marvel, Snap sahnesi",
-    "D23, Thanos’un zaferinin ardından"
-  ],
+  "sourceLabels": ["Marvel, Snap sahnesi", "D23, Thanos’un zaferinin ardından"],
   "notes": {
     "thanos": {
       "name": "Thanos",

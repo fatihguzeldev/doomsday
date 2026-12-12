@@ -1,17 +1,10 @@
 {
   "type": "film",
-  "related": [
-    "civil-war",
-    "endgame",
-    "hawkeye"
-  ],
+  "related": ["civil-war", "endgame", "hawkeye"],
   "cover": {
     "credit": "Marvel Studios / Disney",
     "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
-    "focal": [
-      50,
-      0
-    ]
+    "focal": [50, 0]
   },
   "sources": [
     {

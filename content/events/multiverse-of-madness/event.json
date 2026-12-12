@@ -1,17 +1,10 @@
 {
   "type": "film",
-  "related": [
-    "wandavision",
-    "agatha",
-    "visionquest"
-  ],
+  "related": ["wandavision", "agatha", "visionquest"],
   "cover": {
     "credit": "Marvel Studios / Disney",
     "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
-    "focal": [
-      60,
-      69
-    ]
+    "focal": [60, 69]
   },
   "sources": [
     {

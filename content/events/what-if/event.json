@@ -1,10 +1,6 @@
 {
   "type": "series",
-  "related": [
-    "age-of-ultron",
-    "loki-2",
-    "multiverse-of-madness"
-  ],
+  "related": ["age-of-ultron", "loki-2", "multiverse-of-madness"],
   "cover": {
     "credit": "Marvel Animation / Disney+",
     "url": "https://press.disneyplus.com/disney-plus/what-if/images"

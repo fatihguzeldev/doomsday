@@ -1,17 +1,10 @@
 {
   "type": "film",
-  "related": [
-    "endgame",
-    "no-way-home",
-    "visionquest"
-  ],
+  "related": ["endgame", "no-way-home", "visionquest"],
   "cover": {
     "credit": "Sony Pictures / Marvel Studios via TMDB",
     "url": "https://image.tmdb.org/t/p/original/3o4NzKxeGSSsrrHnwGKrd3qHK0V.jpg",
-    "focal": [
-      56,
-      18
-    ]
+    "focal": [56, 18]
   },
   "sources": [
     {

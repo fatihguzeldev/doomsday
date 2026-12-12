@@ -1,18 +1,11 @@
 {
   "type": "film",
   "searchYears": [2016],
-  "related": [
-    "age-of-ultron",
-    "black-widow",
-    "black-panther"
-  ],
+  "related": ["age-of-ultron", "black-widow", "black-panther"],
   "cover": {
     "credit": "Marvel Studios / Disney via TMDB",
     "url": "https://image.tmdb.org/t/p/original/cJGXeC2nPWBC2dZdA1i3MI5aRZC.jpg",
-    "focal": [
-      54,
-      10
-    ]
+    "focal": [54, 10]
   },
   "sources": [
     {

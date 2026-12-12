@@ -1,17 +1,10 @@
 {
   "type": "film",
-  "related": [
-    "ms-marvel",
-    "wandavision",
-    "hawkeye"
-  ],
+  "related": ["ms-marvel", "wandavision", "hawkeye"],
   "cover": {
     "credit": "Marvel Studios / Disney",
     "url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/8A0C5C4C708BF2491C10F5F79D2463EF534C03B580729BCAE242563D6785B205/compose?format=webp&width=2560",
-    "focal": [
-      50,
-      10
-    ]
+    "focal": [50, 10]
   },
   "sources": [
     {

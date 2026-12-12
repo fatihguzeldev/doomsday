@@ -1,17 +1,10 @@
 {
   "type": "film",
-  "related": [
-    "endgame",
-    "loki-2",
-    "the-marvels"
-  ],
+  "related": ["endgame", "loki-2", "the-marvels"],
   "cover": {
     "credit": "Marvel Studios / Disney via TMDB",
     "url": "https://image.tmdb.org/t/p/original/fShASrBd2nDdUOTdRSULba41d7p.jpg",
-    "focal": [
-      46,
-      3
-    ]
+    "focal": [46, 3]
   },
   "sources": [
     {

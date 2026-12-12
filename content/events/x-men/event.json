@@ -1,16 +1,10 @@
 {
   "type": "film",
-  "related": [
-    "first-class",
-    "x2"
-  ],
+  "related": ["first-class", "x2"],
   "cover": {
     "credit": "20th Century Fox",
     "url": "https://www.disneyplus.com/explore/articles/countdown-to-avengers-doomsday",
-    "focal": [
-      48,
-      2
-    ]
+    "focal": [48, 2]
   },
   "sources": [
     {

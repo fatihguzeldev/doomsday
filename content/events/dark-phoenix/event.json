@@ -1,16 +1,10 @@
 {
   "type": "film",
-  "related": [
-    "apocalypse",
-    "last-stand"
-  ],
+  "related": ["apocalypse", "last-stand"],
   "cover": {
     "credit": "20th Century Fox via TMDB",
     "url": "https://image.tmdb.org/t/p/original/oySIHaIC3p32cxZigAtCSRJ8xtj.jpg",
-    "focal": [
-      72,
-      15
-    ]
+    "focal": [72, 15]
   },
   "sources": [
     {

@@ -1,17 +1,10 @@
 {
   "type": "film",
-  "related": [
-    "iron-man-3",
-    "visionquest",
-    "doomsday"
-  ],
+  "related": ["iron-man-3", "visionquest", "doomsday"],
   "cover": {
     "credit": "Marvel Studios / Disney",
     "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
-    "focal": [
-      76,
-      45
-    ]
+    "focal": [76, 45]
   },
   "sources": [
     {

@@ -1,17 +1,10 @@
 {
   "type": "film",
-  "related": [
-    "first-class",
-    "apocalypse",
-    "dark-phoenix"
-  ],
+  "related": ["first-class", "apocalypse", "dark-phoenix"],
   "cover": {
     "credit": "Alan Markfield / 20th Century Fox",
     "url": "https://www.themoviedb.org/movie/127585-x-men-days-of-future-past/images/backdrops",
-    "focal": [
-      50,
-      36
-    ]
+    "focal": [50, 36]
   },
   "sources": [
     {

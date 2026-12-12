@@ -1,17 +1,10 @@
 {
   "type": "film",
-  "related": [
-    "thunderbolts",
-    "encore",
-    "doomsday"
-  ],
+  "related": ["thunderbolts", "encore", "doomsday"],
   "cover": {
     "credit": "Marvel Studios / Disney via TMDB",
     "url": "https://image.tmdb.org/t/p/original/ikEK7pO1RKf7rgTHT5uJwQNShKH.jpg",
-    "focal": [
-      50,
-      91
-    ]
+    "focal": [50, 91]
   },
   "sources": [
     {

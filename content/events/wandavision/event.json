@@ -1,17 +1,10 @@
 {
   "type": "series",
-  "related": [
-    "multiverse-of-madness",
-    "agatha",
-    "visionquest"
-  ],
+  "related": ["multiverse-of-madness", "agatha", "visionquest"],
   "cover": {
     "credit": "Marvel / Disney+",
     "url": "https://www.disneyplus.com/explore/articles/marvel-visionquest",
-    "focal": [
-      50,
-      4
-    ]
+    "focal": [50, 4]
   },
   "sources": [
     {

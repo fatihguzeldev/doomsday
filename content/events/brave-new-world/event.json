@@ -1,18 +1,11 @@
 {
   "type": "film",
   "searchYears": [2027],
-  "related": [
-    "falcon-winter-soldier",
-    "eternals",
-    "thunderbolts"
-  ],
+  "related": ["falcon-winter-soldier", "eternals", "thunderbolts"],
   "cover": {
     "credit": "Marvel Studios / Disney",
     "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
-    "focal": [
-      64,
-      0
-    ]
+    "focal": [64, 0]
   },
   "sources": [
     {

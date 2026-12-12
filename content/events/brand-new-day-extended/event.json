@@ -1,17 +1,10 @@
 {
   "type": "credits",
-  "related": [
-    "brand-new-day",
-    "multiverse-of-madness",
-    "encore"
-  ],
+  "related": ["brand-new-day", "multiverse-of-madness", "encore"],
   "cover": {
     "credit": "Sony Pictures / Marvel Studios via TMDB",
     "url": "https://image.tmdb.org/t/p/original/w9zQKE8gksbgcO1T3kmHF8zF5v0.jpg",
-    "focal": [
-      62,
-      22
-    ]
+    "focal": [62, 22]
   },
   "sources": [
     {

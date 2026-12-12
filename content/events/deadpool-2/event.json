@@ -1,16 +1,10 @@
 {
   "type": "film",
-  "related": [
-    "origins-wolverine",
-    "deadpool-wolverine"
-  ],
+  "related": ["origins-wolverine", "deadpool-wolverine"],
   "cover": {
     "credit": "20th Century Fox via TMDB",
     "url": "https://image.tmdb.org/t/p/original/y0GYq81TuwY0IFgopWvGOdANxOB.jpg",
-    "focal": [
-      63,
-      14
-    ]
+    "focal": [63, 14]
   },
   "sources": [
     {

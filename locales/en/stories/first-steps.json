@@ -13,10 +13,7 @@
   "coverAlt": "The Fantastic Four walk down a street lined with spectators.",
   "sceneAlt": "Shalla-Bal, the Silver Surfer, hovers in the haze above the street.",
   "extraAlt": "Franklin reaches under the visitor’s green hood. The man holds a silver mask in one hand.",
-  "sourceLabels": [
-    "First Steps press kit (Disney)",
-    "From First Steps to Doomsday (Marvel)"
-  ],
+  "sourceLabels": ["First Steps press kit (Disney)", "From First Steps to Doomsday (Marvel)"],
   "notes": {
     "ben-grimm": {
       "name": "Ben Grimm (The Thing)",

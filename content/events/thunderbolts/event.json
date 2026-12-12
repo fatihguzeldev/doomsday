@@ -1,18 +1,11 @@
 {
   "type": "film",
   "searchYears": [2027],
-  "related": [
-    "black-widow",
-    "brave-new-world",
-    "first-steps"
-  ],
+  "related": ["black-widow", "brave-new-world", "first-steps"],
   "cover": {
     "credit": "Marvel Studios / Disney via TMDB",
     "url": "https://image.tmdb.org/t/p/original/8xZNMlktwbic9X73oqyxaJa2mu8.jpg",
-    "focal": [
-      57,
-      13
-    ]
+    "focal": [57, 13]
   },
   "sources": [
     {

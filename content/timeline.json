@@ -13,14 +13,7 @@
         "thor",
         "avengers"
       ],
-      "fox": [
-        "first-class",
-        "origins-wolverine",
-        "x-men",
-        "x2",
-        "last-stand",
-        "the-wolverine"
-      ]
+      "fox": ["first-class", "origins-wolverine", "x-men", "x2", "last-stand", "the-wolverine"]
     }
   },
   {
@@ -40,27 +33,14 @@
         "homecoming",
         "doctor-strange"
       ],
-      "fox": [
-        "days-of-future-past",
-        "apocalypse",
-        "dark-phoenix"
-      ]
+      "fox": ["days-of-future-past", "apocalypse", "dark-phoenix"]
     }
   },
   {
     "id": "infinity-war",
     "tracks": {
-      "earth": [
-        "ragnarok",
-        "ant-man-wasp",
-        "infinity-war",
-        "endgame"
-      ],
-      "tva": [
-        "loki-1",
-        "loki-2",
-        "what-if"
-      ]
+      "earth": ["ragnarok", "ant-man-wasp", "infinity-war", "endgame"],
+      "tva": ["loki-1", "loki-2", "what-if"]
     }
   },
   {
@@ -86,38 +66,20 @@
         "the-marvels",
         "agatha"
       ],
-      "fox": [
-        "deadpool",
-        "deadpool-2",
-        "deadpool-wolverine",
-        "logan"
-      ]
+      "fox": ["deadpool", "deadpool-2", "deadpool-wolverine", "logan"]
     }
   },
   {
     "id": "new-avengers",
     "tracks": {
-      "earth": [
-        "brave-new-world",
-        "thunderbolts",
-        "wonder-man",
-        "brand-new-day",
-        "visionquest"
-      ]
+      "earth": ["brave-new-world", "thunderbolts", "wonder-man", "brand-new-day", "visionquest"]
     }
   },
   {
     "id": "doomsday",
     "tracks": {
-      "fantastic": [
-        "first-steps"
-      ],
-      "earth": [
-        "encore",
-        "brand-new-day-extended",
-        "visionquest-stinger",
-        "doomsday"
-      ]
+      "fantastic": ["first-steps"],
+      "earth": ["encore", "brand-new-day-extended", "visionquest-stinger", "doomsday"]
     }
   }
 ]

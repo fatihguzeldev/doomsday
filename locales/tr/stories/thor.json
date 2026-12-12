@@ -11,10 +11,7 @@
   ],
   "coverAlt": "Thor ve babası Odin, Asgard’da karşı karşıya.",
   "sceneAlt": "Jane Foster ile Thor, New Mexico’da ateşin başında konuşuyor.",
-  "sourceLabels": [
-    "D23, Loki’nin Asgard ve Dünya hikâyesi",
-    "D23, Tesseract jenerik bağlantısı"
-  ],
+  "sourceLabels": ["D23, Loki’nin Asgard ve Dünya hikâyesi", "D23, Tesseract jenerik bağlantısı"],
   "notes": {
     "thor": {
       "name": "Thor",

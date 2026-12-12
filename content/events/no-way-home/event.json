@@ -1,17 +1,10 @@
 {
   "type": "film",
-  "related": [
-    "far-from-home",
-    "multiverse-of-madness",
-    "brand-new-day"
-  ],
+  "related": ["far-from-home", "multiverse-of-madness", "brand-new-day"],
   "cover": {
     "credit": "Sony Pictures / Marvel Studios",
     "url": "https://www.themoviedb.org/movie/634649-spider-man-no-way-home/images/backdrops",
-    "focal": [
-      50,
-      43
-    ]
+    "focal": [50, 43]
   },
   "sources": [
     {

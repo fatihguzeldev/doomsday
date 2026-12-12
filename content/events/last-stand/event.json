@@ -1,16 +1,10 @@
 {
   "type": "film",
-  "related": [
-    "the-wolverine",
-    "days-of-future-past"
-  ],
+  "related": ["the-wolverine", "days-of-future-past"],
   "cover": {
     "credit": "20th Century Fox",
     "url": "https://www.themoviedb.org/movie/36668-x-men-the-last-stand/images/backdrops",
-    "focal": [
-      57,
-      10
-    ]
+    "focal": [57, 10]
   },
   "sources": [
     {

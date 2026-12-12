@@ -1,18 +1,11 @@
 {
   "type": "film",
   "searchYears": [2018],
-  "related": [
-    "ragnarok",
-    "ant-man-wasp",
-    "endgame"
-  ],
+  "related": ["ragnarok", "ant-man-wasp", "endgame"],
   "cover": {
     "credit": "Marvel Studios / Disney via TMDB",
     "url": "https://image.tmdb.org/t/p/original/nUALljYSLfe8Toze5d28Oty2g1M.jpg",
-    "focal": [
-      50,
-      0
-    ]
+    "focal": [50, 0]
   },
   "sources": [
     {

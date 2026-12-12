@@ -1,17 +1,10 @@
 {
   "type": "series",
-  "related": [
-    "endgame",
-    "loki-2",
-    "deadpool-wolverine"
-  ],
+  "related": ["endgame", "loki-2", "deadpool-wolverine"],
   "cover": {
     "credit": "Marvel / Disney+",
     "url": "https://press.disneyplus.com/disney-plus/loki/images",
-    "focal": [
-      89,
-      26
-    ]
+    "focal": [89, 26]
   },
   "sources": [
     {

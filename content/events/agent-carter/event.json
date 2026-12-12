@@ -1,17 +1,10 @@
 {
   "type": "short",
-  "related": [
-    "first-avenger",
-    "captain-marvel",
-    "endgame"
-  ],
+  "related": ["first-avenger", "captain-marvel", "endgame"],
   "cover": {
     "credit": "Marvel Studios / Disney via TMDB",
     "url": "https://image.tmdb.org/t/p/original/gpeWMh3rzbTn9auEZO6TLIzaMVl.jpg",
-    "focal": [
-      41,
-      15
-    ]
+    "focal": [41, 15]
   },
   "sources": [
     {

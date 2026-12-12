@@ -1,17 +1,10 @@
 {
   "type": "film",
-  "related": [
-    "no-way-home",
-    "wonder-man",
-    "brand-new-day-extended"
-  ],
+  "related": ["no-way-home", "wonder-man", "brand-new-day-extended"],
   "cover": {
     "credit": "Sony Pictures / Marvel Studios via TMDB",
     "url": "https://image.tmdb.org/t/p/original/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
-    "focal": [
-      46,
-      15
-    ]
+    "focal": [46, 15]
   },
   "sources": [
     {

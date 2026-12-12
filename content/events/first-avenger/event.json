@@ -1,18 +1,11 @@
 {
   "type": "film",
   "searchYears": [1945],
-  "related": [
-    "agent-carter",
-    "winter-soldier",
-    "endgame"
-  ],
+  "related": ["agent-carter", "winter-soldier", "endgame"],
   "cover": {
     "credit": "Marvel Studios / Disney",
     "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
-    "focal": [
-      50,
-      8
-    ]
+    "focal": [50, 8]
   },
   "sources": [
     {

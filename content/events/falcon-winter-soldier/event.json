@@ -1,18 +1,11 @@
 {
   "type": "series",
   "searchYears": [2024],
-  "related": [
-    "endgame",
-    "brave-new-world",
-    "thunderbolts"
-  ],
+  "related": ["endgame", "brave-new-world", "thunderbolts"],
   "cover": {
     "credit": "Marvel / Disney+",
     "url": "https://press.disneyplus.com/disney-plus/the-falcon-and-the-winter-soldier/images",
-    "focal": [
-      50,
-      0
-    ]
+    "focal": [50, 0]
   },
   "sources": [
     {

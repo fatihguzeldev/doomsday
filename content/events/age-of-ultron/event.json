@@ -1,17 +1,10 @@
 {
   "type": "film",
-  "related": [
-    "winter-soldier",
-    "civil-war",
-    "wandavision"
-  ],
+  "related": ["winter-soldier", "civil-war", "wandavision"],
   "cover": {
     "credit": "Marvel Studios / Disney via TMDB",
     "url": "https://image.tmdb.org/t/p/original/xnqust9Li4oxfhXD5kcPi3UC8i4.jpg",
-    "focal": [
-      52,
-      13
-    ]
+    "focal": [52, 13]
   },
   "sources": [
     {

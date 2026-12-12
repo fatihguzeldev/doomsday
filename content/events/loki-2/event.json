@@ -1,17 +1,10 @@
 {
   "type": "series",
-  "related": [
-    "loki-1",
-    "quantumania",
-    "encore"
-  ],
+  "related": ["loki-1", "quantumania", "encore"],
   "cover": {
     "credit": "Marvel Studios / Disney+",
     "url": "https://www.themoviedb.org/tv/84958-loki/images/backdrops",
-    "focal": [
-      50,
-      12
-    ]
+    "focal": [50, 12]
   },
   "sources": [
     {

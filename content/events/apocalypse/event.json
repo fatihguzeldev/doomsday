@@ -1,16 +1,10 @@
 {
   "type": "film",
-  "related": [
-    "days-of-future-past",
-    "dark-phoenix"
-  ],
+  "related": ["days-of-future-past", "dark-phoenix"],
   "cover": {
     "credit": "20th Century Fox",
     "url": "https://www.themoviedb.org/movie/246655-x-men-apocalypse/images/backdrops",
-    "focal": [
-      50,
-      40
-    ]
+    "focal": [50, 40]
   },
   "sources": [
     {

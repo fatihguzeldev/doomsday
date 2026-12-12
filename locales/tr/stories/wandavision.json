@@ -11,10 +11,7 @@
   ],
   "coverAlt": "Wanda ve Vision, siyah beyaz bir televizyon sahnesinde koltukta yan yana oturuyor.",
   "sceneAlt": "Wanda ile Vision, Westview’de bir salıncakta yan yana oturuyor.",
-  "sourceLabels": [
-    "WandaVision (Disney+)",
-    "VisionQuest ve Westview (Disney)"
-  ],
+  "sourceLabels": ["WandaVision (Disney+)", "VisionQuest ve Westview (Disney)"],
   "notes": {
     "vision": {
       "name": "Vision",

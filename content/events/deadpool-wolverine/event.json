@@ -1,17 +1,10 @@
 {
   "type": "film",
-  "related": [
-    "logan",
-    "loki-2",
-    "encore"
-  ],
+  "related": ["logan", "loki-2", "encore"],
   "cover": {
     "credit": "Marvel Studios / Disney",
     "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
-    "focal": [
-      51,
-      0
-    ]
+    "focal": [51, 0]
   },
   "sources": [
     {

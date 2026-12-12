@@ -1,16 +1,10 @@
 {
   "type": "film",
-  "related": [
-    "last-stand",
-    "days-of-future-past"
-  ],
+  "related": ["last-stand", "days-of-future-past"],
   "cover": {
     "credit": "20th Century Fox",
     "url": "https://www.themoviedb.org/movie/76170-the-wolverine/images/backdrops",
-    "focal": [
-      53,
-      13
-    ]
+    "focal": [53, 13]
   },
   "sources": [
     {

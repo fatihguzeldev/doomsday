@@ -1,16 +1,10 @@
 {
   "type": "film",
-  "related": [
-    "origins-wolverine",
-    "last-stand"
-  ],
+  "related": ["origins-wolverine", "last-stand"],
   "cover": {
     "credit": "20th Century Fox via TMDB",
     "url": "https://image.tmdb.org/t/p/original/2bd2YczRP9BynjIaPqSdnC3xE79.jpg",
-    "focal": [
-      51,
-      16
-    ]
+    "focal": [51, 16]
   },
   "sources": [
     {

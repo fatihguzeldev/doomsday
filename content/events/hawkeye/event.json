@@ -1,17 +1,10 @@
 {
   "type": "series",
-  "related": [
-    "black-widow",
-    "the-marvels",
-    "thunderbolts"
-  ],
+  "related": ["black-widow", "the-marvels", "thunderbolts"],
   "cover": {
     "credit": "Marvel / Disney+",
     "url": "https://press.disneyplus.com/disney-plus/hawkeye/images",
-    "focal": [
-      58,
-      23
-    ]
+    "focal": [58, 23]
   },
   "sources": [
     {

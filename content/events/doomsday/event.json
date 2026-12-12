@@ -1,17 +1,10 @@
 {
   "type": "preview",
-  "related": [
-    "encore",
-    "first-steps",
-    "brand-new-day-extended"
-  ],
+  "related": ["encore", "first-steps", "brand-new-day-extended"],
   "cover": {
     "credit": "Marvel Studios / Disney",
     "url": "https://thecinemagroup.co/news/2026/7/22-avengers-doomsday-faces-its-real-test-in-december",
-    "focal": [
-      50,
-      44
-    ]
+    "focal": [50, 44]
   },
   "sources": [
     {

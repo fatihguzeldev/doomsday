@@ -1,17 +1,10 @@
 {
   "type": "film",
-  "related": [
-    "ironheart",
-    "brave-new-world",
-    "doomsday"
-  ],
+  "related": ["ironheart", "brave-new-world", "doomsday"],
   "cover": {
     "credit": "Marvel Studios / Disney",
     "url": "https://movies.disney.com/black-panther-wakanda-forever",
-    "focal": [
-      50,
-      30
-    ]
+    "focal": [50, 30]
   },
   "sources": [
     {
