@@ -15,11 +15,9 @@
   },
   "sources": [
     {
-      "label": "Disney · Film ve görseller",
       "url": "https://movies.disney.com/thor-love-and-thunder"
     },
     {
-      "label": "Disney · Doomsday fragmanları",
       "url": "https://movies.disney.com/avengers-doomsday"
     }
   ]

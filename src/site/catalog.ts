@@ -12,7 +12,7 @@ type EventMeta = {
   type: keyof UI['types'];
   related: string[];
   cover: Credit & { focal?: [number, number]; fit?: 'contain' };
-  sources: { label: string; url: string }[];
+  sources: { url: string }[];
 };
 type Story = {
   title: string;
@@ -21,6 +21,7 @@ type Story = {
   story: string[];
   coverAlt: string;
   sceneAlt: string;
+  sourceLabels: string[];
 };
 export type Entry = Story & EventMeta & {
   id: string;
@@ -100,8 +101,12 @@ export function catalog(locale: Locale): Catalog {
         if (readFileSync(dir + 'cover.webp').equals(readFileSync(dir + 'scene.webp'))) {
           throw new Error(`Duplicate still: ${dir}`);
         }
+        if (!meta.cover.credit?.trim() || !scene.credit?.trim() || !meta.sources.length ||
+            copy.sourceLabels?.length !== meta.sources.length || copy.sourceLabels.some(label => !label.trim())) {
+          throw new Error(`Missing credit: ${dir}${lang}`);
+        }
         for (const source of [meta.cover, scene, ...meta.sources]) {
-          if (!('credit' in source ? source.credit : source.label) || new URL(source.url).protocol !== 'https:') {
+          if (new URL(source.url).protocol !== 'https:') {
             throw new Error(`Invalid credit: ${dir}`);
           }
         }

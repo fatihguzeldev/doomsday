@@ -19,11 +19,11 @@ function paragraph(model: Catalog, entry: Entry, text: string) {
   }).join('');
 }
 
-function sources({ui, code}: Catalog, entry: Entry) {
+function sources({ui}: Catalog, entry: Entry) {
   const link = (label: string, url: string) => `<a href="${e(url)}" target="_blank" rel="noopener noreferrer">${e(label)} ${icon('external')}</a>`;
   return `<details class="sources">
     <summary>${e(ui.sources)}${icon('down')}</summary>
-    ${entry.sources.map(({label,url}, i) => link(code === 'tr' ? label : `${i+1}. ${new URL(url).hostname.replace(/^www\./, '')}`, url)).join('')}
+    ${entry.sources.map(({url}, i) => link(entry.sourceLabels[i], url)).join('')}
     ${[entry.cover, entry.scene].map(({credit,url},i) => link(`${ui.filmStill} ${i+1} · ${credit}`, url)).join('')}
   </details>`;
 }
