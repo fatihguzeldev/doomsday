@@ -3,11 +3,18 @@
   "period": "TVA ve zaman dalları",
   "summary": "Loki, TVA’nın aynı koridoruna farklı yıllarda düşer. Her sıçrayışta duvarlardaki yüzler bile değişebilir.",
   "story": [
-    "[[@loki-tva|Loki]] TVA’nın koridorunda yürürken görüntüsü bir anda kayar. Aynı koridora başka bir zamanda düşer. Burada kapılardan kimin geçtiği ve duvarlarda kimin resminin asılı olduğu değişebilir. [[loki-1|Sylvie’nin kalede yaptığı seçimden]] sonra kurumun dışında da dallar çoğalıyordur.",
-    "[[@mobius|Mobius]] onu, kurumun makinelerini en iyi bilen O.B.’ye götürür. Zaman çizgilerini bir arada tutan [[@temporal-loom|Temporal Loom]] yeni dallara yetişemez. Çözüm ararken 1893 Chicago’sunda [[@victor-timely|Victor Timely]]’yi bulurlar. Victor bir fuarda kendi zaman düzeneğinin nasıl çalıştığını gösteriyordur. Onu TVA’ya götürürler.",
-    "Victor, dışarı çıkıp makineyi onarmaya çalıştığında bir anda ipliklerine ayrılır. Loki her seferinde biraz daha erken bir ana döner. O.B.’nin bildiklerini öğrenir, düzeneğin önündeki herkesin hareketlerini ezberler ve Victor’u sonunda zamanında karşıya ulaştırır. Makine bu kez de dalların ağırlığına dayanamaz.",
-    "Loki yeniden kaleye, Sylvie’nin He Who Remains’i öldürmesinden hemen öncesine gider. Adam, Loom’un nasıl çalıştığını anlatır. Yük fazla gelince Sacred Timeline dışındaki çizgileri siler. Loki yüzyıllarını bu makineyi onarmayı öğrenmeye vermiştir. Şimdi tamir etmeye çalıştığı şeyin kimi hayatta tutmak üzere kurulduğunu anlar.",
-    "Loki kapıyı açıp zaman çizgilerinin arasına tek başına çıkar. Makineyi parçaladıktan sonra kararan dalları toplar. Eline aldıkları yeniden yeşile döner. Onları zamanın sonuna kadar taşır ve büyüyüp birbirine dolanmalarını izler. TVA’da budama emirlerinin yerini tehditleri izleme işi alır. Bir evin önünde duran Mobius, orada yaşayabilecek olan kendisinin çocuklarına bakar. Zamanın sonunda Loki’nin elinde dallar vardır."
+    "[[@mobius|Mobius]] alarm verir. [[@loki-tva|Loki]] koridorda kaçarken bir anlığına sanki içinden çekilip çıkarılır. Kendini aynı yerde, yine Mobius’un karşısında bulur. Bu kez arkadaşı onu tanır.",
+    "Az önce konuştuğu Mobius geçmişte kalmıştır. Loki zamanda kayıyordur. İkisi asansörle TVA’nın en alt katlarına, tamirhaneye inerler. [[@ouroboros|O.B.]] kapıda onları sevinçle karşılar. Son ziyaretçisinin üzerinden dört yüz yıl geçmiştir.",
+    "Loki yeniden kaybolur. Bu kez tamirhanenin geçmişine düşer. O.B.’ye bir aygıttan söz eder. Yukarıda, Mobius’un yanında duran O.B. birdenbire yıllar önce Loki’yle böyle bir konuşma yaptığını hatırlar. İhtiyaçları olan aygıtı yapmıştır bile.",
+    "Mobius, Loki’yi şimdiki zamana çekmeyi başarır. Camın öbür tarafında bambaşka bir sorun vardır. [[loki-1|Kaledeki adam öldüğünden beri]] çoğalan zaman dalları, içinden geçtikleri [[@temporal-loom|Temporal Loom]]’a artık sığmaz. İçeriye girebilmek için makineyi kuran adamın kimliğine ihtiyaçları vardır.",
+    "1893’te Chicago’daki Dünya Fuarı’nda o yüzü bir sahnede bulurlar. Karşılarında kekeleye kekeleye icadını tanıtan [[@victor-timely|Victor Timely]] vardır. Loki’yle Mobius onu TVA’ya getirir. Güvenlik kapısı açılır.",
+    "Timely koruyucu giysisini giyer. Makineye doğru ilk adımını atar atmaz bedeni iplik iplik çözülür. Camın ardı beyaza keser.",
+    "Loki uyandığında herkes eski hayatına dönmüştür. Mobius’un adı Don’dır. İki oğlu vardır ve jet ski satar. Sylvie, Loki’ye o insanları neden yeniden bir araya getirmek istediğini sorar. Sonunda Loki, arkadaşlarını kaybetmekten korktuğunu söyler.",
+    "Dünya gözlerinin önünde çözülürken bu kez gideceği anı kendi seçer. Timely henüz kapıdan çıkmamıştır.",
+    "Bir daha dener. Sonra bir daha. O.B.’nin bildiği her şeyi öğrenmesi yüzyıllarını alır. Nihayet Timely köprüyü geçer, düzenek çalışır. Birkaç saniye sonra alarm yeniden çalar. Makinenin kapasitesini ne kadar artırırlarsa artırsınlar, dalların sayısı sonsuza kadar artacaktır.",
+    "Loki, Sylvie kılıcını saplamadan bir an önce kaleye döner. He Who Remains ona makinenin asıl işini anlatır. Aşırı yüklendiğinde Sacred Timeline’ı koruyup öteki bütün dalları siler. Onu bu şekilde tasarlamıştır.",
+    "Bu kez kapıdan Loki çıkar. Loom’u parçaladığında dallar kararmaya başlar. Bir tanesini avucuna alır. Dal yeniden yeşerir. Ötekileri de toplar, zamanın sonuna kadar taşır ve boş kalan tahta oturur.",
+    "TVA’da artık He Who Remains’in varyantlarını izlerler. Mobius izin alıp Don’ın evinin karşısına gider. Çocukların bahçede oynayışını bir süre seyretmek ister. Çok uzakta Loki’nin ellerinden uzanan dallar koca bir ağaç olmuştur."
   ],
   "coverAlt": "Loki, TVA’nın altın sarısı ışıklarla aydınlatılan asansöründe.",
   "sceneAlt": "Loki ile Mobius, 1893’e giderken dönemin şapkaları ve takımlarıyla görülüyor.",
@@ -30,7 +37,12 @@
     },
     "loki-tva": {
       "name": "Loki",
-      "text": "TVA içinde başka zamanlara kaymaya başlayan Loki, aynı ana geri dönebildiğinde arkadaşlarına yetişmek için bunu kullanır."
+      "text": "Sylvie’nin kaleden TVA’ya gönderdiği Loki. Arkadaşlarına anlatmak zorunda olduğu bir şey var. TVA’yı kuran adam artık hayatta değil."
+    },
+    "ouroboros": {
+      "name": "Ouroboros · O.B.",
+      "text": "TVA’nın bozulan cihazlarını yıllardır tek başına onarır. Ajanların yanında taşıdığı el kitabını da o yazmıştır."
     }
-  }
+  },
+  "extraAlt": "Loki, zaman dallarının yeşil ışığında tek başına."
 }
