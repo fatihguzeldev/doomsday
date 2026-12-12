@@ -18,7 +18,9 @@ function showPreview(ref: HTMLElement) {
   trigger = ref;
   const box = popup();
   const picture = document.createElement('img');
-  const caption = document.createElement('span');
+  const caption = document.createElement('strong');
+  const note = document.createElement('p');
+  note.textContent = ref.dataset.note!;
   const {preview, alt, caption: text} = ref.dataset;
   picture.src = preview!;
   picture.alt = alt ?? '';
@@ -29,25 +31,39 @@ function showPreview(ref: HTMLElement) {
     content.tabIndex = -1;
     caption.append(' →');
   }
-  content.append(picture, caption);
+  content.append(picture, caption, note);
+  box.lang = ref.closest('[lang]')!.getAttribute('lang')!;
   box.replaceChildren(content);
   box.hidden = false;
   ref.setAttribute('aria-describedby', 'preview');
 
   const rect = ref.getBoundingClientRect();
-  const height = box.offsetHeight;
-  const left = rect.left + (rect.width - box.offsetWidth) / 2;
-  const above = rect.top - height - 9;
-  const top = above >= 8 ? above : rect.bottom + 9;
-  box.style.left = Math.max(8, Math.min(left, innerWidth - box.offsetWidth - 8)) + 'px';
-  box.style.top = Math.max(8, Math.min(top, innerHeight - height - 8)) + 'px';
+  const column = ref.closest('.prose')!.getBoundingClientRect();
+  const gutter = column.right + 26;
+  const edge = 12;
+  const maxLeft = document.documentElement.clientWidth - box.offsetWidth - edge;
+  box.style.maxHeight = '';
+  if (gutter <= maxLeft) {
+    const top = rect.top - 72;
+    box.style.left = gutter + 'px';
+    box.style.top = Math.max(edge, Math.min(top, innerHeight - box.offsetHeight - edge)) + 'px';
+  } else {
+    // Keep the annotated line visible, even when the phone is in landscape.
+    const left = rect.left + (rect.width - box.offsetWidth) / 2;
+    const above = rect.top - 2 * edge;
+    const below = innerHeight - rect.bottom - 2 * edge;
+    const up = above >= box.offsetHeight || above > below;
+    box.style.maxHeight = Math.max(above, below) + 'px';
+    box.style.left = Math.max(edge, Math.min(left, maxLeft)) + 'px';
+    box.style.top = (up ? rect.top - box.offsetHeight - edge : rect.bottom + edge) + 'px';
+  }
 }
 
 export function setupPreviews() {
   const box = popup();
   const later = () => { clearTimeout(dismiss); dismiss = window.setTimeout(hidePreview, 180); };
   box.addEventListener('pointerenter', () => clearTimeout(dismiss));
-  box.addEventListener('pointerleave', later);
+  box.addEventListener('pointerleave', event => { if (event.pointerType === 'mouse') later(); });
 
   for (const ref of document.querySelectorAll<HTMLElement>('[data-preview]')) {
     ref.addEventListener('pointerenter', event => {
@@ -58,7 +74,7 @@ export function setupPreviews() {
     });
     ref.addEventListener('focus', () => {
       requestAnimationFrame(() => {
-        if (ref.matches(':focus-visible')) showPreview(ref);
+        if (ref.isConnected && ref.matches(':focus-visible')) showPreview(ref);
       });
     });
     ref.addEventListener('blur', later);
@@ -67,6 +83,7 @@ export function setupPreviews() {
       const link = !ref.classList.contains('photo');
       if (link && (!event.detail || trigger === ref || matchMedia('(hover:hover)').matches)) return;
       event.preventDefault();
+      if (trigger === ref && !event.detail) return;
       if (trigger === ref) hidePreview();
       else showPreview(ref);
     });

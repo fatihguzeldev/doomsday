@@ -425,7 +425,7 @@ footer a:hover, footer summary:hover { color: var(--white) }
 /* Reader */
 .still {
   position: relative;
-  height: clamp(375px, 56svh, 740px);
+  height: clamp(380px, 58svh, 790px);
   padding-top: 44px;
   z-index: -1;
   max-width: 1900px;
@@ -455,7 +455,7 @@ footer a:hover, footer summary:hover { color: var(--white) }
   padding: 8px 12px; background: #202625; border-radius: 7px; font-size: 13px;
 }
 .column h1 {
-  font: 750 clamp(40px,5.1vw,76px)/1.08 Manrope,sans-serif;
+  font: 760 clamp(40px,4.65vw,69px)/1.06 Manrope,sans-serif;
   letter-spacing: -.05em;
   text-wrap: balance;
   overflow-wrap: anywhere;
@@ -464,46 +464,64 @@ footer a:hover, footer summary:hover { color: var(--white) }
 .period { color: var(--gold); font-size: 15px; font-weight: 650 }
 .period span { margin-inline: 6px }
 .prose {
-  margin-block: 38px 46px;
-  font: 400 clamp(19px,1.55vw,22px)/1.72 'Source Serif 4', Georgia, serif;
-  color: #e0e1dc;
+  margin-block: 42px 66px;
+  font: 400 clamp(19px,1.5vw,22px)/1.68 'Source Serif 4', Georgia, serif;
+  color: #dedfd9;
   overflow-wrap: break-word;
 }
-.prose p + p { margin-top: 1.25em }
-.prose figure { margin: 40px max(-95px, (670px - 100vw + 2 * var(--pad)) / 2) }
-.prose img { aspect-ratio: 16 / 9; border-radius: 7px; max-height: 60svh; object-fit: contain; background: #030504 }
-.prose figcaption { color: var(--muted); font: 500 14px/1.55 Manrope,sans-serif; margin-top: 12px; text-align: center }
+.prose p { text-wrap: pretty }
+.prose p:first-child {
+  font-size: 1.13em;
+  line-height: 1.55;
+  color: var(--white);
+}
+.prose p + p { margin-top: 1.18em }
+.prose figure { margin: 46px max(-100px, (670px - 100vw + 2 * var(--pad)) / 2) }
+.prose img { height: auto; border-radius: 5px }
 .reference {
   text-decoration: underline;
-  text-decoration-color: color-mix(in srgb, currentColor, transparent 24%);
-  text-underline-offset: .18em;
+  text-decoration-color: color-mix(in srgb, currentColor, transparent 38%);
+  text-underline-offset: .2em;
   text-decoration-thickness: 1px;
   color: var(--green);
-  transition: color .22s;
+  transition: color .2s, text-decoration-color .2s;
 }
-.photo { color: #e9cc97; display: inline; text-decoration-style: dotted; text-align: left }
-.photo svg { width: .72em; height: .72em; vertical-align: baseline; margin-left: .18em }
-.reference:hover, .reference:focus-visible { color: white }
-.photo span { white-space: nowrap }
+.photo {
+  color: #efd4a8;
+  text-decoration-style: dotted;
+  cursor: help;
+}
+.reference:hover, .reference:focus-visible, .reference[aria-describedby] {
+  color: white;
+  text-decoration-color: var(--gold);
+}
 #preview {
   position: fixed;
   z-index: 11;
-  width: min(316px, 92vw);
-  border-radius: 12px;
-  animation: reveal .18s var(--ease);
-  font-size: 14px;
-  font-weight: 650;
+  width: min(326px, 100vw - 24px);
+  border-radius: 10px;
+  background: #111716;
+  animation: reveal .2s var(--ease);
+  max-height: calc(100dvh - 24px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
 }
-#preview img { aspect-ratio: 1.88; object-fit: cover; background: #17201f; max-height: 40svh }
-#preview span { display: flex; gap: 12px; justify-content: space-between; align-items: center; padding: 12px 16px }
+#preview img { aspect-ratio: 1.72; object-fit: cover; object-position: 50% 36%; background: #17201f; max-height: 28svh }
+#preview strong { display: block; margin: 16px 19px 5px; font: 600 21px/1.18 'Source Serif 4', Georgia, serif }
+#preview p { color: #cbd0c9; margin: 0 19px 18px; font-size: 14px; line-height: 1.55 }
 #preview a:hover { color: var(--green) }
-.sources { padding-block: 16px; border-block: 1px solid var(--line); font-size: 14px; color: var(--muted) }
-.sources summary { justify-content: space-between; color: var(--white); font-weight: 650 }
-.sources a { display: block; width: fit-content; margin-block: 12px; overflow-wrap: anywhere }
-.sources a:hover, .turn a:hover { color: var(--green) }
-.sources svg { width: 16px }
-.sources[open] summary svg { transform: rotate(180deg) }
-.turn { display: flex; gap: 26px; align-items: center; margin-top: 40px }
+@media (min-width: 1260px) and (max-width: 1410px) {
+  #preview { width: calc(50vw - 384px) }
+}
+@media (max-height: 590px) {
+  #preview { width: min(470px, 100vw - 24px) }
+  #preview img { float: left; width: 34%; max-height: none; aspect-ratio: 1.13; margin: 14px; border-radius: 5px }
+  #preview strong { font-size: 18px; margin-top: 12px }
+  #preview p { font-size: 13px; margin-bottom: 12px }
+}
+.turn a:hover { color: var(--green) }
+.turn { display: flex; gap: 26px; align-items: center; margin-top: 40px; border-top: 1px solid var(--line); padding-top: 34px }
 .turn a { display: flex; align-items: center; gap: 18px; font-weight: 680; line-height: 1.25 }
 .turn img { width: 122px; aspect-ratio: 1.7; border-radius: 6px; object-fit: cover }
 .turn .prev { color: var(--muted); font-size: 15px; gap: 9px }
@@ -515,8 +533,8 @@ footer a:hover, footer summary:hover { color: var(--white) }
   .column { margin-top: -100px }
   .column h1 { font-size: clamp(33px, 8vw, 48px) }
   .prose { margin-block: 30px }
-  .prose figure { margin: 28px 0 }
-  .prose figcaption { font-size: 13px; text-align: left }
+  .prose figure { margin: 34px calc(-1 * var(--pad)) }
+  .prose img { border-radius: 0 }
   .byline { gap: 10px; font-size: 13px }
   .period { font-size: 14px }
   .turn { flex-direction: column-reverse; align-items: stretch; gap: 30px }
