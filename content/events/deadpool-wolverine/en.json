@@ -4,7 +4,7 @@
   "summary": "The TVA says Wade can leave his world behind. He goes looking for a way to get out of the deal and keep his home.",
   "story": [
     "In 2018, [[@wade-wilson|Wade Wilson]] sits across a desk from Happy Hogan on Earth-616. [[deadpool-2|The device he got from Cable]] has taken him far enough for a job interview with the Avengers. It doesn’t go his way. Six years later, he’s selling used cars back in his world when the TVA comes knocking at his birthday party.",
-    "Paradox plays him a recording of Wolverine dying. Earth-10005 has begun to disintegrate now that the man the TVA calls its Anchor Being is dead. Paradox has a machine called the Time Ripper to speed things up. He’s saved Wade a place in another world. Wade takes his device and goes looking for a [[@logan|Wolverine]] who will help him instead.",
+    "Paradox plays him a recording of Wolverine dying. Earth-10005 has begun to disintegrate now that the man the TVA calls its Anchor Being is dead. Paradox has a machine called the Time Ripper to speed things up. He’s saved Wade a place in another world. Wade takes his device and goes looking for a [[@logan-variant|Wolverine]] who will help him instead.",
     "The Logan in the yellow suit has lost his own X-Men. Paradox sends them both to the Void, where [[@cassandra-nova|Cassandra Nova]] puts her fingers into people’s heads and finds what she wants inside. When they get away from her, a group that includes Gambit and [[@laura-void|Laura]] gives them a place to stay. By the fire, Laura knows the face sitting across from her. She gives this man room to be someone other than the Logan she remembers.",
     "Cassandra reaches the Time Ripper beneath a subway station in Wade’s world. Stopping the machine means closing a circuit that’s carrying more energy than one person can bear. Wade goes in. Logan follows and reaches for his hand. The current runs through both of them. The machine breaks apart.",
     "The TVA watches Earth-10005 start to recover. When Logan has nowhere he needs to go, Wade invites him to breakfast. Later, in a small apartment, there’s room for Laura at the table too."
@@ -19,10 +19,6 @@
       "name": "Wade Wilson",
       "text": "Wade can reach far enough outside his world to look for a job with the Avengers. When the TVA arrives, his friends are all in the room with him."
     },
-    "logan": {
-      "name": "Wolverine",
-      "text": "The man in the yellow suit comes from a different world, where he lost his X-Men. It’s a loss he brings with him when Wade asks for help."
-    },
     "cassandra-nova": {
       "name": "Cassandra Nova",
       "text": "A telepath who has made a place for herself in the Void. She can reach into someone else’s mind directly."
@@ -30,6 +26,10 @@
     "laura-void": {
       "name": "Laura Kinney",
       "text": "A young mutant the two meet in the Void. This Wolverine has a face Laura knows, but she gives him the chance to speak for himself."
+    },
+    "logan-variant": {
+      "name": "Wolverine",
+      "text": "The man in the yellow suit comes from a different world, where he lost his X-Men. It’s a loss he brings with him when Wade asks for help."
     }
   }
 }
