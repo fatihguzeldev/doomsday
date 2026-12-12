@@ -1,13 +1,12 @@
 {
   "title": "Ant-Man and the Wasp",
   "period": "2018",
-  "summary": "Scott Lang rüyasında küçük bir kızla saklambaç oynar. Rüyayı anlattığında Hope, o günü hatırlar.",
+  "summary": "Scott rüyasında küçük bir kızla saklambaç oynar. Hope, bu anının annesi Janet’e ait olduğunu fark eder.",
   "story": [
-    "Scott Lang, kızı Cassie için evin içinde karton kutulardan bir tünel kurar. Dışarıda oynayamazlar. Scott, [[civil-war|Leipzig’de Steve’e yardım ettiği]] için ev hapsindedir. Bir gece rüyasında küçük bir kızla saklambaç oynar. Bu kez karşısındaki kız Cassie değildir. Scott, yıllar önce kaybolan Janet’in gözünden bakmaktadır. Uyandığında Hank Pym’i arar.",
-    "[[@hope-van-dyne|Hope van Dyne]] o küçük kızın kendisi olduğunu anlar. Annesi [[@janet-van-dyne|Janet]]’le oynadığı bir oyunu Scott başka nasıl bilebilir? Hank’le Hope, Scott’ın [[ant-man|Quantum Realm’den dönerken]] Janet’le bir bağ kurmuş olabileceğini düşünür. Hope, Wasp kıyafetini giyip annesine ulaşmalarını sağlayacak tünelin son parçasını almaya gider. Tam o sırada duvarların içinden geçebilen maskeli biri ortaya çıkar ve Hank’in küçülttüğü laboratuvarı çalar.",
-    "Ghost adıyla tanınan [[@ava-starr|Ava Starr]] çocukken geçirdiği bir kazadan beri bedenini bir arada tutmakta zorlanır. Janet’in yıllar içinde biriktirdiği kuantum enerjisi Ava’yı kurtarabilir. Ama bu enerjiyi çekip almak Janet’i öldürebilir. Laboratuvarı geri aldıklarında Scott birden Hank’in elini tutar. Janet, Scott’ın ağzından konuşarak Hank’e kendisini nerede bulacağını söyler.",
-    "Hank, Quantum Realm’de otuz yıldır görmediği eşiyle buluşur. Döndüklerinde Janet, Ava’ya yaklaşır ve ellerini yüzüne koyar. Ava’nın titreyen görüntüsü sabitlenir. Ağrısı diner.",
-    "Scott, FBI ajanlarından önce eve yetişir. Ev hapsi sona erdiğinde Cassie’yle nihayet dışarı çıkabilir. Hope da onlara katılır. Scott arabayı içindekilerle birlikte küçültür. Karşılarındaki dizüstü bilgisayarın ekranı artık bir sinema perdesi kadar büyüktür."
+    "Scott Lang, [[civil-war|Leipzig’de Steve’e yardım ettiği]] için ev hapsindedir. Bir gece rüyasında küçük bir kızla saklambaç oynar. Scott rüyasını anlatınca [[@hope-van-dyne|Hope van Dyne]] bunun annesi [[@janet-van-dyne|Janet]]’le paylaştığı bir anı olduğunu fark eder.",
+    "Hope ve babası [[@hank-pym|Hank Pym]], Scott’ın [[ant-man|Quantum Realm’den dönerken]] Janet’le zihinsel bir bağ kurduğunu düşünür. Janet’e ulaşmak için bir tünel inşa ederler. Hope, Wasp kostümüyle son parçayı almaya gittiğinde Ghost lakaplı [[@ava-starr|Ava Starr]] Hank’in bavul boyutuna kadar küçülttüğü laboratuvarı çalar.",
+    "Ava’nın vücudu geçirdiği bir kaza yüzünden sürekli parçalanıp yeniden birleşir. Ona bakan fizikçi [[@bill-foster|Bill Foster]], Janet’in biriktirdiği kuantum enerjisiyle Ava’yı iyileştirebileceklerini düşünür. Ancak bu işlem Janet’i öldürebilir.",
+    "Ekip laboratuvarı geri alır. Janet, Scott aracılığıyla Hank’e koordinatlarını iletir. Hank tünelden geçip otuz yıl sonra eşine kavuşur. Döndüklerinde Janet enerjisinin bir kısmını Ava’ya aktararak durumunu geçici olarak düzeltir. Scott, FBI’dan önce eve yetişir ve ev hapsi sona erer."
   ],
   "coverAlt": "Scott Lang ve Hope van Dyne, laboratuvarda yan yana.",
   "sceneAlt": "Ava Starr, açık renkli Ghost zırhı, kapüşonu ve maskesiyle.",
@@ -18,15 +17,23 @@
   "notes": {
     "hope-van-dyne": {
       "name": "Hope van Dyne",
-      "text": "Hank ile Janet’in kızı. Babası annesini ararken ona yardım ediyor ve Wasp kıyafetini kullanmayı öğrenmiş."
+      "text": "Hank ve Janet’in kızı. Wasp kostümündeki kanatlar sayesinde küçülünce uçabiliyor."
     },
     "janet-van-dyne": {
       "name": "Janet van Dyne",
-      "text": "Hank’le yıllar önce bir füzeyi durdururken atomdan daha küçük boyuta inen ilk Wasp. Hope onu çocukluğundan beri görmüyor."
+      "text": "İlk Wasp. Bir görev sırasında atom altı boyuta kadar küçüldü ve Quantum Realm’de kayboldu."
+    },
+    "hank-pym": {
+      "name": "Hank Pym",
+      "text": "İlk Ant-Man. Scott’ın Almanya’da kostümü izinsiz kullanması yüzünden kızıyla birlikte FBI’dan saklanıyor."
     },
     "ava-starr": {
       "name": "Ava Starr",
-      "text": "Bir laboratuvar kazası vücudunu istikrarsız hâle getiriyor. Katı maddenin içinden geçebiliyor ama her dönüş acı veriyor."
+      "text": "Çocukken babasının laboratuvarındaki patlamadan sağ çıktı. Katı cisimlerin içinden geçebiliyor."
+    },
+    "bill-foster": {
+      "name": "Bill Foster",
+      "text": "Hank’in eski çalışma arkadaşı. Ava’nın vücudunu bir süreliğine dengede tutan bir oda tasarladı."
     }
   }
 }

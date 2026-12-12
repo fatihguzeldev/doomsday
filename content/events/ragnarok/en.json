@@ -1,13 +1,13 @@
 {
   "title": "Thor: Ragnarok",
   "period": "2017–2018",
-  "summary": "Thor follows a prophecy about the fall of Asgard, and a sister he never knew returns to claim the palace.",
+  "summary": "Thor finds Loki on the throne of Asgard in their father’s place. The brothers turn to Doctor Strange for help.",
   "story": [
-    "Hanging in chains in a cavern, Thor listens to Surtur describe how he will destroy Asgard. Thor breaks free, takes Surtur’s crown and brings it back to the vault. The man on the throne is [[@loki|Loki]], who has [[dark-world|been wearing Odin’s face]]. Thor gets him to give up the act. They find their father on the coast of Norway, looking out at the sea.",
-    "Before Odin dies, he tells them they have a sister. As he closes his eyes, [[@hela|Hela]] returns from the prison that has held her for years. She catches Mjölnir out of the air and crushes it. She casts the brothers out of the bridge and goes to Asgard. At the palace, she tears down a mural and uncovers the image beneath. She was beside Odin when he conquered other worlds.",
-    "Thor lands in a scrap heap on Sakaar. The warrior who sells him to the Grandmaster is [[@valkyrie|a Valkyrie]] of Asgard. In the arena, Thor’s opponent is [[age-of-ultron|the Hulk who disappeared after Sokovia]]. Thor calls out to his old friend, but the Hulk has spent years learning what the crowd wants. Once Thor gets through to him, he persuades Valkyrie to go back to Asgard too.",
-    "Hela reaches the bridge where people are trying to flee. At first, Thor fights like a man who has lost the weapon he needs. Remembering Odin by the sea, he calls up lightning of his own. Hela draws her strength from Asgard itself. While Thor gets his people onto a ship, Loki puts Surtur’s crown into the flame in the vault. On his way out, he notices [[avengers|the Tesseract]].",
-    "Surtur rises and takes Asgard and Hela down in flames. Aboard the ship, Thor sits among his people and sets a course for Earth. The brothers watch a much larger ship move across their window."
+    "Thor defeats [[@surtur|Surtur]], who claims he’ll destroy Asgard, and takes his crown to the palace vault. On the throne he finds [[@loki|Loki]] [[dark-world|disguised as Odin]]. With Doctor Strange’s help the brothers track their father to Norway.",
+    "Before dying, Odin tells them they have an older sister. His death frees [[@hela|Hela]], who shatters Thor’s hammer [[@mjolnir|Mjölnir]], knocks her brothers out of the [[@bifrost|Bifröst]] and claims Asgard’s throne.",
+    "Thor and Loki land on Sakaar. An Asgardian warrior called [[@valkyrie|Valkyrie]] sells Thor to the planet’s ruler, the Grandmaster. In the arena, Thor fights [[age-of-ultron|Hulk, missing since Sokovia]]. Hulk turns back into Bruce Banner for the first time in two years. Bruce and Valkyrie join Thor on the trip back to Asgard.",
+    "Thor learns to summon lightning without his hammer. Hela draws her strength from Asgard itself, so Thor focuses on getting the people out. [[@heimdall|Heimdall]] leads them to a ship Loki brings from Sakaar.",
+    "In the vault, Loki spots the [[avengers|Tesseract]]. He sets Surtur’s crown in the Eternal Flame to trigger Ragnarök. Surtur destroys Asgard with Hela still on it. Thor sets course for Earth, but a much larger ship blocks their path."
   ],
   "coverAlt": "Hela in Thor: Ragnarok.",
   "sceneAlt": "Thor and the armored Hulk leap at each other in the Sakaar arena.",
@@ -16,17 +16,33 @@
     "D23 · The refugee ship and Thanos"
   ],
   "notes": {
+    "surtur": {
+      "name": "Surtur",
+      "text": "The fire giant of Muspelheim. Prophecy says reuniting his crown with the Eternal Flame will bring about Ragnarök, the destruction of Asgard."
+    },
     "loki": {
       "name": "Loki",
-      "text": "Thor’s brother has taken the throne in Odin’s guise. Thor needs him to say where their father is."
+      "text": "Thor’s brother. He faked his death, left Odin on Earth and took his place on the throne."
     },
     "hela": {
       "name": "Hela",
-      "text": "Odin’s first child has spent years imprisoned away from Asgard. Her father’s death ends her confinement."
+      "text": "Odin’s firstborn and the goddess of death. She once commanded her father’s armies."
+    },
+    "mjolnir": {
+      "name": "Mjölnir",
+      "text": "Odin enchanted the hammer so that only those deemed worthy could lift it."
     },
     "valkyrie": {
       "name": "Valkyrie",
-      "text": "A warrior who finds fighters for the Grandmaster’s arena on Sakaar. Thor recognizes a sign from her past."
+      "text": "A survivor of the Valkyries Odin sent to stop Hela. She now works as a bounty hunter on Sakaar."
+    },
+    "heimdall": {
+      "name": "Heimdall",
+      "text": "Guardian of the Bifröst, the bridge between realms. He can see and hear people across vast distances."
+    },
+    "bifrost": {
+      "name": "Bifröst",
+      "text": "A bridge that lets Asgardians travel to other realms, including Earth."
     }
   }
 }

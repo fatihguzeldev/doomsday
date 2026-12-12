@@ -1,13 +1,13 @@
 {
   "title": "Thor: Ragnarok",
   "period": "2017–2018",
-  "summary": "Thor, Asgard’ın sonuna dair bir kehanetin izini sürerken yıllardır saklı kalan bir aile üyesi saraya döner.",
+  "summary": "Thor, Asgard tahtında babasının yerine Loki’yi bulur. İki kardeş Doctor Strange’den yardım ister.",
   "story": [
-    "Thor, zincirle asıldığı mağarada Surtur’un Asgard’ı nasıl yok edeceğini dinler. Kurtulunca Surtur’un tacını alıp sarayın hazinesine götürür. Tahttaki Odin ise [[dark-world|çoktan onun yüzüne bürünen]] [[@loki|Loki]]’dir. Thor onu yerinden kaldırır. İkisi babalarını Norveç’te, denizin kıyısında bulur.",
-    "Odin ölmeden önce onlara bir kız kardeşleri olduğunu söyler. Gözlerini kapayınca yıllardır hapiste tuttuğu [[@hela|Hela]] ortaya çıkar. Thor çekicini fırlatır. Hela Mjölnir’i havada tutup elinde parçalar. İki kardeşi köprüden dışarı savurup Asgard’a döner. Sarayda zaferleri resmeden duvarın altındaki eski resimleri açığa çıkarır. Bir zamanlar Odin’in yanında başka dünyaları ele geçiren kişi kendisidir.",
-    "Thor, Sakaar’da bir hurdalığa düşer. Onu Grandmaster’a satan [[@valkyrie|Valkyrie]], Asgard’ın eski savaşçılarındandır. Arenada Thor’un karşısına, [[age-of-ultron|Sokovia’dan sonra kaybolan Hulk]] çıkar. Thor eski arkadaşını görünce ona seslenir. Hulk ise yıllardır buradaki seyircilerin ne istediğini bilir. Thor onunla yeniden konuşmanın yolunu bulduğunda Valkyrie’yi de Asgard’a dönmeye ikna eder.",
-    "Hela halkın kaçtığı köprüye ulaşırken Thor, bir süre çekicinin yokluğuna alışmaya çalışır. Odin’le deniz kıyısındaki konuşmasını hatırlayınca şimşeği kendi bedeninden çağırır. Yine de Hela’yı bulunduğu yerde yenemeyeceğini anlar. Onu besleyen Asgard’dır. Thor halkı gemiye bindirmeye uğraşırken Loki, Surtur’un tacını hazinedeki ateşe bırakır. Çıkarken gözü [[avengers|Tesseract]]’a takılır.",
-    "Surtur ayağa kalkar ve Hela’yla birlikte Asgard’ı ateşin içinde bırakır. Uzaktaki gemide Thor halkının arasına oturur. Rotayı Dünya’ya çevirirler. Thor’la Loki konuşurken penceredeki yıldızlar birer birer kaybolur. Önlerini kesen gemi, onlarınkinin kat kat büyüklüğündedir."
+    "Thor, Asgard’ı yok edeceğini söyleyen [[@surtur|Surtur]]’u yenip tacını sarayın hazinesine götürür. Tahtta [[dark-world|Odin’in kılığına girmiş]] [[@loki|Loki]] oturur. İki kardeş Doctor Strange’in yardımıyla babalarını Norveç’te bulur.",
+    "Odin ölmeden önce onlara Hela adında bir ablaları olduğunu anlatır. Odin’in ölümüyle serbest kalan [[@hela|Hela]], Thor’un çekici [[@mjolnir|Mjölnir]]’i parçalar. Kardeşlerini [[@bifrost|Bifröst]]’ten aşağı atıp Asgard’a döner ve tahtı ele geçirir.",
+    "Thor ve Loki, Sakaar’a düşer. Asgardlı bir savaşçı olan [[@valkyrie|Valkyrie]], Thor’u gezegenin yöneticisi Grandmaster’a satar. Thor arenada [[age-of-ultron|Sokovia’dan sonra kaybolan Hulk]]’la dövüşür. Hulk iki yıl sonra ilk kez Bruce Banner’a dönüşür. Bruce ve Valkyrie, Thor’la Asgard’a döner.",
+    "Thor, çekici olmadan da yıldırım çağırabildiğini keşfeder. Hela ise gücünü Asgard’dan aldığı için Thor önce halkı tahliye etmeye karar verir. [[@heimdall|Heimdall]] halkı Loki’nin getirdiği gemiye götürür.",
+    "Loki, hazinedeki [[avengers|Tesseract]]’ı fark eder. Surtur’un tacını Ebedi Alev’e koyarak Ragnarök’ü başlatır. Surtur, Hela’yla birlikte Asgard’ı yok eder. Thor, Asgardlılarla birlikte Dünya’ya doğru yola çıkar. Yolda önlerini dev bir gemi keser."
   ],
   "coverAlt": "Hela, Thor: Ragnarok’tan bir sahnede.",
   "sceneAlt": "Thor ile zırhlı Hulk, Sakaar arenasında havada karşı karşıya geliyor.",
@@ -16,17 +16,33 @@
     "D23, sığınmacı gemisi ve Thanos"
   ],
   "notes": {
+    "surtur": {
+      "name": "Surtur",
+      "text": "Muspelheim’ın ateş devi. Kehanete göre tacı Ebedi Alev’le birleştiğinde Asgard’ın sonunu getiren Ragnarök başlayacak."
+    },
     "loki": {
       "name": "Loki",
-      "text": "Thor’un kardeşi, Asgard’da Odin’in görünümüne bürünerek tahta oturuyor. Gerçek Odin’in nerede olduğunu Thor’a söylemesi gerekiyor."
+      "text": "Thor’un kardeşi. Kendi ölümünü sahneledikten sonra Odin’i Dünya’ya bırakıp onun yerine tahta geçti."
     },
     "hela": {
       "name": "Hela",
-      "text": "Odin’in ilk çocuğu, yıllardır ondan ve Asgard’dan uzak tutuluyor. Babasının ölümüyle hapsi sona eriyor."
+      "text": "Odin’in ilk çocuğu ve ölüm tanrıçası. Bir zamanlar babasının ordularını yönetti."
+    },
+    "mjolnir": {
+      "name": "Mjölnir",
+      "text": "Odin’in büyüsü sayesinde yalnızca layık olanların kaldırabildiği çekiç."
     },
     "valkyrie": {
       "name": "Valkyrie",
-      "text": "Sakaar’da Grandmaster için arenaya dövüşçü bulan bir savaşçı. Thor, geçmişinden bir işareti tanıyor."
+      "text": "Odin’in Hela’yı durdurmak için gönderdiği Valkyrie birliğinden sağ kurtuldu. Sakaar’da ödül avcılığı yapıyor."
+    },
+    "heimdall": {
+      "name": "Heimdall",
+      "text": "Diyarlar arasında geçiş sağlayan Bifröst’ün bekçisi. Çok uzaklardaki insanları bile görüp duyabiliyor."
+    },
+    "bifrost": {
+      "name": "Bifröst",
+      "text": "Asgard’dan diğer diyarlara yolculuk etmeyi sağlayan köprü. Asgardlılar bu yolla Dünya’ya da ulaşabiliyor."
     }
   }
 }

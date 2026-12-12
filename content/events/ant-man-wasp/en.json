@@ -1,13 +1,12 @@
 {
   "title": "Ant-Man and the Wasp",
   "period": "2018",
-  "summary": "Scott Lang dreams he’s playing hide-and-seek with a little girl. When he tells Hope about it, she remembers the day.",
+  "summary": "Scott dreams he’s playing hide-and-seek with a little girl. Hope realizes the memory belongs to her mother, Janet.",
   "story": [
-    "Scott Lang builds a tunnel out of cardboard boxes for his daughter Cassie. They have to play indoors. He’s under house arrest for [[civil-war|helping Steve in Leipzig]]. One night he dreams he’s playing hide-and-seek with a little girl. She isn’t Cassie. He’s seeing her through the eyes of Janet, a woman who disappeared years ago. When he wakes up, he calls Hank Pym.",
-    "[[@hope-van-dyne|Hope van Dyne]] recognizes herself in the little girl. How else could Scott know about a game she played with her mother, [[@janet-van-dyne|Janet]]? Hope and Hank think Scott may have made contact with Janet [[ant-man|on his way back from the Quantum Realm]]. Hope puts on the Wasp suit to collect the last part for the tunnel they’re building to reach her. A masked stranger who can walk through walls steals Hank’s shrunken lab.",
-    "Behind the mask is [[@ava-starr|Ava Starr]], known as Ghost. Since an accident in childhood, she’s been struggling to hold her body together. The quantum energy Janet has absorbed over the years could save Ava, but extracting it could kill Janet. Back in the lab, Scott suddenly addresses Hank the way his wife used to. Janet is speaking through Scott. She tells Hank exactly where to find her.",
-    "In the Quantum Realm, Hank comes face to face with his wife for the first time in thirty years. When they return, Janet approaches Ava and cups her face in her hands. Ava’s flickering body steadies. The pain subsides.",
-    "Scott beats the FBI agents home. Once the ankle monitor comes off, he and Cassie can finally go out. Hope joins them for a drive-in movie. The three of them sit in a shrunken car, watching a film on a laptop."
+    "Scott Lang is under house arrest for [[civil-war|helping Steve in Leipzig]]. One night he dreams he’s playing hide-and-seek with a little girl. [[@hope-van-dyne|Hope van Dyne]] recognizes a game she used to play with her mother [[@janet-van-dyne|Janet]].",
+    "Hope and her father [[@hank-pym|Hank Pym]] suspect Scott formed a mental link with Janet [[ant-man|on his way out of the Quantum Realm]]. They build a tunnel to reach her. While Hope is collecting the last component as the Wasp, [[@ava-starr|Ava Starr]], also known as Ghost, steals the lab, which Hank has shrunk to the size of a suitcase.",
+    "An accident left Ava’s body constantly breaking apart and reassembling. [[@bill-foster|Bill Foster]], the physicist who took her in, thinks the quantum energy Janet has absorbed could heal Ava. Extracting it could kill Janet.",
+    "The team recovers the lab. Janet speaks through Scott to give Hank her coordinates. He travels through the tunnel and finds his wife after thirty years apart. On their return, Janet transfers some of her energy to Ava, temporarily stabilizing her. Scott makes it home before the FBI arrives to end his house arrest."
   ],
   "coverAlt": "Scott Lang and Hope van Dyne stand together in a lab.",
   "sceneAlt": "Ava Starr wears Ghost’s pale hooded armor and mask.",
@@ -18,15 +17,23 @@
   "notes": {
     "hope-van-dyne": {
       "name": "Hope van Dyne",
-      "text": "Hank and Janet’s daughter helps her father look for her mother and has learned to use the Wasp suit."
+      "text": "Hank and Janet’s daughter. The wings on her Wasp suit let her fly when she shrinks."
     },
     "janet-van-dyne": {
       "name": "Janet van Dyne",
-      "text": "The first Wasp shrank below the size of an atom to stop a missile. Hope hasn’t seen her mother since she was a child."
+      "text": "The original Wasp. She shrank to a subatomic size during a mission and disappeared into the Quantum Realm."
+    },
+    "hank-pym": {
+      "name": "Hank Pym",
+      "text": "The original Ant-Man. He and Hope have been hiding from the FBI since Scott used the suit in Germany without permission."
     },
     "ava-starr": {
       "name": "Ava Starr",
-      "text": "A laboratory accident left her body unstable. She can pass through solid objects, and every time it happens it hurts."
+      "text": "She survived an explosion in her father’s lab as a child. She can pass through solid objects."
+    },
+    "bill-foster": {
+      "name": "Bill Foster",
+      "text": "A former colleague of Hank’s. He built a chamber that can temporarily stabilize Ava’s body."
     }
   }
 }

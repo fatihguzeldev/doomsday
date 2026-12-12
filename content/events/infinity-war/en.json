@@ -1,17 +1,15 @@
 {
   "title": "Avengers: Infinity War",
   "period": "2018, the Snap",
-  "summary": "Thanos boards the Asgardian refugees’ ship and knows exactly what Loki is willing to give up for his brother.",
+  "summary": "Thanos sets out to collect all six Infinity Stones and wipe out half the life in the universe. Two of the stones are on Earth.",
   "story": [
-    "[[ragnarok|The Asgardian refugees’ ship]] lies in ruins. [[@thanos|Thanos]] presses the purple Stone in his gauntlet against Thor’s temple. The Tesseract appears in Loki’s hand. He offers it in exchange for his brother’s life. Thanos crushes it and sets the Space Stone beside [[guardians-1|the Power Stone]] he took from Xandar. Loki makes one last attempt on Thanos’s life. Thanos kills him in front of Thor.",
-    "Heimdall sends the Hulk to Earth just in time. He crashes through the roof of Strange’s Sanctum. Back in human form, Bruce Banner delivers a warning. With all six Stones, Thanos could wipe out half of all life in the universe with a snap of his fingers. Strange, Tony and Peter Parker head into space while Steve’s team finds Wanda and Vision. The Guardians rescue Thor from the wreckage and split up. On Nidavellir, Groot gives up an arm to make a handle for Thor’s new axe, Stormbreaker. On Knowhere, [[@gamora|Gamora]] realizes Thanos already has the Reality Stone.",
-    "Thanos takes Gamora to Vormir. When he learns that the Soul Stone requires the life of someone he loves, Gamora smiles. She doesn’t think he can love anyone. Then he starts crying. She realizes what the cliff means for her, and he throws her over it.",
-    "On Titan, Strange sees millions of futures and says they win in just one. Quill strikes Thanos as soon as he learns what happened to Gamora. The others nearly have [[@infinity-gauntlet|the gauntlet]] over his fingers when he breaks free. Tony goes down, and Strange offers the Time Stone in exchange for his life.",
-    "In Wakanda, Shuri tries to remove the Mind Stone from Vision. When Thanos arrives, Wanda destroys it at Vision’s request. Thanos turns back time. Vision is alive for a moment before Thanos pulls the Stone from his head. Thor arrives with his new axe and buries it in Thanos’s chest. The gauntlet is still on his hand. He snaps his fingers.",
-    "Bucky turns to dust as he walks toward Steve. On Titan, Peter clings to Tony. A few seconds later, Tony’s arms are empty.",
-    "On a rooftop in San Francisco, Hank, Hope and Janet stand beside the tunnel they’ve built in the back of a van. Scott has gone into the Quantum Realm to collect energy for [[ant-man-wasp|Ava]]. Just as he’s about to come back, the countdown in his earpiece cuts out. Dust drifts across the rooftop where the three of them stood. Scott waits for an answer.",
-    "A car hits the vehicle Nick Fury and Maria Hill are riding in. No one is behind the wheel. Fury watches Hill turn to dust. Just before he turns to dust himself, Fury sends a message on [[captain-marvel|the pager Carol gave him years ago]]. The pager hits the ground. A star appears on the screen.",
-    "Far away, Thanos sits on his doorstep and watches the sun rise."
+    "After taking the [[guardians-1|Power Stone]] from Xandar, [[@thanos|Thanos]] attacks [[ragnarok|the Asgardian refugee ship]]. Loki gives up the Tesseract to save Thor. Thanos adds the Space Stone inside it to his [[@infinity-gauntlet|Infinity Gauntlet]]. Heimdall sends Hulk to Earth. Thanos kills Heimdall, then Loki when he tries to stab him.",
+    "Hulk turns back into Bruce Banner and warns Doctor Strange. When Thanos’s forces abduct Strange for the Time Stone, Tony and Peter Parker board their ship. The Guardians rescue Thor, who travels to Nidavellir with Rocket and Groot to forge a new axe, [[@stormbreaker|Stormbreaker]].",
+    "On Knowhere, Thanos takes the Reality Stone, also known as the Aether, and captures his daughter [[@gamora|Gamora]]. To save her sister Nebula, Gamora leads him to Vormir. The stone’s keeper, the [[@johann-schmidt|Red Skull]], tells Thanos he must sacrifice someone he loves for the Soul Stone. Thanos throws Gamora off a cliff.",
+    "Tony’s team meets Peter Quill’s group on Titan. Strange examines 14,000,605 possible outcomes and sees only one victory. The team almost pulls the gauntlet off, but Peter Quill learns of Gamora’s death and hits Thanos, breaking their hold. Strange gives up the Time Stone to save Tony’s life.",
+    "Steve’s team takes Vision to Wakanda, where [[@shuri|Shuri]] tries to separate the final stone, the Mind Stone, from Vision without killing him. Out of time, Wanda destroys it at Vision’s request. Thanos rewinds time and tears the stone from Vision’s forehead. Thor wounds him, but Thanos snaps his fingers.",
+    "The Snap turns half of all life in the universe to dust, including Bucky, T’Challa, Wanda, Strange and Peter Parker. Scott is collecting quantum energy for [[ant-man-wasp|Ava]] when Hank, Janet and Hope disappear, stranding him in the Quantum Realm.",
+    "Nick Fury watches [[@maria-hill|Maria Hill]] vanish. Just before he turns to dust, he sends a message using [[captain-marvel|the pager Carol Danvers gave him]]."
   ],
   "coverAlt": "Thanos faces Iron Man on Titan.",
   "sceneAlt": "The Red Skull meets Thanos and Gamora on Vormir.",
@@ -22,15 +20,31 @@
   "notes": {
     "thanos": {
       "name": "Thanos",
-      "text": "Thanos watched his home world, Titan, run out of resources. He believes cutting the population of the universe in half will spare other worlds the same fate."
-    },
-    "gamora": {
-      "name": "Gamora",
-      "text": "As a girl, she saw what Thanos did to her people. He raised her himself, and she eventually left him to join the Guardians."
+      "text": "When resources ran out on his home world of Titan, he proposed halving the population. Now he wants to apply that plan to the entire universe."
     },
     "infinity-gauntlet": {
       "name": "Infinity Gauntlet",
-      "text": "A glove built to hold the Stones together. Thor meets its maker, Eitri, at the forge on Nidavellir."
+      "text": "A gauntlet forged on Nidavellir that lets its wearer use all six Infinity Stones at once."
+    },
+    "stormbreaker": {
+      "name": "Stormbreaker",
+      "text": "An axe forged for Thor by Eitri. Groot used part of his own arm to make the handle."
+    },
+    "gamora": {
+      "name": "Gamora",
+      "text": "One of two daughters raised by Thanos. He sent her to find the Soul Stone, but she kept its location from him."
+    },
+    "johann-schmidt": {
+      "name": "Red Skull",
+      "text": "Former HYDRA leader Johann Schmidt. Touching the Tesseract took him from Earth to Vormir, where he became keeper of the Soul Stone."
+    },
+    "shuri": {
+      "name": "Shuri",
+      "text": "T’Challa’s sister and Wakanda’s leading scientist. She hopes to keep Vision alive by rerouting his neural connections."
+    },
+    "maria-hill": {
+      "name": "Maria Hill",
+      "text": "Nick Fury’s former deputy at S.H.I.E.L.D. She continued working with him after the agency collapsed."
     }
   },
   "extraAlt": "Okoye, T’Challa, Steve Rogers, Natasha Romanoff and Bucky stand at the front of the Wakandan lines."
