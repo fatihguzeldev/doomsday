@@ -4,7 +4,7 @@
   "summary": "The TVA tells Wade that Wolverine’s death has destabilized Earth-10005. Wade searches other universes for another Wolverine.",
   "story": [
     "In 2018, [[@wade-wilson|Wade]] uses [[deadpool-2|Cable’s device]] to travel to Earth-616 and apply to the Avengers. [[@happy-hogan|Happy Hogan]] turns him down. Six years later, Wade sells used cars back home on Earth-10005.",
-    "[[@tva|TVA]] official [[@paradox|Paradox]] explains that Wolverine was the Anchor Being who held Wade’s universe together. Paradox shows Wade this Wolverine’s death in 2029. The resulting collapse of Earth-10005 could take thousands of years. Paradox wants to cut that down to minutes with a device called the Time Ripper.",
+    "[[@tva|TVA]] official [[@paradox|Paradox]] explains that [[@logan-old|Wolverine]] was the Anchor Being who held Wade’s universe together. Paradox shows Wade this Wolverine’s death in 2029. The resulting collapse of Earth-10005 could take thousands of years. Paradox wants to cut that down to minutes with a device called the Time Ripper.",
     "Paradox offers Wade a life on Earth-616. Wade brings back another [[@logan-variant|Wolverine]] to save his own world instead. Paradox tells him an Anchor Being can’t be replaced and sends both of them to [[loki-1|the Void]].",
     "[[@cassandra-nova|Cassandra Nova]] rules the Void. With help from [[@laura-void|Laura]] and [[@gambit|Gambit]], Wade and Logan disable Cassandra’s powers. When they learn Paradox has ordered her death, they save her life.",
     "Cassandra sends them back to Earth-10005, then follows them to use the Time Ripper to destroy everything outside the Void. Wade and Logan destroy the machine together, killing Cassandra and stopping the collapse of Earth-10005.",
@@ -47,6 +47,10 @@
     "laura-void": {
       "name": "Laura Kinney · X-23",
       "text": "A mutant created from the DNA of the Logan she knew. She shares his claws and ability to heal rapidly."
+    },
+    "logan-old": {
+      "name": "Logan / Wolverine",
+      "text": "A member of the X-Men on Earth-10005. His healing ability slows his aging."
     }
   }
 }

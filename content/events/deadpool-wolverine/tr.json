@@ -4,7 +4,7 @@
   "summary": "TVA, Wolverine’in ölümünden sonra Earth-10005’in yok olmaya başladığını açıklar. Wade başka evrenlerde bir Wolverine arar.",
   "story": [
     "2018’de [[@wade-wilson|Wade]], [[deadpool-2|Cable’ın cihazıyla]] Earth-616’ya gidip Avengers’a başvurur. [[@happy-hogan|Happy Hogan]] onu geri çevirir. Altı yıl sonra Wade kendi dünyası Earth-10005’te ikinci el araba satar.",
-    "[[@tva|TVA]] yetkilisi [[@paradox|Paradox]], Wade’e kendi evrenini ayakta tutan kişinin, yani Anchor Being’in Wolverine olduğunu açıklar. Paradox, Wade’e bu Wolverine’in 2029’daki ölümünü gösterir. Bu olayın Earth-10005’i yok etmesi binlerce yıl sürebilir. Paradox, Time Ripper adlı cihazla bu süreyi dakikalara indirmek ister.",
+    "[[@tva|TVA]] yetkilisi [[@paradox|Paradox]], Wade’e kendi evrenini ayakta tutan kişinin, yani Anchor Being’in [[@logan-old|Wolverine]] olduğunu açıklar. Paradox, Wade’e bu Wolverine’in 2029’daki ölümünü gösterir. Bu olayın Earth-10005’i yok etmesi binlerce yıl sürebilir. Paradox, Time Ripper adlı cihazla bu süreyi dakikalara indirmek ister.",
     "Paradox, Wade’e Earth-616’da yaşama şansı tanır. Wade ise kendi dünyasını kurtarmak için başka bir evrenden [[@logan-variant|Wolverine]] getirir. Paradox bir Anchor Being’in yerini başkasının alamayacağını söyler ve ikisini de [[loki-1|Void’e]] gönderir.",
     "[[@cassandra-nova|Cassandra Nova]] Void’i yönetir. Wade ve Logan, [[@laura-void|Laura]] ve [[@gambit|Gambit]]’in yardımıyla Cassandra’nın güçlerini etkisiz hâle getirir. Paradox’un onu öldürtmeye çalıştığını öğrenince hayatını kurtarırlar.",
     "Cassandra ikisini Earth-10005’e geri gönderir. Ardından Time Ripper’la Void dışındaki her şeyi yok etmek için peşlerinden gider. Wade ve Logan birlikte cihazı parçalar. Cassandra ölür ve Earth-10005’teki çöküş durur.",
@@ -47,6 +47,10 @@
     "laura-void": {
       "name": "Laura Kinney · X-23",
       "text": "Kendi dünyasındaki Logan’ın DNA’sından doğan mutant. Onun gibi pençeleri var ve yaraları hızla iyileşiyor."
+    },
+    "logan-old": {
+      "name": "Logan / Wolverine",
+      "text": "Earth-10005’teki X-Men üyesi. İyileşme gücü yaşlanmasını yavaşlatıyor."
     }
   }
 }

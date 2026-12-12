@@ -171,6 +171,10 @@
     "source": "https://www.zoo.com/quiz/how-well-do-you-remember-xmen",
     "image": "https://cdn.hswstatic.com/gif/play/b0a3a38b-44f4-4618-a2bc-9244a5db6f67-1920-1080.jpg"
   },
+  "cerebro-1962": {
+    "source": "https://www.afisha.ru/movie/lyudi-iks-perviy-klass-201135/reviews/",
+    "image": "https://s.afisha.ru/mediastorage/1b/4c/15fa6832043340ba902647df4c1b.jpg"
+  },
   "charles-xavier": {
     "source": "https://www.pinterest.com/pin/the-five-best-patrick-stewart-movies-of-his-career--247064729544885522/",
     "image": "https://i.pinimg.com/originals/50/48/84/504884c2f1c790422be01994598c668c.png"
@@ -550,6 +554,10 @@
   "logan": {
     "source": "https://www.flickeringmyth.com/the-true-story-behind-dougray-scott-playing-wolverine-in-x-men-and-why-hugh-jackman-took-over/",
     "image": "https://www.flickeringmyth.com/2019/06/ranking-x-men-franchise-from-worst-to-best/x-men-2000/"
+  },
+  "logan-old": {
+    "source": "https://www.inverse.com/article/28202-how-did-the-mutants-die-in-logan-what-killed-the-xmen",
+    "image": "https://imgix.bustle.com/inverse/1c/d9/49/6c/8b1d/43ce/b34a/740896d399e4/patrick-stewart-and-hugh-jackman-as-professor-x-and-logan-in-logan.jpeg?crop=faces&fit=crop&fm=jpg&h=675&w=1200"
   },
   "logan-variant": {
     "source": "https://www.yahoo.com/entertainment/movies/articles/ve-wondering-hugh-jackman-play-230600161.html",
@@ -1074,5 +1082,9 @@
   "yukio": {
     "source": "https://www.adorocinema.com/personalidades/personalidade-587725/fotos/detalhe/?cmediafile=21011425",
     "image": "https://br.web.img2.acsta.net/pictures/210/114/21011425_20130610141345822.jpg"
+  },
+  "yukio-xmen": {
+    "source": "https://thenerdsofcolor.org/2018/05/18/exclusive-shioli-kutsuna-reveals-her-secret-deadpool-2-role/",
+    "image": "https://i0.wp.com/thenerdsofcolor.org/wp-content/uploads/2018/05/yukio-deadpool.jpg"
   }
 }

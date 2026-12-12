@@ -5,7 +5,7 @@
   "story": [
     "1944’te [[@sebastian-shaw|Sebastian Shaw]], bir Nazi kampında [[@erik-lehnsherr-young|Erik]]’in metal bir kapıyı uzaktan büktüğünü görür. Erik’in gücünü yeniden kullanmasını sağlamak için annesini öldürür.",
     "1962’de CIA ajanı [[@moira-mactaggert|Moira MacTaggert]], Shaw’u yakalamak için [[@charles-xavier-young|Charles Xavier]]’dan yardım ister. Erik de Shaw’un peşindedir. Shaw’un denizaltısını durdurmaya çalışırken neredeyse boğulur. Charles onu kurtarır.",
-    "İkili, [[@hank-young|Hank McCoy]]’un geliştirdiği Cerebro’yla diğer mutantları bulur. Charles’ın çocukluk arkadaşı [[@raven-darkholme|Raven]] da ekibe katılır. Shaw, nükleer savaştan yalnızca mutantların sağ çıkacağına inanır ve Küba açıklarında iki donanmayı karşı karşıya getirir.",
+    "İkili, [[@hank-young|Hank McCoy]]’un geliştirdiği [[@cerebro-1962|Cerebro]]’yla diğer mutantları bulur. Charles’ın çocukluk arkadaşı [[@raven-darkholme|Raven]] da ekibe katılır. Shaw, nükleer savaştan yalnızca mutantların sağ çıkacağına inanır ve Küba açıklarında iki donanmayı karşı karşıya getirir.",
     "Charles, Shaw’u zihniyle etkisiz hâle getirir. Erik, annesinin intikamını almak için Shaw’u öldürür. İki donanma bu kez mutantlara ateş açınca Erik füzeleri gemilere geri çevirir.",
     "Moira, Erik’i durdurmak için ateş eder. Erik’in yönünü değiştirdiği mermilerden biri Charles’ı felç eder. Erik füzeleri denize bırakır. Erik, Magneto adını alır ve Raven’la birlikte kendi ekibini kurar. Charles ise evini mutantlar için bir okula dönüştürür."
   ],
@@ -38,6 +38,10 @@
     "raven-darkholme": {
       "name": "Raven Darkhölme",
       "text": "Mystique adıyla da bilinir. Başka insanların görünüşünü ve sesini taklit edebilir."
+    },
+    "cerebro-1962": {
+      "name": "Cerebro",
+      "text": "Charles’ın telepati gücünü artırarak uzaktaki mutantların yerini bulmasını sağlayan cihaz."
     }
   }
 }

@@ -7,7 +7,7 @@
     "On his first mission, Wade kills a staff member who abused [[@russell-collins|Russell]] at his orphanage. Police arrest Wade and Russell. A soldier named [[@cable|Cable]] attacks the prison. He’s come from a future in which Russell murdered his family.",
     "Wade recruits [[@domino|Domino]] and forms X-Force to rescue Russell. The boy escapes and heads back to kill the headmaster. Wade thinks preventing Russell’s first murder could also save Cable’s family.",
     "Wearing a collar that suppresses his powers, Wade takes Cable’s bullet for Russell. Wade’s death convinces Russell to spare the headmaster. Cable goes back a few minutes and slips Vanessa’s arcade token over Wade’s heart. This time the token stops the bullet.",
-    "[[@negasonic|Negasonic]] and her girlfriend Yukio repair Cable’s time device. Wade uses it to save Vanessa, then shoots [[origins-wolverine|the other Wade who became Weapon XI]]."
+    "[[@negasonic|Negasonic]] and her girlfriend [[@yukio-xmen|Yukio]] repair Cable’s time device. Wade uses it to save Vanessa, then shoots [[origins-wolverine|the other Wade who became Weapon XI]]."
   ],
   "coverAlt": "Domino, Zeitgeist, Deadpool and Bedlam stand together as X-Force.",
   "sceneAlt": "Cable takes aim in Deadpool 2.",
@@ -42,6 +42,10 @@
     "negasonic": {
       "name": "Negasonic Teenage Warhead",
       "text": "A young mutant training under Colossus. She can build up energy in her body and release it in explosive bursts."
+    },
+    "yukio-xmen": {
+      "name": "Yukio",
+      "text": "Negasonic’s teammate and a mutant who can manipulate electricity."
     }
   }
 }

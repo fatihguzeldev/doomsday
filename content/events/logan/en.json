@@ -3,7 +3,7 @@
   "period": "2029",
   "summary": "In 2029, Logan agrees to take Laura, a child who escaped a laboratory, to the Canadian border.",
   "story": [
-    "In 2029, [[@logan|Logan]] drives a limousine in Texas. The adamantium coating his bones is poisoning him, slowing his healing. In Mexico, he cares for [[@charles-xavier|Charles Xavier]], whose seizures send his telepathic powers out of control.",
+    "In 2029, [[@logan-old|Logan]] drives a limousine in Texas. The adamantium coating his bones is poisoning him, slowing his healing. In Mexico, he cares for [[@charles-xavier|Charles Xavier]], whose seizures send his telepathic powers out of control.",
     "A nurse asks Logan to take [[@laura-kinney|Laura]] to a place called Eden near the Canadian border. A company called Transigen created Laura using Logan’s DNA. When its men kill the nurse, Logan, Xavier and Laura flee together.",
     "At a farm where they stop for the night, Logan’s clone [[@x24|X-24]] kills Xavier. Logan and Laura reach Eden and find the other children who escaped the lab preparing to cross into Canada.",
     "Transigen pursues the children. As Logan defends them, X-24 mortally wounds him. Laura kills X-24 with an adamantium bullet. Before Logan dies, Laura calls him Dad for the first time.",
@@ -19,7 +19,7 @@
       "name": "Charles Xavier",
       "text": "A telepath known as Professor X who founded the X-Men. His declining health means he now needs constant care."
     },
-    "logan": {
+    "logan-old": {
       "name": "Logan",
       "text": "Once an X-Man known as Wolverine, Logan now works as a driver to pay for Charles Xavier’s care."
     },

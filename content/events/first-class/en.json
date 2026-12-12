@@ -5,7 +5,7 @@
   "story": [
     "In 1944, [[@sebastian-shaw|Sebastian Shaw]] sees [[@erik-lehnsherr-young|Erik]] bend a metal gate from a distance in a Nazi camp. He kills Erik’s mother to trigger his powers again.",
     "In 1962, CIA agent [[@moira-mactaggert|Moira MacTaggert]] asks [[@charles-xavier-young|Charles Xavier]] to help catch Shaw. Erik is hunting Shaw too. When he almost drowns trying to stop Shaw’s submarine, Charles saves him.",
-    "Using Cerebro, a device built by [[@hank-young|Hank McCoy]], they locate other mutants. Charles’s childhood friend [[@raven-darkholme|Raven]] joins the team. Shaw believes only mutants will survive a nuclear war and brings the American and Soviet fleets to the brink of conflict off Cuba.",
+    "Using [[@cerebro-1962|Cerebro]], a device built by [[@hank-young|Hank McCoy]], they locate other mutants. Charles’s childhood friend [[@raven-darkholme|Raven]] joins the team. Shaw believes only mutants will survive a nuclear war and brings the American and Soviet fleets to the brink of conflict off Cuba.",
     "Charles uses telepathy to immobilize Shaw. Erik kills Shaw to avenge his mother. Both fleets then fire on the mutants, and Erik turns the missiles back toward the ships.",
     "Moira fires at Erik to stop him. A bullet he deflects paralyzes Charles. Erik lets the missiles fall into the sea. Erik takes the name Magneto and forms his own team with Raven. Charles turns his home into a school for mutants."
   ],
@@ -38,6 +38,10 @@
     "raven-darkholme": {
       "name": "Raven Darkhölme",
       "text": "Also known as Mystique. She can copy another person’s appearance and voice."
+    },
+    "cerebro-1962": {
+      "name": "Cerebro",
+      "text": "A device that amplifies Charles’s telepathy so he can locate mutants over great distances."
     }
   }
 }

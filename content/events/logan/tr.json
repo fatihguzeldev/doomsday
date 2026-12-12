@@ -3,7 +3,7 @@
   "period": "2029",
   "summary": "2029’da Logan, bir laboratuvardan kaçan Laura’yı Kanada sınırına götürmeyi kabul eder.",
   "story": [
-    "2029’da [[@logan|Logan]] Teksas’ta limuzin şoförlüğü yapar. Kemiklerini kaplayan adamantium onu zehirlediği için yaraları artık yavaş iyileşir. Meksika’da [[@charles-xavier|Charles Xavier]]’a bakar. Xavier nöbet geçirdiğinde telepatik güçlerini kontrol edemez.",
+    "2029’da [[@logan-old|Logan]] Teksas’ta limuzin şoförlüğü yapar. Kemiklerini kaplayan adamantium onu zehirlediği için yaraları artık yavaş iyileşir. Meksika’da [[@charles-xavier|Charles Xavier]]’a bakar. Xavier nöbet geçirdiğinde telepatik güçlerini kontrol edemez.",
     "Bir hemşire, Logan’dan [[@laura-kinney|Laura]]’yı Kanada sınırına yakın Eden adlı bir yere götürmesini ister. Transigen şirketi, Laura’yı Logan’ın DNA’sını kullanarak dünyaya getirmiştir. Şirketin adamları hemşireyi öldürünce Logan, Xavier ve Laura birlikte kaçar.",
     "Geceyi geçirdikleri çiftlikte Logan’ın klonu [[@x24|X-24]], Xavier’ı öldürür. Logan ve Laura, Eden’a ulaştıklarında laboratuvardan kaçan diğer çocukların Kanada’ya geçmek için hazırlandığını görür.",
     "Transigen çocukların peşine düşer. Logan onları korurken X-24 onu ölümcül biçimde yaralar. Laura, X-24’ü adamantium bir mermiyle öldürür. Logan ölmeden önce Laura ona ilk kez baba der.",
@@ -19,7 +19,7 @@
       "name": "Charles Xavier",
       "text": "Professor X adıyla tanınan telepat ve X-Men’in kurucusu. İlerleyen hastalığı nedeniyle sürekli bakıma ihtiyaç duyuyor."
     },
-    "logan": {
+    "logan-old": {
       "name": "Logan",
       "text": "Wolverine adıyla X-Men’de görev yapan Logan, artık Charles Xavier’ın bakım masraflarını karşılamak için şoförlük yapıyor."
     },

@@ -7,7 +7,7 @@
     "Wade ilk görevinde [[@russell-collins|Russell]]’a şiddet uygulayan yurt çalışanlarından birini öldürür. Polis Wade ve Russell’ı tutuklar. Gelecekten gelen [[@cable|Cable]] hapishaneye saldırır. Onun zamanında Russell, Cable’ın ailesini öldürmüştür.",
     "Wade, Russell’ı kurtarmak için [[@domino|Domino]]’nun da katıldığı X-Force’u kurar. Russell kaçıp müdürü öldürmek için yurda döner. Wade, Russell’ın ilk cinayetini engellerse Cable’ın ailesini de kurtarabileceğini düşünür.",
     "Wade, Russell’ı korumak için güçlerini baskılayan tasmayı takıp Cable’ın önüne atlar. Cable’ın kurşunuyla Wade ölünce Russell intikamdan vazgeçer. Cable birkaç dakika geriye gidip Wade’in göğsüne Vanessa’nın oyun jetonunu yerleştirir. Bu kez mermiyi jeton durdurur.",
-    "[[@negasonic|Negasonic]] ve kız arkadaşı Yukio, Cable’ın zaman cihazını onarır. Wade cihazla geçmişe gidip Vanessa’yı kurtarır. Ardından [[origins-wolverine|Weapon XI’e dönüştürülen diğer Wade]]’i vurur."
+    "[[@negasonic|Negasonic]] ve kız arkadaşı [[@yukio-xmen|Yukio]], Cable’ın zaman cihazını onarır. Wade cihazla geçmişe gidip Vanessa’yı kurtarır. Ardından [[origins-wolverine|Weapon XI’e dönüştürülen diğer Wade]]’i vurur."
   ],
   "coverAlt": "Domino, Zeitgeist, Deadpool ve Bedlam, X-Force ekibinde yan yana.",
   "sceneAlt": "Cable, Deadpool 2’den bir karede nişan alıyor.",
@@ -42,6 +42,10 @@
     "negasonic": {
       "name": "Negasonic Teenage Warhead",
       "text": "Colossus’un yetiştirdiği genç mutant. Vücudunda biriktirdiği enerjiyi patlamalar hâlinde açığa çıkarabilir."
+    },
+    "yukio-xmen": {
+      "name": "Yukio",
+      "text": "Negasonic’in takım arkadaşı. Elektriği kontrol edebilen bir mutant."
     }
   }
 }
