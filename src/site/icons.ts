@@ -4,6 +4,7 @@ const paths = {
   back: '<path d="M21 12H4m7-7-7 7 7 7"/>',
   arrow: '<path d="m9 6 6 6-6 6"/>',
   check: '<path d="m4 12 5 5L20 6"/>',
+  eye: '<g stroke-width="1.25"><circle cx="12" cy="12" r="9.5"/><path d="M1 12Q12 1 23 12Q12 23 1 12ZM5 5.6l4 2m6 8.8 4 2M5 18.4l4-2m6-8.8 4-2"/><circle cx="12" cy="12" r="4.2"/><path d="m12 9-1.8 3 1.8 3 1.8-3Z" fill="currentColor" stroke="none"/></g>',
   down: '<path d="m6 9 6 6 6-6"/>',
   globe: '<circle cx="12" cy="12" r="9.25"/><path d="M2.75 12h18.5M12 2.75C6 7 6 17 12 21.25c6-4.25 6-14.25 0-18.5Z"/>',
   close: '<path d="m5 5 14 14M5 19 19 5"/>',

@@ -206,6 +206,7 @@ main:focus { outline: none }
   color: var(--muted);
 }
 .resume strong { color: var(--white); font-weight: 650 }
+.resume svg { width: 16px; height: 16px; margin: 0 4px }
 .resume:is(:hover,:focus-visible) strong { color: var(--accent) }
 .reel { padding-bottom: clamp(38px, 5.5svh, 80px) }
 .slides {
@@ -285,7 +286,8 @@ main:focus { outline: none }
 .timeline aside nav a { border-bottom: 1px solid var(--line) }
 .timeline aside a:is(:hover,:focus-visible,[aria-current]), .lane h3 a:is(:hover,:focus-visible) { color: var(--accent) }
 .timeline aside nav span { font-size: 12px; font-variant-numeric: tabular-nums; letter-spacing: .08em }
-.timeline aside small { color: var(--muted) }
+.spoilers { display: flex; gap: 12px; align-items: center; color: var(--muted); text-wrap: balance }
+.spoilers svg { color: var(--green); width: 26px; height: 26px }
 .era + .era { margin-top: 96px }
 .era h2 {
   font: 600 clamp(32px, 4vw, 58px)/1.15 Cinzel, Georgia, serif;
@@ -401,7 +403,7 @@ footer p:first-child { color: var(--white); font-size: 14px }
     scrollbar-width: none;
   }
   .timeline aside a { gap: 8px; font-size: 14px }
-  .timeline aside small { margin-left: auto }
+  .spoilers { order: 2; margin-top: 10px; font-size: 13px; gap: 9px }
   .timeline aside .all { padding-block: 0 }
   .flow { min-width: 0 }
 }

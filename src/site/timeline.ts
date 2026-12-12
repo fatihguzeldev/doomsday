@@ -17,7 +17,7 @@ export function cover({ui, base, entries}: Catalog) {
         <img class="headline" src="/art/doomsday.webp" width="2198" height="170" alt="${brand.name}" fetchpriority="high">
       </h1>
       <a class="begin" href="${base}events/${entries.keys().next().value}/">${e(ui.start)} ${icon('next')}</a>
-      <a class="resume" hidden>${e(ui.resume)} · <strong></strong></a>
+      <a class="resume" hidden>${e(ui.resume)} ${icon('next')} <strong></strong></a>
     </div>
     <nav class="reel" aria-label="${e(ui.chapters)}">
       <div class="shell slides">
@@ -69,8 +69,8 @@ export function timeline(model: Catalog, filter?: World) {
         <nav aria-label="${e(title)}">
           ${sections.map(c => `<a href="#${c.id}"><span>${c.index}</span>${e(c.label)}</a>`).join('')}
         </nav>
-        ${filter ? `<a href="${base}#timeline" class="all">${icon('back')} ${e(ui.all)}</a>` : ''}
-        <small>${e(ui.spoilers)}</small>
+        ${filter ? `<a href="${base}#timeline" class="all">${icon('back')} ${e(ui.all)}</a>`
+          : `<small class="spoilers">${icon('eye')} ${e(ui.spoilers)}</small>`}
       </aside>
       <div class="flow">${sections.map(c => c.html).join('')}</div>
     </div>`);
