@@ -1,11 +1,11 @@
 {
   "title": "X-Men",
-  "period": "İlk tarih, modern dönem",
-  "summary": "Logan ile Rogue, Xavier’ın okuluyla ve Magneto’nun mutant kayıt baskısına karşı planıyla tanışır.",
+  "period": "İlk zaman çizgisi, modern dönem",
+  "summary": "Logan ile Rogue, mutantları kayıt altına alma baskısıyla mücadele eden Magneto planını devreye sokarken Xavier’ın okuluna sığınır.",
   "story": [
-    "Rogue, dokunduğu kişilerin gücünü ve yaşam enerjisini çektiğini fark edince evden kaçar. Hafızasının büyük bölümünü kaybetmiş Logan’la karşılaşır. Xavier’ın okulu ikisine de kalacak yer sunar. Cyclops, Jean ve Storm, okulun dışında X-Men olarak çalışır.",
-    "Magneto, mutantları kayıt altına alma çağrısına dünya liderlerini zorla mutanta dönüştürerek karşılık vermek ister. Makineyi çalıştırabilmek için Rogue’u kullanır. Xavier’ın öğrencileri onu kurtarır. Film, Xavier ile Magneto’nun aynı insanlara yardım etmek isterken yöntemleri yüzünden nasıl karşı karşıya geldiğini gösterir."
+    "Rogue, dokunduğu kişilerin yaşam enerjisini ve güçlerini çekebildiğini öğrenince evden kaçar. Hafızasının büyük bölümünü kaybetmiş Logan’la karşılaşır. Xavier ikisine de okulunda yer açar. Cyclops, Jean ve Storm, dersliklerin dışında X-Men olarak çalışır.",
+    "Magneto, mutantları kayıt altına alma çağrısına dünya liderlerini zorla mutanta dönüştürerek karşılık vermek ister. Makinesini çalıştırmak için Rogue’u kullanır. Xavier’ın öğrencileri onu kurtarır. [[first-class|Bir zamanlar yan yana savaşan]] [[#scene|Charles ve Erik]], bu kez aynı insanları korumak isterken karşı karşıya gelir."
   ],
   "coverAlt": "X-Men (2000) tanıtım görselinde Wolverine, Storm, Magneto ve Profesör Xavier.",
-  "sceneAlt": ""
+  "sceneAlt": "Charles Xavier ile Magneto, plastik hapishanedeki satranç tahtasının iki yanında oturuyor."
 }

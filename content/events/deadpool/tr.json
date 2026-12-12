@@ -1,11 +1,11 @@
 {
   "title": "Deadpool",
-  "period": "Wade’in hattı, 2010’lar",
-  "summary": "Wade Wilson’ın iyileşme gücü ve Vanessa’yla ilişkisi, daha sonra kendi dünyasını kurtarmak istemesinin zeminini kurar.",
+  "period": "Wade’in zaman çizgisi, 2010’lar",
+  "summary": "Wade Wilson iyileşme gücü kazanırken Vanessa’yı neredeyse kaybeder. Onunla kurduğu hayat, ileride dünyasını kurtarmak istemesinin nedenidir.",
   "story": [
-    "Wade, kanserini tedavi edebileceğine inandığı bir programa katılır. Ajax’ın deneyleri iyileşme gücünü ortaya çıkarır ve bedeninde kalıcı izler bırakır. Wade, Vanessa’nın kendisini bu halde görmek istemeyeceğinden korkup yanına dönmeyi erteler.",
-    "Ajax’ın peşine düşerken Colossus ve Negasonic Teenage Warhead’le karşılaşır. Vanessa’yı kurtardığında maskesinin altında kalmaya ihtiyaç duymadığını fark eder. Anlatıda Wade’in evini kimlerin oluşturduğunu burada öğreniyoruz. Kendi dünyasını kaybetme ihtimali üçüncü filmde bu yüzden kişisel bir mesele."
+    "Wade kanserini tedavi edebileceğini düşündüğü bir programa katılır. Ajax’ın deneyleri iyileşme gücünü açığa çıkarır ama bedeninde kalıcı izler bırakır. [[#scene|Vanessa]]’nın onu bu hâlde görmek istemeyeceğinden korkunca yanına dönmeyi erteler.",
+    "Ajax’ın peşine düşerken Colossus ve Negasonic Teenage Warhead’le karşılaşır. Vanessa’yı kurtardıktan sonra onun yanında maskesinin arkasına saklanmak zorunda olmadığını anlar. Wade’in evini ev yapan insanların kim olduğunu burada görürüz. [[deadpool-wolverine|TVA dünyasının yok olacağını söylediğinde]], Wade bu hayatı korumak için mücadele eder."
   ],
   "coverAlt": "Deadpool ellerinde silahlarla devrilmiş aracın yanında duruyor.",
-  "sceneAlt": ""
+  "sceneAlt": "Wade Wilson ile Vanessa evlerinde karşı karşıya duruyor."
 }

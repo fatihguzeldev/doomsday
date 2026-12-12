@@ -1,11 +1,11 @@
 {
   "title": "X2",
-  "period": "İlk tarih, X-Men sonrası",
-  "summary": "Stryker, Nightcrawler ve Cerebro üzerinden mutantlara savaş açınca Xavier ile Magneto geçici olarak birleşir.",
+  "period": "İlk zaman çizgisi, X-Men sonrası",
+  "summary": "Stryker, başkana yapılan saldırıyı mutantları hedef almak için kullanır. Xavier ile Magneto kısa bir süreliğine aynı tarafta buluşur.",
   "story": [
-    "Zihni kontrol edilen Nightcrawler, başkana saldırır. Stryker bunu kullanarak Xavier’ın okuluna baskın düzenler ve Xavier’ı ele geçirir. Xavier’ı Cerebro’yla bütün mutantları öldürmeye zorlamak ister. Logan da Weapon X’in yürütüldüğü yere döner.",
-    "Magneto, Xavier’ı kurtarmak için ekiple işbirliği yapar, fakat fırsat bulan taraf olunca silahı insanlara çevirir. Jean, baraj yıkıldığında ekibin kaçabilmesi için geride kalır. Alkali Lake’te yaşananlar hem Jean’in Phoenix hikâyesini hem de Logan’ın sonraki kaybını hazırlar."
+    "Zihni kontrol edilen [[#cover|Nightcrawler başkana saldırır]]. [[#scene|Stryker]] bu saldırıyı bahane ederek Xavier’ın okuluna baskın düzenler ve onu ele geçirir. Planı, Xavier’a Cerebro’yu kullanarak bütün mutantları öldürtmektir. Logan da [[origins-wolverine|Weapon X’in denendiği tesise]] döner.",
+    "Magneto ekibe Xavier’ı kurtarmakta yardım eder ama fırsatını bulunca silahı insanlara çevirir. Baraj yıkıldığında Jean, diğerlerinin kaçabilmesi için geride kalır. Alkali Lake’te yaşananlar [[last-stand|Jean’in Phoenix olarak dönüşüne]] ve Logan’ın vereceği karara yol açar."
   ],
   "coverAlt": "Nightcrawler, X2’nin açılışında Beyaz Saray’daki Başkan’a doğru uzanıyor.",
-  "sceneAlt": ""
+  "sceneAlt": "William Stryker, tesisinin koridorunda silahlı görevlilerin önünde duruyor."
 }

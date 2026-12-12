@@ -1,11 +1,11 @@
 {
   "title": "Dark Phoenix",
-  "period": "Değişen tarih, 1992",
-  "summary": "Jean’in gücü bir uzay görevi sırasında değişir ve Phoenix hikâyesi bu tarihte farklı bir sonuç alır.",
+  "period": "Değişen zaman çizgisi, 1992",
+  "summary": "Uzayda yapılan bir kurtarma görevi Jean Grey’in güçlerini değiştirir. Bu kez o güçle ne yapacağına Jean karar verir.",
   "story": [
-    "X-Men bir uzay mekiğini kurtarmaya giderken Jean kendisine yönelen enerjiyi içine çeker. Bu güç büyüdükçe Charles’ın bastırdığı çocukluk anıları geri gelir. Jean’in kontrolden çıktığı sırada Raven hayatını kaybeder. Ekip, Jean’in başına gelenle nasıl yüzleşeceği konusunda ayrılır.",
-    "İlk tarihte Jean’i durdurma kararını Logan veriyordu. Bu hikâyede Jean kendi gücünün sonucunu üstlenir ve ekibi uzaylı saldırısından korur. Mutantların aynı kişileri tanıdığı ama farklı kararlar aldığı ikinci Fox tarihini okumak için bu sahneler yeterlidir."
+    "[[#scene|X-Men uzay mekiğini kurtarmaya giderken]] Jean kendisine doğru gelen enerjiyi içine çeker. Gücü büyüdükçe Charles’ın ondan sakladığı çocukluk anıları geri gelir. Jean kontrolünü kaybedince Raven hayatını kaybeder. Jean’e nasıl yardım edecekleri konusunda ekip bölünür.",
+    "[[last-stand|İlk zaman çizgisinde]] Jean’i nasıl durduracağına Logan karar vermek zorundaydı. Bu hikâyede Jean kendi gücünün sonuçlarını üstlenir ve diğerlerini uzaylı saldırısından korur. Değişen tarih aynı kişileri bir araya getirir. Bu kez hayatlarını belirleyen kararlar farklıdır."
   ],
   "coverAlt": "Jean Grey’in yüzü, Dark Phoenix’ten bir sahnede Phoenix gücüyle parlıyor.",
-  "sceneAlt": ""
+  "sceneAlt": "Kurtarma görevi sırasında uzay giysili Nightcrawler ve yanında Jean Grey."
 }

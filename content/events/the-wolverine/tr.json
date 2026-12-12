@@ -1,11 +1,11 @@
 {
   "title": "The Wolverine",
-  "period": "İlk tarih, The Last Stand sonrası",
-  "summary": "Logan, Jean’in ölümünden sonra Japonya’ya gider. Sonrasında Charles ve Erik onu gelişen Trask tehdidine karşı uyarır.",
+  "period": "İlk zaman çizgisi, The Last Stand sonrası",
+  "summary": "Logan, Jean’in ölümünden sonra Japonya’ya gider. Yolculuğundan iki yıl sonra Charles ve Erik onu mutantları hedef alan yeni bir silaha karşı uyarır.",
   "story": [
-    "Jean’in ölümünden sonra yalnızlaşan Logan, Nagasaki’de hayatını kurtardığı Yashida’ya veda etmek için Japonya’ya gider. Yashida, Logan’ın iyileşme gücüyle kendi hayatını uzatmak ister. Logan zorlandığında Mariko ve Yukio’yla kurduğu bağlar yeniden bir amaç bulmasına yardım eder.",
-    "Japonya’dan iki yıl sonra bir havaalanında Erik ve hayatta olan Charles onu durdurur. Mutantları hedef alan yeni bir silahtan söz ederler. Ekranda Trask Industries görünür. Bundan sonraki Sentinel kuşatması Days of Future Past’in açılışında görülecektir."
+    "[[last-stand|Jean’in ölümünden]] sonra içine kapanan Logan, Nagasaki’de hayatını kurtardığı Yashida’ya veda etmek için Japonya’ya gider. Yashida, Logan’ın iyileşme gücüyle kendi ömrünü uzatmak ister. Bu güç Logan’ı yarı yolda bıraktığında, Mariko ve [[#scene|Yukio]] ona yeniden bir amaç bulmasında yardım eder.",
+    "Japonya’dan iki yıl sonra, Erik ve hayatta olan Charles, Logan’ı bir havaalanında durdurur. Mutantları hedef alan yeni bir silahtan söz ederken ekranda Trask Industries adı görünür. [[days-of-future-past|Days of Future Past]], Sentineller’in çoktan kazandığı bir gelecekle açılır."
   ],
   "coverAlt": "Hugh Jackman’ın canlandırdığı Logan, The Wolverine’in stüdyo tanıtım görselinde.",
-  "sceneAlt": ""
+  "sceneAlt": "Yukio ile Logan, The Wolverine filminden bir karede yan yana yürüyor."
 }
