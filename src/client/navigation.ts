@@ -11,7 +11,9 @@ function place(url: URL, restore: Position, smooth: boolean) {
   else scrollTo({ top: 0, behavior });
 
   const focus = restore.focus ? document.getElementById(restore.focus) : target;
-  (focus?.querySelector<HTMLElement>('a') ?? focus ?? document.querySelector('main'))?.focus({ preventScroll: true });
+  const destination = focus?.matches('li') ? focus.querySelector('a') : focus;
+  if (destination && !destination.matches('a, [tabindex]')) destination.tabIndex = -1;
+  (destination ?? document.querySelector('main'))?.focus({ preventScroll: true });
   if (restore.query !== undefined) {
     const input = document.querySelector<HTMLInputElement>('#search input')!;
     input.value = restore.query;
@@ -23,6 +25,12 @@ function place(url: URL, restore: Position, smooth: boolean) {
 // Keep real links for external navigation, opening new tabs, and browsers without JS.
 export function navigate(setup: () => void) {
   history.scrollRestoration = 'manual';
+  // Track the active entry, not just the URL. Back/Forward can leave a page without a click.
+  const positions = new Map<number, number>();
+  let entry = 0;
+  let latest = 0;
+  history.replaceState({ entry }, '');
+  window.addEventListener('scroll', () => positions.set(entry, scrollY), { passive: true });
 
   async function visit(url: URL, restore?: Position) {
     pending?.abort();
@@ -40,7 +48,10 @@ export function navigate(setup: () => void) {
 
       const swap = () => {
         if (request.signal.aborted) return;
-        if (!restore && url.href !== location.href) history.pushState({}, '', url);
+        if (!restore && url.href !== location.href) {
+          entry = ++latest;
+          history.pushState({ entry }, '', url);
+        }
         if (incoming) {
           document.documentElement.lang = incoming.documentElement.lang;
           document.title = incoming.title;
@@ -70,9 +81,13 @@ export function navigate(setup: () => void) {
     if (language) url.hash = location.hash;
     const query = link.matches('.match') ? document.querySelector<HTMLInputElement>('#search input')!.value : undefined;
     const focus = link.closest('li')?.id;
-    history.replaceState({ y: scrollY, query, focus }, '');
+    history.replaceState({ entry, y: scrollY, query, focus }, '');
     void visit(url);
   });
 
-  window.addEventListener('popstate', e => { void visit(new URL(location.href), e.state ?? {}); });
+  window.addEventListener('popstate', event => {
+    entry = event.state?.entry ?? ++latest;
+    const y = positions.get(entry) ?? event.state?.y;
+    void visit(new URL(location.href), { ...event.state, y });
+  });
 }
