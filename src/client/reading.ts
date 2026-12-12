@@ -23,14 +23,16 @@ export function setupReading() {
   if (!article) return;
   const paragraphs = [...article.querySelectorAll('.prose p')];
   const meter = document.querySelector<HTMLElement>('.progress')!;
+  const mast = document.querySelector('.mast')!;
   let last = '';
 
   return (remember: boolean) => {
     const extent = document.documentElement.scrollHeight - innerHeight;
-    meter.style.transform = `scaleX(${Math.min(1, Math.max(0, scrollY / extent))})`;
+    meter.style.transform = `scaleX(${Math.min(1, Math.max(0, scrollY / Math.max(1, extent)))})`;
     if (!remember || scrollY < 40) return;
     // A paragraph survives a change of language or screen size. Pixel offsets don't.
-    const current = paragraphs.find(p => p.getBoundingClientRect().bottom > innerHeight * .3) ?? paragraphs.at(-1)!;
+    const line = mast.getBoundingClientRect().bottom;
+    const current = paragraphs.find(p => p.getBoundingClientRect().bottom > line) ?? paragraphs.at(-1)!;
     if (current.id === last || current.getBoundingClientRect().top > innerHeight * .7) return;
     last = current.id;
     try {

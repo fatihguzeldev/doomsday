@@ -25,12 +25,16 @@ function place(url: URL, restore: Position, smooth: boolean) {
 // A translation can change line lengths. Align the same paragraph or timeline row.
 function readingPosition() {
   const items = document.querySelectorAll('.prose > *, .lane li');
+  const bottom = document.documentElement.scrollHeight - innerHeight - scrollY;
+  if (bottom <= 1 && document.querySelector('article')) return { bottom };
   for (const [index, item] of items.entries()) {
     const { top, bottom } = item.getBoundingClientRect();
     if (bottom > innerHeight / 2 && top < innerHeight) {
       return { selector: item.id ? '#' + item.id : '.prose > :nth-child(' + (index + 1) + ')', top };
     }
   }
+  const prose = document.querySelector('.prose');
+  if (prose && prose.getBoundingClientRect().bottom < innerHeight / 2) return { bottom };
 }
 
 // Keep real links for external navigation, opening new tabs, and browsers without JS.
@@ -76,8 +80,13 @@ export function navigate(setup: () => void) {
           rendered = url.pathname;
           setup();
         }
-        const anchor = translated && document.querySelector(translated.selector);
-        const destination = anchor ? { y: scrollY + anchor.getBoundingClientRect().top - translated.top } : restore;
+        let destination = restore;
+        if (translated?.selector) {
+          const anchor = document.querySelector(translated.selector);
+          if (anchor) destination = { y: scrollY + anchor.getBoundingClientRect().top - translated.top };
+        } else if (translated?.bottom !== undefined) {
+          destination = { y: document.documentElement.scrollHeight - innerHeight - translated.bottom };
+        }
         place(url, destination ?? {}, current && !restore);
       };
       if (!current && document.startViewTransition && !reduced.matches) {
