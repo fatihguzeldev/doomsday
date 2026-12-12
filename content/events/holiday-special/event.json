@@ -3,7 +3,10 @@
   "cover": {
     "credit": "Marvel Studios / Disney",
     "url": "https://press.disneyplus.com/disney-plus/the-guardians-of-the-galaxy-holiday-special/images",
-    "focal": [72, 24]
+    "focal": [
+      72,
+      24
+    ]
   },
   "sources": [
     {
@@ -17,11 +20,11 @@
     "guardians-2": {
       "then": {
         "paragraph": 2,
-        "image": "guide/ego"
+        "image": "guide/mantis-peter-ego"
       },
       "now": {
         "paragraph": 4,
-        "image": "guide/mantis"
+        "image": "guide/mantis-christmas"
       }
     },
     "guardians-1": {

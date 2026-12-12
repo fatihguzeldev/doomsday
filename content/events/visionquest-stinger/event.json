@@ -1,10 +1,15 @@
 {
   "type": "credits",
-  "searchYears": [2026],
+  "searchYears": [
+    2026
+  ],
   "cover": {
     "credit": "Marvel Television / Disney+ via ComicBook",
     "url": "https://comicbook.com/tv-shows/feature/visionquest-ending-post-credits-scenes-explained-how-connects-to-avengers-doomsday-secret-wars/",
-    "focal": [50, 24]
+    "focal": [
+      50,
+      24
+    ]
   },
   "sources": [
     {
@@ -18,7 +23,7 @@
     "multiverse-of-madness": {
       "then": {
         "paragraph": 5,
-        "image": "events/multiverse-of-madness/scene"
+        "image": "guide/wundagore-collapse"
       },
       "now": {
         "paragraph": 1,

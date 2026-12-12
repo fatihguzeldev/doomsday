@@ -1,10 +1,15 @@
 {
   "type": "film",
-  "searchYears": [2027],
+  "searchYears": [
+    2027
+  ],
   "cover": {
     "credit": "Marvel Studios / Disney",
     "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
-    "focal": [64, 0]
+    "focal": [
+      64,
+      0
+    ]
   },
   "sources": [
     {
@@ -18,7 +23,7 @@
     "incredible-hulk": {
       "then": {
         "paragraph": 4,
-        "image": "guide/samuel-sterns"
+        "image": "guide/sterns-blood"
       },
       "now": {
         "paragraph": 3,
@@ -32,7 +37,7 @@
       },
       "now": {
         "paragraph": 1,
-        "image": "guide/thaddeus-ross"
+        "image": "guide/celestial-island"
       }
     }
   }

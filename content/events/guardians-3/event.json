@@ -3,7 +3,10 @@
   "cover": {
     "credit": "Marvel Studios / Disney via TMDB",
     "url": "https://image.tmdb.org/t/p/original/eyWAvqn2tPtCFhWMgWU9jLwacEj.jpg",
-    "focal": [51, 25]
+    "focal": [
+      51,
+      25
+    ]
   },
   "sources": [
     {
@@ -14,21 +17,21 @@
     "guardians-2": {
       "then": {
         "paragraph": 5,
-        "image": "guide/ayesha"
+        "image": "guide/adam-cocoon"
       },
       "now": {
         "paragraph": 1,
-        "image": "guide/adam-warlock"
+        "image": "guide/adam-knowhere"
       }
     },
     "endgame": {
       "then": {
         "paragraph": 6,
-        "image": "guide/gamora"
+        "image": "guide/gamora-2014"
       },
       "now": {
         "paragraph": 2,
-        "image": "events/guardians-3/cover"
+        "image": "guide/gamora-quill-suits"
       }
     }
   }

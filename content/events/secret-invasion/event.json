@@ -3,7 +3,10 @@
   "cover": {
     "credit": "Marvel / Disney+",
     "url": "https://press.disneyplus.com/disney-plus/secret-invasion/images",
-    "focal": [56, 16]
+    "focal": [
+      56,
+      16
+    ]
   },
   "sources": [
     {
@@ -17,21 +20,21 @@
     "captain-marvel": {
       "then": {
         "paragraph": 5,
-        "image": "events/captain-marvel/cover"
+        "image": "guide/talos-reunion"
       },
       "now": {
         "paragraph": 1,
-        "image": "guide/gravik"
+        "image": "guide/fury-gravik"
       }
     },
     "endgame": {
       "then": {
         "paragraph": 7,
-        "image": "events/endgame/extra"
+        "image": "guide/compound-battle"
       },
       "now": {
         "paragraph": 3,
-        "image": "guide/giah"
+        "image": "guide/harvest-vial"
       }
     }
   }

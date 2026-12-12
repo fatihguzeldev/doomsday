@@ -3,7 +3,10 @@
   "cover": {
     "credit": "20th Century Fox via TMDB",
     "url": "https://image.tmdb.org/t/p/original/y0GYq81TuwY0IFgopWvGOdANxOB.jpg",
-    "focal": [63, 14]
+    "focal": [
+      63,
+      14
+    ]
   },
   "sources": [
     {
@@ -14,11 +17,11 @@
     "origins-wolverine": {
       "then": {
         "paragraph": 4,
-        "image": "guide/weapon-xi"
+        "image": "guide/weapon-xi-duel"
       },
       "now": {
         "paragraph": 5,
-        "image": "events/deadpool-2/cover"
+        "image": "guide/deadpool-returns"
       }
     }
   }

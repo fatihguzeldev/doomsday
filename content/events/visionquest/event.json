@@ -3,7 +3,10 @@
   "cover": {
     "credit": "Marvel Television / Disney+ via TMDB",
     "url": "https://image.tmdb.org/t/p/original/wdUGiP58U6kf7jdQWNhpd0GcqLi.jpg",
-    "focal": [53, 31]
+    "focal": [
+      53,
+      31
+    ]
   },
   "sources": [
     {
@@ -17,21 +20,21 @@
     "agatha": {
       "then": {
         "paragraph": 4,
-        "image": "guide/billy-maximoff"
+        "image": "guide/agatha-finds-tommy"
       },
       "now": {
         "paragraph": 1,
-        "image": "guide/tommy-maximoff"
+        "image": "guide/tommy-and-vision"
       }
     },
     "age-of-ultron": {
       "then": {
         "paragraph": 4,
-        "image": "events/age-of-ultron/cover"
+        "image": "guide/vision-last-ultron"
       },
       "now": {
         "paragraph": 2,
-        "image": "events/visionquest/scene"
+        "image": "guide/ultron-in-vision"
       }
     }
   }

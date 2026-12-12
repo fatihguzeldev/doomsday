@@ -3,7 +3,10 @@
   "cover": {
     "credit": "Marvel / Disney+",
     "url": "https://time.com/7022144/agatha-all-along-wandavision-recap/",
-    "focal": [50, 11]
+    "focal": [
+      50,
+      11
+    ]
   },
   "sources": [
     {
@@ -17,11 +20,11 @@
     "wandavision": {
       "then": {
         "paragraph": 4,
-        "image": "events/wandavision/cover"
+        "image": "guide/twins-goodnight"
       },
       "now": {
         "paragraph": 3,
-        "image": "guide/billy-maximoff"
+        "image": "guide/kaplan-crash"
       }
     }
   }
