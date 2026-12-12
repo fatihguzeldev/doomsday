@@ -1,3 +1,4 @@
+import { rememberLanguage } from './language.js';
 import {
   type Position,
   type TimelineOrigin,
@@ -118,7 +119,11 @@ export function navigate(setup: () => void) {
     event.preventDefault();
     const url = new URL(link.href);
     const language = link.hasAttribute('hreflang');
-    if (language) url.hash = location.hash;
+    if (language) {
+      url.hash = location.hash;
+      url.search = location.search;
+      rememberLanguage(link.hreflang);
+    }
     // Back changes history immediately. A click on the outgoing DOM must not overwrite its destination.
     const current: Visit = history.state;
     if (current?.entry === active.entry) {

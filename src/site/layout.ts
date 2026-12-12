@@ -1,3 +1,4 @@
+import { languageKey, openPreferredPage } from '../client/language.js';
 import { styleVersion } from './styles.js';
 import { type Catalog, locales } from '../content/catalog.js';
 import { type World, worlds } from '../content/events.js';
@@ -85,6 +86,7 @@ export function page(
   <meta name="theme-color" content="#080b0b">
   ${locales.map((l) => `<link rel="alternate" hreflang="${l.code}" href="${l.base}${route}">`).join('\n  ')}
   <link rel="alternate" hreflang="x-default" href="/${route}">
+  ${code === 'en' ? `<script>(${openPreferredPage})(${JSON.stringify(languageKey)})</script>` : ''}
   <link rel="icon" type="image/svg+xml" href="/art/avengers.svg">
   <link rel="preload" href="/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/fonts/fonts.css">
