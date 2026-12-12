@@ -1,16 +1,28 @@
 {
   "title": "Captain America: Brave New World",
   "period": "2027, Washington ve Celestial Island",
-  "summary": "Sam ve Joaquin, Tiamut’un kalıntısındaki adamantium yüzünden büyüyen krizi araştırırken Başkan Ross’un Red Hulk’a dönüşmesine tanık olur.",
+  "summary": "Başkan Ross, Sam’den Avengers’ı yeniden toplamasını ister. Beyaz Saray’da ateş açılınca görüşme yarıda kalır.",
   "story": [
-    "Başkan Thaddeus Ross, [[falcon-winter-soldier|Sam Wilson]]’dan Avengers’ı yeniden kurmasını ister. [[eternals|Eternals’ın doğmasını engellediği Tiamut]]’un taşlaşan bedeninde adamantium bulunması ABD ile Japonya’yı savaşın eşiğine getirir. Sam’in dostu Isaiah Bradley bir saldırıyla suçlanır. Sam ile yeni Falcon Joaquin Torres, olayların arkasında Samuel Sterns’in olduğunu bulur.",
-    "Ross yıllarca Sterns’i alıkoymuş ve kendisini hayatta tutacak bir tedavi istemiştir. Sterns tedaviyi gamma etkisi biriktirecek şekilde değiştirir. Ross, Beyaz Saray önünde [[#scene|Red Hulk]]’a dönüşür. Sam, ona kızı Betty’yle ilişkisini hatırlatarak sakinleşmesini sağlar. Isaiah aklanır, Ross suçlarının sorumluluğunu üstlenir ve Raft’a konur.",
-    "Raft’ta tutulan Sterns, Sam’e başka dünyalardan gelecek tehlikeleri öngördüğünü söyler. Bunun nasıl olacağını ya da sorumlusunun kim olduğunu sahne açıklamaz. Sam’in Avengers’ı kurma girişiminin bir sonraki işareti [[thunderbolts|Thunderbolts* jeneriğinde]] görülür. Orada başka bir ekip aynı adı kullanmaya başlamıştır."
+    "Beyaz Saray’da [[@thaddeus-ross|Başkan Ross]] yeni bir anlaşmayı anlatır. [[eternals|Denizde taşlaşan Celestial’ın]] bedeninden adamantium çıkarılmıştır. ABD ile Japonya aynı metalin peşindedir. Ross, [[falcon-winter-soldier|kalkanı kendi adına taşımaya karar veren]] [[@sam-wilson|Sam]]’den Avengers’ı yeniden kurmasını ister. Salondan gelen bir ses, misafirlerden Isaiah Bradley’nin dikkatini çeker. Isaiah bir anda Ross’a ateş eder.",
+    "Isaiah, Sam’e ateş ettiğini hatırlamadığını söyler. Joaquin Torres’le birlikte olayı araştıran Sam, [[incredible-hulk|yıllar önce gamma ışınlarına maruz kalan]] Samuel Sterns’i bulur. Ross, Sterns’i gizlice hapsetmiş ve kalp hastalığına ilaç geliştirmesini istemiştir. Sterns hem ilacın hem de Isaiah’ı yönlendiren sesin arkasındadır.",
+    "Sterns, Celestial Island yakınında iki Amerikan pilotunu Japon filosuna ateş açmaya zorlar. Sam ile Joaquin bir savaş çıkmasını engellemeye çalışır. Joaquin vurulup denize düşünce Sam onu sudan çıkarır. Washington’da ise Ross, yıllardır ilacıyla aldığı gamma yüzünden öfkesini dizginleyemez hâle gelir.",
+    "Beyaz Saray’ın önünde Ross, Red Hulk’a dönüşür. Sam kalkanını kaldırdığında Ross’un yumruğu kalkana iner. Sam onu, kızının yanında yürüdüğü kiraz ağaçlarına götürür. Betty’yle yeniden konuşmak isteyen adamı Ross’a hatırlatır. Kalabalığın önünde Ross’un bedeni yavaş yavaş eski hâline döner.",
+    "Isaiah aklanır. Ross, Raft hapishanesine gider. Betty onu orada ziyaret eder. Başka bir hücreden Sterns, Sam’e sakin bir sesle başka dünyalardan gelebilecek tehlikeleri gördüğünü söyler. Sam koridorda durup o sözü dinler."
   ],
   "coverAlt": "Sam Wilson, Captain America kalkanını taşıyor.",
   "sceneAlt": "Red Hulk, Beyaz Saray’ın önünde kükrüyor.",
   "sourceLabels": [
     "Disney · Sam, Joaquin ve Red Hulk",
     "GamesRadar+ · Film finali ve Samuel Sterns"
-  ]
+  ],
+  "notes": {
+    "thaddeus-ross": {
+      "name": "Thaddeus Ross",
+      "text": "Bruce Banner’ı yıllarca kovalayan eski general. Başkan olduğunda Sam Wilson’dan kendisiyle çalışmasını ister."
+    },
+    "sam-wilson": {
+      "name": "Sam Wilson",
+      "text": "Steve’in kalkanını taşır ve Joaquin’le uçar. Güçlerini bir serumdan almayan Captain America’dır."
+    }
+  }
 }

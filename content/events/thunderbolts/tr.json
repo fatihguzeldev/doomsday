@@ -1,16 +1,32 @@
 {
   "title": "Thunderbolts*",
   "period": "2027 civarı, New York",
-  "summary": "Valentina’nın silmeye çalıştığı tanıklar Bob’u kurtarır ve New Avengers adıyla dünyanın karşısına çıkar.",
+  "summary": "Yelena yerin altında bir görevde kendisiyle aynı emri alan üç kişiyle karşılaşır. Tesiste hepsinden farklı sebeple bulunan biri daha vardır.",
   "story": [
-    "Valentina Allegra de Fontaine, Sentry deneyinin izlerini kapatmak için [[black-widow|Yelena]], Ghost, John Walker ve Taskmaster’ı aynı tesise yollar. Ghost, Taskmaster’ı vurur. Kalanlar tesiste ne yaptığını hatırlamayan [[#scene|Bob Reynolds]]’la karşılaşır. Kaçışın ardından Red Guardian ve Bucky Barnes da yanlarında yer alır. Bob, deneyin hayatta kalan deneğidir.",
-    "Valentina, Bob’un Sentry gücünü kontrol edebileceğini düşünür. Bob’un karanlık tarafı Void, New York’u insanların en acı anılarına hapseder. Yelena içeri girip Bob’u bulur. Diğerleri de Yelena’ya katılır ve Bob’u yalnız bırakmayınca Void geri çekilir. Valentina, kalan kahramanları kameraların önünde New Avengers diye tanıtarak olanları kendi lehine çevirir.",
-    "On dört ay sonraki jenerik sahnesinde ekip, [[brave-new-world|Sam’in Avengers adını kullanmalarına itirazını]] konuşur. Sonra Dünya’ya yaklaşan, üzerinde Fantastic Four’un 4 simgesi bulunan bir araç görürler. [[first-steps|İlk Adımlar’ın jeneriği]] Fantastic Four’u kendi dünyasında gösterir. İki sahnenin arasında nasıl bir yolculuk yaşandığı burada açıklanmaz."
+    "[[@yelena-belova|Yelena]] iş için karanlık bir tesise iner, içeride John Walker ve Ghost’la karşılaşır. Taskmaster da onların peşindedir. Emirler aynı yerden gelir. [[@valentina-allegra-de-fontaine|Valentina]] buradaki Sentry deneyine dair her izi, işi yapanlarla birlikte yok etmek ister. Ghost Taskmaster’ı vurur. Hayatta kalanlar, burada nasıl uyandığını bilmeyen [[@bob-reynolds|Bob]]’u bulur.",
+    "Tesisten ateş altında çıkarlar. Red Guardian peşlerine yetişir. Onları takip eden Bucky de sonunda yanlarına katılır. Bob’a dokunduklarında Walker [[falcon-winter-soldier|kalkanıyla yaptıklarından]] geriye kalan hayatına, Yelena ise çocukluğunda yaptığı bir seçime döner. Valentina, Bob’a Sentry adını verip ondan yeni bir kahraman çıkarmaya çalışır.",
+    "Bob, Valentina’ya karşı gelince onu durdurmaya çalışırlar. İçindeki Void ortaya çıkar ve şehri bir gölge kaplar. Gölgede kalan insanlar en acı anlarını tekrar yaşar. Yelena kendini çocukluğundan bildiği bir yerde bulur. Bob’u aramak için bir sonraki odaya geçer.",
+    "Bob karanlıktaki kendi karşılığına saldırdıkça gölge büyür. Yelena onu tutar. Bir süre sonra hepsi sarılır. Bob, odada onlarla kalmayı seçer. Dışarıda insanlar yeniden belirir. Valentina basın toplantısında, yok etmek istediği ekibi kameraların karşısına alıp New Avengers diye tanıtır.",
+    "Alexei markette, üzerinde ekibinin fotoğrafı olan bir mısır gevreği kutusunu bir müşteriye gösterir. On dört ay sonra eski Avengers Kulesi’nde buluşurlar. [[brave-new-world|Sam]]’in Avengers adını kullanmalarına itiraz ettiğini konuşurlarken ekrana Dünya’ya doğru gelen bir araç yansır. Üzerinde büyük bir 4 vardır."
   ],
   "coverAlt": "Yelena, Bucky, Red Guardian, Ghost ve John Walker, Thunderbolts*’tan bir karede.",
   "sceneAlt": "John Walker, Ghost ve Bob, tesisin içinde kırmızı ışık altında duruyor.",
   "sourceLabels": [
     "Disney+ · New Avengers ekibi",
     "GamesRadar+ · Fantastic Four işaretli gemi"
-  ]
+  ],
+  "notes": {
+    "yelena-belova": {
+      "name": "Yelena Belova",
+      "text": "Red Room’dan çıkan eski bir Black Widow. Natasha’nın ölümünden sonra aldığı görevler hayatını doldurmaya yetmez."
+    },
+    "valentina-allegra-de-fontaine": {
+      "name": "Valentina Allegra de Fontaine",
+      "text": "Bazen görev verir, bazen birine yeni bir kimlik kazandırır. Yelena ve Walker onun farklı zamanlarda işe aldığı iki kişidir."
+    },
+    "bob-reynolds": {
+      "name": "Bob Reynolds",
+      "text": "Tesiste karşılarına çıkan adam. Tehlikenin ortasında uyandığında oraya nasıl getirildiğinden emin değildir."
+    }
+  }
 }

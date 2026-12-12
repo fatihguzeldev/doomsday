@@ -1,16 +1,32 @@
 {
   "title": "Spider-Man: Brand New Day",
   "period": "Four years after No Way Home",
-  "summary": "As his powers change, Peter rescues Jean Grey from Damage Control and stops trying to carry everything alone.",
+  "summary": "Peter has spent four years behind the mask in New York. One morning, he looks down at his wrists and realizes he needs help.",
   "story": [
-    "Four years after [[no-way-home|his old friends forgot him]], Peter spends almost all his time as [[#scene|Spider-Man]]. When his body starts changing, he turns to Bruce Banner for help. The telepath he encounters is Jean Grey, who is searching for her older sister Sara. Damage Control director Bill Metzger wanted to turn the sisters’ abilities into weapons.",
-    "When Jean enters Banner’s mind, the Hulk comes out of him, out of control. Peter talks him down. Later, he takes a bullet shielding Jean from Frank Castle. She helps him wake from a coma. When he meets Ned again, they do their old handshake, though what Ned remembers is unclear. In the original credits, Ned’s tracking app puts Spider-Man’s signal somewhere off Earth.",
-    "The [[brand-new-day-extended|extended cut released on December 4]] adds two credits scenes. Metzger examines the power suppressant Peter made. In the other scene, Strange and Wong discuss incursions and a group of targets that includes Banner and Carol Danvers. A green portal takes both sorcerers. The scene leaves the portal’s origin open."
+    "It’s been four years since [[no-way-home|the world forgot Peter Parker]]. [[@peter-parker|Peter]] sees MJ and Ned back in New York but doesn’t introduce himself. The next day he finds he can make webs with his own wrists. He goes to [[@bruce-banner-ruffalo|Bruce Banner]], who has built a chip to suppress the Hulk, hoping for a way to control his new abilities.",
+    "[[@jean-grey-mcu|Jean Grey]] is trying to find Sara, her sister, who was taken by Damage Control. Jean takes over Banner’s mind and brings him to the agency’s headquarters. He turns into the Hulk when his chip comes out. Peter calms him down, then uses a chip like Banner’s to block Jean’s powers. Bill Metzger, the head of Damage Control, tranquilizes her and takes her away.",
+    "Peter breaks into the facility where Metzger is experimenting on Jean. When she finds out Sara died there, she goes after Metzger. Peter takes out his own inhibitor to stop her. He lets her into his mind, where she sees a memory of May and realizes he’s lost someone, too. Then Peter senses Frank Castle firing from a distance. He steps in front of Jean. When Peter wakes in the hospital, Frank tells him Jean kept him alive.",
+    "Peter runs into Ned again. This time he introduces himself and offers his hand. Ned finishes their old handshake without missing a beat. Peter stands still for a moment. He doesn’t ask what else Ned remembers.",
+    "On a screen, an app Ned made to find Spider-Man starts up. The marker appears in New York. The screen glitches, the map pulls back, and Earth gets smaller. This time the signal stops among the stars."
   ],
   "coverAlt": "Peter Parker looks over New York at sunset in Sony’s Brand New Day video The Letter.",
   "sceneAlt": "Spider-Man faces MJ on a rooftop at night.",
   "sourceLabels": [
     "Sony Pictures · The four-year gap, Jean Grey and Banner",
     "Variety · December 4 release of the extended cut"
-  ]
+  ],
+  "notes": {
+    "peter-parker": {
+      "name": "Peter Parker",
+      "text": "The city still knows Spider-Man. Since Strange cast the spell, Peter is the only one who remembers who Peter Parker is."
+    },
+    "bruce-banner-ruffalo": {
+      "name": "Bruce Banner",
+      "text": "A scientist, an Avenger and the other half of the Hulk. Peter turns to him when the changes in his body stop making sense to him."
+    },
+    "jean-grey-mcu": {
+      "name": "Jean Grey",
+      "text": "A young telepath who can enter other minds. When her path crosses Peter’s, she’s trying to find her missing older sister, Sara."
+    }
+  }
 }

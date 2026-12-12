@@ -1,15 +1,28 @@
 {
   "title": "Wonder Man",
   "period": "Blip sonrası · Hollywood",
-  "summary": "Simon Williams, güçlerini saklayarak başrolü almaya çalışırken, kendisini izleyen kuruma karşı Trevor Slattery’yle birbirlerine sahip çıkar.",
+  "summary": "Simon, çocukken hayran olduğu Wonder Man’i oynamak ister. Seçmelerde tanıştığı Trevor’ın da o filme girmek için bir sebebi vardır.",
   "story": [
-    "[[#scene|Simon Williams]], Wonder Man adlı eski bir süper kahraman filminin yeniden çevriminde başrolü almaya çalışan oyuncudur. Kendisinin de insanüstü güçleri vardır. Seçmelerde tanıştığı Trevor Slattery, [[iron-man-3|Iron Man 3’te sahte Mandarin’i]] oynamıştır. Trevor bu kez Damage Control’ün baskısı altında Simon’ın güçlerini araştırır.",
-    "Simon sette bir patlamaya neden olunca Trevor, Mandarin rolüne dönüp sorumluluğu üstlenir. Simon filmin çekimlerini tamamlar ama kurumun hapsettiği Trevor’ı orada bırakmaz. Finalde onu gözaltı tesisinden çıkarır. Damage Control, [[ms-marvel|Kamala’nın]] ve [[brand-new-day|Peter’ın]] hikâyelerinde de faaliyet gösterir. Burada süper güçlerini saklamaya çalışan insanlara nasıl yaklaştığını görürüz."
+    "Küçük [[@simon-williams|Simon]], sinemadan çıkan babasıyla bir lokantanın önünde patates yer. Az önce Wonder Man’i izlemişlerdir. Babası filmin gözlüğünü, kostümünü de hatırlar ama asıl oğlunun okul oyunundan söz eder. Simon’a, sahnede gerçekten iyi olduğunu söyler. Yıllar sonra Simon aynı filmin yeniden çevrimi için seçmeye girer.",
+    "Orada [[@trevor-slattery|Trevor Slattery]] vardır. [[iron-man-3|Sahte Mandarin’i oynadığı]] günlerden sonra Trevor’ın da iyi bir işe ihtiyacı vardır. İkisi prova yapar, aynı filmde rol alır. Simon’un sakladığı güçlerse çekimden önce bile Damage Control’ün ilgisini çeker. Kurum, Trevor’ı onun hakkında bilgi vermeye zorlar.",
+    "Simon, Trevor’ın yaptığını öğrenince gücünü dizginleyemez. Patlama setteki dekoru dağıtır. Trevor onu arayıp filmin peşini bırakmamasını söyler. Sonra kamerayı açar ve yıkımı üstlenir. Damage Control onu götürür. Çekimler yeniden başladığında yönetmen, çocukken seyrettiği filmdeki gözlüğü Simon’a verir. Simon, Trevor’ın duracağı yerde bir tenis topuna bakarak sahnesini oynar.",
+    "Galada Simon’un annesi perdede oğlunu görünce gözlerini ondan alamaz. Kardeşi Eric gözlerini siler. Menajeri çıkışta Simon’a bundan sonra istediği rolü seçebileceğini söyler. Simon ise Trevor’ı bulmak ister.",
+    "Bir çalışanın yardımıyla Damage Control’ün çöldeki tesisine girer. Trevor onu parmaklıkların arkasından tanır. Simon parmaklıkları yerinden söker, arkadaşını tutar. Odada enerji birikir. Bir süre sonra ikisi birden çölün üstünde, gardiyanların ulaşamayacağı kadar yüksektedir."
   ],
   "coverAlt": "Simon Williams ve Trevor Slattery, Wonder Man’den bir karede karşılıklı konuşuyor.",
   "sceneAlt": "Simon Williams, Hollywood’da Grauman’s Chinese Theatre’ın önünden geçiyor.",
   "sourceLabels": [
     "Disney+ · Simon Williams ve Trevor Slattery",
     "TechRadar · Dizi finalinin ayrıntıları"
-  ]
+  ],
+  "notes": {
+    "simon-williams": {
+      "name": "Simon Williams",
+      "text": "Hollywood’da küçük rollerden ilerlemeye çalışan oyuncu. Set dışında insanüstü gücünü saklar."
+    },
+    "trevor-slattery": {
+      "name": "Trevor Slattery",
+      "text": "Bir zamanlar sahte Mandarin olan İngiliz oyuncu. Yeni filmde Wonder Man’in karşısında kendine bir rol arar."
+    }
+  }
 }

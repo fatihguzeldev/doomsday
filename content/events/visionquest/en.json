@@ -1,16 +1,32 @@
 {
   "title": "VisionQuest",
   "period": "Years after Westview · Before Doomsday",
-  "summary": "White Vision faces what Ultron has kept hidden and comes to terms with Tommy’s past. The credits return to Wanda’s final moments on Wundagore.",
+  "summary": "After leaving Westview, Vision has to make his way through a crowded mind. Outside it, a boy is looking for him.",
   "story": [
-    "After leaving [[wandavision|Westview]], White Vision is on the run from a bounty hunter when he meets a teenager who could be his son Tommy. Inside his mind are Tony’s AIs, including E.D.I.T.H. and J.A.R.V.I.S., and [[#scene|a copy of Ultron]] he has carried since [[age-of-ultron|Age of Ultron]]. His memories lead him to Phineas Horton and J.I.M., the first Synthetic Man seen in a display case in The First Avenger.",
-    "Virgil Horton’s actions and the loss of Jocasta draw Ultron back into a fight against humanity. Tommy sees Wanda’s grief in Ultron’s. Vision confronts Ultron in a simulated sitcom and stops him. Billy and Tommy later bring Vision back. As the twins consider looking for Wanda, we see that Ultron has kept Jocasta’s data.",
-    "A separate credits scene returns to Wundagore at the moment Wanda brings down the Darkhold’s temple. [[visionquest-stinger|Doom says he wants Wanda’s power]]. She opens her eyes. Kevin Feige says the work underway on Doomsday made it possible to include the scene in the finale. Wanda’s next move is still open."
+    "[[@white-vision|Vision]] flies [[wandavision|out of Westview]] with memories of living in that house and putting his children to bed. A bounty hunter is after him when he meets a boy who calls himself Thomas. As Thomas describes memories he can’t make sense of, Vision begins to wonder if he’s his son [[@tommy-maximoff|Tommy]].",
+    "There are other voices in Vision’s head. Tony’s artificial intelligences, including J.A.R.V.I.S. and [[far-from-home|E.D.I.T.H.]], appear to him with human faces. He’s also been carrying a copy of [[@ultron|Ultron]] since [[age-of-ultron|the fight over his first body]]. One lead takes Vision back to Phineas Horton and J.I.M., the first Synthetic Man shown in a display at [[first-avenger|the fair Steve attended]].",
+    "Phineas’s grandson Virgil built Jocasta from material he took during White Vision’s reconstruction. He means to move his mind into Vision’s body and be with her again. Tommy uses his speed to smash the device holding the prisoners. Virgil shoots Jocasta. Ultron kills Virgil and sends his nanobots toward London.",
+    "Vision brings Ultron into a sitcom he’s made with E.D.I.T.H. Keeping it running drains Vision’s core. He keeps talking to Ultron about losing Jocasta and the people he’s about to kill. At the last moment, Ultron stops the nanobots. Outside, Tommy calls for help beside his father’s still body. [[agatha|His brother Billy]] comes. Together, they wake Vision.",
+    "When Vision comes round, Billy offers him a handshake. Vision pulls him into a hug. Later, Tommy asks if they’ll ever see their mother again. During the credits, Ultron waits at a window in Virgil’s house. He’s holding a drive with Jocasta’s code on it."
   ],
   "coverAlt": "Vision and Tommy Maximoff stand next to each other in VisionQuest.",
   "sceneAlt": "The robotic Ultron stands in the foreground, with White Vision in human disguise behind him.",
   "sourceLabels": [
     "Disney · Vision and Ultron return",
     "Kevin Feige on Wanda and Doomsday"
-  ]
+  ],
+  "notes": {
+    "tommy-maximoff": {
+      "name": "Tommy Maximoff",
+      "text": "One of Wanda and Vision’s sons. A teenager who goes by Thomas begins to find traces of the life that boy had in Westview."
+    },
+    "ultron": {
+      "name": "Ultron",
+      "text": "An artificial intelligence designed by Tony and Banner. Vision carries a copy of him in his mind, left over from the fight to stop him."
+    },
+    "white-vision": {
+      "name": "Vision",
+      "text": "He leaves Westview in a white body that carries Vision’s memories. He’s still working out how much of the life he remembers belongs to him."
+    }
+  }
 }

@@ -1,16 +1,32 @@
 {
   "title": "Spider-Man: Brand New Day",
   "period": "No Way Home’dan dört yıl sonra",
-  "summary": "Peter, güçleri değişirken Jean Grey’i Damage Control’den kurtarır ve bütün yükü yalnız taşımaya çalışmaktan vazgeçer.",
+  "summary": "Peter dört yıldır New York sokaklarını maskesinin ardında dolaşır. Bir sabah bileklerindeki değişimi görünce yardım arar.",
   "story": [
-    "Dört yıldır [[no-way-home|eski arkadaşları tarafından hatırlanmayan]] Peter, neredeyse bütün zamanını [[#scene|Spider-Man]] olarak geçirir. Bedenindeki değişim için Bruce Banner’dan yardım ister. Karşısına çıkan telepatın Jean Grey olduğunu ve kayıp ablası Sara’nın izini sürdüğünü öğrenir. Damage Control yöneticisi Bill Metzger, iki kardeşin yeteneklerini bir silaha dönüştürmek istemiştir.",
-    "Jean, Banner’ın zihnine girdiğinde kontrolsüz Hulk ortaya çıkar. Peter onu yatıştırır, daha sonra Jean’i Frank Castle’ın kurşunundan korurken vurulur. Jean’in yardımıyla komadan çıkar. Ned’le yeniden tanıştığında eski selamlaşmalarını yaparlar, Ned’in neleri hatırladığı belirsizdir. Özgün jenerikte Ned’in takip uygulaması Spider-Man’e ait sinyali Dünya dışında gösterir.",
-    "[[brand-new-day-extended|4 Aralık’ta gösterime giren uzatılmış kurguda]] iki jenerik sahnesi daha vardır. Metzger, Peter’ın ürettiği güç baskılayıcısını inceler. Başka bir sahnede Strange ve Wong, evren çarpışmalarını, Banner ve Carol Danvers’ın da aralarında olduğu hedefleri konuşur. Yeşil bir geçit iki büyücüyü alır. Sahne geçidi kimin açtığını doğrudan göstermez."
+    "[[no-way-home|Peter Parker adının]] unutulmasının üzerinden dört yıl geçer. [[@peter-parker|Peter]], MJ ile Ned’in New York’a döndüğünü görür ama yanlarına gidip kendisini tanıtmaz. Ertesi gün bileklerinden ağ çıktığını fark eder. Bu değişimi denetleyebilmek için [[@bruce-banner-ruffalo|Bruce Banner]]’ı bulur. Banner, Hulk’u baskılayan bir çip geliştirmiştir.",
+    "[[@jean-grey-mcu|Jean Grey]], Damage Control’ün kaçırdığı ablası Sara’yı arar. Banner’ın zihnine girip onu kurumun merkezine götürür. Çipi çıkarılınca Banner Hulk’a dönüşür. Peter Hulk’u sakinleştirip Banner’ınkine benzer bir çiple Jean’in gücünü keser. Damage Control’ün başındaki Bill Metzger da onu bayıltıp götürür.",
+    "Peter, Metzger’ın Jean’i deney için tuttuğu tesise girer. Jean, ablasının orada öldüğünü öğrenince Metzger’ı öldürmek ister. Peter kendi gücünü baskılayan çipi çıkarır ve Jean’i durdurur. Sonunda Jean’in zihnine girmesine izin verir. Jean de birini kaybetmiş olan Peter’ın May’le ilgili anısını görür. O anda Peter, Frank Castle’ın uzaktan ateş ettiğini sezer. Jean’in önüne geçer. Hastanede gözlerini açtığında Frank, Jean’in onu hayatta tuttuğunu söyler.",
+    "Peter, Ned’le tekrar karşılaştığında bu kez kendini tanıtır ve elini uzatır. Ned, eskiden selamlaşırken yaptıkları hareketi hiç duraksamadan tamamlar. Peter bir anlığına yerine çakılır. Ned’e başka ne hatırladığını sormaz.",
+    "Bir ekranda Ned’in Spider-Man’i bulması için hazırladığı uygulama açılır. İşaret önce New York’a düşer. Ekran titrer, harita uzaklaşır ve Dünya küçülür. Bu kez sinyal yıldızların arasında durur."
   ],
   "coverAlt": "Peter Parker, Sony’nin The Letter adlı Brand New Day video tanıtımında gün batımında New York’a bakıyor.",
   "sceneAlt": "Spider-Man ve MJ gece bir çatıda karşı karşıya duruyor.",
   "sourceLabels": [
     "Sony Pictures · Dört yıllık ara, Jean Grey ve Banner",
     "Variety · 4 Aralık uzatılmış kurgunun gösterimi"
-  ]
+  ],
+  "notes": {
+    "peter-parker": {
+      "name": "Peter Parker",
+      "text": "Şehir Spider-Man’i tanır. Peter’ın kim olduğunu ise Strange’in büyüsünden beri kendisi dışında kimse hatırlamaz."
+    },
+    "bruce-banner-ruffalo": {
+      "name": "Bruce Banner",
+      "text": "Bilim insanı, Avenger ve Hulk’un diğer yarısı. Peter, bedenindeki değişimin ne olduğunu anlayabilecek birini aradığında Banner’a gider."
+    },
+    "jean-grey-mcu": {
+      "name": "Jean Grey",
+      "text": "Başkalarının zihnine girebilen genç bir telepat. Peter’la yolları kesiştiğinde kayıp ablası Sara’yı bulmaya çalışır."
+    }
+  }
 }

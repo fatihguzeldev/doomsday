@@ -1,16 +1,28 @@
 {
   "title": "Captain America: Brave New World",
   "period": "2027 · Washington and Celestial Island",
-  "summary": "Sam and Joaquin investigate a crisis over adamantium and watch President Ross become the Red Hulk.",
+  "summary": "President Ross asks Sam to put the Avengers back together. A gunshot at the White House cuts the conversation short.",
   "story": [
-    "President Thaddeus Ross asks [[falcon-winter-soldier|Sam Wilson]] to reassemble the Avengers. Adamantium has been discovered inside the petrified body of [[eternals|Tiamut, the Celestial whose birth the Eternals stopped]]. It brings the United States and Japan to the brink of war. Sam’s friend Isaiah Bradley is blamed for an attack. Sam and the new Falcon, Joaquin Torres, track it back to Samuel Sterns.",
-    "Ross held Sterns captive for years and demanded a treatment to keep himself alive. Sterns altered it to build up gamma radiation in Ross’s body. Outside the White House, Ross becomes the [[#scene|Red Hulk]]. Sam calms him by talking to him about his daughter Betty. Isaiah is cleared, and Ross takes responsibility for his crimes and is sent to the Raft.",
-    "From the Raft, Sterns tells Sam he has foreseen threats from other worlds. He leaves their cause and the people behind them unnamed. The next glimpse of Sam’s efforts to rebuild the Avengers comes in the [[thunderbolts|Thunderbolts* credits]], where another team has started using the name."
+    "At the White House, [[@thaddeus-ross|President Ross]] talks about a new agreement. Adamantium has been discovered inside the [[eternals|petrified Celestial at sea]]. The U.S. and Japan want the same metal. Ross asks [[@sam-wilson|Sam]], who [[falcon-winter-soldier|decided to wear the shield on his own terms]], to reassemble the Avengers. Somewhere in the room, a noise catches Isaiah Bradley’s attention. Isaiah suddenly shoots at the president.",
+    "Isaiah tells Sam he doesn’t remember firing. Sam and Joaquin Torres, the new Falcon, trace the attack to Samuel Sterns. [[incredible-hulk|Exposed to gamma radiation years ago]], Sterns has been secretly imprisoned by Ross and made to develop a treatment for his heart condition. Sterns is behind both the pills and the cue that made Isaiah shoot.",
+    "Near Celestial Island, Sterns makes two American pilots fire on the Japanese fleet. Sam and Joaquin try to keep it from starting a war. When Joaquin is hit and falls into the sea, Sam pulls him out. In Washington, the gamma radiation that’s built up from Ross’s pills leaves him unable to control his anger.",
+    "Outside the White House, Ross becomes the Red Hulk. Sam raises his shield in time to take the first blow. Then he leads Ross toward the cherry trees where he used to walk with Betty. Sam reminds him how much he wanted to speak to her again. Ross begins to change back in front of the crowd.",
+    "Isaiah is cleared. Ross is sent to the Raft, where Betty comes to visit him. In another cell, Sterns tells Sam, quietly, that he’s seen threats coming from other worlds. Sam stops in the corridor to listen."
   ],
   "coverAlt": "Sam Wilson carries Captain America’s shield.",
   "sceneAlt": "The Red Hulk roars in front of the White House.",
   "sourceLabels": [
     "Disney · Sam, Joaquin and the Red Hulk",
     "GamesRadar+ · The ending and Samuel Sterns"
-  ]
+  ],
+  "notes": {
+    "thaddeus-ross": {
+      "name": "Thaddeus Ross",
+      "text": "The former general spent years chasing Bruce Banner. As president, he asks Sam Wilson to work with him."
+    },
+    "sam-wilson": {
+      "name": "Sam Wilson",
+      "text": "He flies with Joaquin and carries Steve’s shield. Sam became Captain America without taking a super-soldier serum."
+    }
+  }
 }

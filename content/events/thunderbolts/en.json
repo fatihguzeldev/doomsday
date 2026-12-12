@@ -1,16 +1,32 @@
 {
   "title": "Thunderbolts*",
   "period": "Around 2027 · New York",
-  "summary": "The witnesses Valentina tried to erase save Bob and are unveiled to the world as the New Avengers.",
+  "summary": "Underground on a job, Yelena meets three people with the same orders. One other person is down there for a different reason.",
   "story": [
-    "Valentina Allegra de Fontaine sends [[black-widow|Yelena]], Ghost, John Walker and Taskmaster into the same facility to bury the evidence of the Sentry experiment. Ghost shoots Taskmaster. The survivors come across [[#scene|Bob Reynolds]], who cannot remember what he is doing there. Red Guardian and Bucky Barnes join them after they break out. Bob is the experiment’s surviving subject.",
-    "Valentina thinks she can control Bob’s powers as Sentry. His darker side, the Void, traps New Yorkers inside their most painful memories. Yelena goes in to find him, and the others follow. The Void recedes when Bob realizes they are staying with him. In front of the cameras, Valentina salvages the situation by naming them the New Avengers.",
-    "Fourteen months later, in the credits, the team discusses [[brave-new-world|Sam’s objection]] to them calling themselves Avengers. Then they spot a craft approaching Earth with the Fantastic Four’s number four on it. [[first-steps|First Steps]] leaves the Fantastic Four on their own world in its credits. How the story gets from one scene to the other is left open."
+    "[[@yelena-belova|Yelena]] goes into a dark facility on assignment. Inside are John Walker and Ghost. Taskmaster is after them, too. All four got their orders from the same place. [[@valentina-allegra-de-fontaine|Valentina]] wants the evidence of the Sentry experiment gone, along with the people who came to destroy it. Ghost shoots Taskmaster. The survivors find [[@bob-reynolds|Bob]], who can’t remember what brought him there.",
+    "They get out under fire. Red Guardian catches up, and Bucky joins them after tracking them down. Touching Bob brings Walker back to the home life he’s had since [[falcon-winter-soldier|what he did with the shield]]. It takes Yelena back to a choice she made as a child. Valentina gives Bob the name Sentry and tries to make him into her new hero.",
+    "When Bob turns on Valentina, they try to stop him. The Void inside him comes out and a shadow sweeps across the city. People caught in it relive their worst moments. Yelena finds herself somewhere she knows from childhood. She keeps going through the rooms to find Bob.",
+    "The harder Bob fights the dark version of himself, the more it grows. Yelena puts her arms around him. After a while, all of them are holding him there. Bob chooses to stay with them. People begin to reappear outside. In front of the cameras at a press conference, Valentina introduces the people she tried to erase as the New Avengers.",
+    "At the grocery store, Alexei shows a shopper a cereal box with his team on it. Fourteen months later, they meet in the old Avengers Tower. They’re talking about [[brave-new-world|Sam]]’s objection to them using the Avengers name when the screen shows a craft heading for Earth. There’s a large 4 on it."
   ],
   "coverAlt": "Yelena, Bucky, Red Guardian, Ghost and John Walker together in Thunderbolts*.",
   "sceneAlt": "John Walker, Ghost and Bob stand in red light inside the facility.",
   "sourceLabels": [
     "Disney+ · The New Avengers team",
     "GamesRadar+ · The ship bearing the Fantastic Four emblem"
-  ]
+  ],
+  "notes": {
+    "yelena-belova": {
+      "name": "Yelena Belova",
+      "text": "A former Black Widow raised in the Red Room. Since Natasha died, the jobs she takes haven’t been enough to fill her life."
+    },
+    "valentina-allegra-de-fontaine": {
+      "name": "Valentina Allegra de Fontaine",
+      "text": "She can hand out an assignment or give someone a new identity. Yelena and Walker have both worked for her."
+    },
+    "bob-reynolds": {
+      "name": "Bob Reynolds",
+      "text": "The man they find inside the facility. He wakes in the middle of trouble without knowing what brought him there."
+    }
+  }
 }
