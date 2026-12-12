@@ -45,5 +45,17 @@
       "name": "Mantis",
       "text": "Peter’s half-sister on Ego’s side. She can sense and change other people’s emotions through touch."
     }
+  },
+  "connections": {
+    "guardians-2": {
+      "topic": "Adam Warlock",
+      "then": "Ayesha creates a being she names Adam to take down the Guardians.",
+      "now": "Adam attacks the team on Knowhere and leaves Rocket gravely wounded."
+    },
+    "endgame": {
+      "topic": "Gamora",
+      "then": "The Gamora from 2014 turns against Thanos and frees the captive Nebula.",
+      "now": "That same Gamora helps the Guardians get the records they need to save Rocket."
+    }
   }
 }

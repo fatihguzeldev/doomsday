@@ -53,5 +53,17 @@
       "text": "Otto ve Norman’ın dünyasındaki Spider-Man. Üç Peter’ın en büyüğü."
     }
   },
-  "extraAlt": "Üç Peter okulun laboratuvarında tedavileri hazırlıyor."
+  "extraAlt": "Üç Peter okulun laboratuvarında tedavileri hazırlıyor.",
+  "connections": {
+    "far-from-home": {
+      "topic": "Peter’ın kimliği",
+      "then": "Mysterio, New York’ta yayımlanan bir videoda Spider-Man’in Peter Parker olduğunu açıklar.",
+      "now": "MIT bu yüzden arkadaşlarını da reddedince Peter, Strange’den kimliğini herkese unutturmasını ister."
+    },
+    "homecoming": {
+      "topic": "Ned",
+      "then": "Ned, Peter’ı Spider-Man kostümüyle yakalayınca en yakın arkadaşının sırrını öğrenir.",
+      "now": "Strange’in son büyüsünden sonra Ned, Peter’ı hiç hatırlamaz."
+    }
+  }
 }

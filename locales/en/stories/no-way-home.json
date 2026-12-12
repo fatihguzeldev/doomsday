@@ -53,5 +53,17 @@
       "text": "The Spider-Man who knows Otto and Norman from his world. He’s the oldest of the three Peters."
     }
   },
-  "extraAlt": "The three Peters work on the cures in the school lab."
+  "extraAlt": "The three Peters work on the cures in the school lab.",
+  "connections": {
+    "far-from-home": {
+      "topic": "Peter’s identity",
+      "then": "Mysterio names Peter Parker as Spider-Man in a video broadcast across New York.",
+      "now": "When MIT rejects his friends over the news, Peter asks Strange to make everyone forget."
+    },
+    "homecoming": {
+      "topic": "Ned",
+      "then": "Ned catches Peter in his Spider-Man suit and learns his best friend’s secret.",
+      "now": "After Strange’s final spell, Ned has no memory of Peter at all."
+    }
+  }
 }

@@ -33,5 +33,17 @@
       "name": "Kahhori",
       "text": "Tesseract’ın bir göle düştüğü evrende yaşayan Mohawk savaşçısı. Gölün enerjisi sayesinde boyutlar arasında geçitler açabiliyor."
     }
+  },
+  "connections": {
+    "age-of-ultron": {
+      "topic": "Vision’ın bedeni",
+      "then": "Avengers ekibi, Ultron’un kendisi için yaptırdığı bedeni ele geçirip Vision’a hayat verir.",
+      "now": "Başka bir evrende Ultron, Mind Stone’u taşıyan o bedene yerleşmeyi başarır."
+    },
+    "loki-2": {
+      "topic": "Loki’nin ağacı",
+      "then": "Loki, büyüsüyle canlandırdığı zaman çizgilerini dev bir ağaç şeklinde bir araya getirir.",
+      "now": "Watcher, Captain Carter’a Loki’nin bir arada tuttuğu dalları gösterir."
+    }
   }
 }

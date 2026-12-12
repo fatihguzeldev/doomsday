@@ -1,6 +1,5 @@
 {
   "type": "film",
-  "related": ["ironheart", "brave-new-world", "doomsday"],
   "cover": {
     "credit": "Marvel Studios / Disney",
     "url": "https://movies.disney.com/black-panther-wakanda-forever",
@@ -13,5 +12,17 @@
     {
       "url": "https://www.disneyplus.com/en-gb/explore/articles/avengers-doomsday-cast-characters"
     }
-  ]
+  ],
+  "connections": {
+    "black-panther": {
+      "then": {
+        "paragraph": 4,
+        "image": "guide/erik-killmonger"
+      },
+      "now": {
+        "paragraph": 3,
+        "image": "guide/shuri"
+      }
+    }
+  }
 }

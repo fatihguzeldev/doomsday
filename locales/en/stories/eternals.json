@@ -32,5 +32,12 @@
       "name": "Tiamut",
       "text": "The Celestial growing inside Earth. Parts of its head and hand have broken through the ocean’s surface."
     }
+  },
+  "connections": {
+    "endgame": {
+      "topic": "Tiamut",
+      "then": "Bruce uses all six stones to bring back the people Thanos erased.",
+      "now": "Their return gives Tiamut the energy to grow faster inside Earth."
+    }
   }
 }

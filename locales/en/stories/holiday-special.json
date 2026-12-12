@@ -43,5 +43,17 @@
       "name": "Taneleer Tivan (Collector)",
       "text": "A collector of rare objects from across the galaxy. He explained the Power Stone to the Guardians on Knowhere."
     }
+  },
+  "connections": {
+    "guardians-2": {
+      "topic": "Peter’s sister",
+      "then": "When Peter visits his father’s planet, he gets to know Ego’s assistant Mantis.",
+      "now": "At Christmas, Mantis tells Peter they have the same father."
+    },
+    "infinity-war": {
+      "topic": "Kevin Bacon",
+      "then": "Thanos sacrifices Gamora on Vormir to get the Soul Stone.",
+      "now": "To cheer Peter up after losing Gamora, Drax and Mantis kidnap his hero, Kevin Bacon."
+    }
   }
 }

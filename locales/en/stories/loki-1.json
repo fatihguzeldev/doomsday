@@ -53,5 +53,17 @@
       "text": "The judge who hears cases against variants brought to the TVA. Agent Mobius reports to her."
     }
   },
-  "extraAlt": "At the Citadel at the End of Time, Sylvie and Loki face the glowing Miss Minutes."
+  "extraAlt": "At the Citadel at the End of Time, Sylvie and Loki face the glowing Miss Minutes.",
+  "connections": {
+    "endgame": {
+      "topic": "Loki’s escape",
+      "then": "During the Avengers’ trip back to 2012, Loki grabs the Tesseract and escapes.",
+      "now": "The escape creates a new timeline, and the TVA arrests Loki in the Gobi Desert."
+    },
+    "infinity-war": {
+      "topic": "The recording",
+      "then": "Thanos kills Loki aboard the ship carrying the survivors of Asgard.",
+      "now": "Mobius shows the Loki who escaped in 2012 how his life ended on the Sacred Timeline."
+    }
+  }
 }

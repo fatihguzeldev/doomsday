@@ -1,6 +1,5 @@
 {
   "type": "series",
-  "related": ["far-from-home", "the-marvels", "captain-marvel"],
   "cover": {
     "credit": "Marvel / Disney+",
     "url": "https://press.disneyplus.com/disney-plus/secret-invasion/images",
@@ -13,5 +12,27 @@
     {
       "url": "https://press.disneyplus.com/media-kits/secret-invasion"
     }
-  ]
+  ],
+  "connections": {
+    "captain-marvel": {
+      "then": {
+        "paragraph": 5,
+        "image": "events/captain-marvel/cover"
+      },
+      "now": {
+        "paragraph": 1,
+        "image": "guide/gravik"
+      }
+    },
+    "endgame": {
+      "then": {
+        "paragraph": 7,
+        "image": "events/endgame/extra"
+      },
+      "now": {
+        "paragraph": 3,
+        "image": "guide/giah"
+      }
+    }
+  }
 }

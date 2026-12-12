@@ -37,5 +37,12 @@
       "name": "Carol Danvers",
       "text": "A former Air Force pilot known as Captain Marvel. She can absorb energy and release it in bursts of light."
     }
+  },
+  "connections": {
+    "captain-marvel": {
+      "topic": "Kamala’s hero",
+      "then": "Carol Danvers gains her powers in the explosion of Mar-Vell’s engine.",
+      "now": "Years later, Kamala’s bangle makes her switch places with her favorite hero, Carol Danvers."
+    }
   }
 }

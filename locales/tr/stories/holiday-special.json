@@ -40,5 +40,17 @@
       "name": "Taneleer Tivan (Collector)",
       "text": "Knowhere’de farklı gezegenlerden topladığı nadir nesneleri sergileyen koleksiyoncu. Guardians, Power Stone’un ne olduğunu ondan öğrendi."
     }
+  },
+  "connections": {
+    "guardians-2": {
+      "topic": "Peter’ın kardeşi",
+      "then": "Peter, babasının gezegeninde Ego’nun yardımcısı Mantis’le tanışır.",
+      "now": "Noel’de Mantis, Peter’a kendi babasının da Ego olduğunu söyler."
+    },
+    "infinity-war": {
+      "topic": "Kevin Bacon",
+      "then": "Thanos, Soul Stone’u almak için Vormir’de Gamora’yı feda eder.",
+      "now": "Drax ve Mantis, Gamora’nın ölümüne üzülen Peter’ı neşelendirmek için Kevin Bacon’ı kaçırır."
+    }
   }
 }

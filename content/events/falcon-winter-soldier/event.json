@@ -1,7 +1,6 @@
 {
   "type": "series",
   "searchYears": [2024],
-  "related": ["endgame", "brave-new-world", "thunderbolts"],
   "cover": {
     "credit": "Marvel / Disney+",
     "url": "https://press.disneyplus.com/disney-plus/the-falcon-and-the-winter-soldier/images",
@@ -14,5 +13,27 @@
     {
       "url": "https://thewaltdisneycompany.com/news/captain-america-brave-new-world-cast/"
     }
-  ]
+  ],
+  "connections": {
+    "endgame": {
+      "then": {
+        "paragraph": 10,
+        "image": "events/endgame/cover"
+      },
+      "now": {
+        "paragraph": 1,
+        "image": "guide/john-walker"
+      }
+    },
+    "civil-war": {
+      "then": {
+        "paragraph": 3,
+        "image": "guide/helmut-zemo"
+      },
+      "now": {
+        "paragraph": 3,
+        "image": "events/falcon-winter-soldier/scene"
+      }
+    }
+  }
 }

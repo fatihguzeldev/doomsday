@@ -32,5 +32,12 @@
       "name": "Tiamut",
       "text": "Dünya’nın içinde gelişen Celestial. Başının bir kısmı ve bir eli okyanusun yüzeyinde kalıyor."
     }
+  },
+  "connections": {
+    "endgame": {
+      "topic": "Tiamut",
+      "then": "Bruce altı taşı kullanarak Thanos’un yok ettiği insanları geri getirir.",
+      "now": "Geri dönen insanların enerjisi, Dünya’nın içinde büyüyen Tiamut’un doğumunu hızlandırır."
+    }
   }
 }

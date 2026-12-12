@@ -1,6 +1,5 @@
 {
   "type": "film",
-  "related": ["endgame", "holiday-special", "doomsday"],
   "cover": {
     "credit": "Marvel Studios / Disney",
     "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
@@ -13,5 +12,27 @@
     {
       "url": "https://movies.disney.com/avengers-doomsday"
     }
-  ]
+  ],
+  "connections": {
+    "ragnarok": {
+      "then": {
+        "paragraph": 2,
+        "image": "events/ragnarok/cover"
+      },
+      "now": {
+        "paragraph": 2,
+        "image": "events/love-and-thunder/cover"
+      }
+    },
+    "infinity-war": {
+      "then": {
+        "paragraph": 2,
+        "image": "guide/stormbreaker"
+      },
+      "now": {
+        "paragraph": 3,
+        "image": "events/love-and-thunder/scene"
+      }
+    }
+  }
 }

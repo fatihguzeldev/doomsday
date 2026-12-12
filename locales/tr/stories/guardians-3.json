@@ -45,5 +45,17 @@
       "name": "Mantis",
       "text": "Peter’ın babası Ego’nun diğer çocuğu. Dokunduğu insanların duygularını hissedip değiştirebiliyor."
     }
+  },
+  "connections": {
+    "guardians-2": {
+      "topic": "Adam Warlock",
+      "then": "Ayesha, Guardians’ı yenmek için bir varlık yaratır ve ona Adam adını verir.",
+      "now": "Adam, Knowhere’da ekibe saldırıp Rocket’ı ağır yaralar."
+    },
+    "endgame": {
+      "topic": "Gamora",
+      "then": "2014’ten gelen Gamora, Thanos’a karşı çıkıp tutsak Nebula’yı kurtarır.",
+      "now": "Rocket’ı kurtarmak için gereken kayıtlara ulaşmalarında ekibe yardım eden de bu Gamora’dır."
+    }
   }
 }

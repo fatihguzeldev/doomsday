@@ -60,5 +60,22 @@
       "text": "The sorcerer entrusted with the Time Stone wears it inside the Eye of Agamotto."
     }
   },
-  "extraAlt": "Okoye, T’Challa, Steve Rogers, Natasha Romanoff and Bucky stand at the front of the Wakandan lines."
+  "extraAlt": "Okoye, T’Challa, Steve Rogers, Natasha Romanoff and Bucky stand at the front of the Wakandan lines.",
+  "connections": {
+    "first-avenger": {
+      "topic": "Red Skull",
+      "then": "Red Skull disappears through a portal the moment he picks up the Tesseract.",
+      "now": "On Vormir, he’s the one who tells Thanos what the Soul Stone costs."
+    },
+    "ragnarok": {
+      "topic": "The Tesseract",
+      "then": "On his way out of Asgard’s vault, Loki stops to look at the Tesseract.",
+      "now": "Loki hands it over to save Thor, and Thanos takes the Space Stone inside."
+    },
+    "captain-marvel": {
+      "topic": "Fury’s pager",
+      "then": "Carol leaves Fury a pager to reach her in an emergency.",
+      "now": "Fury gets a message out to Carol just before he turns to dust."
+    }
+  }
 }

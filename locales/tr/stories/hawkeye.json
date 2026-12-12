@@ -32,5 +32,17 @@
       "name": "Valentina Allegra de Fontaine",
       "text": "John Walker’a U.S. Agent adını veren Valentina, Yelena’ya da hedeflerini bildiriyor."
     }
+  },
+  "connections": {
+    "avengers": {
+      "topic": "Kate’in yayı",
+      "then": "Clint, New York’ta diğer Avengers üyeleriyle birlikte Chitauri ordusuna karşı savaşır.",
+      "now": "Clint’i evinden izleyen Kate Bishop o gün okçuluğa başlamaya karar verir."
+    },
+    "endgame": {
+      "topic": "Vormir",
+      "then": "Natasha, Clint’in Soul Stone’la eve dönebilmesi için Vormir’de kendini feda eder.",
+      "now": "Yelena, Vormir’de olanları Clint’ten dinleyene kadar ablasının ölümünden onu sorumlu tutar."
+    }
   }
 }

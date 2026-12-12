@@ -1,6 +1,5 @@
 {
   "type": "film",
-  "related": ["first-avenger", "loki-1", "encore"],
   "cover": {
     "credit": "Marvel Studios / Disney",
     "url": "https://movies.disney.com/avengers-endgame",
@@ -13,5 +12,37 @@
     {
       "url": "https://d23.com/lokis-mcu-origins-explained/"
     }
-  ]
+  ],
+  "connections": {
+    "first-avenger": {
+      "then": {
+        "paragraph": 6,
+        "image": "events/first-avenger/extra"
+      },
+      "now": {
+        "paragraph": 10,
+        "image": "guide/steve-peggy-dance"
+      }
+    },
+    "infinity-war": {
+      "then": {
+        "paragraph": 6,
+        "image": "guide/quantum-realm"
+      },
+      "now": {
+        "paragraph": 2,
+        "image": "events/endgame/scene"
+      }
+    },
+    "iron-man": {
+      "then": {
+        "paragraph": 2,
+        "image": "events/iron-man/scene"
+      },
+      "now": {
+        "paragraph": 8,
+        "image": "guide/reactor-wreath"
+      }
+    }
+  }
 }

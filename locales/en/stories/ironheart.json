@@ -29,5 +29,12 @@
       "name": "Mephisto",
       "text": "A demon from another dimension who grants wishes through bargains. He gave Parker power to seek revenge on his father."
     }
+  },
+  "connections": {
+    "wakanda-forever": {
+      "topic": "Riri’s inventions",
+      "then": "While still at MIT, Riri designs a detector that finds vibranium on the ocean floor.",
+      "now": "After MIT expels her, Riri takes a job with Parker Robbins to fund her next suit."
+    }
   }
 }

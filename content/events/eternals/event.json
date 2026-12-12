@@ -1,6 +1,5 @@
 {
   "type": "film",
-  "related": ["endgame", "brave-new-world"],
   "cover": {
     "credit": "Marvel Studios / Disney",
     "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
@@ -12,5 +11,17 @@
     {
       "url": "https://thewaltdisneycompany.com/news/captain-america-brave-new-world-cast/"
     }
-  ]
+  ],
+  "connections": {
+    "endgame": {
+      "then": {
+        "paragraph": 6,
+        "image": "events/endgame/extra"
+      },
+      "now": {
+        "paragraph": 2,
+        "image": "guide/tiamut"
+      }
+    }
+  }
 }

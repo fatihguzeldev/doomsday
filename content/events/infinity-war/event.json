@@ -1,7 +1,6 @@
 {
   "type": "film",
   "searchYears": [2018],
-  "related": ["ragnarok", "ant-man-wasp", "endgame"],
   "cover": {
     "credit": "Marvel Studios / Disney via TMDB",
     "url": "https://image.tmdb.org/t/p/original/nUALljYSLfe8Toze5d28Oty2g1M.jpg",
@@ -14,5 +13,37 @@
     {
       "url": "https://d23.com/everything-you-need-to-know-before-seeing-marvel-studios-avengers-endgame/"
     }
-  ]
+  ],
+  "connections": {
+    "first-avenger": {
+      "then": {
+        "paragraph": 6,
+        "image": "guide/johann-schmidt"
+      },
+      "now": {
+        "paragraph": 3,
+        "image": "events/infinity-war/scene"
+      }
+    },
+    "ragnarok": {
+      "then": {
+        "paragraph": 5,
+        "image": "guide/tesseract"
+      },
+      "now": {
+        "paragraph": 1,
+        "image": "guide/infinity-gauntlet"
+      }
+    },
+    "captain-marvel": {
+      "then": {
+        "paragraph": 5,
+        "image": "events/captain-marvel/scene"
+      },
+      "now": {
+        "paragraph": 7,
+        "image": "guide/nick-fury-patch"
+      }
+    }
+  }
 }

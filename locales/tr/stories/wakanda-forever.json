@@ -44,5 +44,12 @@
       "name": "T’Challa (Black Panther)",
       "text": "Shuri’nin ağabeyi. Wakanda’nın kapılarını dünyaya açan kral."
     }
+  },
+  "connections": {
+    "black-panther": {
+      "topic": "Kalp biçimli ot",
+      "then": "Killmonger tahta geçince Black Panther’a gücünü veren kalp biçimli otları yaktırır.",
+      "now": "Shuri, Namor’un verdiği bileklikteki bitki liflerini kullanarak aynı otu yeniden üretir."
+    }
   }
 }

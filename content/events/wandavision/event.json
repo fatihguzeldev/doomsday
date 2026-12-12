@@ -1,6 +1,5 @@
 {
   "type": "series",
-  "related": ["multiverse-of-madness", "agatha", "visionquest"],
   "cover": {
     "credit": "Marvel / Disney+",
     "url": "https://www.disneyplus.com/explore/articles/marvel-visionquest",
@@ -13,5 +12,27 @@
     {
       "url": "https://thewaltdisneycompany.com/news/marvel-television-visionquest-disney-plus/"
     }
-  ]
+  ],
+  "connections": {
+    "infinity-war": {
+      "then": {
+        "paragraph": 5,
+        "image": "guide/vision"
+      },
+      "now": {
+        "paragraph": 2,
+        "image": "events/wandavision/scene"
+      }
+    },
+    "age-of-ultron": {
+      "then": {
+        "paragraph": 3,
+        "image": "events/age-of-ultron/scene"
+      },
+      "now": {
+        "paragraph": 3,
+        "image": "guide/white-vision"
+      }
+    }
+  }
 }

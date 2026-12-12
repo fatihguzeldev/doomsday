@@ -66,5 +66,22 @@
       "text": "Thanos brought this version of his daughter from 2014. She has yet to meet Peter Quill."
     }
   },
-  "extraAlt": "Steve Rogers leads the Avengers and their allies in a charge toward Thanos’s army."
+  "extraAlt": "Steve Rogers leads the Avengers and their allies in a charge toward Thanos’s army.",
+  "connections": {
+    "first-avenger": {
+      "topic": "The dance",
+      "then": "Over the radio, Steve and Peggy make plans to go dancing on Saturday.",
+      "now": "After returning the stones, Steve stays in the past and finally gets that dance with Peggy."
+    },
+    "infinity-war": {
+      "topic": "Five hours",
+      "then": "Scott is in the Quantum Realm when his entire support team turns to dust.",
+      "now": "Scott returns after five years, but only five hours have passed for him."
+    },
+    "iron-man": {
+      "topic": "The arc reactor",
+      "then": "Tony and Yinsen build a miniature arc reactor in a cave to keep Tony alive.",
+      "now": "At Tony’s funeral, that first reactor floats across the lake in a wreath."
+    }
+  }
 }

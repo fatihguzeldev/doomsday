@@ -49,5 +49,17 @@
       "name": "Charles Xavier (Professor X)",
       "text": "Earth-838’de Illuminati’ye katılan telepat. Başkalarının zihinlerine girip anılarını görebilir."
     }
+  },
+  "connections": {
+    "wandavision": {
+      "topic": "Billy ve Tommy",
+      "then": "Wanda, Westview’in üzerindeki büyüyü kaldırınca oğulları Billy ve Tommy de kaybolur.",
+      "now": "Wanda, başka bir evrende oğullarıyla yaşayabilmek için America’nın gücünü ele geçirmek ister."
+    },
+    "doctor-strange": {
+      "topic": "Dark Dimension",
+      "then": "Strange, Dark Dimension’a ilk gidişinde Dormammu’yu bir zaman döngüsüne hapseder.",
+      "now": "Clea, Strange’i yol açtığı incursion’ı durdurmak için oraya geri götürür."
+    }
   }
 }

@@ -1,6 +1,5 @@
 {
   "type": "film",
-  "related": ["endgame", "no-way-home", "visionquest"],
   "cover": {
     "credit": "Sony Pictures / Marvel Studios via TMDB",
     "url": "https://image.tmdb.org/t/p/original/3o4NzKxeGSSsrrHnwGKrd3qHK0V.jpg",
@@ -13,5 +12,17 @@
     {
       "url": "https://thewaltdisneycompany.com/news/marvel-television-visionquest-disney-plus/"
     }
-  ]
+  ],
+  "connections": {
+    "endgame": {
+      "then": {
+        "paragraph": 8,
+        "image": "guide/tony-stark"
+      },
+      "now": {
+        "paragraph": 1,
+        "image": "guide/peter-parker"
+      }
+    }
+  }
 }

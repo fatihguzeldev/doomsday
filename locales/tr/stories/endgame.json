@@ -66,5 +66,22 @@
       "text": "Bu Gamora, Thanos’un 2014’ten getirdiği kızı. Peter Quill’le henüz tanışmadı."
     }
   },
-  "extraAlt": "Steve Rogers önderliğindeki Avengers ve müttefikleri Thanos’un ordusuna doğru koşuyor."
+  "extraAlt": "Steve Rogers önderliğindeki Avengers ve müttefikleri Thanos’un ordusuna doğru koşuyor.",
+  "connections": {
+    "first-avenger": {
+      "topic": "Dans sözü",
+      "then": "Steve ile Peggy telsizde cumartesi akşamı dans etmek için sözleşirler.",
+      "now": "Taşları geri götüren Steve geçmişte kalır ve sonunda Peggy’yle dans eder."
+    },
+    "infinity-war": {
+      "topic": "Beş saat",
+      "then": "Thanos parmaklarını şıklattığında Scott’ı geri getirecek ekip toza dönüşür.",
+      "now": "Scott, Quantum Realm’den beş yıl sonra döner ama onun için yalnızca beş saat geçmiştir."
+    },
+    "iron-man": {
+      "topic": "Ark reaktörü",
+      "then": "Tony, mağarada Yinsen’la birlikte hayatta kalmasını sağlayacak küçük bir ark reaktörü yapar.",
+      "now": "Tony’nin cenazesinde göle bırakılan çelengin ortasında o ilk reaktör vardır."
+    }
+  }
 }

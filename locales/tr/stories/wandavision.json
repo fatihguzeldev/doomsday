@@ -37,5 +37,17 @@
       "name": "Darkhold",
       "text": "Scarlet Witch’in güçlerini anlatan bir bölüm içeren büyü kitabı. Agatha, Wanda’yı bu kitaptaki tariften tanıdı."
     }
+  },
+  "connections": {
+    "infinity-war": {
+      "topic": "Westview",
+      "then": "Thanos, Wakanda’da Vision’ın alnından Mind Stone’u söküp onu öldürür.",
+      "now": "Wanda, birlikte kurmayı hayal ettikleri hayatı yaşamak için Westview’de yeni bir Vision yaratır."
+    },
+    "age-of-ultron": {
+      "topic": "White Vision",
+      "then": "Thor’un yıldırımı, Vision’ın vibranyumdan yapılmış ilk bedenine hayat verir.",
+      "now": "S.W.O.R.D. aynı bedeni yeniden çalıştırıp White Vision’ı Wanda’nın peşine gönderir."
+    }
   }
 }

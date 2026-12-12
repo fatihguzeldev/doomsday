@@ -53,5 +53,17 @@
       "text": "TVA’ya getirilen varyantların davalarına bakan yargıç. Ajan Mobius soruşturmalarını ona rapor ediyor."
     }
   },
-  "extraAlt": "Sylvie ile Loki, zamanın sonundaki kalede parlayan Miss Minutes’la karşı karşıya."
+  "extraAlt": "Sylvie ile Loki, zamanın sonundaki kalede parlayan Miss Minutes’la karşı karşıya.",
+  "connections": {
+    "endgame": {
+      "topic": "Loki’nin kaçışı",
+      "then": "Avengers ekibi 2012’ye döndüğünde Loki, Tesseract’ı kapıp kaçar.",
+      "now": "Loki’nin kaçışı yeni bir zaman çizgisi yaratınca TVA onu Gobi Çölü’nde tutuklar."
+    },
+    "infinity-war": {
+      "topic": "TVA kaydı",
+      "then": "Thanos, Asgard’dan kurtulanları taşıyan gemide Loki’yi öldürür.",
+      "now": "Mobius, 2012’de kaçan Loki’ye Sacred Timeline’da nasıl öldüğünün kaydını izletir."
+    }
+  }
 }

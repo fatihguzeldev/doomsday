@@ -1,6 +1,5 @@
 {
   "type": "film",
-  "related": ["far-from-home", "multiverse-of-madness", "brand-new-day"],
   "cover": {
     "credit": "Sony Pictures / Marvel Studios",
     "url": "https://www.themoviedb.org/movie/634649-spider-man-no-way-home/images/backdrops",
@@ -13,5 +12,27 @@
     {
       "url": "https://www.sonypictures.com/movies/spidermanbrandnewday"
     }
-  ]
+  ],
+  "connections": {
+    "far-from-home": {
+      "then": {
+        "paragraph": 4,
+        "image": "events/far-from-home/scene"
+      },
+      "now": {
+        "paragraph": 1,
+        "image": "events/no-way-home/cover"
+      }
+    },
+    "homecoming": {
+      "then": {
+        "paragraph": 1,
+        "image": "guide/ned-leeds"
+      },
+      "now": {
+        "paragraph": 5,
+        "image": "guide/peter-parker"
+      }
+    }
+  }
 }

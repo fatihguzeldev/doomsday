@@ -60,5 +60,22 @@
       "text": "Time Stone’u korumakla görevli büyücü. Taşı boynunda taşıdığı Eye of Agamotto’nun içinde saklıyor."
     }
   },
-  "extraAlt": "Okoye, T’Challa, Steve Rogers, Natasha Romanoff ve Bucky, Wakanda’da safların önünde duruyor."
+  "extraAlt": "Okoye, T’Challa, Steve Rogers, Natasha Romanoff ve Bucky, Wakanda’da safların önünde duruyor.",
+  "connections": {
+    "first-avenger": {
+      "topic": "Red Skull",
+      "then": "Red Skull, Tesseract’ı eline alır almaz bir geçitte kaybolur.",
+      "now": "Vormir’de Thanos’a Soul Stone’un bedelini açıklayan kişi de Red Skull’dır."
+    },
+    "ragnarok": {
+      "topic": "Tesseract",
+      "then": "Loki, Asgard’ın hazinesinden çıkarken Tesseract’ın önünde durur.",
+      "now": "Loki, Thor’u kurtarmak için Tesseract’ı teslim edince Thanos içindeki Space Stone’u alır."
+    },
+    "captain-marvel": {
+      "topic": "Çağrı cihazı",
+      "then": "Carol, acil bir durumda kendisine ulaşabilmesi için Fury’ye bir çağrı cihazı bırakır.",
+      "now": "Fury toza dönüşmeden hemen önce cihazla Carol’a bir mesaj göndermeyi başarır."
+    }
+  }
 }

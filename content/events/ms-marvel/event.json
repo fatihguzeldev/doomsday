@@ -1,6 +1,5 @@
 {
   "type": "series",
-  "related": ["the-marvels", "hawkeye", "doomsday"],
   "cover": {
     "credit": "Marvel / Disney+",
     "url": "https://press.disneyplus.com/disney-plus/ms-marvel/images",
@@ -13,5 +12,17 @@
     {
       "url": "https://www.youtube.com/watch?v=8bhA4SeNt4I"
     }
-  ]
+  ],
+  "connections": {
+    "captain-marvel": {
+      "then": {
+        "paragraph": 3,
+        "image": "guide/carol-danvers"
+      },
+      "now": {
+        "paragraph": 5,
+        "image": "events/ms-marvel/cover"
+      }
+    }
+  }
 }

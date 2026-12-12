@@ -37,5 +37,12 @@
       "name": "Carol Danvers",
       "text": "Captain Marvel olarak tanınan eski Hava Kuvvetleri pilotu. Enerjiyi emip ışık patlamaları halinde geri verebiliyor."
     }
+  },
+  "connections": {
+    "captain-marvel": {
+      "topic": "Kamala’nın kahramanı",
+      "then": "Carol Danvers, Mar-Vell’in motoru patladığında açığa çıkan enerjiyi emerek güç kazanır.",
+      "now": "Yıllar sonra Kamala, bileziği yeniden çalışınca en sevdiği kahraman Carol’la yer değiştirir."
+    }
   }
 }

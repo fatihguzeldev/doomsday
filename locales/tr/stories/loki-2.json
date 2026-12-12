@@ -40,5 +40,12 @@
       "text": "He Who Remains’in 19. yüzyılda yaşayan bir varyantı. Çocukken eline geçen TVA el kitabından yararlanarak icatlar yapıyor."
     }
   },
-  "extraAlt": "Loki, zaman dallarının yeşil ışığında tek başına."
+  "extraAlt": "Loki, zaman dallarının yeşil ışığında tek başına.",
+  "connections": {
+    "loki-1": {
+      "topic": "Temporal Loom",
+      "then": "Kalenin etrafında zaman çizgileri dallanırken Sylvie, He Who Remains’i öldürür.",
+      "now": "Temporal Loom yeni dalların çoğalma hızına yetişemez."
+    }
+  }
 }

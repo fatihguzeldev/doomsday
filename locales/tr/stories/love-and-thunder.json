@@ -41,5 +41,17 @@
       "name": "Heimdall",
       "text": "Asgard’ın eski kapı muhafızı. Thanos onu öldürmeden hemen önce Hulk’u Dünya’ya gönderdi."
     }
+  },
+  "connections": {
+    "ragnarok": {
+      "topic": "Mjölnir",
+      "then": "Hela, Norveç’te Thor’un fırlattığı Mjölnir’i tek eliyle yakalayıp parçalar.",
+      "now": "Jane Foster’ın çağrısıyla parçalar yeniden birleşir ve Jane, Thor’un güçlerini kazanır."
+    },
+    "infinity-war": {
+      "topic": "Stormbreaker",
+      "then": "Thor, Stormbreaker’ı dövmek için Rocket ve Groot’la birlikte Nidavellir’e gider.",
+      "now": "Gorr, Eternity’ye giden yolu açmak için Thor’un baltasını çalar."
+    }
   }
 }

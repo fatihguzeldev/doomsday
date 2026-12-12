@@ -1,6 +1,5 @@
 {
   "type": "special",
-  "related": ["love-and-thunder", "guardians-3"],
   "cover": {
     "credit": "Marvel Studios / Disney",
     "url": "https://press.disneyplus.com/disney-plus/the-guardians-of-the-galaxy-holiday-special/images",
@@ -13,5 +12,27 @@
     {
       "url": "https://thewaltdisneycompany.com/news/how-james-gunn-and-marvel-studios-crafted-the-perfect-finale-for-guardians-of-the-galaxy-vol-3/"
     }
-  ]
+  ],
+  "connections": {
+    "guardians-2": {
+      "then": {
+        "paragraph": 2,
+        "image": "guide/ego"
+      },
+      "now": {
+        "paragraph": 4,
+        "image": "guide/mantis"
+      }
+    },
+    "infinity-war": {
+      "then": {
+        "paragraph": 3,
+        "image": "events/infinity-war/scene"
+      },
+      "now": {
+        "paragraph": 2,
+        "image": "events/holiday-special/scene"
+      }
+    }
+  }
 }

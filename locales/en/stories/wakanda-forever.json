@@ -44,5 +44,12 @@
       "name": "T’Challa (Black Panther)",
       "text": "Shuri’s older brother and the king who opened Wakanda to the world."
     }
+  },
+  "connections": {
+    "black-panther": {
+      "topic": "Heart-shaped herb",
+      "then": "Killmonger orders the garden of heart-shaped herbs burned after taking the throne.",
+      "now": "Shuri recreates the herb using plant fibers from Namor’s bracelet."
+    }
   }
 }

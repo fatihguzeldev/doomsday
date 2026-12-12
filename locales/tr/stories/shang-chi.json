@@ -40,5 +40,17 @@
       "name": "Carol Danvers (Captain Marvel)",
       "text": "Kree teknolojisini yakından tanıyan Avenger. İncelediği on halkayı daha önce uzayda gördüğü hiçbir şeye benzetemiyor."
     }
+  },
+  "connections": {
+    "iron-man": {
+      "topic": "Ten Rings",
+      "then": "Ten Rings, Afganistan’da Tony Stark’ın konvoyuna pusu kurup onu kaçırır.",
+      "now": "Örgütün başında Shang-Chi’nin babası Xu Wenwu vardır."
+    },
+    "iron-man-3": {
+      "topic": "Mandarin",
+      "then": "Tony, televizyondaki Mandarin’in aslında Trevor Slattery adında bir oyuncu olduğunu öğrenir.",
+      "now": "Shang-Chi’nin Ta Lo’ya giden yolu bulmasına da Trevor yardım eder."
+    }
   }
 }
