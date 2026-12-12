@@ -1,13 +1,13 @@
 {
   "title": "Iron Man",
   "period": "2008",
-  "summary": "Wounded by a weapon with his own name on it, Tony Stark has to make something that will keep him alive.",
+  "summary": "Tony Stark discovers that the group holding him captive in Afghanistan gets its weapons from his own company.",
   "story": [
-    "Soldiers pose for a picture with [[@tony-stark|Tony Stark]] in an armored vehicle in Afghanistan. They have just watched him demonstrate his company’s new missile. An attack tears through the convoy. Tony climbs out and looks for cover. A munition lands beside him, and he has time to read the words Stark Industries before it explodes.",
-    "He wakes in a cave with a cable running from his chest to a car battery. [[@ho-yinsen|Ho Yinsen]] has used a magnet to keep the shrapnel from reaching his heart. The Ten Rings wants Tony to build a missile. He and Yinsen use the parts to make a small arc reactor and a suit of metal armor. Yinsen goes into the corridor to buy time while the suit powers up. Tony walks out of the cave alone.",
-    "As soon as he gets home, he sits down in front of the press and says he’ll stop manufacturing weapons. Then he shuts himself in his workshop and builds on what he made in the cave. In early flight tests, he can barely keep from hitting walls. He keeps trying and eventually flies back to Afghanistan to dismantle the weapons his captors still have.",
-    "Pepper finds a recording of Tony’s kidnapping in Obadiah Stane’s files. Stane has also salvaged the armor left in the cave and turned it into a weapon. He takes Tony’s new reactor from his chest, so Tony starts up the old one Pepper kept. As the two fight on the roof, Pepper overloads the company’s full-sized reactor. Stane falls into it.",
-    "At the press conference, Tony is given a statement to read. He looks down at the paper for a moment, then tells the reporters that he’s the man in the suit. When he gets home, someone is waiting in the dark. Nick Fury wants to talk about the [[captain-marvel|Avengers Initiative]]."
+    "The [[@ten-rings|Ten Rings]] ambush a convoy in Afghanistan and kidnap [[@tony-stark|Tony Stark]]. He recognizes the logo on the missile that wounds him. His captors have a stockpile of weapons from Stark Industries.",
+    "A fellow prisoner, [[@ho-yinsen|Dr. Ho Yinsen]], operates on Tony. Together they build a miniature arc reactor to keep Tony alive and a suit of armor to escape. Yinsen dies buying Tony time to get the suit running.",
+    "Back in the US, Tony announces that Stark Industries will stop making weapons. He takes an improved suit back to Afghanistan and drives the Ten Rings out of Yinsen’s village.",
+    "Tony’s assistant, [[@pepper-potts|Pepper Potts]], finds evidence that his business partner [[@obadiah-stane|Obadiah Stane]] supplied the Ten Rings and hired them to kill Tony. Stane steals the reactor from Tony’s chest to power his own suit. Tony survives because Pepper kept the original reactor as a souvenir. Together they stop Stane.",
+    "S.H.I.E.L.D. agent [[@phil-coulson|Phil Coulson]] prepares a cover story for the press. Tony tells the reporters he’s Iron Man. That evening [[@nick-fury-patch|Nick Fury]] visits him at home to discuss the [[captain-marvel|Avengers Initiative]]."
   ],
   "coverAlt": "Tony Stark tests a repulsor on his palm in the workshop.",
   "sceneAlt": "Ho Yinsen helps Tony Stark into his first suit of armor.",
@@ -16,13 +16,33 @@
     "D23 · Tony’s abduction and the Ten Rings"
   ],
   "notes": {
+    "ten-rings": {
+      "name": "Ten Rings",
+      "text": "Raza leads the Afghan cell of an international organization known as the Ten Rings."
+    },
     "tony-stark": {
       "name": "Tony Stark",
       "text": "Howard Stark’s son is an inventor and the head of Stark Industries. He’s in Afghanistan to demonstrate the company’s new missile."
     },
     "ho-yinsen": {
       "name": "Ho Yinsen",
-      "text": "A doctor imprisoned in the same cave, he keeps the shrapnel in Tony’s chest from reaching his heart."
+      "text": "A doctor from Gulmira who keeps shrapnel from reaching Tony’s heart."
+    },
+    "pepper-potts": {
+      "name": "Pepper Potts",
+      "text": "Tony’s personal assistant manages his schedule and has access to his private workshop."
+    },
+    "obadiah-stane": {
+      "name": "Obadiah Stane",
+      "text": "Howard Stark’s business partner ran Stark Industries after Howard died, until Tony was old enough to take over."
+    },
+    "phil-coulson": {
+      "name": "Phil Coulson",
+      "text": "The S.H.I.E.L.D. agent investigating Tony’s escape. Pepper brings him the evidence against Stane."
+    },
+    "nick-fury-patch": {
+      "name": "Nick Fury",
+      "text": "The director of S.H.I.E.L.D. began planning a team of people with extraordinary abilities after meeting Carol Danvers."
     }
   }
 }

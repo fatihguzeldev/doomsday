@@ -1,13 +1,13 @@
 {
   "title": "Iron Man",
   "period": "2008",
-  "summary": "Kendi şirketinin ürettiği bir füze Tony Stark’ın ayaklarının dibine düşer. Uyandığında bir mağaradadır.",
+  "summary": "Tony Stark, Afganistan’da kendisini kaçıran grubun silahları kendi şirketinden aldığını öğrenir.",
   "story": [
-    "Askerler Afganistan’da zırhlı araçta [[@tony-stark|Tony Stark]]’la fotoğraf çektirir. Az önce onun yeni füzesinin tanıtımını izlemişlerdir. Konvoy vurulunca Tony araçtan çıkıp siper arar. Toprağa bir mühimmat düşer. Patlamadan önce üstündeki Stark Industries yazısını okuyacak kadar vakti vardır.",
-    "Mağarada uyandığında göğsünden bir araba aküsüne kablo uzanır. [[@ho-yinsen|Ho Yinsen]], şarapnelin kalbe ulaşmasını mıknatısla önler. Ten Rings, Tony’ye bir füze yaptırmayı planlar. İkisi, verilen parçalarla önce akünün yerini alacak küçük bir arc reactor, sonra metal bir zırh yapar. Zırh çalışana dek Yinsen, koridorda bekleyen adamları oyalamaya gider. Tony mağaradan tek başına çıkar.",
-    "Eve dönünce daha üzerindeki yol yorgunluğu geçmeden gazetecilerin karşısına oturur. Şirketin silah üretimini durduracağını söyler. Sonra atölyesine kapanıp mağaradaki zırhı geliştirir. İlk uçuş denemelerinde kendi evinin duvarlarına çarpacak kadar acemidir. Yine de yeniden dener ve bir süre sonra onu kaçıranların elindeki silahları sökmek için Afganistan’a döner.",
-    "Pepper, Obadiah Stane’in dosyalarında Tony’nin kaçırılmasına dair kaydı bulur. Şirket ortağı, mağarada kalan zırhı da kendine silah yapmıştır. Tony’nin göğsündeki yeni reaktörü alınca Tony, Pepper’ın sakladığı ilk reaktörle ayağa kalkar. Çatıda çarpışırlarken Pepper şirketin büyük reaktörünü aşırı yükler. Stane yanan düzeneğin içine düşer.",
-    "Basın toplantısında Tony’ye okuyacağı bir açıklama verilir. Bir süre kâğıda bakar, sonra gazetecilerin önünde zırhlı adamın kendisi olduğunu söyler. Daha sonra eve döndüğünde karanlıkta bir adamın onu beklediğini görür. Nick Fury, [[captain-marvel|Avengers Initiative]] hakkında konuşmaya gelmiştir."
+    "Afganistan’da [[@ten-rings|Ten Rings]] örgütü, [[@tony-stark|Tony Stark]]’ı kaçırır. Tony’yi yaralayan füzenin üzerinde kendi şirketinin adı yazılıdır. Örgütün elinde başka Stark Industries silahları da vardır.",
+    "Tony’yle birlikte esir tutulan [[@ho-yinsen|Dr. Ho Yinsen]] onu ameliyat eder. İkisi, Tony’yi hayatta tutacak küçük bir ark reaktörü ve kaçmak için bir zırh yapar. Yinsen, Tony’ye zaman kazandırmaya çalışırken ölür.",
+    "Tony ABD’ye döner dönmez silah üretimini durduracağını açıklar. Zırhını geliştirip Afganistan’a geri döner ve Yinsen’in köyünü Ten Rings’in elinden kurtarır.",
+    "Asistanı [[@pepper-potts|Pepper Potts]], şirketin ortağı [[@obadiah-stane|Obadiah Stane]]’in Ten Rings’e silah sattığını ve Tony’yi öldürmeleri için onlarla anlaştığını ortaya çıkarır. Stane, kendi zırhını çalıştırmak için Tony’nin göğsündeki reaktörü çalar. Pepper’ın hatıra olarak sakladığı ilk reaktör sayesinde Tony hayatta kalır. İkisi birlikte Stane’i durdurur.",
+    "S.H.I.E.L.D. ajanı [[@phil-coulson|Phil Coulson]], Tony’nin kimliğini gizlemek için bir basın açıklaması hazırlar. Tony ise kameraların önünde Iron Man olduğunu söyler. O akşam [[@nick-fury-patch|Nick Fury]], [[captain-marvel|Avengers Initiative]] hakkında konuşmak için Tony’yi evinde ziyaret eder."
   ],
   "coverAlt": "Tony Stark atölyesinde avucuna taktığı itici sistemi deniyor.",
   "sceneAlt": "Ho Yinsen, Tony Stark’ın ilk zırhını giymesine yardım ediyor.",
@@ -16,13 +16,33 @@
     "D23, Tony’nin kaçırılması ve Ten Rings"
   ],
   "notes": {
+    "ten-rings": {
+      "name": "Ten Rings",
+      "text": "Raza’nın Afganistan’da yönettiği grup, uluslararası Ten Rings örgütünün bir kolu."
+    },
     "tony-stark": {
       "name": "Tony Stark",
       "text": "Howard Stark’ın oğlu ve Stark Industries’in başındaki mucit. Afganistan’a şirketinin yeni füzesini tanıtmak için gelir."
     },
     "ho-yinsen": {
       "name": "Ho Yinsen",
-      "text": "Tony’yle aynı mağarada tutsak edilen doktor. Göğsündeki şarapnelin kalbine ulaşmasını engeller."
+      "text": "Tony’nin göğsündeki şarapnel parçalarının kalbine ulaşmasını önleyen doktor. Ailesi Gulmira köyünden."
+    },
+    "pepper-potts": {
+      "name": "Pepper Potts",
+      "text": "Tony’nin iş takvimini ve özel işlerini yönetir. Atölyesine girip çıkabilen birkaç kişiden biri."
+    },
+    "obadiah-stane": {
+      "name": "Obadiah Stane",
+      "text": "Howard Stark’ın eski iş ortağı. Howard öldüğünde Tony şirketi devralacak yaşa gelene kadar Stark Industries’i yönetti."
+    },
+    "phil-coulson": {
+      "name": "Phil Coulson",
+      "text": "Tony’nin esaretten nasıl kurtulduğunu araştıran S.H.I.E.L.D. ajanı. Pepper, Stane’in dosyalarını ona teslim eder."
+    },
+    "nick-fury-patch": {
+      "name": "Nick Fury",
+      "text": "S.H.I.E.L.D. direktörü. Carol Danvers’la tanıştıktan sonra olağanüstü yetenekleri olan kişilerden bir ekip kurmaya karar verdi."
     }
   }
 }

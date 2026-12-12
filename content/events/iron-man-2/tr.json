@@ -1,13 +1,13 @@
 {
   "title": "Iron Man 2",
   "period": "2010",
-  "summary": "Herkes Iron Man zırhını ister. Gözler zırhın üstündeyken Tony, göğsündeki reaktörle ilgili bir sırrı saklar.",
+  "summary": "Tony’yi hayatta tutan reaktör onu zehirlerken Ivan Vanko aynı teknolojiyle Monaco’da ortaya çıkar.",
   "story": [
-    "Tony Stark bir Senato oturumunda zırhını orduya vermeyi reddeder. Kameraların karşısında eğleniyor gibidir. Yalnız kaldığında ise kendi kanındaki zehir oranını ölçer. [[iron-man|Mağarada onu hayatta tutmak için]] yaptığı reaktörün içindeki paladyum, her kullanımda bedenine biraz daha yayılır.",
-    "Monaco’da yarış arabalarından birini sürmek ister. Ivan Vanko pistin ortasına yürüyüp elektrikli kamçılarıyla arabayı parçalayınca Tony, Pepper ile Happy’nin getirdiği zırh çantasına ulaşmaya çalışır. Vanko’nun göğsünde kendisininkine benzeyen bir reaktör vardır. Babası, Howard Stark’la aynı teknoloji üzerinde çalışmıştır. Vanko’yu sonradan hapisten çıkaran Justin Hammer, bu teknolojiyi orduya satmak ister.",
-    "Tony şirketi Pepper’a bırakır. Bir doğum günü partisinde zırhın içindeyken neler yaptığını gören arkadaşı [[@james-rhodes|James Rhodes]], atölyedeki gümüş renkli zırhı giyip onu durdurur. Sonra zırhı alıp gider. Fury ise Tony’yle konuşmaya geldiğinde yeni asistanı Natalie de oradadır. Tony, [[@natasha-romanoff|Natasha Romanoff]]’un S.H.I.E.L.D. adına kendisini izlediğini o zaman öğrenir.",
-    "Fury’nin verdiği eski eşyalar arasında babasının kayıtları vardır. Tony, Howard’ın yıllar önce yaptığı fuar maketine başka bir gözle bakıp yapının içine saklanan element modelini görür. Atölyesindeki duvarları delerek bir düzenek kurar. Ürettiği elementle göğsündeki paladyumu değiştirir.",
-    "Hammer’ın fuarda sergilediği dronları uzaktan Vanko yönetir. Rhodey’nin zırhı da istemeden saldırıya katılır. Natasha kontrol odasına ulaşıp Rhodey’yi sistemden kurtarınca iki arkadaş birlikte savaşır. Fuarı yıkıma uğratan zırhların arasından sağ çıkmayı başarırlar. O sırada Phil Coulson, New Mexico’da bir kraterin kenarına varır. Gözü, toprakta duran çekice takılır."
+    "Tony Stark, [[iron-man|göğsündeki reaktörde]] kullandığı paladyumun kendisini zehirlediğini öğrenir. Bunu yakınlarından saklar ve Stark Industries’in yönetimini [[@pepper-potts|Pepper Potts]]’a devreder.",
+    "Monaco Grand Prix’sinde [[@ivan-vanko|Ivan Vanko]] Tony’ye saldırır. Pepper ve Tony’nin şoförü [[@happy-hogan|Happy Hogan]] yedek zırhı piste yetiştirir. Vanko yakalanır ama Tony’nin rakibi [[@justin-hammer|Justin Hammer]] onu hapisten kaçırıp kendi şirketinde çalıştırır.",
+    "Tony, doğum günü partisinde sarhoşken zırhıyla konukları tehlikeye atar. Arkadaşı [[@james-rhodes|James Rhodes]] başka bir zırhla Tony’yi durdurur ve zırhı üsse götürür. Nick Fury de Tony’nin yeni asistanı Natalie’nin aslında S.H.I.E.L.D. ajanı [[@natasha-romanoff|Natasha Romanoff]] olduğunu açıklar.",
+    "Fury’nin getirdiği eski kayıtlardan yola çıkan Tony, babasının Stark Expo maketine gizlediği element modelini bulur. Bu elementi üretip reaktördeki paladyumun yerine kullanır.",
+    "Fuarda Vanko, Hammer’ın dronlarını ve Rhodes’un War Machine zırhını ele geçirir. Natasha kontrolü Rhodes’a geri verir. Tony ve Rhodes birlikte Vanko’yu yener. Bu sırada [[@phil-coulson|Phil Coulson]], New Mexico’da bir kraterin ortasında bir çekiç bulur."
   ],
   "coverAlt": "Zırhlı Tony Stark’ın karşısında gümüş renkli zırhıyla James Rhodes.",
   "sceneAlt": "Natasha Romanoff siyah kıyafetiyle yere çömelmiş, karşısına bakıyor.",
@@ -16,13 +16,33 @@
     "D23, Thor’un New Mexico’ya gelişi"
   ],
   "notes": {
+    "pepper-potts": {
+      "name": "Pepper Potts",
+      "text": "Tony’nin uzun yıllar asistanlığını yaptı. Obadiah Stane’in gizli satışlarını ortaya çıkaran kişi."
+    },
+    "ivan-vanko": {
+      "name": "Ivan Vanko",
+      "text": "Rus fizikçi. Babası Anton, ark reaktörü üzerinde Howard Stark’la birlikte çalıştı. Ivan, Stark ailesinin babasının emeğine el koyduğuna inanıyor."
+    },
+    "happy-hogan": {
+      "name": "Harold “Happy” Hogan",
+      "text": "Tony’nin şoförü ve yakın koruması. Boş vakitlerinde Tony’yle boks antrenmanı yapar."
+    },
+    "justin-hammer": {
+      "name": "Justin Hammer",
+      "text": "Hammer Industries’in sahibi. ABD ordusuyla sözleşme yapabilmek için Tony’nin zırhına rakip bir ürün arıyor."
+    },
     "james-rhodes": {
-      "name": "James Rhodes",
-      "text": "Tony’nin uzun zamandır arkadaşı olan bir Hava Kuvvetleri subayı. Ordu, zırha Tony’nin yaptığından farklı bir iş vermek istiyor."
+      "name": "James “Rhodey” Rhodes",
+      "text": "ABD Hava Kuvvetleri’nde yarbay. Orduyla Stark Industries arasındaki ilişkileri yürütür."
     },
     "natasha-romanoff": {
       "name": "Natasha Romanoff",
       "text": "Stark Industries’e Natalie Rushman adıyla giren S.H.I.E.L.D. ajanı. Tony’nin ekibe uygun olup olmadığını gözlemliyor."
+    },
+    "phil-coulson": {
+      "name": "Phil Coulson",
+      "text": "Tony’nin Afganistan’dan dönüşünü araştıran ajan. Fury onu yeni bir görev için New Mexico’ya gönderir."
     }
   }
 }

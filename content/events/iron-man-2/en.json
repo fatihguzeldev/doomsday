@@ -1,13 +1,13 @@
 {
   "title": "Iron Man 2",
   "period": "2010",
-  "summary": "Everyone wants Iron Man’s armor. Tony is keeping a problem with its power source to himself.",
+  "summary": "As the reactor in Tony’s chest slowly poisons him, Ivan Vanko turns up in Monaco with the same technology.",
   "story": [
-    "Tony Stark refuses to turn over the armor to the military at a Senate hearing. In front of the cameras, he seems to be enjoying himself. In private, he checks how much poison is in his blood. The palladium in the reactor he built [[iron-man|to stay alive in the cave]] leaks into his body a little more every time he uses it.",
-    "In Monaco, Tony takes the wheel of a race car. Ivan Vanko walks onto the track and tears the car apart with electrified whips. Tony has to reach the suit Pepper and Happy bring him in a case. Vanko has a reactor in his chest much like Tony’s. His father worked on the technology with Howard Stark. When Justin Hammer gets Vanko out of prison, he hopes to sell it to the military.",
-    "Tony puts Pepper in charge of the company. His friend [[@james-rhodes|James Rhodes]] puts on a silver suit to stop him when he gets out of hand in his armor at a birthday party. Rhodey leaves with the suit. When Fury comes to speak to Tony, Tony’s new assistant Natalie is there. That’s when he learns [[@natasha-romanoff|Natasha Romanoff]] has been watching him for S.H.I.E.L.D.",
-    "Among the things Fury brings are old recordings of Tony’s father. Looking at Howard’s model of the Stark Expo, Tony sees the design for an element hidden in the grounds. He knocks holes through the workshop walls to build the equipment he needs. The element he makes replaces the palladium in his chest.",
-    "At the Expo, Vanko takes control of Hammer’s drones and turns Rhodey’s suit against Tony. Natasha reaches the controls and frees Rhodey to fight alongside his friend. They make it out through the wreckage. Phil Coulson reaches the edge of a crater in New Mexico. A hammer is sitting in the dirt."
+    "Tony Stark learns that the palladium in [[iron-man|his arc reactor]] is poisoning him. He keeps the diagnosis to himself and makes [[@pepper-potts|Pepper Potts]] CEO of Stark Industries.",
+    "[[@ivan-vanko|Ivan Vanko]] attacks Tony during the Monaco Grand Prix. Pepper and Tony’s driver [[@happy-hogan|Happy Hogan]] get a portable suit to him on the track. The police arrest Vanko, but Tony’s rival [[@justin-hammer|Justin Hammer]] breaks him out and puts him to work.",
+    "Drunk in his armor at his birthday party, Tony puts his guests in danger. His friend [[@james-rhodes|James Rhodes]] puts on a second suit to stop him and takes it back to base. Nick Fury reveals that Tony’s new assistant Natalie is S.H.I.E.L.D. agent [[@natasha-romanoff|Natasha Romanoff]].",
+    "Recordings from Fury lead Tony to a model of a new element hidden in his father’s Stark Expo layout. Tony synthesizes the element and replaces the palladium in his reactor.",
+    "At the Expo, Vanko takes control of Hammer’s drones and Rhodes’ War Machine armor. Natasha restores control to Rhodes, who helps Tony defeat Vanko. Meanwhile, [[@phil-coulson|Phil Coulson]] finds a hammer in a crater in New Mexico."
   ],
   "coverAlt": "Tony Stark faces James Rhodes, who is wearing a silver suit of armor.",
   "sceneAlt": "Natasha Romanoff crouches on the floor in her black suit.",
@@ -16,13 +16,33 @@
     "D23 · Thor’s arrival in New Mexico"
   ],
   "notes": {
+    "pepper-potts": {
+      "name": "Pepper Potts",
+      "text": "Tony’s longtime assistant uncovered Obadiah Stane’s illegal sales to the Ten Rings."
+    },
+    "ivan-vanko": {
+      "name": "Ivan Vanko",
+      "text": "A Russian physicist whose father Anton worked on the arc reactor with Howard Stark. Ivan believes the Starks took credit for his father’s work."
+    },
+    "happy-hogan": {
+      "name": "Harold “Happy” Hogan",
+      "text": "Tony’s chauffeur and bodyguard doubles as his boxing partner."
+    },
+    "justin-hammer": {
+      "name": "Justin Hammer",
+      "text": "The head of Hammer Industries needs a rival to Tony’s armor to win a US military contract."
+    },
     "james-rhodes": {
-      "name": "James Rhodes",
-      "text": "Tony’s longtime friend and a United States Air Force officer. The military wants the armor for purposes of its own."
+      "name": "James “Rhodey” Rhodes",
+      "text": "An Air Force lieutenant colonel who serves as the military’s liaison to Stark Industries."
     },
     "natasha-romanoff": {
       "name": "Natasha Romanoff",
       "text": "The S.H.I.E.L.D. agent entered Stark Industries as Natalie Rushman. She’s there to see how Tony might work with a team."
+    },
+    "phil-coulson": {
+      "name": "Phil Coulson",
+      "text": "The agent who investigated Tony’s escape from Afghanistan. Fury reassigns him to New Mexico."
     }
   }
 }

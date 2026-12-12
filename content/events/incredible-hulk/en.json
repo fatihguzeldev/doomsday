@@ -1,13 +1,13 @@
 {
   "title": "The Incredible Hulk",
   "period": "2010",
-  "summary": "A drop of blood in a bottle gives away the location of a man who has stayed hidden for years.",
+  "summary": "Bruce Banner is looking for a way to stop turning into the Hulk when General Ross tracks him to Brazil.",
   "story": [
-    "On a bottling line in Rio de Janeiro, [[@bruce-banner|Bruce Banner]] cuts his finger. He stops the line and wipes away the blood. A drop has already landed inside a bottle. It makes it to the United States. When the man who drinks it gets sick, General Ross finally has a lead on the man he’s spent years trying to find.",
-    "Ross sends [[@emil-blonsky|Emil Blonsky]] and a team of soldiers. Bruce tries to flee without letting his heart rate climb. A gamma radiation experiment left him liable to transform whenever his pulse races. The soldiers corner him. After seeing what comes out of the factory, Blonsky wants the Hulk’s strength for himself. He starts with an experimental serum from Ross.",
-    "Back in the United States, Bruce reunites with [[@betty-ross|Betty Ross]], the daughter of the general who is hunting him. She helps him reach Samuel Sterns, a scientist he believes can help him. Sterns has made more of the blood sample Bruce sent him. When soldiers take Bruce away, Blonsky stays behind and demands a dose.",
-    "The Abomination bursts onto a Harlem street, throwing cars and sending people running. Bruce jumps out of a helicopter with Betty still aboard and risks the transformation. The Hulk pins the Abomination down with a chain. He’s about to strangle him when he hears Betty and lets go. Nobody notices Banner’s blood drip into the wound on Sterns’s head.",
-    "In a remote cabin, Bruce slows his breathing. His eyes turn green. This time he smiles. Ross is nursing a drink in a bar when [[iron-man|Tony Stark]] walks in. He tells the general they’re putting a team together."
+    "Since a gamma radiation experiment, [[@bruce-banner|Bruce Banner]] has been turning into the Hulk when he gets angry. In hiding in Brazil, he cuts himself at a bottling plant. A drop of his blood makes a customer in the US ill. [[@ross-2008|General Ross]] traces the bottle back to Bruce.",
+    "Ross sends [[@emil-blonsky|Emil Blonsky]] to capture him. After seeing what the Hulk can do, Blonsky agrees to take an experimental serum to even the odds. Bruce escapes to the US.",
+    "Bruce and his ex-girlfriend [[@betty-ross|Betty Ross]] visit [[@samuel-sterns|Dr. Samuel Sterns]] for treatment. Sterns has grown a large supply of Bruce’s blood from a sample. When the army takes Bruce away, Blonsky forces Sterns to give him some.",
+    "Blonsky transforms into the Abomination and attacks Harlem. In the lab, Bruce’s blood drips into a cut on Sterns’ forehead. Bruce turns into the Hulk to stop Blonsky. Betty intervenes before he kills him.",
+    "Bruce heads to Canada to practice controlling the transformation. [[iron-man|Tony Stark]] finds Ross in a bar and tells him they’re putting a team together."
   ],
   "coverAlt": "The Hulk amid flames during his fight with the Abomination in New York.",
   "sceneAlt": "Bruce Banner lies on a table in the lab with Betty beside him.",
@@ -18,15 +18,23 @@
   "notes": {
     "bruce-banner": {
       "name": "Bruce Banner",
-      "text": "A gamma radiation experiment changed what happens to Banner when his heart races. He has been living under an assumed identity."
+      "text": "A scientist specializing in gamma radiation. He monitors his pulse for warning signs of a transformation."
+    },
+    "ross-2008": {
+      "name": "Thaddeus “Thunderbolt” Ross",
+      "text": "The general behind Bruce’s super soldier research wants the results back under military control."
     },
     "emil-blonsky": {
       "name": "Emil Blonsky",
-      "text": "An experienced soldier Ross sends after Banner. Once he sees the Hulk’s strength, he wants to be able to match it."
+      "text": "A veteran of the British Royal Marines assigned to Ross’s unit."
     },
     "betty-ross": {
       "name": "Betty Ross",
-      "text": "A scientist and Bruce’s former partner. Her father is the general sending soldiers after him."
+      "text": "General Ross’s daughter worked alongside Bruce on the gamma experiment and kept a copy of the data."
+    },
+    "samuel-sterns": {
+      "name": "Samuel Sterns",
+      "text": "The cellular biologist who has been corresponding with Bruce online under the name Mr. Blue."
     }
   }
 }
