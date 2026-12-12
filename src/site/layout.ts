@@ -8,6 +8,28 @@ import { icon } from './icons.js';
 export const brand = { lead: 'The Road to', name: 'Doomsday' };
 const siteTitle = `${brand.lead} ${brand.name}`;
 const github = 'https://github.com/fatihguzeldev/doomsday';
+
+export function missingPage({ code, base, ui }: Catalog) {
+  return `<!doctype html>
+<html lang="${code}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>404 | ${siteTitle}</title>
+  <link rel="icon" href="/art/avengers.svg">
+  <link rel="stylesheet" href="/fonts/fonts.css">
+  <link rel="stylesheet" href="/site.css?v=${styleVersion}">
+</head>
+<body>
+  <main class="missing">
+    <img src="/art/avengers.svg" width="64" height="64" alt="Avengers">
+    <h1>404</h1>
+    <a class="begin" href="${base}">${icon('back')} ${e(ui.timeline)}</a>
+  </main>
+</body>
+</html>`;
+}
+
 function header({ base, code, ui }: Catalog, route: string) {
   const sections = (Object.keys(worlds) as World[])
     .map((key) => {

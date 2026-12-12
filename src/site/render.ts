@@ -1,6 +1,7 @@
 import { catalog, locales } from '../content/catalog.js';
 import { type World, worlds } from '../content/events.js';
 import { storyPage } from './story.js';
+import { missingPage } from './layout.js';
 import { escape, plainText } from '../text.js';
 import { timeline } from './timeline.js';
 
@@ -13,6 +14,7 @@ export function renderSite() {
   for (const model of models) {
     const base = model.base.slice(1);
     files.set(base + 'index.html', timeline(model));
+    files.set(base + '404.html', missingPage(model));
 
     for (const world of Object.keys(worlds) as World[]) {
       files.set(`${base}universes/${worlds[world].path}/index.html`, timeline(model, world));

@@ -109,6 +109,11 @@ await test('renders local timelines, stories, universe routes, search, and Turki
   for (const [path, html] of files) {
     assert.doesNotMatch(html, /[\u00b7\u2022]/, path);
     if (!path.endsWith('.html')) continue;
+    if (path.endsWith('404.html')) {
+      assert.ok(html.includes(`href="/${path.slice(0, -'404.html'.length)}"`), path);
+      assert.doesNotMatch(html, /location.replace/);
+      continue;
+    }
     if (!path.startsWith('olay/')) {
       assert.ok(html.includes(style), path);
       const guide = 'https://github.com/fatihguzeldev/doomsday/blob/main/CONTRIBUTING.md';

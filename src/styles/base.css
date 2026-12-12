@@ -77,6 +77,15 @@ svg {
 main:focus {
   outline: none;
 }
+.missing {
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  min-height: 100svh;
+}
+.missing h1 {
+  font-size: clamp(72px, 12vw, 140px);
+}
 .shell {
   width: min(100% - 2 * var(--pad), 1540px);
   margin-inline: auto;
