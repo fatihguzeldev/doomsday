@@ -6,7 +6,7 @@
 
 [doomsday.fatihguzel.dev](https://doomsday.fatihguzel.dev/)
 
-i made this for anyone who’s ever paused a Marvel movie to ask, “wait, which Loki is this?”
+i made this for anyone who’s been meaning to catch up on Marvel since _Endgame_.
 
 it’s a fan-made timeline of the Avengers, the X-Men and the Fantastic Four leading up to _Avengers: Doomsday_. you can follow one universe at a time and tap a name to put a face to it.
 
