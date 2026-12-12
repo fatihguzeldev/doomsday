@@ -1,11 +1,11 @@
 {
   "title": "Avengers: Doomsday",
   "period": "In theaters December 18, 2026",
-  "summary": "The released clips bring old friends back together and put teams from different worlds face-to-face for the first time.",
+  "summary": "Three released clips show Steve meeting Thor, the X-Men weighing an alliance and Reed Richards confronting Doom.",
   "story": [
-    "Aboard the [[first-steps|Fantastic Four]]’s ship, [[@steve-rogers|Steve]] offers [[@thor-avenger|Thor]] his hand. Thor hesitates. He wants to be sure this is the friend he remembers. Steve lifts his hand, and Mjölnir flies into his palm. Then Thor hugs him.",
-    "Two groups size each other up outside Xavier’s mansion. Cyclops isn’t ready to leave their fate in the hands of strangers. Hank McCoy steps forward to make the case for working together. Meanwhile, Gambit and [[thunderbolts|Yelena]] get to talking about where they might find a drink.",
-    "In another clip, Thor brings Stormbreaker down on the ground. Lightning heads for [[@doctor-doom|Doctor Doom]]. Green light rises in front of him, and Thor is thrown into the air. Reed stretches an arm across the ruins and gets hold of Doom. He asks if Doom is responsible for what they’re seeing. Doom’s eyes are elsewhere."
+    "Aboard the [[first-steps|Fantastic Four]]’s ship, [[@thor-avenger|Thor]] isn’t sure the man in front of him is really [[@steve-rogers|Steve Rogers]]. When Steve [[endgame|summons Mjölnir]], Thor recognizes him and gives him a hug.",
+    "Outside Xavier’s mansion, [[@cyclops|Cyclops]] is reluctant to trust the other teams. [[@hank-mccoy|Hank McCoy]] argues for working together. [[@gambit|Gambit]] and [[thunderbolts|Yelena]] discuss where to get a drink.",
+    "In another clip, [[@doctor-doom|Doctor Doom]] deflects Thor’s attack. [[@reed-richards|Reed Richards]] grabs Doom and asks if he caused the destruction around them. The clip ends before Doom answers."
   ],
   "coverAlt": "The Fantastic Four, New Avengers and Sam Wilson’s team in the same room.",
   "sceneAlt": "Steve Rogers reaches out a hand as Thor faces him in Avengers: Doomsday.",
@@ -16,17 +16,33 @@
     "ABC • Thor, Reed and Doom"
   ],
   "notes": {
+    "thor-avenger": {
+      "name": "Thor",
+      "text": "The Asgardian Avenger saw Steve wield Mjölnir in the battle against Thanos."
+    },
     "steve-rogers": {
       "name": "Steve Rogers",
       "text": "The first Captain America. He fights beside Thor in New York and gives Sam his shield after the battle with Thanos."
     },
-    "doctor-doom": {
-      "name": "Doctor Doom",
-      "text": "Victor von Doom, seen in a green cloak and a metal mask. Reed Richards confronts him in the ruins in one of the released clips."
+    "cyclops": {
+      "name": "Scott Summers / Cyclops",
+      "text": "An X-Men field leader who uses a visor to control his optic blasts."
     },
-    "thor-avenger": {
-      "name": "Thor",
-      "text": "Asgard’s god of thunder. He carries Stormbreaker. Mjölnir is the weapon he wields when we first meet him."
+    "hank-mccoy": {
+      "name": "Hank McCoy / Beast",
+      "text": "An X-Men scientist. The doctor who examined Monica Rambeau when she woke up in another universe also went by Hank McCoy."
+    },
+    "gambit": {
+      "name": "Remy LeBeau / Gambit",
+      "text": "A mutant who can charge objects with kinetic energy. He favors playing cards."
+    },
+    "doctor-doom": {
+      "name": "Victor von Doom",
+      "text": "The masked figure linked to Franklin Richards, Bruce Banner and Wanda Maximoff. The clips leave his motives open."
+    },
+    "reed-richards": {
+      "name": "Reed Richards / Mister Fantastic",
+      "text": "The scientist who leads the Fantastic Four on Earth-828. He and Sue Storm are Franklin’s parents."
     }
   }
 }

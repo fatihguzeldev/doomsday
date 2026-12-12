@@ -1,11 +1,10 @@
 {
   "title": "Brand New Day · Uzatılmış kurgu",
   "period": "4 Aralık 2026 yeniden gösterimi",
-  "summary": "Aralık gösterimine eklenen sahnelerde Metzger elindeki çipi inceler. Wong ise Sanctum’da bir ses duyar.",
+  "summary": "Ek sahneler, Damage Control’ün deneylerinin açığa çıkmasını ve Strange’in Wong’a getirdiği uyarıyı gösterir.",
   "story": [
-    "[[@bill-metzger|Bill Metzger]] arabanın arka koltuğunda radyoyu dinler. Spiker, Damage Control’ün gizli kayıtlarının ve bu kayıtlardaki genetik deneylerin açığa çıktığını bildirir. Metzger elindeki küçük çipe bakar. Bu, [[brand-new-day|Peter’ın yaptığı güç baskılayıcıdır]].",
-    "[[@wong|Wong]], Sanctum’da bir odayı ararken [[@stephen-strange|Stephen Strange]] aynadan çıkar. Yaralıdır ve nefes nefesedir. Birbirine çarpan gerçeklikleri durdurabilecek insanların hedef alındığını söyler. Bruce Banner ve Carol Danvers’ın adını verir. Wong’dan herkesi bir araya getirmesini ister.",
-    "Strange daha sözünü bitiremeden bir geçit açılır. Odaya yeşil ışık taşar ve sahne kesilir."
+    "[[@bill-metzger|Bill Metzger]], Damage Control’ün genetik deneylerine ait kayıtların sızdığını radyodan öğrenir. Elinde [[brand-new-day|Peter’ın güçlerini baskılamak için tasarladığı çip]] vardır.",
+    "New York’taki Sanctum’da [[@wong|Wong]], yaralı [[@stephen-strange|Stephen Strange]]’in bir aynadan çıktığını görür. Strange, evrenlerin çarpışmasını önleyebilecek kişilerin hedef alındığını söyler. [[@bruce-banner-ruffalo|Bruce Banner]] ve [[@carol-danvers|Carol Danvers]]’ın adlarını verip Wong’dan herkesi toplamasını ister. Konuşurlarken yeşil bir geçit açılır ve ikisini de içine çeker."
   ],
   "coverAlt": "Spider-Man: [Brand New] Brand New Day’in Sony Pictures yeniden gösterim tanıtım görseli.",
   "sceneAlt": "İlk kurguda Spider-Man, Damage Control’den Bill Metzger’la tokalaşıyor.",
@@ -15,15 +14,23 @@
   "notes": {
     "bill-metzger": {
       "name": "Bill Metzger",
-      "text": "Damage Control’de yönetici. New York’taki olaylardan sonra Peter’ın geliştirdiği çip eline geçer."
-    },
-    "stephen-strange": {
-      "name": "Stephen Strange",
-      "text": "New York’taki Sanctum’la bağı olan bir büyücü. Şimdi oraya Wong’u uyarmak için dönüyor."
+      "text": "Jean Grey’i deneyler için alıkoyan Damage Control yöneticisi."
     },
     "wong": {
       "name": "Wong",
       "text": "Sorcerer Supreme. Kamar-Taj’da yetişen büyücülerin başında ve Dünya’yı başka boyutlardan gelen tehlikelerden korumakla görevli."
+    },
+    "stephen-strange": {
+      "name": "Stephen Strange / Doctor Strange",
+      "text": "Başka bir evrenin kendi evreniyle çarpışma tehlikesini Earth-838’de öğrendi. Clea’yla birlikte bir çarpışmayı önlemek için yola çıktı."
+    },
+    "bruce-banner-ruffalo": {
+      "name": "Bruce Banner",
+      "text": "Hulk’a dönüşen bilim insanı. Peter, kendi çipini tasarlarken Banner’ın çalışmasından yararlandı."
+    },
+    "carol-danvers": {
+      "name": "Carol Danvers / Captain Marvel",
+      "text": "Tesseract’ın enerjisiyle güç kazanan eski pilot. Monica Rambeau ve Kamala Khan’la birlikte uzayda açılan geçitleri araştırdı."
     }
   }
 }

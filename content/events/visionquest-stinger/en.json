@@ -1,11 +1,10 @@
 {
   "title": "VisionQuest · Wundagore credits scene",
   "period": "November 2026 release",
-  "summary": "Tommy has a question about his mother. In the ruins of Wundagore, a stone begins to move.",
+  "summary": "The VisionQuest finale returns to Wundagore in the moments after the temple collapsed.",
   "story": [
-    "The stones of Wundagore tumble down the mountainside again. We’ve seen [[multiverse-of-madness|the fortress come down]] before, with [[@wanda-westview|Wanda]] still inside. This time the camera stays among the ruins.",
-    "[[@doctor-doom|Doctor Doom]] raises his hands beneath a green cloak. Stones move in the green light as he calls to Wanda. He wants her to wake up. He has come for her power.",
-    "Wanda draws a deep breath and opens her eyes. The scene cuts on that breath."
+    "[[@wanda-westview|Wanda Maximoff]] lies beneath the rubble after [[multiverse-of-madness|the temple on Mount Wundagore collapses]]. [[@doctor-doom|Doctor Doom]] lifts the stones off her.",
+    "Doom tells Wanda he has come for her power and asks her to wake up. Wanda opens her eyes."
   ],
   "coverAlt": "Crimson light surrounds Wanda inside the temple on Wundagore.",
   "sceneAlt": "In the VisionQuest finale’s post-credits scene, Wanda opens her eyes in the rubble of Wundagore.",
@@ -14,13 +13,13 @@
     "ScreenCrush · The VisionQuest credits scene"
   ],
   "notes": {
-    "doctor-doom": {
-      "name": "Doctor Doom",
-      "text": "The man in the green cloak and metal mask. He makes his way into the ruins of Wundagore to reach Wanda."
-    },
     "wanda-westview": {
       "name": "Wanda Maximoff",
       "text": "Billy and Tommy’s mother. She destroys every copy of the Darkhold in her last encounter at Wundagore."
+    },
+    "doctor-doom": {
+      "name": "Victor von Doom",
+      "text": "The masked figure seen beside Franklin Richards and heard telling Bruce Banner he has come to collect him."
     }
   }
 }

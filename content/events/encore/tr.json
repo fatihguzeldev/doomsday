@@ -1,12 +1,12 @@
 {
   "title": "Avengers: Endgame · Encore",
   "period": "2026 yeniden gösterimi",
-  "summary": "Avengers: Endgame yıllar sonra yeniden gösterime girer. Ek sahnelerden biri, Steve ile Peggy’nin kapısına gelen bir ziyaretçiyle açılır.",
+  "summary": "Endgame’in yeniden gösteriminde Loki, Steve ile Peggy’yi ziyaret eder. TVA ise iki evrenin birbirine saldırdığını tespit eder.",
   "story": [
-    "Steve ile Peggy, onları [[endgame|en son baş başa bıraktığımız evde]] dans eder. Kapı çalınca Steve gözden çekilir ve Peggy kapıyı açar. Eşikte [[@loki-tva|Loki]] durur. Onlara yardım edebileceğini söyleyince Steve saklandığı yerden çıkar.",
-    "Başka bir yerde Bruce Banner kapalı bir odada Hulk’u baskılayacak bir serum üzerinde çalışır. Kamera görüntüsü bozulurken [[@doctor-doom|Doctor Doom]]’un sesi duyulur. Banner’ı almaya geldiğini söyler. Oda yeşil bir ışıkla dolar ve Hulk’un çığlığı duyulur. Işık çekilince odada Doom’un işareti kalır.",
-    "[[loki-2|TVA’nın]] ekranında Earth-10005 ile Earth-1127 birbirine ateş açar. Mobius, Casey, O.B. ve Miss Minutes durumu anlamaya çalışırken çarpışma uyarıları çoğalır.",
-    "Son görüntüler, [[iron-man|Tony’nin ilk maskesini dövdüğü]] çekiç sesleriyle akıp geçer. Ekranda Doom’un metal maskesi kalır."
+    "[[endgame|Steve ile Peggy’nin dans ettiği]] sahnenin devamında Peggy kapıyı açar. [[@loki-tva|Loki]], ikisine de yardım edebileceğini söyler. Steve saklandığı yerden çıkar.",
+    "Başka bir sahnede [[@bruce-banner-ruffalo|Bruce Banner]], Hulk’u baskılayacak bir serum üzerinde çalışır. [[@doctor-doom|Doctor Doom]]’un sesi duyulur. Banner’ı almaya geldiğini söyler. Yeşil bir ışık odayı kaplar ve görüntüde Doom’un işareti belirir.",
+    "[[loki-2|TVA]]’da [[@mobius|Mobius]], [[@casey|Casey]], [[@ouroboros|O.B.]] ve [[@miss-minutes|Miss Minutes]], Earth-10005 ile Earth-1127’nin birbirine ateş açtığını görür. Ekranlarda başka çarpışma uyarıları da çıkar.",
+    "Doom’un maskesi ekrana gelir. Bu görüntüye [[iron-man|Tony Stark’ın ilk zırhını yaptığı]] sahnedeki çekiç sesleri eşlik eder."
   ],
   "coverAlt": "Avengers Endgame: Encore’un Disney+ tanıtım görseli.",
   "sceneAlt": "Steve Rogers ile Peggy Carter, Encore’un geri döndüğü Avengers: Endgame’in ilk finalinde dans ediyor.",
@@ -15,13 +15,33 @@
     "TheWrap • dört ek sahne"
   ],
   "notes": {
-    "doctor-doom": {
-      "name": "Doctor Doom",
-      "text": "Metal maskeli adam. Banner’ın çalıştığı odada ilk duyduğumuz şey sesi olur."
-    },
     "loki-tva": {
       "name": "Loki",
-      "text": "Thor’un kardeşi. Steve’in kapısına geldiğinde yardım teklif eder."
+      "text": "2012’de Tesseract’la kaçan Loki, TVA’da zaman çizgilerini kurtarmak için çalıştı. Bu ziyaretin onun hayatında hangi noktaya denk geldiği açıklanmıyor."
+    },
+    "bruce-banner-ruffalo": {
+      "name": "Bruce Banner",
+      "text": "Hulk’a dönüşmesini kontrol etmenin farklı yollarını deneyen bilim insanı. New York Savaşı’nda Avengers’la birlikte savaştı."
+    },
+    "doctor-doom": {
+      "name": "Victor von Doom",
+      "text": "Fantastic Four’un dünyasında Sue Storm’un oğlu Franklin’in yanında görülen maskeli adam."
+    },
+    "mobius": {
+      "name": "Mobius M. Mobius",
+      "text": "TVA’da Loki’nin dosyasını inceleyen ve onu Sylvie’yi arayan ekibe katan ajan."
+    },
+    "casey": {
+      "name": "Casey",
+      "text": "TVA çalışanı. Loki’nin bir çekmecede Infinity Stones bulduğu masa Casey’ye aitti."
+    },
+    "ouroboros": {
+      "name": "Ouroboros / O.B.",
+      "text": "TVA’nın teknolojisini geliştiren ve kullanım kılavuzunu yazan mühendis."
+    },
+    "miss-minutes": {
+      "name": "Miss Minutes",
+      "text": "He Who Remains’in yarattığı, TVA’nın sistemlerine erişebilen yapay zekâ."
     }
   }
 }

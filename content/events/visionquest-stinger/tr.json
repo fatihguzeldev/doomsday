@@ -1,11 +1,10 @@
 {
   "title": "VisionQuest · Wundagore sahnesi",
   "period": "Kasım 2026 · Sezon finali",
-  "summary": "Tommy’nin annesiyle ilgili sorusu yanıtsız kalır. Wundagore’un yıkıntılarında bir taş yerinden oynar.",
+  "summary": "VisionQuest finalinin jenerik sonrası sahnesi, Wundagore’un yıkılmasından hemen sonrasını gösterir.",
   "story": [
-    "Wundagore’un taşları bir kez daha yamaçtan aşağı düşer. [[multiverse-of-madness|Kale çökerken]] [[@wanda-westview|Wanda]] hâlâ içindedir. Bu kez görüntü enkazda kalır.",
-    "Yeşil pelerinli [[@doctor-doom|Doctor Doom]] ellerini kaldırır. Yeşil ışığın içinde iri bir taş havaya kalkar. Doom, altında yatan Wanda’ya seslenir. Uyanmasını ister. Onun gücü için gelmiştir.",
-    "Wanda derin bir nefes alır ve gözlerini açar. Sahne o nefeste kesilir."
+    "[[multiverse-of-madness|Wundagore’daki tapınak çöktüğünde]] [[@wanda-westview|Wanda Maximoff]] enkazın altında kalır. [[@doctor-doom|Doctor Doom]] taşları kaldırarak ona ulaşır.",
+    "Doom, Wanda’ya gücü için geldiğini söyler ve uyanmasını ister. Wanda gözlerini açar."
   ],
   "coverAlt": "Wanda, Wundagore’daki tapınakta kırmızı bir ışıkla çevrili.",
   "sceneAlt": "VisionQuest finalinin jenerik sonrası sahnesinde Wanda Maximoff, Wundagore’un enkazında gözlerini açıyor.",
@@ -14,13 +13,13 @@
     "ScreenCrush • VisionQuest jeneriği"
   ],
   "notes": {
-    "doctor-doom": {
-      "name": "Doctor Doom",
-      "text": "Yeşil pelerinli ve metal maskeli adam. Wanda’ya ulaşmak için Wundagore’un yıkıntılarına gelir."
-    },
     "wanda-westview": {
       "name": "Wanda Maximoff",
       "text": "Billy ile Tommy’nin annesi. Wundagore’daki son karşılaşmada Darkhold’un bütün kopyalarını ortadan kaldırır."
+    },
+    "doctor-doom": {
+      "name": "Victor von Doom",
+      "text": "Franklin Richards’ın yanında görülen ve daha sonra Bruce Banner’ı almaya geldiğini söyleyen maskeli adam."
     }
   }
 }

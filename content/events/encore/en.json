@@ -1,12 +1,12 @@
 {
   "title": "Avengers: Endgame · Encore",
   "period": "2026 re-release",
-  "summary": "The Avengers: Endgame rerelease brings us back to the front door of Steve and Peggy’s home.",
+  "summary": "In new footage from the Endgame rerelease, Loki visits Steve and Peggy while the TVA detects a conflict between two universes.",
   "story": [
-    "Steve and Peggy are still slow-dancing in the house where [[endgame|we left them]]. There’s a knock. Steve hides while Peggy answers the door. [[@loki-tva|Loki]] is on the other side. He offers to help them, and Steve comes out.",
-    "Somewhere else, Bruce Banner is in a sealed room, working on a serum to suppress the Hulk. The camera feeds break up, and [[@doctor-doom|Doctor Doom]]’s voice comes through. He says he’s there to collect Banner. Green light floods the room, and the Hulk cries out. When the light fades, Doom’s mark is left behind.",
-    "At the [[loki-2|TVA]], a screen shows Earth-10005 and Earth-1127 firing on each other. Mobius, Casey, O.B. and Miss Minutes try to make sense of it as more collision warnings come in.",
-    "In the last of the new sequences, images flicker by to the sound of Tony [[iron-man|hammering out his first mask]]. The image that stays on the screen is Doom’s metal mask."
+    "The extended version of [[endgame|Steve and Peggy’s dance]] continues with a knock at the door. Peggy opens it to find [[@loki-tva|Loki]]. When he offers to help them both, Steve steps out of hiding.",
+    "In a separate scene, [[@bruce-banner-ruffalo|Bruce Banner]] works on a serum to suppress the Hulk. [[@doctor-doom|Doctor Doom]] says he’s come for Banner. Green light fills the room and Doom’s emblem appears.",
+    "At the [[loki-2|TVA]], [[@mobius|Mobius]], [[@casey|Casey]], [[@ouroboros|O.B.]] and [[@miss-minutes|Miss Minutes]] see Earth-10005 and Earth-1127 firing on each other. More collision alerts appear on their screens.",
+    "A shot of Doom’s mask is accompanied by the sound of [[iron-man|Tony Stark hammering out his first suit]]."
   ],
   "coverAlt": "Disney+ promotional artwork for Avengers Endgame: Encore.",
   "sceneAlt": "Steve Rogers and Peggy Carter dance in the original ending of Avengers: Endgame, the moment Encore revisits.",
@@ -15,13 +15,33 @@
     "TheWrap · Four added scenes"
   ],
   "notes": {
-    "doctor-doom": {
-      "name": "Doctor Doom",
-      "text": "A man in a metal mask. In Banner’s room, we hear his voice first."
-    },
     "loki-tva": {
       "name": "Loki",
-      "text": "Thor’s brother. He shows up at Steve’s door offering to help."
+      "text": "The Loki who escaped with the Tesseract in 2012 went on to save the branching timelines. The scene leaves the timing of his visit open."
+    },
+    "bruce-banner-ruffalo": {
+      "name": "Bruce Banner",
+      "text": "An original Avenger who has spent years studying how to control his transformations into the Hulk."
+    },
+    "doctor-doom": {
+      "name": "Victor von Doom",
+      "text": "The masked visitor Sue Storm found with her son Franklin in the Fantastic Four’s world."
+    },
+    "mobius": {
+      "name": "Mobius M. Mobius",
+      "text": "The TVA analyst who recruited Loki to track down Sylvie."
+    },
+    "casey": {
+      "name": "Casey",
+      "text": "A TVA employee who kept confiscated Infinity Stones in his desk drawer."
+    },
+    "ouroboros": {
+      "name": "Ouroboros / O.B.",
+      "text": "The engineer who designed the TVA’s equipment and wrote its handbook."
+    },
+    "miss-minutes": {
+      "name": "Miss Minutes",
+      "text": "An artificial intelligence created by He Who Remains with access to the TVA’s systems."
     }
   }
 }

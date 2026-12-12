@@ -1,11 +1,11 @@
 {
   "title": "Avengers: Doomsday",
   "period": "Türkiye vizyonu · 18 Aralık 2026",
-  "summary": "Yayımlanan sahnelerde eski dostlar yeniden buluşur, ayrı dünyalardan gelen ekipler ilk kez karşı karşıya gelir.",
+  "summary": "Yayımlanan üç klipte Steve ile Thor buluşur, X-Men diğer ekiplere katılmayı tartışır ve Reed Richards, Doom’la yüzleşir.",
   "story": [
-    "[[first-steps|Fantastic Four]]’un gemisinde [[@steve-rogers|Steve]] elini [[@thor-avenger|Thor]]’a uzatır. Thor ona bakıp duraksar. Karşısındakinin tanıdığı dostu olduğundan emin olmak ister. Steve elini havaya kaldırır. Mjölnir uçarak avucuna oturur. Thor o zaman ona sarılır.",
-    "Xavier’ın malikanesinin önünde iki grup birbirini süzer. Cyclops, kaderlerini karşısındaki yabancılara bırakmaya hazır değildir. Hank McCoy öne çıkıp birlikte hareket etmeleri gerektiğini söyler. Gambit ile [[thunderbolts|Yelena]]’nın konuşması ise bir içkiyi nereden bulabileceklerine döner.",
-    "Başka bir klipte Thor, Stormbreaker’ı yere vurur. Şimşek [[@doctor-doom|Doctor Doom]]’a doğru ilerlerken Doom’un önünde yeşil ışık yükselir ve Thor havaya savrulur. Reed kolunu yıkıntıların üzerinden uzatıp Doom’u yakalar. Gördüklerinden onun sorumlu olup olmadığını sorduğunda Doom’un gözleri başka yerdedir."
+    "[[first-steps|Fantastic Four]]’un gemisinde [[@thor-avenger|Thor]], karşısındaki kişinin gerçekten [[@steve-rogers|Steve Rogers]] olduğundan emin olamaz. Steve [[endgame|Mjölnir’i çağırınca]] Thor onu tanır ve ona sarılır.",
+    "Xavier’ın malikanesinin önünde [[@cyclops|Cyclops]] diğer ekiplere güvenmekte tereddüt eder. [[@hank-mccoy|Hank McCoy]] birlikte hareket etmelerini önerir. [[@gambit|Gambit]] ve [[thunderbolts|Yelena]] nereden içki bulabileceklerini konuşur.",
+    "Bir diğer klipte [[@doctor-doom|Doctor Doom]], Thor’un saldırısını savuşturur. [[@reed-richards|Reed Richards]], Doom’u yakalayıp çevrelerindeki yıkıma onun mu sebep olduğunu sorar. Klipte Doom’un cevabı yer almaz."
   ],
   "coverAlt": "Fantastic Four, New Avengers ve Sam Wilson’ın ekibi aynı salonda.",
   "sceneAlt": "Avengers: Doomsday’den bir karede Steve Rogers, karşısına çıkan Thor’a elini uzatıyor.",
@@ -16,17 +16,33 @@
     "ABC • Thor, Reed ve Doom klibi"
   ],
   "notes": {
+    "thor-avenger": {
+      "name": "Thor",
+      "text": "Asgardlı Avenger. Thanos’a karşı savaşta Steve’in Mjölnir’i kullandığını gördü."
+    },
     "steve-rogers": {
       "name": "Steve Rogers",
       "text": "İlk Captain America. Thor’la New York’ta birlikte savaşır. Thanos’a karşı savaşın ardından kalkanını Sam’e verir."
     },
-    "doctor-doom": {
-      "name": "Doctor Doom",
-      "text": "Yeşil pelerin ve metal maskeyle görünen Victor von Doom. Yayımlanan klipte Reed Richards onu yıkıntıların arasında karşısına alır."
+    "cyclops": {
+      "name": "Scott Summers / Cyclops",
+      "text": "X-Men’in saha lideri. Gözlerinden çıkan enerjiyi özel bir vizörle kontrol eder."
     },
-    "thor-avenger": {
-      "name": "Thor",
-      "text": "Asgardlı gök gürültüsü tanrısı. Stormbreaker’ı yanında taşır. Kendisini ilk tanıdığımızda elindeki silah Mjölnir’dir."
+    "hank-mccoy": {
+      "name": "Hank McCoy / Beast",
+      "text": "X-Men üyesi bir bilim insanı. Monica Rambeau başka bir dünyada uyandığında onu muayene eden doktor da Hank McCoy adını taşıyordu."
+    },
+    "gambit": {
+      "name": "Remy LeBeau / Gambit",
+      "text": "Dokunduğu nesnelere kinetik enerji aktarabilen mutant. En sık iskambil kâğıtlarını kullanır."
+    },
+    "doctor-doom": {
+      "name": "Victor von Doom",
+      "text": "Franklin Richards, Bruce Banner ve Wanda Maximoff’la ilgili sahnelerde ortaya çıkan maskeli adam. Amacı bu kliplerde açıklanmıyor."
+    },
+    "reed-richards": {
+      "name": "Reed Richards / Mister Fantastic",
+      "text": "Earth-828’de Fantastic Four’a liderlik eden bilim insanı. Sue Storm’un eşi ve Franklin’in babası."
     }
   }
 }
