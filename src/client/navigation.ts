@@ -27,7 +27,7 @@ function readingPosition() {
   const items = document.querySelectorAll('.prose > *, .lane li');
   for (const [index, item] of items.entries()) {
     const { top, bottom } = item.getBoundingClientRect();
-    if (bottom > 100 && top < innerHeight) {
+    if (bottom > innerHeight / 2 && top < innerHeight) {
       return { selector: item.id ? '#' + item.id : '.prose > :nth-child(' + (index + 1) + ')', top };
     }
   }
