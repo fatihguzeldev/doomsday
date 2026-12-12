@@ -1,13 +1,13 @@
 {
   "title": "Captain America: Brave New World",
   "period": "2027, Washington ve Celestial Island",
-  "summary": "Başkan Ross, Sam’den Avengers’ı yeniden toplamasını ister. Beyaz Saray’da ateş açılınca görüşme yarıda kalır.",
+  "summary": "Isaiah Bradley, Beyaz Saray’da Başkan Ross’a ateş eder. Sam Wilson, Isaiah’ın saldırıyı neden hatırlamadığını araştırır.",
   "story": [
-    "Beyaz Saray’da [[@thaddeus-ross|Başkan Ross]] yeni bir anlaşmayı anlatır. [[eternals|Denizde taşlaşan Celestial’ın]] bedeninden adamantium çıkarılmıştır. ABD ile Japonya aynı metalin peşindedir. Ross, [[falcon-winter-soldier|kalkanı kendi adına taşımaya karar veren]] [[@sam-wilson|Sam]]’den Avengers’ı yeniden kurmasını ister. Salondan gelen bir ses, misafirlerden Isaiah Bradley’nin dikkatini çeker. Isaiah bir anda Ross’a ateş eder.",
-    "Isaiah, Sam’e ateş ettiğini hatırlamadığını söyler. Joaquin Torres’le birlikte olayı araştıran Sam, [[incredible-hulk|yıllar önce gamma ışınlarına maruz kalan]] Samuel Sterns’i bulur. Ross, Sterns’i gizlice hapsetmiş ve kalp hastalığına ilaç geliştirmesini istemiştir. Sterns hem ilacın hem de Isaiah’ı yönlendiren sesin arkasındadır.",
-    "Sterns, Celestial Island yakınında iki Amerikan pilotunu Japon filosuna ateş açmaya zorlar. Sam ile Joaquin bir savaş çıkmasını engellemeye çalışır. Joaquin vurulup denize düşünce Sam onu sudan çıkarır. Washington’da ise Ross, yıllardır ilacıyla aldığı gamma yüzünden öfkesini dizginleyemez hâle gelir.",
-    "Beyaz Saray’ın önünde Ross, Red Hulk’a dönüşür. Sam kalkanını kaldırdığında Ross’un yumruğu kalkana iner. Sam onu, kızının yanında yürüdüğü kiraz ağaçlarına götürür. Betty’yle yeniden konuşmak isteyen adamı Ross’a hatırlatır. Kalabalığın önünde Ross’un bedeni yavaş yavaş eski hâline döner.",
-    "Isaiah aklanır. Ross, Raft hapishanesine gider. Betty onu orada ziyaret eder. Başka bir hücreden Sterns, Sam’e sakin bir sesle başka dünyalardan gelebilecek tehlikeleri gördüğünü söyler. Sam koridorda durup o sözü dinler."
+    "[[@thaddeus-ross|Başkan Ross]], [[eternals|Tiamut’un taşlaşmış bedeninden]] çıkarılan adamantiumun paylaşımı için uluslararası bir anlaşma hazırlatır. [[falcon-winter-soldier|Captain America]] olan [[@sam-wilson|Sam Wilson]]’dan da Avengers’ı yeniden kurmasını ister.",
+    "Beyaz Saray’daki davette [[@isaiah-bradley|Isaiah Bradley]] başkana ateş eder. Isaiah saldırıyla ilgili hiçbir şey hatırlamaz. Sam ve yeni Falcon [[@joaquin-torres|Joaquin Torres]], saldırıyı Ross’un yıllardır gizlice hapsettiği [[@samuel-sterns-leader|Samuel Sterns]]’in planladığını öğrenir.",
+    "[[incredible-hulk|Bruce Banner’ın kanına maruz kalan]] Sterns, Ross’un kalp ilacına gama radyasyonu yayan bir madde eklemiştir. Isaiah’ı kontrol etmek için kullandığı yöntemi iki Amerikan pilotu üzerinde de dener. Sam ve Joaquin, ABD ile Japonya arasında savaş çıkmasını önler.",
+    "Ross basın toplantısında öfkelenince Red Hulk’a dönüşür. Sam, Ross’a kızı [[@betty-ross|Betty]]’yle geçirdiği günleri hatırlatarak onu sakinleştirir.",
+    "Isaiah aklanır. Ross istifa eder ve Raft hapishanesinde Betty’yle görüşür. Sam’i hapishanede gören Sterns, başka evrenlerden gelebilecek tehditler konusunda onu uyarır."
   ],
   "coverAlt": "Sam Wilson, Captain America kalkanını taşıyor.",
   "sceneAlt": "Red Hulk, Beyaz Saray’ın önünde kükrüyor.",
@@ -21,8 +21,24 @@
       "text": "Bruce Banner’ı yıllarca kovalayan eski general. Başkan olduğunda Sam Wilson’dan kendisiyle çalışmasını ister."
     },
     "sam-wilson": {
-      "name": "Sam Wilson",
-      "text": "Steve’in kalkanını taşır ve Joaquin’le uçar. Güçlerini bir serumdan almayan Captain America’dır."
+      "name": "Sam Wilson / Captain America",
+      "text": "Steve Rogers’ın kalkanını devrettiği eski Falcon. Uçmak için Wakanda yapımı kanatlarını kullanıyor."
+    },
+    "isaiah-bradley": {
+      "name": "Isaiah Bradley",
+      "text": "ABD ordusunun yıllarca hapiste tutup üzerinde deneyler yaptığı süper asker. Sam’in davetlisi olarak Beyaz Saray’a gelir."
+    },
+    "joaquin-torres": {
+      "name": "Joaquin Torres / Falcon",
+      "text": "Sam’le Flag Smashers soruşturmasında çalışan Hava Kuvvetleri subayı. Sam’in eski kanatlarını devraldı."
+    },
+    "samuel-sterns-leader": {
+      "name": "Samuel Sterns / The Leader",
+      "text": "Bruce Banner’ı tedavi etmeye çalışan biyolog. Gama radyasyonu, olasılıkları hesaplama yeteneğini olağanüstü ölçüde geliştirdi."
+    },
+    "betty-ross": {
+      "name": "Betty Ross",
+      "text": "Bruce Banner’la çalışan bilim insanı. Babasının Bruce’a yaptıkları yüzünden yıllardır Ross’la görüşmüyor."
     }
   }
 }

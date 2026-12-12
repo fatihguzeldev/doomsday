@@ -1,13 +1,13 @@
 {
   "title": "Captain America: Brave New World",
   "period": "2027 · Washington and Celestial Island",
-  "summary": "President Ross asks Sam to put the Avengers back together. A gunshot at the White House cuts the conversation short.",
+  "summary": "Isaiah Bradley fires at President Ross at the White House. Sam Wilson investigates why Isaiah has no memory of the attack.",
   "story": [
-    "At the White House, [[@thaddeus-ross|President Ross]] talks about a new agreement. Adamantium has been discovered inside the [[eternals|petrified Celestial at sea]]. The U.S. and Japan want the same metal. Ross asks [[@sam-wilson|Sam]], who [[falcon-winter-soldier|decided to wear the shield on his own terms]], to reassemble the Avengers. Somewhere in the room, a noise catches Isaiah Bradley’s attention. Isaiah suddenly shoots at the president.",
-    "Isaiah tells Sam he doesn’t remember firing. Sam and Joaquin Torres, the new Falcon, trace the attack to Samuel Sterns. [[incredible-hulk|Exposed to gamma radiation years ago]], Sterns has been secretly imprisoned by Ross and made to develop a treatment for his heart condition. Sterns is behind both the pills and the cue that made Isaiah shoot.",
-    "Near Celestial Island, Sterns makes two American pilots fire on the Japanese fleet. Sam and Joaquin try to keep it from starting a war. When Joaquin is hit and falls into the sea, Sam pulls him out. In Washington, the gamma radiation that’s built up from Ross’s pills leaves him unable to control his anger.",
-    "Outside the White House, Ross becomes the Red Hulk. Sam raises his shield in time to take the first blow. Then he leads Ross toward the cherry trees where he used to walk with Betty. Sam reminds him how much he wanted to speak to her again. Ross begins to change back in front of the crowd.",
-    "Isaiah is cleared. Ross is sent to the Raft, where Betty comes to visit him. In another cell, Sterns tells Sam, quietly, that he’s seen threats coming from other worlds. Sam stops in the corridor to listen."
+    "[[@thaddeus-ross|President Ross]] proposes an international treaty to share the adamantium found in [[eternals|Tiamut’s petrified body]]. He also asks the new [[falcon-winter-soldier|Captain America]], [[@sam-wilson|Sam Wilson]], to rebuild the Avengers.",
+    "At a White House reception, [[@isaiah-bradley|Isaiah Bradley]] fires at Ross. Isaiah has no memory of the attack. Sam and the new Falcon, [[@joaquin-torres|Joaquin Torres]], trace it to [[@samuel-sterns-leader|Samuel Sterns]], a scientist Ross has secretly held prisoner for years.",
+    "Sterns, whose exposure to [[incredible-hulk|Bruce Banner’s blood]] changed his brain, has been dosing Ross with gamma radiation through his heart medication. He uses the same mind control technique on two US pilots that he used on Isaiah. Sam and Joaquin prevent a war with Japan.",
+    "When Ross loses his temper at a press conference, he turns into Red Hulk. Sam calms him down by reminding him of time he spent with his daughter [[@betty-ross|Betty]].",
+    "Isaiah is cleared. Ross resigns and Betty visits him at the Raft. In prison, Sterns warns Sam of threats from other universes."
   ],
   "coverAlt": "Sam Wilson carries Captain America’s shield.",
   "sceneAlt": "The Red Hulk roars in front of the White House.",
@@ -21,8 +21,24 @@
       "text": "The former general spent years chasing Bruce Banner. As president, he asks Sam Wilson to work with him."
     },
     "sam-wilson": {
-      "name": "Sam Wilson",
-      "text": "He flies with Joaquin and carries Steve’s shield. Sam became Captain America without taking a super-soldier serum."
+      "name": "Sam Wilson / Captain America",
+      "text": "The former Falcon took up the shield Steve Rogers gave him. He flies with wings made in Wakanda."
+    },
+    "isaiah-bradley": {
+      "name": "Isaiah Bradley",
+      "text": "A super soldier the US government imprisoned and experimented on for decades. He attends the reception as Sam’s guest."
+    },
+    "joaquin-torres": {
+      "name": "Joaquin Torres / Falcon",
+      "text": "The Air Force officer who helped Sam track the Flag Smashers inherited his old wings."
+    },
+    "samuel-sterns-leader": {
+      "name": "Samuel Sterns / The Leader",
+      "text": "The biologist who tried to cure Bruce Banner. Gamma exposure gave him an extraordinary ability to calculate probabilities."
+    },
+    "betty-ross": {
+      "name": "Betty Ross",
+      "text": "A scientist who worked with Bruce Banner. Her father’s treatment of Bruce has kept her estranged from him for years."
     }
   }
 }
