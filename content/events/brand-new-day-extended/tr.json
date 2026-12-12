@@ -12,14 +12,14 @@
   "sceneAlt": "Peter, hastane önlüğü ve Spider-Man maskesiyle hemşire Claire Temple’ın yanında duruyor.",
   "extraAlt": "Bruce Banner, Peter’la konuşurken Hulk’a dönüşme taklidi yapıyor.",
   "sourceLabels": [
-    "The Direct • Claire Temple’ın hastane sahnesi",
-    "Nerdist • Banner’ın bilekliği ve Peter’ın çipi",
-    "Variety • 4 Aralık kurgusundaki iki jenerik sahnesi",
-    "Nerdist • Strange ve Wong’un Sanctum’daki karşılaşması"
+    "Claire Temple’ın hastane sahnesi (The Direct)",
+    "Banner’ın bilekliği ve Peter’ın çipi (Nerdist)",
+    "4 Aralık kurgusundaki iki jenerik sahnesi (Variety)",
+    "Strange ve Wong’un Sanctum’daki karşılaşması (Nerdist)"
   ],
   "notes": {
     "scorpion": {
-      "name": "Mac Gargan / Scorpion",
+      "name": "Mac Gargan (Scorpion)",
       "text": "Spider-Man’in Staten Island feribotunda karşılaştığı suçlu. Bu kez mekanik bir kuyruğu olan zırhla Peter’ın karşısına çıkar."
     },
     "claire-temple": {
@@ -43,11 +43,11 @@
       "text": "Sorcerer Supreme. Kamar-Taj’da yetişen büyücülerin başında ve Dünya’yı başka boyutlardan gelen tehlikelerden korumakla görevli."
     },
     "stephen-strange": {
-      "name": "Stephen Strange / Doctor Strange",
+      "name": "Stephen Strange (Doctor Strange)",
       "text": "Başka bir evrenin kendi evreniyle çarpışma tehlikesini Earth-838’de öğrendi. Clea’yla birlikte bir çarpışmayı önlemek için yola çıktı."
     },
     "carol-danvers": {
-      "name": "Carol Danvers / Captain Marvel",
+      "name": "Carol Danvers (Captain Marvel)",
       "text": "Tesseract’ın enerjisiyle güç kazanan eski pilot. Monica Rambeau ve Kamala Khan’la birlikte uzayda açılan geçitleri araştırdı."
     }
   }

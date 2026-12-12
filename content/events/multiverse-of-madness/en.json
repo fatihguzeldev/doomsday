@@ -13,8 +13,8 @@
   "coverAlt": "Stephen Strange casts a spell to protect America Chavez in New York.",
   "sceneAlt": "Wanda levitates in meditation above a ring of candles.",
   "sourceLabels": [
-    "Disney · Film guide and stills",
-    "GamesRadar+ · Kevin Feige on the Wundagore connection"
+    "Film guide and stills (Disney)",
+    "Kevin Feige on the Wundagore connection (GamesRadar+)"
   ],
   "notes": {
     "stephen-strange": {
@@ -34,7 +34,7 @@
       "text": "She learned she was the Scarlet Witch in Westview and took Agatha’s spellbook with her when she left."
     },
     "reed-838": {
-      "name": "Reed Richards · Earth-838",
+      "name": "Reed Richards (Earth-838)",
       "text": "The leader of Earth-838’s Fantastic Four. He explains to Strange that an incursion can destroy both universes."
     },
     "darkhold": {
@@ -46,7 +46,7 @@
       "text": "A sorceress who tracks Strange down in New York and cuts a passage into the Dark Dimension."
     },
     "charles-xavier": {
-      "name": "Charles Xavier · Professor X",
+      "name": "Charles Xavier (Professor X)",
       "text": "A telepath on Earth-838’s Illuminati council. He can enter other people’s minds and see their memories."
     }
   }

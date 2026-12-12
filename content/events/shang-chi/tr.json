@@ -11,8 +11,8 @@
   "coverAlt": "Shang-Chi ve babası Wenwu, Ta Lo’da On Halka’yla dövüşüyor.",
   "sceneAlt": "Shang-Chi, San Francisco’da bir otobüste dövüşmeye hazırlanıyor.",
   "sourceLabels": [
-    "Disney · Film ve karakterler",
-    "The A.V. Club · Raza’nın dönüşü"
+    "Film ve karakterler (Disney)",
+    "Raza’nın dönüşü (The A.V. Club)"
   ],
   "notes": {
     "shang-chi": {
@@ -40,7 +40,7 @@
       "text": "Wenwu’nun yüzyıllar önce kurduğu örgüt. Afganistan’da Tony’yi kaçıran grup yerel bir koluydu."
     },
     "carol-danvers": {
-      "name": "Carol Danvers / Captain Marvel",
+      "name": "Carol Danvers (Captain Marvel)",
       "text": "Kree teknolojisini yakından tanıyan Avenger. İncelediği on halkayı daha önce uzayda gördüğü hiçbir şeye benzetemiyor."
     }
   }

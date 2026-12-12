@@ -12,12 +12,12 @@
   "coverAlt": "The Winter Soldier wields Captain America’s shield after disarming Steve Rogers.",
   "sceneAlt": "Steve Rogers wears his Captain America uniform beside rows of cargo containers.",
   "sourceLabels": [
-    "D23 · Bucky and Sam’s MCU history",
-    "D23 · Strucker and the Maximoffs in the credits"
+    "Bucky and Sam’s MCU history (D23)",
+    "Strucker and the Maximoffs in the credits (D23)"
   ],
   "notes": {
     "natasha-romanoff": {
-      "name": "Natasha Romanoff · Black Widow",
+      "name": "Natasha Romanoff (Black Widow)",
       "text": "A S.H.I.E.L.D. agent and Steve’s teammate on the Avengers. She reports directly to Fury aboard the ship."
     },
     "nick-fury-patch": {
@@ -37,11 +37,11 @@
       "text": "Fury’s old friend, a World Security Council member and one of HYDRA’s leaders inside S.H.I.E.L.D."
     },
     "bucky-barnes-winter": {
-      "name": "Bucky Barnes · Winter Soldier",
+      "name": "Bucky Barnes (Winter Soldier)",
       "text": "Steve’s childhood friend. He survived the fall from the train and HYDRA turned him into an assassin."
     },
     "sam-wilson": {
-      "name": "Sam Wilson · Falcon",
+      "name": "Sam Wilson (Falcon)",
       "text": "An Air Force veteran Steve met in Washington. He flew rescue missions using a winged flight harness."
     },
     "shield": {

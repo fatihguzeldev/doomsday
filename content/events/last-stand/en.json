@@ -12,19 +12,19 @@
   "coverAlt": "Xavier and Magneto move side by side outdoors.",
   "sceneAlt": "Hank McCoy, also known as Beast, listens during a government meeting.",
   "sourceLabels": [
-    "20th Century Studios · X-Men: The Last Stand"
+    "X-Men: The Last Stand (20th Century Studios)"
   ],
   "notes": {
     "hank-mccoy": {
-      "name": "Hank McCoy · Beast",
+      "name": "Hank McCoy (Beast)",
       "text": "A scientist and former X-Man who serves as US Secretary of Mutant Affairs."
     },
     "leech": {
-      "name": "Jimmy · Leech",
+      "name": "Jimmy (Leech)",
       "text": "A boy who temporarily cancels the powers of nearby mutants. When Hank gets close to him, the blue fur on his arm disappears."
     },
     "erik-lehnsherr": {
-      "name": "Erik Lehnsherr · Magneto",
+      "name": "Erik Lehnsherr (Magneto)",
       "text": "An old friend of Charles Xavier who controls magnetic fields. He believes humans will turn against mutants."
     },
     "rogue": {
@@ -36,7 +36,7 @@
       "text": "A telepath who goes by Professor X. His school teaches young mutants to control their abilities."
     },
     "cyclops": {
-      "name": "Scott Summers · Cyclops",
+      "name": "Scott Summers (Cyclops)",
       "text": "The field leader of the X-Men. His visor controls the powerful beams that come from his eyes."
     },
     "jean-grey": {

@@ -11,7 +11,7 @@
   "coverAlt": "X-Men (2000) tanıtım görselinde Wolverine, Storm, Magneto ve Profesör Xavier.",
   "sceneAlt": "Charles Xavier ile Magneto, plastik hapishanedeki satranç tahtasının iki yanında oturuyor.",
   "sourceLabels": [
-    "Disney+ • Doomsday seçkisi"
+    "Doomsday seçkisi (Disney+)"
   ],
   "notes": {
     "charles-xavier": {
@@ -19,7 +19,7 @@
       "text": "Professor X olarak da bilinen telepat. Okulunda genç mutantlara güçlerini kontrol etmeyi öğretir."
     },
     "cyclops": {
-      "name": "Scott Summers · Cyclops",
+      "name": "Scott Summers (Cyclops)",
       "text": "Gözlerinden çıkan enerji ışınlarını özel bir vizörle kontrol eder. X-Men’in saha lideri."
     },
     "logan": {
@@ -31,11 +31,11 @@
       "text": "Dokunduğu kişinin yaşam enerjisini ve varsa mutant güçlerini geçici olarak alır. Uzun süreli temas karşısındakini öldürebilir."
     },
     "storm": {
-      "name": "Ororo Munroe · Storm",
+      "name": "Ororo Munroe (Storm)",
       "text": "Hava koşullarını değiştirebilir, fırtına çıkarabilir ve rüzgârı kullanarak uçabilir. Xavier’ın okulunda öğretmen."
     },
     "erik-lehnsherr": {
-      "name": "Erik Lehnsherr · Magneto",
+      "name": "Erik Lehnsherr (Magneto)",
       "text": "Charles Xavier’ın eski dostu. Manyetik alanları kontrol eder. İnsanların mutantlara karşı harekete geçeceğine inanır."
     },
     "jean-grey": {

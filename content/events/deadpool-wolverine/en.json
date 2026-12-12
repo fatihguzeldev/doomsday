@@ -13,7 +13,7 @@
   "coverAlt": "Deadpool stands beside Wolverine in his yellow suit.",
   "sceneAlt": "Cassandra Nova stands amid rusted machinery in the Void.",
   "sourceLabels": [
-    "Disney · The shooting script"
+    "The shooting script (Disney)"
   ],
   "notes": {
     "happy-hogan": {
@@ -33,7 +33,7 @@
       "text": "The agency that monitors timelines. The TVA now protects branches and forbids agents from erasing universes on their own."
     },
     "logan-variant": {
-      "name": "Logan · Wolverine",
+      "name": "Logan (Wolverine)",
       "text": "A Wolverine variant who was away when the X-Men were killed. He blames himself for failing to save them."
     },
     "cassandra-nova": {
@@ -41,15 +41,15 @@
       "text": "Charles Xavier’s twin sister. She can enter people’s minds by touch and move objects with her thoughts."
     },
     "gambit": {
-      "name": "Remy LeBeau · Gambit",
+      "name": "Remy LeBeau (Gambit)",
       "text": "A mutant fighting Cassandra in the Void. He can charge objects with explosive energy and usually uses playing cards."
     },
     "laura-void": {
-      "name": "Laura Kinney · X-23",
+      "name": "Laura Kinney (X-23)",
       "text": "A mutant created from the DNA of the Logan she knew. She shares his claws and ability to heal rapidly."
     },
     "logan-old": {
-      "name": "Logan / Wolverine",
+      "name": "Logan (Wolverine)",
       "text": "A member of the X-Men on Earth-10005. His healing ability slows his aging."
     }
   }

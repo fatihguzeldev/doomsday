@@ -11,8 +11,8 @@
   "coverAlt": "Thor raises Mjölnir in battle in one of the Nine Realms.",
   "sceneAlt": "Loki sits reading in his prison cell in Asgard.",
   "sourceLabels": [
-    "D23 · Loki and the fight for Asgard",
-    "D23 · The Aether goes to the Collector"
+    "Loki and the fight for Asgard (D23)",
+    "The Aether goes to the Collector (D23)"
   ],
   "notes": {
     "jane-foster": {
@@ -40,7 +40,7 @@
       "text": "Imprisoned on Asgard for the attack on New York. He knows the realm’s secret passages."
     },
     "collector": {
-      "name": "Taneleer Tivan · Collector",
+      "name": "Taneleer Tivan (Collector)",
       "text": "He collects rare objects and living specimens from across the galaxy."
     },
     "erik-selvig": {

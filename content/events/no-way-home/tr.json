@@ -12,8 +12,8 @@
   "coverAlt": "Spider-Man, Times Meydanı’nın ışıklı ekranlarına bakıyor.",
   "sceneAlt": "Green Goblin, turuncu gökyüzünün altında gülüyor.",
   "sourceLabels": [
-    "Sony Pictures · Film ve çoklu evren",
-    "Sony Pictures · Brand New Day’deki dört yıllık ara"
+    "Film ve çoklu evren (Sony Pictures)",
+    "Brand New Day’deki dört yıllık ara (Sony Pictures)"
   ],
   "notes": {
     "peter-parker": {
@@ -45,11 +45,11 @@
       "text": "Oscorp’un kurucusu Norman Osborn’un kendi üzerinde yaptığı bir deneyden sonra ortaya çıkan kişilik."
     },
     "andrew-garfield": {
-      "name": "Peter Parker · Andrew Garfield",
+      "name": "Peter Parker (Andrew Garfield)",
       "text": "The Amazing Spider-Man’de Gwen Stacy’yi düşerken kurtaramayan Peter. Ned’in açtığı ilk geçitten o geliyor."
     },
     "tobey-maguire": {
-      "name": "Peter Parker · Tobey Maguire",
+      "name": "Peter Parker (Tobey Maguire)",
       "text": "Otto ve Norman’ın dünyasındaki Spider-Man. Üç Peter’ın en büyüğü."
     }
   },

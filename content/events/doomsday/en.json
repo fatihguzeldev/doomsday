@@ -12,10 +12,10 @@
   "extraAlt": "Nightcrawler, Cyclops, Gambit, Beast and Mystique stand together outside Xavier’s mansion.",
   "closingAlt": "Doctor Doom raises a gloved hand to block Thor’s lightning.",
   "sourceLabels": [
-    "Disney Türkiye · Release date and trailer",
-    "Marvel · X-Mansion clip",
-    "Marvel · Thor and Steve clip",
-    "ABC • Thor, Reed and Doom"
+    "Release date and trailer (Disney Türkiye)",
+    "X-Mansion clip (Marvel)",
+    "Thor and Steve clip (Marvel)",
+    "Thor, Reed and Doom (ABC)"
   ],
   "notes": {
     "thor-avenger": {
@@ -27,15 +27,15 @@
       "text": "The first Captain America. He fights beside Thor in New York and gives Sam his shield after the battle with Thanos."
     },
     "cyclops": {
-      "name": "Scott Summers / Cyclops",
+      "name": "Scott Summers (Cyclops)",
       "text": "An X-Men field leader who uses a visor to control his optic blasts."
     },
     "hank-mccoy": {
-      "name": "Hank McCoy / Beast",
+      "name": "Hank McCoy (Beast)",
       "text": "An X-Men scientist. The doctor who examined Monica Rambeau when she woke up in another universe also went by Hank McCoy."
     },
     "gambit": {
-      "name": "Remy LeBeau / Gambit",
+      "name": "Remy LeBeau (Gambit)",
       "text": "A mutant who can charge objects with kinetic energy. He favors playing cards."
     },
     "doctor-doom": {
@@ -43,7 +43,7 @@
       "text": "The masked figure linked to Franklin Richards, Bruce Banner and Wanda Maximoff. The clips leave his motives open."
     },
     "reed-richards": {
-      "name": "Reed Richards / Mister Fantastic",
+      "name": "Reed Richards (Mister Fantastic)",
       "text": "The scientist who leads the Fantastic Four on Earth-828. He and Sue Storm are Franklin’s parents."
     }
   }

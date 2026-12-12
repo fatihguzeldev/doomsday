@@ -11,8 +11,8 @@
   "coverAlt": "Shang-Chi and Wenwu fight for control of the Ten Rings in Ta Lo.",
   "sceneAlt": "Shang-Chi braces himself to fight on a bus in San Francisco.",
   "sourceLabels": [
-    "Disney · Film and characters",
-    "The A.V. Club · Raza returns"
+    "Film and characters (Disney)",
+    "Raza returns (The A.V. Club)"
   ],
   "notes": {
     "shang-chi": {
@@ -40,7 +40,7 @@
       "text": "The organization Wenwu founded centuries ago. Its Afghanistan branch kidnapped Tony."
     },
     "carol-danvers": {
-      "name": "Carol Danvers / Captain Marvel",
+      "name": "Carol Danvers (Captain Marvel)",
       "text": "An Avenger familiar with Kree technology. She has never seen anything like the Ten Rings in her travels through space."
     }
   }

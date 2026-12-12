@@ -12,10 +12,10 @@
   "extraAlt": "Nightcrawler, Cyclops, Gambit, Beast ve Mystique, Xavier’ın malikanesinin önünde yan yana duruyor.",
   "closingAlt": "Doctor Doom, Thor’un yıldırımını eliyle durduruyor.",
   "sourceLabels": [
-    "Disney Türkiye • vizyon ve fragman",
-    "Marvel • X-Mansion klibi",
-    "Marvel • Thor ve Steve klibi",
-    "ABC • Thor, Reed ve Doom klibi"
+    "vizyon ve fragman (Disney Türkiye)",
+    "X-Mansion klibi (Marvel)",
+    "Thor ve Steve klibi (Marvel)",
+    "Thor, Reed ve Doom klibi (ABC)"
   ],
   "notes": {
     "thor-avenger": {
@@ -27,15 +27,15 @@
       "text": "İlk Captain America. Thor’la New York’ta birlikte savaşır. Thanos’a karşı savaşın ardından kalkanını Sam’e verir."
     },
     "cyclops": {
-      "name": "Scott Summers / Cyclops",
+      "name": "Scott Summers (Cyclops)",
       "text": "X-Men’in saha lideri. Gözlerinden çıkan enerjiyi özel bir vizörle kontrol eder."
     },
     "hank-mccoy": {
-      "name": "Hank McCoy / Beast",
+      "name": "Hank McCoy (Beast)",
       "text": "X-Men üyesi bir bilim insanı. Monica Rambeau başka bir dünyada uyandığında onu muayene eden doktor da Hank McCoy adını taşıyordu."
     },
     "gambit": {
-      "name": "Remy LeBeau / Gambit",
+      "name": "Remy LeBeau (Gambit)",
       "text": "Dokunduğu nesnelere kinetik enerji aktarabilen mutant. En sık iskambil kâğıtlarını kullanır."
     },
     "doctor-doom": {
@@ -43,7 +43,7 @@
       "text": "Franklin Richards, Bruce Banner ve Wanda Maximoff’la ilgili sahnelerde ortaya çıkan maskeli adam. Amacı bu kliplerde açıklanmıyor."
     },
     "reed-richards": {
-      "name": "Reed Richards / Mister Fantastic",
+      "name": "Reed Richards (Mister Fantastic)",
       "text": "Earth-828’de Fantastic Four’a liderlik eden bilim insanı. Sue Storm’un eşi ve Franklin’in babası."
     }
   }

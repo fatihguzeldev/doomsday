@@ -13,8 +13,8 @@
   "coverAlt": "The six Avengers assemble in New York during the Chitauri attack.",
   "sceneAlt": "Loki stands in the dark with his glowing blue scepter.",
   "sourceLabels": [
-    "D23 · The Battle of New York and Loki",
-    "D23 · Where two Infinity Stones went next"
+    "The Battle of New York and Loki (D23)",
+    "Where two Infinity Stones went next (D23)"
   ],
   "notes": {
     "tesseract": {
@@ -26,7 +26,7 @@
       "text": "Thor’s brother survived his fall from Asgard. His backers have promised him Earth in exchange for the Tesseract."
     },
     "clint-barton": {
-      "name": "Clint Barton / Hawkeye",
+      "name": "Clint Barton (Hawkeye)",
       "text": "A S.H.I.E.L.D. archer assigned to guard the Tesseract project and Natasha’s longtime partner in the field."
     },
     "erik-selvig": {
@@ -34,7 +34,7 @@
       "text": "The physicist Thor met in New Mexico. Fury brought him in to study the Tesseract."
     },
     "natasha-romanoff": {
-      "name": "Natasha Romanoff / Black Widow",
+      "name": "Natasha Romanoff (Black Widow)",
       "text": "The agent who went undercover at Stark Industries as Natalie Rushman. Clint once defied orders to kill her and recruited her instead."
     },
     "phil-coulson": {

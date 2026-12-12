@@ -11,7 +11,7 @@ function paragraph(model: Catalog, entry: Entry, text: string) {
       const note = entry.notes[slug];
       const image = `/guide/${slug}.webp`;
       return `<a href="${image}" class="reference photo" data-preview="${image}"
-        data-caption="${e(note.name)}" data-note="${e(note.text)}" aria-label="${e(text)} · ${e(model.ui.preview)}">${e(text)}</a>`;
+        data-caption="${e(note.name)}" data-note="${e(note.text)}" aria-label="${e(text)}, ${e(model.ui.preview)}">${e(text)}</a>`;
     }
     const other = model.entries.get(target)!;
     return `<a class="reference" href="${model.base}events/${target}/" data-preview="/events/${target}/cover.webp"

@@ -12,19 +12,19 @@
   "coverAlt": "Xavier ve Magneto dışarıda yan yana ilerliyor.",
   "sceneAlt": "Beast adıyla da bilinen Hank McCoy, bir hükûmet toplantısında konuşulanları dinliyor.",
   "sourceLabels": [
-    "20th Century Studios • The Last Stand"
+    "The Last Stand (20th Century Studios)"
   ],
   "notes": {
     "hank-mccoy": {
-      "name": "Hank McCoy · Beast",
+      "name": "Hank McCoy (Beast)",
       "text": "ABD hükümetinde mutantlarla ilişkilerden sorumlu bilim insanı. X-Men’in eski üyelerinden."
     },
     "leech": {
-      "name": "Jimmy · Leech",
+      "name": "Jimmy (Leech)",
       "text": "Yakınındaki mutantların güçlerini geçici olarak etkisiz hâle getiren çocuk. Hank yanına gelince kolundaki mavi tüyler kaybolur."
     },
     "erik-lehnsherr": {
-      "name": "Erik Lehnsherr · Magneto",
+      "name": "Erik Lehnsherr (Magneto)",
       "text": "Charles Xavier’ın eski dostu. Manyetik alanları kontrol eder. İnsanların mutantlara karşı harekete geçeceğine inanır."
     },
     "rogue": {
@@ -36,7 +36,7 @@
       "text": "Professor X olarak da bilinen telepat. Okulunda genç mutantlara güçlerini kontrol etmeyi öğretir."
     },
     "cyclops": {
-      "name": "Scott Summers · Cyclops",
+      "name": "Scott Summers (Cyclops)",
       "text": "Gözlerinden çıkan enerji ışınlarını özel bir vizörle kontrol eder. X-Men’in saha lideri."
     },
     "jean-grey": {

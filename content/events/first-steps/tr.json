@@ -14,24 +14,24 @@
   "sceneAlt": "Silver Surfer olarak bilinen Shalla-Bal, sokağın üzerindeki dumanın içinde süzülüyor.",
   "extraAlt": "Franklin, karşısındaki adamın yeşil kapüşonunun altına uzanıyor. Adamın elinde gümüş renkli bir maske var.",
   "sourceLabels": [
-    "Disney • First Steps basın dosyası",
-    "Marvel • First Steps ve Doomsday"
+    "First Steps basın dosyası (Disney)",
+    "First Steps ve Doomsday (Marvel)"
   ],
   "notes": {
     "ben-grimm": {
-      "name": "Ben Grimm · The Thing",
+      "name": "Ben Grimm (The Thing)",
       "text": "Reed’in eski arkadaşı ve ekibin pilotu. Uzay yolculuğu sırasında derisi kayaya dönüştü ve büyük bir fiziksel güç kazandı."
     },
     "johnny-storm": {
-      "name": "Johnny Storm · Human Torch",
+      "name": "Johnny Storm (Human Torch)",
       "text": "Sue’nun erkek kardeşi. Vücudunu alevlerle kaplayıp uçabilir. Dil öğrenmeye de yeteneği var."
     },
     "reed-richards": {
-      "name": "Reed Richards · Mister Fantastic",
+      "name": "Reed Richards (Mister Fantastic)",
       "text": "Ekibin uzay görevini yöneten bilim insanı. Vücudunu esnetip istediği şekle sokabiliyor."
     },
     "sue-storm": {
-      "name": "Sue Storm · Invisible Woman",
+      "name": "Sue Storm (Invisible Woman)",
       "text": "Görünmez olabilen ve güç alanları oluşturabilen astronot. Ülkeleri ortak projelerde buluşturan Future Foundation’ı yönetiyor."
     },
     "galactus": {
@@ -39,7 +39,7 @@
       "text": "Hayatta kalmak için gezegenlerin enerjisini tüketen kozmik varlık. Bir gezegeni tükettiğinde üzerindeki yaşam da sona eriyor."
     },
     "shalla-bal": {
-      "name": "Shalla-Bal · Silver Surfer",
+      "name": "Shalla-Bal (Silver Surfer)",
       "text": "Galactus’un habercisi. Gezegenler arasında gümüş bir sörf tahtasıyla yolculuk ediyor."
     },
     "franklin-richards": {

@@ -11,7 +11,7 @@
   "coverAlt": "Wolverine, Storm, Magneto and Professor Xavier in promotional artwork for X-Men (2000).",
   "sceneAlt": "Charles Xavier and Magneto face each other across a chessboard in Magneto’s plastic prison.",
   "sourceLabels": [
-    "Disney+ · Countdown to Doomsday"
+    "Countdown to Doomsday (Disney+)"
   ],
   "notes": {
     "charles-xavier": {
@@ -19,7 +19,7 @@
       "text": "A telepath who goes by Professor X. His school teaches young mutants to control their abilities."
     },
     "cyclops": {
-      "name": "Scott Summers · Cyclops",
+      "name": "Scott Summers (Cyclops)",
       "text": "The field leader of the X-Men. His visor controls the powerful beams that come from his eyes."
     },
     "logan": {
@@ -31,11 +31,11 @@
       "text": "She absorbs life energy and mutant abilities through touch. Prolonged contact can be fatal."
     },
     "storm": {
-      "name": "Ororo Munroe · Storm",
+      "name": "Ororo Munroe (Storm)",
       "text": "A teacher at Xavier’s school who controls the weather. She can summon storms and ride the wind."
     },
     "erik-lehnsherr": {
-      "name": "Erik Lehnsherr · Magneto",
+      "name": "Erik Lehnsherr (Magneto)",
       "text": "An old friend of Charles Xavier who controls magnetic fields. He believes humans will turn against mutants."
     },
     "jean-grey": {

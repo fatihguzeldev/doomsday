@@ -12,8 +12,8 @@
   "coverAlt": "Sam Wilson, Captain America kalkanını taşıyor.",
   "sceneAlt": "Red Hulk, Beyaz Saray’ın önünde kükrüyor.",
   "sourceLabels": [
-    "Disney · Sam, Joaquin ve Red Hulk",
-    "GamesRadar+ · Film finali ve Samuel Sterns"
+    "Sam, Joaquin ve Red Hulk (Disney)",
+    "Film finali ve Samuel Sterns (GamesRadar+)"
   ],
   "notes": {
     "thaddeus-ross": {
@@ -21,7 +21,7 @@
       "text": "Bruce Banner’ı yıllarca kovalayan eski general. Başkan olduğunda Sam Wilson’dan kendisiyle çalışmasını ister."
     },
     "sam-wilson": {
-      "name": "Sam Wilson / Captain America",
+      "name": "Sam Wilson (Captain America)",
       "text": "Steve Rogers’ın kalkanını devrettiği eski Falcon. Uçmak için Wakanda yapımı kanatlarını kullanıyor."
     },
     "isaiah-bradley": {
@@ -29,11 +29,11 @@
       "text": "ABD ordusunun yıllarca hapiste tutup üzerinde deneyler yaptığı süper asker. Sam’in davetlisi olarak Beyaz Saray’a gelir."
     },
     "joaquin-torres": {
-      "name": "Joaquin Torres / Falcon",
+      "name": "Joaquin Torres (Falcon)",
       "text": "Sam’le Flag Smashers soruşturmasında çalışan Hava Kuvvetleri subayı. Sam’in eski kanatlarını devraldı."
     },
     "samuel-sterns-leader": {
-      "name": "Samuel Sterns / The Leader",
+      "name": "Samuel Sterns (The Leader)",
       "text": "Bruce Banner’ı tedavi etmeye çalışan biyolog. Gama radyasyonu, olasılıkları hesaplama yeteneğini olağanüstü ölçüde geliştirdi."
     },
     "betty-ross": {

@@ -12,8 +12,8 @@
   "coverAlt": "Spider-Man looks out at the illuminated screens of Times Square.",
   "sceneAlt": "The Green Goblin laughs against an orange sky.",
   "sourceLabels": [
-    "Sony Pictures · The film and the multiverse",
-    "Sony Pictures · The four-year gap before Brand New Day"
+    "The film and the multiverse (Sony Pictures)",
+    "The four-year gap before Brand New Day (Sony Pictures)"
   ],
   "notes": {
     "peter-parker": {
@@ -45,11 +45,11 @@
       "text": "The personality that emerged after Oscorp founder Norman Osborn tested an experimental formula on himself."
     },
     "andrew-garfield": {
-      "name": "Peter Parker · Andrew Garfield",
+      "name": "Peter Parker (Andrew Garfield)",
       "text": "The Peter from The Amazing Spider-Man. He couldn’t save his girlfriend Gwen Stacy from a fall. He comes through Ned’s first portal."
     },
     "tobey-maguire": {
-      "name": "Peter Parker · Tobey Maguire",
+      "name": "Peter Parker (Tobey Maguire)",
       "text": "The Spider-Man who knows Otto and Norman from his world. He’s the oldest of the three Peters."
     }
   },

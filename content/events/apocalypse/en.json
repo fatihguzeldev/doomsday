@@ -13,11 +13,11 @@
   "coverAlt": "Apocalypse holds a skull in his hand.",
   "sceneAlt": "En Sabah Nur, also known as Apocalypse, raises both hands against a rocky landscape.",
   "sourceLabels": [
-    "20th Century Studios · X-Men: Apocalypse"
+    "X-Men: Apocalypse (20th Century Studios)"
   ],
   "notes": {
     "en-sabah-nur": {
-      "name": "En Sabah Nur · Apocalypse",
+      "name": "En Sabah Nur (Apocalypse)",
       "text": "A mutant who ruled ancient Egypt as a god. Each time he transfers to a new body, he gains its powers."
     },
     "erik-lehnsherr-young": {
@@ -29,11 +29,11 @@
       "text": "A geneticist who can read minds. He and Raven grew up together."
     },
     "quicksilver-fox": {
-      "name": "Peter Maximoff · Quicksilver",
+      "name": "Peter Maximoff (Quicksilver)",
       "text": "After learning that Erik is his father, Peter sets out to find him. He moves fast enough to carry people outside during an explosion."
     },
     "cyclops-young": {
-      "name": "Scott Summers · Cyclops",
+      "name": "Scott Summers (Cyclops)",
       "text": "Alex Summers’ younger brother. He wears special glasses to control the energy beams that shoot from his eyes."
     },
     "jean-grey-young": {
@@ -45,7 +45,7 @@
       "text": "Also known as Wolverine. He heals rapidly and has claws coated in adamantium."
     },
     "nightcrawler-young": {
-      "name": "Kurt Wagner · Nightcrawler",
+      "name": "Kurt Wagner (Nightcrawler)",
       "text": "A young mutant Raven rescued in Berlin. He can teleport and bring other people along."
     }
   }

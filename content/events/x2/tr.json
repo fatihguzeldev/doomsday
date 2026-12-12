@@ -12,7 +12,7 @@
   "coverAlt": "Nightcrawler, X2’nin açılışında Beyaz Saray’daki Başkan’a doğru uzanıyor.",
   "sceneAlt": "William Stryker, tesisinin koridorunda silahlı görevlilerin önünde duruyor.",
   "sourceLabels": [
-    "Disney+ • Doomsday seçkisi"
+    "Doomsday seçkisi (Disney+)"
   ],
   "notes": {
     "jean-grey": {
@@ -20,11 +20,11 @@
       "text": "Xavier’ın okulunda çalışan doktor. Zihin okuyabilir ve nesneleri düşünce gücüyle hareket ettirebilir."
     },
     "nightcrawler": {
-      "name": "Kurt Wagner · Nightcrawler",
+      "name": "Kurt Wagner (Nightcrawler)",
       "text": "Bir noktadan diğerine anında ışınlanabilen Alman mutant. Daha önce bir sirkte akrobat olarak çalışıyordu."
     },
     "storm": {
-      "name": "Ororo Munroe · Storm",
+      "name": "Ororo Munroe (Storm)",
       "text": "Hava koşullarını değiştirebilir, fırtına çıkarabilir ve rüzgârı kullanarak uçabilir. Xavier’ın okulunda öğretmen."
     },
     "william-stryker": {
@@ -40,11 +40,11 @@
       "text": "William Stryker’ın oğlu ve Xavier’ın eski öğrencisi. İnsanların zihinlerinde gerçeğinden ayırt edemedikleri görüntüler oluşturabilir."
     },
     "erik-lehnsherr": {
-      "name": "Erik Lehnsherr · Magneto",
+      "name": "Erik Lehnsherr (Magneto)",
       "text": "Charles Xavier’ın eski dostu. Manyetik alanları kontrol eder. İnsanların mutantlara karşı harekete geçeceğine inanır."
     },
     "mystique": {
-      "name": "Raven Darkhölme · Mystique",
+      "name": "Raven Darkhölme (Mystique)",
       "text": "Magneto’nun ekibinde yer alan bir mutant. Başka birinin sesini ve görünüşünü taklit ederek korunan yerlere girebilir."
     },
     "logan": {

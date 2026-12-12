@@ -12,8 +12,8 @@
   "coverAlt": "The Avengers get ready to face Ultron in Sokovia.",
   "sceneAlt": "Vision with the Mind Stone in his forehead, with Steve Rogers behind him.",
   "sourceLabels": [
-    "D23 · Wanda and Vision’s origins",
-    "D23 · The Battle of Sokovia and Pietro"
+    "Wanda and Vision’s origins (D23)",
+    "The Battle of Sokovia and Pietro (D23)"
   ],
   "notes": {
     "wanda-maximoff": {
@@ -45,7 +45,7 @@
       "text": "A gauntlet with a socket for each of the six Infinity Stones. All six are empty when Thanos puts it on."
     },
     "sam-wilson": {
-      "name": "Sam Wilson / Falcon",
+      "name": "Sam Wilson (Falcon)",
       "text": "An Air Force veteran who fought HYDRA alongside Steve Rogers. He flies with a pair of mechanical wings."
     }
   }

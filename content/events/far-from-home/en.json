@@ -11,8 +11,8 @@
   "coverAlt": "Quentin Beck and Peter Parker sit across from each other in a bar in Prague.",
   "sceneAlt": "Green smoke swirls around Mysterio and lights up his spherical helmet.",
   "sourceLabels": [
-    "Sony Pictures · The film and Tony’s legacy",
-    "Disney · E.D.I.T.H. returns"
+    "The film and Tony’s legacy (Sony Pictures)",
+    "E.D.I.T.H. returns (Disney)"
   ],
   "notes": {
     "peter-parker": {
@@ -20,11 +20,11 @@
       "text": "A high school student from Queens. Tony Stark gave him his first high-tech Spider-Man suit."
     },
     "mj": {
-      "name": "Michelle Jones · MJ",
+      "name": "Michelle Jones (MJ)",
       "text": "Peter’s classmate. She notices how often Spider-Man appears just as Peter disappears."
     },
     "mysterio": {
-      "name": "Quentin Beck · Mysterio",
+      "name": "Quentin Beck (Mysterio)",
       "text": "The man who fought the water creature in Venice. He tells Fury that similar attacks destroyed his world."
     },
     "talos": {

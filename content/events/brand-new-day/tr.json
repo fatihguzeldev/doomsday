@@ -12,8 +12,8 @@
   "coverAlt": "Spider-Man yüksek bir binanın kenarına oturmuş, yüzünü New York’a dönmüş.",
   "sceneAlt": "Spider-Man ve MJ gece bir çatıda karşı karşıya duruyor.",
   "sourceLabels": [
-    "Sony Pictures · Dört yıllık ara, Jean Grey ve Banner",
-    "Variety · 4 Aralık uzatılmış kurgunun gösterimi"
+    "Dört yıllık ara, Jean Grey ve Banner (Sony Pictures)",
+    "4 Aralık uzatılmış kurgunun gösterimi (Variety)"
   ],
   "notes": {
     "peter-parker": {
@@ -21,7 +21,7 @@
       "text": "Şehir Spider-Man’i tanır. Peter’ın kim olduğunu ise Strange’in büyüsünden beri kendisi dışında kimse hatırlamaz."
     },
     "mj": {
-      "name": "Michelle Jones-Watson / MJ",
+      "name": "Michelle Jones-Watson (MJ)",
       "text": "Peter’ın eski kız arkadaşı. Peter, Strange’in büyüsünden sonra MJ’e geçmişlerini anlatmaktan vazgeçti."
     },
     "ned-leeds": {
@@ -29,7 +29,7 @@
       "text": "Peter’ın lisedeki en yakın arkadaşı. Spider-Man’e görevlerinde bilgisayar başından yardım ederdi."
     },
     "bruce-banner-ruffalo": {
-      "name": "Bruce Banner / Hulk",
+      "name": "Bruce Banner (Hulk)",
       "text": "Gama ışınları üzerine çalışan bilim insanı ve Avengers’ın kurucu üyelerinden biri."
     },
     "jean-grey-mcu": {
@@ -49,7 +49,7 @@
       "text": "Peter’ı büyüten halası. Green Goblin’in saldırısı sırasında hayatını kaybetti."
     },
     "frank-castle": {
-      "name": "Frank Castle / Punisher",
+      "name": "Frank Castle (Punisher)",
       "text": "New York’ta suçluların peşine düşen eski deniz piyadesi. Jean’in kontrolündeki insanları kurtarmak için onu öldürmeyi göze alıyor."
     }
   }

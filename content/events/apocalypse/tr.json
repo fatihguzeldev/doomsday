@@ -13,11 +13,11 @@
   "coverAlt": "Apocalypse elinde bir kafatası tutuyor.",
   "sceneAlt": "Apocalypse adıyla da bilinen En Sabah Nur, kayalık bir arazide iki elini kaldırıyor.",
   "sourceLabels": [
-    "20th Century Studios • Apocalypse"
+    "Apocalypse (20th Century Studios)"
   ],
   "notes": {
     "en-sabah-nur": {
-      "name": "En Sabah Nur · Apocalypse",
+      "name": "En Sabah Nur (Apocalypse)",
       "text": "Antik Mısır’da tanrı olarak hüküm süren bir mutant. Her beden değiştirdiğinde yeni bedenin güçlerini de kazanır."
     },
     "erik-lehnsherr-young": {
@@ -29,11 +29,11 @@
       "text": "İnsanların düşüncelerini okuyabilen bir genetikçi. Raven’la birlikte büyüdü."
     },
     "quicksilver-fox": {
-      "name": "Peter Maximoff · Quicksilver",
+      "name": "Peter Maximoff (Quicksilver)",
       "text": "Erik’in oğlu olduğunu öğrenen Peter yıllar sonra babasını aramaya başlar. Patlama sırasında binadakileri dışarı taşıyabilecek kadar hızlıdır."
     },
     "cyclops-young": {
-      "name": "Scott Summers · Cyclops",
+      "name": "Scott Summers (Cyclops)",
       "text": "Alex Summers’ın küçük kardeşi. Gözlerinden çıkan güçlü ışınları kontrol etmek için özel bir gözlük takıyor."
     },
     "jean-grey-young": {
@@ -45,7 +45,7 @@
       "text": "Wolverine adıyla da bilinen mutantın yaraları hızla iyileşir. Pençeleri adamantium kaplıdır."
     },
     "nightcrawler-young": {
-      "name": "Kurt Wagner · Nightcrawler",
+      "name": "Kurt Wagner (Nightcrawler)",
       "text": "Raven’ın Berlin’de kurtardığı genç mutant. Işınlanırken yanında başkalarını da götürebilir."
     }
   }

@@ -12,8 +12,8 @@
   "coverAlt": "Sam Wilson carries Captain America’s shield.",
   "sceneAlt": "The Red Hulk roars in front of the White House.",
   "sourceLabels": [
-    "Disney · Sam, Joaquin and the Red Hulk",
-    "GamesRadar+ · The ending and Samuel Sterns"
+    "Sam, Joaquin and the Red Hulk (Disney)",
+    "The ending and Samuel Sterns (GamesRadar+)"
   ],
   "notes": {
     "thaddeus-ross": {
@@ -21,7 +21,7 @@
       "text": "The former general spent years chasing Bruce Banner. As president, he asks Sam Wilson to work with him."
     },
     "sam-wilson": {
-      "name": "Sam Wilson / Captain America",
+      "name": "Sam Wilson (Captain America)",
       "text": "The former Falcon took up the shield Steve Rogers gave him. He flies with wings made in Wakanda."
     },
     "isaiah-bradley": {
@@ -29,11 +29,11 @@
       "text": "A super soldier the US government imprisoned and experimented on for decades. He attends the reception as Sam’s guest."
     },
     "joaquin-torres": {
-      "name": "Joaquin Torres / Falcon",
+      "name": "Joaquin Torres (Falcon)",
       "text": "The Air Force officer who helped Sam track the Flag Smashers inherited his old wings."
     },
     "samuel-sterns-leader": {
-      "name": "Samuel Sterns / The Leader",
+      "name": "Samuel Sterns (The Leader)",
       "text": "The biologist who tried to cure Bruce Banner. Gamma exposure gave him an extraordinary ability to calculate probabilities."
     },
     "betty-ross": {

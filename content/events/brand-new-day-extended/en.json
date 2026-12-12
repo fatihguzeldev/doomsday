@@ -12,14 +12,14 @@
   "sceneAlt": "Peter wears a hospital gown and his Spider-Man mask as he stands beside nurse Claire Temple.",
   "extraAlt": "Bruce Banner jokingly pretends to turn into the Hulk as Peter watches in the lecture hall.",
   "sourceLabels": [
-    "The Direct · Claire Temple’s hospital scene",
-    "Nerdist · Banner’s inhibitor and Peter’s chip",
-    "Variety · Two credits scenes in the December 4 cut",
-    "Nerdist · Strange and Wong at the Sanctum"
+    "Claire Temple’s hospital scene (The Direct)",
+    "Banner’s inhibitor and Peter’s chip (Nerdist)",
+    "Two credits scenes in the December 4 cut (Variety)",
+    "Strange and Wong at the Sanctum (Nerdist)"
   ],
   "notes": {
     "scorpion": {
-      "name": "Mac Gargan / Scorpion",
+      "name": "Mac Gargan (Scorpion)",
       "text": "Spider-Man first ran into Gargan on the Staten Island Ferry. This time he wears an armored suit with a mechanical tail."
     },
     "claire-temple": {
@@ -43,11 +43,11 @@
       "text": "The Sorcerer Supreme. He leads the sorcerers of Kamar-Taj and oversees Earth’s defenses against threats from other dimensions."
     },
     "stephen-strange": {
-      "name": "Stephen Strange / Doctor Strange",
+      "name": "Stephen Strange (Doctor Strange)",
       "text": "Strange learned about incursions on Earth-838. He left with Clea to deal with one."
     },
     "carol-danvers": {
-      "name": "Carol Danvers / Captain Marvel",
+      "name": "Carol Danvers (Captain Marvel)",
       "text": "A former pilot who gained her powers from the Tesseract. She investigated unstable jump points with Monica Rambeau and Kamala Khan."
     }
   }

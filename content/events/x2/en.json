@@ -12,7 +12,7 @@
   "coverAlt": "Nightcrawler lunges at the president in the opening of X2.",
   "sceneAlt": "William Stryker stands between armed guards in the corridors of his facility.",
   "sourceLabels": [
-    "Disney+ · Countdown to Doomsday"
+    "Countdown to Doomsday (Disney+)"
   ],
   "notes": {
     "jean-grey": {
@@ -20,11 +20,11 @@
       "text": "A doctor at Xavier’s school who can read minds and move objects with her thoughts."
     },
     "nightcrawler": {
-      "name": "Kurt Wagner · Nightcrawler",
+      "name": "Kurt Wagner (Nightcrawler)",
       "text": "A German mutant who can teleport. He used to perform as a circus acrobat."
     },
     "storm": {
-      "name": "Ororo Munroe · Storm",
+      "name": "Ororo Munroe (Storm)",
       "text": "A teacher at Xavier’s school who controls the weather. She can summon storms and ride the wind."
     },
     "william-stryker": {
@@ -40,11 +40,11 @@
       "text": "William Stryker’s son and a former student of Xavier’s. He can make people perceive illusions as reality."
     },
     "erik-lehnsherr": {
-      "name": "Erik Lehnsherr · Magneto",
+      "name": "Erik Lehnsherr (Magneto)",
       "text": "An old friend of Charles Xavier who controls magnetic fields. He believes humans will turn against mutants."
     },
     "mystique": {
-      "name": "Raven Darkhölme · Mystique",
+      "name": "Raven Darkhölme (Mystique)",
       "text": "A member of Magneto’s team who can mimic someone else’s appearance and voice to get into secure locations."
     },
     "logan": {

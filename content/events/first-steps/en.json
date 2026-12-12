@@ -14,24 +14,24 @@
   "sceneAlt": "Shalla-Bal, the Silver Surfer, hovers in the haze above the street.",
   "extraAlt": "Franklin reaches under the visitor’s green hood. The man holds a silver mask in one hand.",
   "sourceLabels": [
-    "Disney · First Steps press kit",
-    "Marvel · From First Steps to Doomsday"
+    "First Steps press kit (Disney)",
+    "From First Steps to Doomsday (Marvel)"
   ],
   "notes": {
     "ben-grimm": {
-      "name": "Ben Grimm · The Thing",
+      "name": "Ben Grimm (The Thing)",
       "text": "Reed’s longtime friend and the team’s pilot. The spaceflight gave him rocky skin and immense strength."
     },
     "johnny-storm": {
-      "name": "Johnny Storm · Human Torch",
+      "name": "Johnny Storm (Human Torch)",
       "text": "Sue’s younger brother. He can engulf himself in flames and fly. He also has a talent for languages."
     },
     "reed-richards": {
-      "name": "Reed Richards · Mister Fantastic",
+      "name": "Reed Richards (Mister Fantastic)",
       "text": "The scientist who led the team’s space mission. He can stretch and reshape his body."
     },
     "sue-storm": {
-      "name": "Sue Storm · Invisible Woman",
+      "name": "Sue Storm (Invisible Woman)",
       "text": "An astronaut who can turn invisible and create force fields. She heads the Future Foundation, bringing nations together on joint projects."
     },
     "galactus": {
@@ -39,7 +39,7 @@
       "text": "A cosmic being who survives by draining the energy of entire planets, destroying all life on them."
     },
     "shalla-bal": {
-      "name": "Shalla-Bal · Silver Surfer",
+      "name": "Shalla-Bal (Silver Surfer)",
       "text": "The herald of Galactus. She travels between planets on a silver surfboard."
     },
     "franklin-richards": {

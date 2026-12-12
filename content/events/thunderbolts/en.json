@@ -11,8 +11,8 @@
   "coverAlt": "Yelena, Bucky, Red Guardian, Ghost and John Walker together in Thunderbolts*.",
   "sceneAlt": "John Walker, Ghost and Bob stand in red light inside the facility.",
   "sourceLabels": [
-    "Disney+ · The New Avengers team",
-    "GamesRadar+ · The ship bearing the Fantastic Four emblem"
+    "The New Avengers team (Disney+)",
+    "The ship bearing the Fantastic Four emblem (GamesRadar+)"
   ],
   "notes": {
     "valentina-allegra-de-fontaine": {
@@ -24,15 +24,15 @@
       "text": "A former Black Widow who grew up with Natasha Romanoff. She took contract work from Valentina after the Red Room fell."
     },
     "john-walker": {
-      "name": "John Walker / U.S. Agent",
+      "name": "John Walker (U.S. Agent)",
       "text": "The government’s first choice to replace Steve Rogers. Valentina hired him after he lost the shield."
     },
     "ava-starr": {
-      "name": "Ava Starr / Ghost",
+      "name": "Ava Starr (Ghost)",
       "text": "A quantum accident gave this former S.H.I.E.L.D. operative the ability to pass through solid objects."
     },
     "taskmaster": {
-      "name": "Antonia Dreykov / Taskmaster",
+      "name": "Antonia Dreykov (Taskmaster)",
       "text": "The daughter of Red Room chief Dreykov can copy an opponent’s movements."
     },
     "bob-reynolds": {
@@ -40,7 +40,7 @@
       "text": "A volunteer in Project Sentry. When he wakes up in the facility, he has no memory of the outcome."
     },
     "alexei-new": {
-      "name": "Alexei Shostakov / Red Guardian",
+      "name": "Alexei Shostakov (Red Guardian)",
       "text": "A Soviet super soldier who posed as Yelena and Natasha’s father on an undercover assignment in Ohio."
     },
     "bucky-modern": {

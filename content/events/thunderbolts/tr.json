@@ -11,8 +11,8 @@
   "coverAlt": "Yelena, Bucky, Red Guardian, Ghost ve John Walker, Thunderbolts*’tan bir karede.",
   "sceneAlt": "John Walker, Ghost ve Bob, tesisin içinde kırmızı ışık altında duruyor.",
   "sourceLabels": [
-    "Disney+ · New Avengers ekibi",
-    "GamesRadar+ · Fantastic Four işaretli gemi"
+    "New Avengers ekibi (Disney+)",
+    "Fantastic Four işaretli gemi (GamesRadar+)"
   ],
   "notes": {
     "valentina-allegra-de-fontaine": {
@@ -24,15 +24,15 @@
       "text": "Natasha Romanoff’la büyüyen eski Black Widow. Red Room dağıldıktan sonra Valentina’nın verdiği görevleri üstlendi."
     },
     "john-walker": {
-      "name": "John Walker / U.S. Agent",
+      "name": "John Walker (U.S. Agent)",
       "text": "ABD hükümetinin Steve Rogers’ın yerine seçtiği asker. Kalkanı kaybedince Valentina’yla çalışmaya başladı."
     },
     "ava-starr": {
-      "name": "Ava Starr / Ghost",
+      "name": "Ava Starr (Ghost)",
       "text": "Bir kuantum kazası sonucunda katı cisimlerin içinden geçebilen eski S.H.I.E.L.D. ajanı."
     },
     "taskmaster": {
-      "name": "Antonia Dreykov / Taskmaster",
+      "name": "Antonia Dreykov (Taskmaster)",
       "text": "Red Room’un yöneticisi Dreykov’un kızı. Karşısındaki kişinin hareketlerini taklit edebiliyor."
     },
     "bob-reynolds": {
@@ -40,7 +40,7 @@
       "text": "Sentry projesine gönüllü katılan denek. Tesiste uyandığında deneyin sonucunu hatırlamıyor."
     },
     "alexei-new": {
-      "name": "Alexei Shostakov / Red Guardian",
+      "name": "Alexei Shostakov (Red Guardian)",
       "text": "Sovyet süper askeri. Ohio’daki gizli görevde Yelena ve Natasha’nın babası rolündeydi."
     },
     "bucky-modern": {

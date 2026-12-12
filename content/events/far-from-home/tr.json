@@ -11,8 +11,8 @@
   "coverAlt": "Quentin Beck ve Peter Parker, Prag’daki bir barda karşılıklı oturuyor.",
   "sceneAlt": "Mysterio’nun cam küre biçimindeki kaskının etrafını yeşil duman sarıyor.",
   "sourceLabels": [
-    "Sony Pictures · Film ve Tony’nin mirası",
-    "Disney · E.D.I.T.H.’in dönüşü"
+    "Film ve Tony’nin mirası (Sony Pictures)",
+    "E.D.I.T.H.’in dönüşü (Disney)"
   ],
   "notes": {
     "peter-parker": {
@@ -20,11 +20,11 @@
       "text": "Queens’te liseye gidiyor. Tony Stark ona ilk gelişmiş Spider-Man kostümünü vermişti."
     },
     "mj": {
-      "name": "Michelle Jones · MJ",
+      "name": "Michelle Jones (MJ)",
       "text": "Peter’ın sınıf arkadaşı. Gezi boyunca Peter’ın ortadan kaybolduğu anlarla Spider-Man’in ortaya çıktığı anlar arasındaki bağlantıyı fark ediyor."
     },
     "mysterio": {
-      "name": "Quentin Beck · Mysterio",
+      "name": "Quentin Beck (Mysterio)",
       "text": "Venedik’te sudan çıkan yaratıkla savaşan adam. Fury’ye kendi dünyasının benzer saldırılarla yok olduğunu söylüyor."
     },
     "talos": {

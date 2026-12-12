@@ -13,8 +13,8 @@
   "coverAlt": "Stephen Strange, New York’ta America Chavez’i korumak için büyü yapıyor.",
   "sceneAlt": "Wanda, mumların üzerinde havada durarak meditasyon yapıyor.",
   "sourceLabels": [
-    "Disney · Film ve görseller",
-    "GamesRadar+ · Kevin Feige’nin Wundagore bağlantısı"
+    "Film ve görseller (Disney)",
+    "Kevin Feige’nin Wundagore bağlantısı (GamesRadar+)"
   ],
   "notes": {
     "stephen-strange": {
@@ -34,7 +34,7 @@
       "text": "Westview’de Scarlet Witch olduğunu öğrendi. Kasabadan ayrılırken Agatha’nın büyü kitabını yanına aldı."
     },
     "reed-838": {
-      "name": "Reed Richards · Earth-838",
+      "name": "Reed Richards (Earth-838)",
       "text": "Earth-838’de Fantastic Four’un lideri. Strange’e bir incursion’ın iki evreni de yok edebileceğini anlatıyor."
     },
     "darkhold": {
@@ -46,7 +46,7 @@
       "text": "New York’ta Strange’i bulup Dark Dimension’a geçit açan büyücü."
     },
     "charles-xavier": {
-      "name": "Charles Xavier · Professor X",
+      "name": "Charles Xavier (Professor X)",
       "text": "Earth-838’de Illuminati’ye katılan telepat. Başkalarının zihinlerine girip anılarını görebilir."
     }
   }

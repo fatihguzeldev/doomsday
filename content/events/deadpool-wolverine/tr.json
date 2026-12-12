@@ -13,7 +13,7 @@
   "coverAlt": "Deadpool ve sarı kostümlü Wolverine, Deadpool & Wolverine filminden bir karede.",
   "sceneAlt": "Cassandra Nova, Void’deki paslı makinelerin arasında duruyor.",
   "sourceLabels": [
-    "Disney • çekim senaryosu"
+    "çekim senaryosu (Disney)"
   ],
   "notes": {
     "happy-hogan": {
@@ -33,7 +33,7 @@
       "text": "Zaman çizgilerini izleyen kurum. TVA artık dalları koruyor ve çalışanlarının kendi başlarına bir evreni silmelerine izin vermiyor."
     },
     "logan-variant": {
-      "name": "Logan · Wolverine",
+      "name": "Logan (Wolverine)",
       "text": "X-Men öldürüldüğünde ekibinin yanında olmayan bir Wolverine varyantı. Onları kurtaramadığı için kendini suçluyor."
     },
     "cassandra-nova": {
@@ -41,15 +41,15 @@
       "text": "Charles Xavier’ın ikiz kardeşi. Dokunduğu kişilerin zihinlerine girebilir ve nesneleri düşünce gücüyle hareket ettirebilir."
     },
     "gambit": {
-      "name": "Remy LeBeau · Gambit",
+      "name": "Remy LeBeau (Gambit)",
       "text": "Void’de Cassandra’ya karşı savaşan mutantlardan biri. Dokunduğu nesnelere enerji yükleyip onları patlatabilir. Genellikle iskambil kartları kullanıyor."
     },
     "laura-void": {
-      "name": "Laura Kinney · X-23",
+      "name": "Laura Kinney (X-23)",
       "text": "Kendi dünyasındaki Logan’ın DNA’sından doğan mutant. Onun gibi pençeleri var ve yaraları hızla iyileşiyor."
     },
     "logan-old": {
-      "name": "Logan / Wolverine",
+      "name": "Logan (Wolverine)",
       "text": "Earth-10005’teki X-Men üyesi. İyileşme gücü yaşlanmasını yavaşlatıyor."
     }
   }
