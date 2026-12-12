@@ -14,7 +14,8 @@ export function openPreferredPage(key: string) {
   for (const link of document.querySelectorAll<HTMLLinkElement>(
     'link[hreflang]:not([hreflang="x-default"])',
   )) {
-    pages.set(link.hreflang, link.href);
+    // Alternate links point to production. Stay on this host for previews and local builds.
+    pages.set(link.hreflang, new URL(link.href).pathname);
   }
   const preferences = navigator.languages?.length
     ? [...navigator.languages]

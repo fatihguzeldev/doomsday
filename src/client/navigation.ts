@@ -36,7 +36,8 @@ function replacePage(doc: Document, page: HTMLElement) {
   if (style.href !== nextStyle.href) style.href = nextStyle.href;
   document.documentElement.lang = doc.documentElement.lang;
   document.title = doc.title;
-  const metadata = 'meta[name=description], link[hreflang]';
+  const metadata =
+    'meta[name=description], meta[property^="og:"], meta[name^="twitter:"], link[rel=canonical], link[hreflang]';
   for (const meta of document.head.querySelectorAll(metadata)) meta.remove();
   document.head.append(...doc.head.querySelectorAll(metadata));
   document.getElementById('page')!.replaceWith(page);

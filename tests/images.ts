@@ -5,6 +5,11 @@ import sharp from 'sharp';
 import { events } from '../src/content/catalog.js';
 import { renderSite } from '../src/site/render.js';
 
+await test('the sharing card matches its declared dimensions', async () => {
+  const { format, width, height } = await sharp('public/og.png').metadata();
+  assert.deepEqual([format, width, height], ['png', 1200, 630]);
+});
+
 await test('covers fill the reader and stills reserve their exact aspect ratio', async () => {
   for (const { id, stills } of events.values()) {
     const dir = `content/events/${id}`;

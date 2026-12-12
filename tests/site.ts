@@ -34,6 +34,32 @@ await test('malformed inline markers fail instead of appearing in the story', ()
   }
 });
 
+await test('share cards follow the page title, language and canonical route', () => {
+  const { files } = renderSite();
+  const origin = 'https://doomsday.fatihguzel.dev';
+  for (const [path, html] of files) {
+    if (!path.endsWith('index.html') || path.startsWith('olay/')) continue;
+    const canonical = origin + '/' + path.slice(0, -'index.html'.length);
+    const title = html.match(/<title>(.+)<\/title>/)![1];
+    const meta = new Map(
+      [...html.matchAll(/<meta (?:name|property)="([^"]+)" content="([^"]+)">/g)].map(
+        ([, key, value]) => [key, value],
+      ),
+    );
+    assert.ok(html.includes(`<link rel="canonical" href="${canonical}">`), path);
+    assert.equal(meta.get('og:url'), canonical, path);
+    assert.equal(meta.get('twitter:card'), 'summary_large_image', path);
+    assert.ok(meta.get('description'), path);
+    for (const key of ['og', 'twitter']) {
+      assert.equal(meta.get(`${key}:title`), title, path);
+      assert.equal(meta.get(`${key}:description`), meta.get('description'), path);
+      assert.equal(meta.get(`${key}:image`), origin + '/og.png', path);
+    }
+  }
+  assert.match(files.get('index.html')!, /property="og:locale" content="en_US"/);
+  assert.match(files.get('tr/index.html')!, /property="og:locale" content="tr_TR"/);
+});
+
 await test('renders local timelines, stories, universe routes, search, and Turkish redirects', () => {
   const { files, eventIds } = renderSite();
   const file = (path: string) => {
@@ -53,8 +79,14 @@ await test('renders local timelines, stories, universe routes, search, and Turki
   }
   assert.match(file('index.html'), /<html lang="en">/);
   assert.match(file('tr/index.html'), /<html lang="tr">/);
-  assert.match(file('universes/x-men/index.html'), /hreflang="tr" href="\/tr\/universes\/x-men\/"/);
-  assert.match(file('tr/universes/x-men/index.html'), /hreflang="en" href="\/universes\/x-men\/"/);
+  assert.match(
+    file('universes/x-men/index.html'),
+    /hreflang="tr" href="https:\/\/doomsday\.fatihguzel\.dev\/tr\/universes\/x-men\/"/,
+  );
+  assert.match(
+    file('tr/universes/x-men/index.html'),
+    /hreflang="en" href="https:\/\/doomsday\.fatihguzel\.dev\/universes\/x-men\/"/,
+  );
   assert.match(file('events/first-avenger/index.html'), /\/events\/first-avenger\/scene\.webp/);
   assert.match(file('tr/events/agent-carter/index.html'), /href="\/tr\/events\/first-avenger\/"/);
   assert.doesNotMatch(
