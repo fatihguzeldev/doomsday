@@ -1,0 +1,42 @@
+const key = 'doomsday.reading';
+
+function restore(link: HTMLAnchorElement) {
+  let saved: string | null;
+  try {
+    saved = localStorage.getItem(key);
+  } catch {
+    return;
+  }
+  const match = saved?.match(/^([a-z0-9-]+)#(p-\d+)$/);
+  if (!match) return;
+  const row = document.getElementById('event-' + match[1])?.querySelector('a');
+  if (!row) return;
+  link.href = row.href + '#' + match[2];
+  link.querySelector('strong')!.textContent = row.querySelector('strong')!.textContent;
+  link.hidden = false;
+}
+
+export function setupReading() {
+  const link = document.querySelector<HTMLAnchorElement>('.resume');
+  if (link) restore(link);
+  const article = document.querySelector<HTMLElement>('article[data-event]');
+  if (!article) return;
+  const paragraphs = [...article.querySelectorAll('.prose p')];
+  const meter = document.querySelector<HTMLElement>('.progress')!;
+  let last = '';
+
+  return (remember: boolean) => {
+    const extent = document.documentElement.scrollHeight - innerHeight;
+    meter.style.transform = `scaleX(${Math.min(1, Math.max(0, scrollY / extent))})`;
+    if (!remember || scrollY < 40) return;
+    // A paragraph survives a change of language or screen size. Pixel offsets don't.
+    const current = paragraphs.find(p => p.getBoundingClientRect().bottom > innerHeight * .3) ?? paragraphs.at(-1)!;
+    if (current.id === last || current.getBoundingClientRect().top > innerHeight * .7) return;
+    last = current.id;
+    try {
+      localStorage.setItem(key, article.dataset.event + '#' + last);
+    } catch {
+      // Reading still works when the browser doesn't allow storage.
+    }
+  };
+}

@@ -38,6 +38,7 @@ function header({ base, code, ui }: Catalog, route: string) {
         <button class="js-only find" aria-label="${e(ui.search)}" aria-haspopup="dialog" data-search>${icon('search')}</button>
       </div>
     </div>
+    ${route.startsWith('events/') ? '<div class="progress" aria-hidden="true"></div>' : ''}
   </header>`;
 }
 

@@ -137,7 +137,7 @@ main:focus { outline: none }
   mix-blend-mode: screen;
   opacity: .38;
 }
-.intro { align-self: end; text-align: center; padding-bottom: clamp(80px, 10svh, 150px); z-index: 1 }
+.intro { position: relative; align-self: end; text-align: center; padding-bottom: clamp(80px, 10svh, 150px); z-index: 1 }
 .intro h1 { display: flex; flex-direction: column; align-items: center; font-family: Cinzel, Georgia, serif; text-transform: uppercase }
 .lead {
   font-size: clamp(14px, 1.38vw, 24px);
@@ -188,6 +188,22 @@ main:focus { outline: none }
 .begin svg { transition: transform .4s var(--ease) }
 .begin:hover { transform: translateY(-2px); box-shadow: 0 4px 28px #f8d39633 }
 .begin:hover svg { transform: translateX(5px) }
+.resume {
+  position: absolute;
+  display: block;
+  left: 50%;
+  transform: translateX(-50%);
+  padding-block: 12px;
+  max-width: 92vw;
+  width: max-content;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-size: 14px;
+  color: var(--muted);
+}
+.resume strong { color: var(--white); font-weight: 650 }
+.resume:hover strong { color: var(--gold) }
 .reel { padding-bottom: clamp(38px, 5.5svh, 80px) }
 .slides {
   display: grid;
@@ -423,6 +439,14 @@ footer a:hover, footer summary:hover { color: var(--white) }
 }
 
 /* Reader */
+.progress {
+  position: absolute;
+  inset: auto 0 0;
+  height: 2px;
+  background: linear-gradient(90deg, #86b79b, #f1d3a1);
+  transform: scaleX(0);
+  transform-origin: left;
+}
 .still {
   position: relative;
   height: clamp(380px, 58svh, 790px);

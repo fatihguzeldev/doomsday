@@ -1,6 +1,7 @@
 import { syncAudio } from './audio.js';
 import { navigate } from './navigation.js';
 import { hidePreview, setupPreviews } from './preview.js';
+import { setupReading } from './reading.js';
 import { setupSearch } from './search.js';
 
 document.documentElement.classList.add('js');
@@ -46,7 +47,7 @@ function copyLink(button: HTMLButtonElement) {
   });
 }
 
-let update: () => void;
+let update: (remember?: boolean) => void;
 function setup() {
   hidePreview();
   setupSearch();
@@ -58,8 +59,10 @@ function setup() {
   const hasCover = Boolean(document.querySelector('.hero,.still'));
   const sections = [...document.querySelectorAll('.era')];
   const links = document.querySelectorAll('.timeline aside nav a');
+  const reading = setupReading();
   let selected = -1;
-  update = () => {
+  update = (remember = false) => {
+    reading?.(remember);
     mast.classList.toggle('solid', scrollY > 28 || !hasCover);
     if (!sections.length) return;
     let index = 0;
@@ -74,6 +77,7 @@ function setup() {
   };
   update();
 }
-window.addEventListener('scroll', () => update(), {passive: true});
+window.addEventListener('resize', () => update());
+window.addEventListener('scroll', () => update(true), {passive: true});
 setup();
 navigate(setup);

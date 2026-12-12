@@ -16,6 +16,7 @@ export function cover({ui, base, entries}: Catalog) {
     <div class="intro">
       <h1 aria-label="${e(ui.title)}">${ui.leadPosition === 'before' ? lead+name : name+lead}</h1>
       <a class="begin" href="${base}events/${entries.keys().next().value}/">${e(ui.start)} ${icon('next')}</a>
+      <a class="resume" hidden>${e(ui.resume)} · <strong></strong></a>
     </div>
     <nav class="reel" aria-label="${e(ui.chapters)}">
       <div class="shell slides">
