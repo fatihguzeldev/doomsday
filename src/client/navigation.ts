@@ -65,6 +65,9 @@ export function navigate(setup: () => void) {
         }
         const translated = language && scrollY > 0 ? readingPosition() : undefined;
         if (incoming) {
+          const style = document.querySelector<HTMLLinkElement>('link[data-site]');
+          const nextStyle = incoming.querySelector<HTMLLinkElement>('link[data-site]');
+          if (style && nextStyle && style.href !== nextStyle.href) style.href = nextStyle.href;
           document.documentElement.lang = incoming.documentElement.lang;
           document.title = incoming.title;
           for (const meta of document.head.querySelectorAll('meta[name=description], link[hreflang]')) meta.remove();

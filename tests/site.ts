@@ -31,6 +31,8 @@ test('renders local timelines, stories, universe routes, search, and Turkish red
     return content;
   };
 
+  const style = file('index.html').match(/href="(\/site\.css\?v=[a-f0-9]+)"/)?.[1];
+  assert.ok(style);
   assert.match(file('index.html'), /<html lang="en">/);
   assert.match(file('tr/index.html'), /<html lang="tr">/);
   assert.match(file('universes/x-men/index.html'), /hreflang="tr" href="\/tr\/universes\/x-men\/"/);
@@ -55,6 +57,7 @@ test('renders local timelines, stories, universe routes, search, and Turkish red
 
   for (const [path, html] of files) {
     if (!path.endsWith('.html')) continue;
+    if (!path.startsWith('olay/')) assert.ok(html.includes(style), path);
     for (const [, href] of html.matchAll(/\bhref="(\/[^"?#]*)/g)) {
       if (href.endsWith('/') && !href.startsWith('//')) {
         assert.ok(files.has(href.slice(1) + 'index.html'), `${path} → ${href}`);

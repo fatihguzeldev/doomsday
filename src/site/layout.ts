@@ -1,6 +1,10 @@
+import { createHash } from 'node:crypto';
+import { readFileSync } from 'node:fs';
 import { type Catalog, type World, chapterCredits, locales, worlds } from './catalog.js';
 import { escape as e } from './text.js';
 import { icon } from './icons.js';
+
+const styleVersion = createHash('sha256').update(readFileSync('public/site.css')).digest('hex').slice(0, 12);
 
 function header({ base, code, ui }: Catalog, route: string) {
   const sections = (Object.keys(worlds) as World[]).map(key => {
@@ -70,7 +74,7 @@ export function page(model: Catalog, route: string, title: string, description: 
   <link rel="icon" type="image/svg+xml" href="/art/avengers.svg">
   <link rel="preload" href="/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/fonts/fonts.css">
-  <link rel="stylesheet" href="/site.css">
+  <link rel="stylesheet" data-site href="/site.css?v=${styleVersion}">
   <script type="module" src="/client/main.js"></script>
 </head>
 <body>
