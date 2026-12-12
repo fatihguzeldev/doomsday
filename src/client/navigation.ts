@@ -49,7 +49,6 @@ export function navigate(setup: () => void) {
   let rendered = location.pathname;
   let pending: AbortController | undefined;
   history.replaceState(active, '');
-  window.addEventListener('scroll', () => positions.set(active.entry, scrollY), { passive: true });
 
   async function visit(url: URL, restore?: Visit, language = false) {
     pending?.abort();
@@ -126,11 +125,14 @@ export function navigate(setup: () => void) {
     const focus = link.closest('li')?.id;
     const origin = document.getElementById('timeline') ? timelineOrigin(link) : active.origin;
     active = { entry: active.entry, y: scrollY, query, focus, origin };
+    positions.delete(active.entry);
     history.replaceState(active, '');
     void visit(url, undefined, language);
   });
 
   window.addEventListener('popstate', (event) => {
+    // popstate can run before the scroll event from the outgoing page.
+    positions.set(active.entry, scrollY);
     const state: Visit = event.state ?? { entry: ++latest };
     latest = Math.max(latest, state.entry);
     void visit(new URL(location.href), { ...state, y: positions.get(state.entry) ?? state.y });

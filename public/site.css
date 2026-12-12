@@ -677,7 +677,12 @@ main:focus {
   padding: 18px 0;
   border-bottom: 1px solid var(--line);
 }
+.event > span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
 .event img {
+  flex: none;
   width: clamp(146px, 17vw, 230px);
   object-fit: cover;
   aspect-ratio: 2;

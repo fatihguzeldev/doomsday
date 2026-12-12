@@ -10,13 +10,15 @@
     "test": "tsc && node .build/scripts/build.js --check && node --test .build/tests/*.js",
     "lint": "eslint . --max-warnings=0",
     "format": "prettier --write .",
-    "format:check": "prettier --check ."
+    "format:check": "prettier --check .",
+    "test:browser": "npm run build && playwright test"
   },
   "engines": {
     "node": "^22.13.0 || >=24"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
+    "@playwright/test": "1.66.0",
     "@types/node": "22.20.8",
     "eslint": "10.17.0",
     "prettier": "3.10.2",
