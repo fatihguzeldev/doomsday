@@ -17,21 +17,11 @@
     "infinity-war": {
       "then": {
         "paragraph": 5,
-        "image": "guide/vision"
-      },
-      "now": {
-        "paragraph": 2,
-        "image": "events/wandavision/scene"
-      }
-    },
-    "age-of-ultron": {
-      "then": {
-        "paragraph": 3,
-        "image": "events/age-of-ultron/scene"
+        "image": "guide/fallen-vision"
       },
       "now": {
         "paragraph": 3,
-        "image": "guide/white-vision"
+        "image": "guide/visions-library"
       }
     }
   }

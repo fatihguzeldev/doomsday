@@ -52,12 +52,5 @@
       "name": "Frank Castle (Punisher)",
       "text": "A former Marine who hunts criminals. He’s willing to kill Jean to free the people under her control."
     }
-  },
-  "connections": {
-    "homecoming": {
-      "topic": "Best friends",
-      "then": "Ned catches his best friend Peter in costume and learns he’s Spider-Man.",
-      "now": "When Peter introduces himself to Ned again, they fall right into their old handshake."
-    }
   }
 }

@@ -24,16 +24,6 @@
         "paragraph": 5,
         "image": "guide/helmut-zemo"
       }
-    },
-    "ant-man": {
-      "then": {
-        "paragraph": 3,
-        "image": "events/ant-man/scene"
-      },
-      "now": {
-        "paragraph": 4,
-        "image": "events/civil-war/cover"
-      }
     }
   }
 }

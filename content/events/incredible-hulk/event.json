@@ -12,18 +12,9 @@
     },
     {
       "url": "https://www.youtube.com/watch?v=FtRWaMHrP1I"
+    },
+    {
+      "url": "https://www.marvelmarathon.org/titles/marvel-one-shot-the-consultant/"
     }
-  ],
-  "connections": {
-    "iron-man-2": {
-      "then": {
-        "paragraph": 5,
-        "image": "guide/nick-fury-patch"
-      },
-      "now": {
-        "paragraph": 5,
-        "image": "guide/ross-2008"
-      }
-    }
-  }
+  ]
 }

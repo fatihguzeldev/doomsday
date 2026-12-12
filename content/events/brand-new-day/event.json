@@ -12,17 +12,5 @@
     {
       "url": "https://au.variety.com/2026/film/global/spider-man-brand-new-day-doctor-strange-doom-x-men-43252/"
     }
-  ],
-  "connections": {
-    "homecoming": {
-      "then": {
-        "paragraph": 1,
-        "image": "guide/ned-leeds"
-      },
-      "now": {
-        "paragraph": 4,
-        "image": "guide/ned-brand-new-day"
-      }
-    }
-  }
+  ]
 }

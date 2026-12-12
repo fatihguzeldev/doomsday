@@ -24,14 +24,14 @@
         "image": "guide/mantis"
       }
     },
-    "infinity-war": {
+    "guardians-1": {
       "then": {
         "paragraph": 3,
-        "image": "events/infinity-war/scene"
+        "image": "guide/quill-footloose"
       },
       "now": {
         "paragraph": 2,
-        "image": "events/holiday-special/scene"
+        "image": "guide/bacon-doorstep"
       }
     }
   }

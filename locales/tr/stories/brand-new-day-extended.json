@@ -51,12 +51,5 @@
       "name": "Carol Danvers (Captain Marvel)",
       "text": "Tesseract’ın enerjisiyle güç kazanan eski pilot. Monica Rambeau ve Kamala Khan’la birlikte uzayda açılan geçitleri araştırdı."
     }
-  },
-  "connections": {
-    "encore": {
-      "topic": "Doom’un hedefleri",
-      "then": "Banner kayıt yaparken araya giren Doom, onu almaya geldiğini söyler.",
-      "now": "Strange, Wong’a Banner’ın, Carol Danvers’ın ve kendisinin hedefte olduğunu anlatır."
-    }
   }
 }

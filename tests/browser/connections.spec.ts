@@ -24,7 +24,7 @@ test('follow both moments and return to the same subject and reading position', 
     .evaluateAll((images) => Promise.all(images.map((img) => (img as HTMLImageElement).decode())));
 
   for (const [side, id, paragraph] of [
-    ['then', 'iron-man', 'p-2'],
+    ['then', 'iron-man', 'p-4'],
     ['now', 'endgame', 'p-8'],
   ]) {
     const link = page.locator(`#${side}-iron-man`);
@@ -44,7 +44,7 @@ test('follow both moments and return to the same subject and reading position', 
   await page.locator('.languages a[hreflang="tr"]').click();
   await expect(selected).toHaveText('Beş saat');
   await expect(panel).toBeInViewport();
-  await expect(panel.locator('a').first()).toHaveAttribute('href', '/tr/events/infinity-war/#p-6');
+  await expect(panel.locator('a').first()).toHaveAttribute('href', '/tr/events/ant-man-wasp/#p-5');
 });
 
 test('all connected moments are readable without scripts', async ({ browser, baseURL }) => {

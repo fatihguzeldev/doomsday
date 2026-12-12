@@ -52,12 +52,5 @@
       "name": "Frank Castle (Punisher)",
       "text": "Suçluların peşine düşen eski deniz piyadesi. Jean’in kontrolündeki insanları kurtarmak için onu öldürmeyi göze alıyor."
     }
-  },
-  "connections": {
-    "homecoming": {
-      "topic": "İki dost",
-      "then": "Ned, en yakın arkadaşı Peter’ı kostümüyle görünce onun Spider-Man olduğunu öğrenir.",
-      "now": "Peter kendini Ned’e yeniden tanıtırken ikisi farkında olmadan eskisi gibi el sıkışır."
-    }
   }
 }

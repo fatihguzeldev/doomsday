@@ -7,11 +7,15 @@
     "Ross sends [[@emil-blonsky|Emil Blonsky]] to capture him. After seeing what the Hulk can do, Blonsky agrees to take an experimental serum to even the odds. Bruce escapes to the US.",
     "Bruce and his ex-girlfriend [[@betty-ross|Betty Ross]] visit [[@samuel-sterns|Dr. Samuel Sterns]] for treatment. Sterns has grown a large supply of Bruce’s blood from a sample. When the army takes Bruce away, Blonsky forces Sterns to give him some.",
     "Blonsky transforms into the Abomination and attacks Harlem. In the lab, Bruce’s blood drips into a cut on Sterns’ forehead. Bruce turns into the Hulk to stop Blonsky. Betty intervenes before he kills him.",
-    "Bruce heads to Canada to practice controlling the transformation. [[iron-man|Tony Stark]] finds Ross in a bar and tells him they’re putting a team together."
+    "Bruce heads to Canada to practice controlling the transformation. [[iron-man|Tony Stark]] finds Ross in a bar and tells him they’re putting a team together. The World Security Council wants Blonsky on the Avengers. Coulson and Sitwell send Tony to irritate Ross so he’ll refuse to release Blonsky."
   ],
   "coverAlt": "The Hulk amid flames during his fight with the Abomination in New York.",
   "sceneAlt": "Bruce Banner lies on a table in the lab with Betty beside him.",
-  "sourceLabels": ["Marvel film guide (Disney+)", "The stories of Ross and Samuel Sterns (Marvel)"],
+  "sourceLabels": [
+    "Marvel film guide (Disney+)",
+    "The stories of Ross and Samuel Sterns (Marvel)",
+    "Why Tony meets Ross (The Consultant)"
+  ],
   "notes": {
     "bruce-banner": {
       "name": "Bruce Banner",
@@ -32,13 +36,6 @@
     "samuel-sterns": {
       "name": "Samuel Sterns",
       "text": "The cellular biologist who has been corresponding with Bruce online under the name Mr. Blue."
-    }
-  },
-  "connections": {
-    "iron-man-2": {
-      "topic": "The consultant",
-      "then": "After reading Natasha’s assessment, Fury offers Tony a job advising the Avengers.",
-      "now": "Tony finds General Ross in a bar and brings up the team they’re assembling."
     }
   }
 }

@@ -18,17 +18,5 @@
     {
       "url": "https://nerdist.com/article/spider-man-brand-new-day-rerelease-post-credits-scene-explained/"
     }
-  ],
-  "connections": {
-    "encore": {
-      "then": {
-        "paragraph": 2,
-        "image": "events/encore/extra"
-      },
-      "now": {
-        "paragraph": 4,
-        "image": "guide/stephen-strange"
-      }
-    }
-  }
+  ]
 }

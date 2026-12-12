@@ -42,12 +42,7 @@
     "infinity-war": {
       "topic": "Westview",
       "then": "Thanos, Wakanda’da Vision’ın alnından Mind Stone’u söküp onu öldürür.",
-      "now": "Wanda, birlikte kurmayı hayal ettikleri hayatı yaşamak için Westview’de yeni bir Vision yaratır."
-    },
-    "age-of-ultron": {
-      "topic": "White Vision",
-      "then": "Thor’un yıldırımı, Vision’ın vibranyumdan yapılmış ilk bedenine hayat verir.",
-      "now": "S.W.O.R.D. aynı bedeni yeniden çalıştırıp White Vision’ı Wanda’nın peşine gönderir."
+      "now": "Wanda Westview’de kendi Vision’ını yaratırken S.W.O.R.D. da eski bedeni onarıp White Vision’ı çalıştırır."
     }
   }
 }

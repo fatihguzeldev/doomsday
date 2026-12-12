@@ -7,11 +7,15 @@
     "Ross’un gönderdiği [[@emil-blonsky|Emil Blonsky]], Hulk’u durduramaz. Bruce ABD’ye kaçarken Blonsky, bir sonraki karşılaşmada ona yetişebilmek için deneysel bir serum almayı kabul eder.",
     "Bruce, eski sevgilisi [[@betty-ross|Betty Ross]]’la birlikte tedavi için [[@samuel-sterns|Dr. Samuel Sterns]]’e gider. Sterns, Bruce’un gönderdiği kan örneğini çoğaltmıştır. Askerler Bruce’u yakalayınca Blonsky, Sterns’i kendisine bu kandan vermeye zorlar.",
     "Blonsky, Abomination’a dönüşüp Harlem’e saldırır. Laboratuvarda Bruce’un kanı Sterns’in alnındaki yaraya bulaşır. Bruce, Blonsky’yi durdurmak için tekrar Hulk’a dönüşür. Betty’nin müdahalesiyle onu öldürmekten vazgeçer.",
-    "Bruce Kanada’da dönüşümünü kontrol etmeye çalışır. [[iron-man|Tony Stark]] ise Ross’u bir barda bulup ona bir ekip kurduklarını söyler."
+    "Bruce Kanada’da dönüşümünü kontrol etmeye çalışır. [[iron-man|Tony Stark]] ise Ross’u bir barda bulup ona bir ekip kurduklarını söyler. Dünya Güvenlik Konseyi, Blonsky’yi Avengers’a almak ister. Coulson ve Sitwell buna karşıdır. Tony’yi özellikle seçerler çünkü Ross’un ona sinirlenip Blonsky’yi teslim etmeyi reddedeceğini bilirler."
   ],
   "coverAlt": "Hulk, Abomination’la dövüştüğü New York sahnesinde alevlerin arasında.",
   "sceneAlt": "Bruce Banner laboratuvarda uzanıyor. Betty yanında.",
-  "sourceLabels": ["Disney+, Marvel film rehberi", "Marvel, Ross ve Samuel Sterns hikâyeleri"],
+  "sourceLabels": [
+    "Disney+, Marvel film rehberi",
+    "Marvel, Ross ve Samuel Sterns hikâyeleri",
+    "Tony’nin Ross’la görüşmesi (The Consultant)"
+  ],
   "notes": {
     "bruce-banner": {
       "name": "Bruce Banner",
@@ -32,13 +36,6 @@
     "samuel-sterns": {
       "name": "Samuel Sterns",
       "text": "Bruce’un internette “Mr. Blue” adıyla yazıştığı hücre biyoloğu."
-    }
-  },
-  "connections": {
-    "iron-man-2": {
-      "topic": "Danışmanlık",
-      "then": "Fury, Natasha’nın raporunu okuduktan sonra Tony’ye Avengers için danışmanlık teklif eder.",
-      "now": "Tony, General Ross’u bir barda bulup ona kurdukları ekipten bahseder."
     }
   }
 }
