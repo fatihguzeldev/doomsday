@@ -119,14 +119,22 @@ export function navigate(setup: () => void) {
     const url = new URL(link.href);
     const language = link.hasAttribute('hreflang');
     if (language) url.hash = location.hash;
-    const query = link.matches('.match')
-      ? document.querySelector<HTMLInputElement>('#search input')!.value
-      : undefined;
-    const focus = link.closest('li')?.id;
-    const origin = document.getElementById('timeline') ? timelineOrigin(link) : active.origin;
-    active = { entry: active.entry, y: scrollY, query, focus, origin };
-    positions.delete(active.entry);
-    history.replaceState(active, '');
+    // Back changes history immediately. A click on the outgoing DOM must not overwrite its destination.
+    const current: Visit = history.state;
+    if (current?.entry === active.entry) {
+      const query =
+        url.href !== location.href && link.matches('.match')
+          ? document.querySelector<HTMLInputElement>('#search input')!.value
+          : undefined;
+      const focus = link.closest('li')?.id;
+      const origin = document.getElementById('timeline') ? timelineOrigin(link) : active.origin;
+      active = { entry: active.entry, y: scrollY, query, focus, origin };
+      positions.delete(active.entry);
+      history.replaceState(active, '');
+    } else if (current && url.href === location.href) {
+      void visit(url, { ...current, y: positions.get(current.entry) ?? current.y });
+      return;
+    }
     void visit(url, undefined, language);
   });
 

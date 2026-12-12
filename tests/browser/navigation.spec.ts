@@ -79,10 +79,99 @@ test('a delayed cover never replaces a newer page', async ({ page }) => {
   });
   const request = page.waitForRequest('**/iron-man-2/cover.webp');
   await page.locator('.next').click();
-  await request;
+  const image = await request;
   expect(await page.locator('article').getAttribute('data-event')).toBe('iron-man');
   await page.locator('.prev').click();
-  release();
   await expect(page.locator('article')).toHaveAttribute('data-event', 'captain-marvel');
+  release();
+  await (await image.response())?.finished();
+  await page.evaluate(() => new Promise(requestAnimationFrame));
   await expect(page).toHaveURL('/events/captain-marvel/');
+  await expect(page.locator('article')).toHaveAttribute('data-event', 'captain-marvel');
+});
+
+test('a click while Back is loading preserves the pending history entry', async ({ page }) => {
+  await page.goto('/tr/');
+  const row = page.locator('#event-iron-man a');
+  await row.evaluate((el) => el.scrollIntoView({ block: 'center' }));
+  const before = await offset(page);
+  await row.click();
+  await expect(page.locator('article')).toHaveAttribute('data-event', 'iron-man');
+  let release!: () => void;
+  const blocked = new Promise<void>((resolve) => {
+    release = resolve;
+  });
+  await page.route(
+    '**/tr/',
+    async (route) => {
+      await blocked;
+      await route.continue();
+    },
+    { times: 1 },
+  );
+  const request = page.waitForRequest('**/tr/');
+  await page.goBack();
+  await request;
+  await page.locator('.next').click();
+  release();
+  await expect(page.locator('article')).toHaveAttribute('data-event', 'iron-man-2');
+  await page.goBack();
+  await expect(row).toBeFocused();
+  expect(await offset(page)).toBe(before);
+});
+
+test('language changes keep the paragraph and Back reopens the search', async ({ page }) => {
+  await page.goto('/events/iron-man/');
+  const paragraph = page.locator('#p-2');
+  await paragraph.evaluate(async (el) => {
+    await document.fonts.ready;
+    el.scrollIntoView();
+  });
+  const top = await paragraph.evaluate((el) => el.getBoundingClientRect().top);
+  await page.locator('.languages summary').click();
+  await page.locator('.languages a[hreflang=tr]').click();
+  await expect(page.locator('article')).toHaveAttribute('lang', 'tr');
+  expect(
+    Math.abs((await paragraph.evaluate((el) => el.getBoundingClientRect().top)) - top),
+  ).toBeLessThan(1);
+  await page.locator('[data-search]').click();
+  const query = page.locator('#search input');
+  await query.fill('WandaVision');
+  await page.locator('#match-wandavision').click();
+  await expect(page.locator('article')).toHaveAttribute('data-event', 'wandavision');
+  await page.goBack();
+  await expect(query).toBeFocused();
+  await expect(query).toHaveValue('WandaVision');
+  await expect(page.locator('#match-wandavision')).toBeVisible();
+});
+
+test('switching languages keeps the cover offset and end of the timeline', async ({ page }) => {
+  await page.setViewportSize({ width: 1024, height: 400 });
+  await page.goto('/');
+  await page.evaluate(() => scrollTo(0, 180));
+  await page.locator('.languages summary').click();
+  await page.locator('a[hreflang=tr]').click();
+  await expect(page.locator('html')).toHaveAttribute('lang', 'tr');
+  expect(await offset(page)).toBe(180);
+  await page.evaluate(() => scrollTo(0, document.body.scrollHeight));
+  await page.locator('.languages summary').click();
+  await page.locator('a[hreflang=en]').click();
+  await expect(page.locator('html')).toHaveAttribute('lang', 'en');
+  expect(
+    await page.evaluate(() => document.documentElement.scrollHeight - innerHeight - scrollY),
+  ).toBeLessThan(2);
+});
+
+test('selecting the current search result leaves no dialog on Forward', async ({ page }) => {
+  await page.goto('/');
+  await page.locator('#event-iron-man a').click();
+  await expect(page.locator('article')).toHaveAttribute('data-event', 'iron-man');
+  await page.locator('[data-search]').click();
+  await page.locator('#search input').fill('iron man');
+  await page.locator('#match-iron-man').click();
+  await page.goBack();
+  await expect(page.locator('#timeline')).toBeAttached();
+  await page.goForward();
+  await expect(page.locator('article')).toHaveAttribute('data-event', 'iron-man');
+  await expect(page.locator('#search')).toBeHidden();
 });

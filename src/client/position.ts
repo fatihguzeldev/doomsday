@@ -55,7 +55,7 @@ export function readingPosition() {
   const items = document.querySelectorAll('.prose > *, .lane li');
   const bottom = document.documentElement.scrollHeight - innerHeight - scrollY;
   const prose = document.querySelector('.prose');
-  if (bottom <= 1 && prose) return { bottom };
+  if (bottom <= 1) return { bottom };
   const line = prose ? readingLine() : innerHeight / 2;
   for (const [index, item] of items.entries()) {
     const { top, bottom } = item.getBoundingClientRect();
@@ -67,14 +67,15 @@ export function readingPosition() {
     }
   }
   if (prose && prose.getBoundingClientRect().bottom <= line) return { bottom };
+  return { y: scrollY };
 }
 
-export function translatedPosition(saved: ReturnType<typeof readingPosition>): Position {
+export function translatedPosition(saved?: ReturnType<typeof readingPosition>): Position {
   if (saved?.selector) {
     const anchor = document.querySelector(saved.selector);
     if (anchor) return { y: scrollY + anchor.getBoundingClientRect().top - saved.top };
   }
   if (saved?.bottom !== undefined)
     return { y: document.documentElement.scrollHeight - innerHeight - saved.bottom };
-  return { y: 0 };
+  return { y: saved?.y ?? 0 };
 }
