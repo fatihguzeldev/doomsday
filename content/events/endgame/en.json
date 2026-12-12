@@ -3,12 +3,12 @@
   "period": "2018 and 2023",
   "summary": "Five years after the Snap, Scott Lang proposes a way to bring everyone back using the Infinity Stones from the past.",
   "story": [
-    "[[@carol-danvers|Carol Danvers]] returns to Earth in response to [[infinity-war|Fury’s call]]. She rescues Tony and Nebula from space. The Avengers track down Thanos and learn he’s already destroyed the stones. Thor kills him.",
+    "[[@carol-danvers|Carol Danvers]] returns to Earth in response to [[infinity-war|Fury’s call]]. She rescues Tony and [[@nebula|Nebula]] from space. The Avengers track down Thanos and learn he’s already destroyed the stones. Thor kills him.",
     "Five years later, a rat activates the tunnel in a van and [[@scott-lang|Scott Lang]] returns. His daughter Cassie is a teenager, but he’s spent only five hours [[ant-man-wasp|in the Quantum Realm]]. He suggests going back in time to borrow the stones before Thanos destroyed them.",
     "Natasha brings back [[@clint-barton|Clint]], who’s been killing criminals as Ronin since losing his family. Tony figures out how to navigate through time using the Quantum Realm. In 2012 New York, the team recovers the Mind and Time Stones. When that year’s Loki escapes with the Tesseract, Tony and Steve travel to 1970 for the Space Stone. Tony meets his father Howard there, and Steve catches a glimpse of Peggy.",
     "Thor and Rocket retrieve the Reality Stone from Asgard in 2013. Thor brings Mjölnir along. On Vormir in 2014, [[@natasha-romanoff|Natasha Romanoff]] sacrifices herself so Clint can return with the Soul Stone.",
-    "That same year on Morag, [[@nebula|Nebula]] and Rhodey collect the Power Stone. The two Nebulas’ memories sync, revealing the plan to the Thanos of 2014. He sends his Nebula to 2023 in the other’s place.",
-    "[[@bruce-banner-ruffalo|Bruce]] uses all six stones to bring back everyone lost in the Snap. The Nebula from 2014 opens the tunnel. Thanos brings his army through and destroys the Avengers compound. The Gamora of 2014 frees the captive Nebula.",
+    "That same year on Morag, Nebula and Rhodey collect the Power Stone. The two Nebulas’ memories sync, revealing the plan to the Thanos of 2014. He sends his Nebula to 2023 in the other’s place.",
+    "[[@bruce-banner-ruffalo|Bruce]] uses all six stones to bring back everyone lost in the Snap. The Nebula from 2014 opens the tunnel. Thanos brings his army through and destroys the Avengers compound. The [[@gamora|Gamora]] of 2014 frees the captive Nebula.",
     "[[@steve-rogers|Steve Rogers]] wields Mjölnir against Thanos. Strange and the other sorcerers open portals to bring the returning heroes into battle.",
     "Tony transfers the stones to his armor and snaps his fingers. Thanos and his army turn to dust. The energy released by the stones kills Tony. At his funeral, a wreath carrying [[iron-man|the first reactor he built in the cave]] floats across the lake.",
     "Thor puts [[@valkyrie|Valkyrie]] in charge of New Asgard and leaves Earth with the Guardians.",
@@ -60,6 +60,10 @@
     "sam-wilson": {
       "name": "Sam Wilson",
       "text": "The Air Force veteran who joined the Avengers as Falcon. He sided with Steve over the Sokovia Accords."
+    },
+    "gamora": {
+      "name": "Gamora",
+      "text": "Thanos brought this version of his daughter from 2014. She has yet to meet Peter Quill."
     }
   },
   "extraAlt": "Steve Rogers leads the Avengers and their allies in a charge toward Thanos’s army."

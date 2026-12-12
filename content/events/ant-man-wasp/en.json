@@ -3,7 +3,7 @@
   "period": "2018",
   "summary": "Scott dreams he’s playing hide-and-seek with a little girl. Hope realizes the memory belongs to her mother, Janet.",
   "story": [
-    "Scott Lang is under house arrest for [[civil-war|helping Steve in Leipzig]]. One night he dreams he’s playing hide-and-seek with a little girl. [[@hope-van-dyne|Hope van Dyne]] recognizes a game she used to play with her mother [[@janet-van-dyne|Janet]].",
+    "[[@scott-lang|Scott Lang]] is under house arrest for [[civil-war|helping Steve in Leipzig]]. One night he dreams he’s playing hide-and-seek with a little girl. [[@hope-van-dyne|Hope van Dyne]] recognizes a game she used to play with her mother [[@janet-van-dyne|Janet]].",
     "Hope and her father [[@hank-pym|Hank Pym]] suspect Scott formed a mental link with Janet [[ant-man|on his way out of the Quantum Realm]]. They build a tunnel to reach her. While Hope is collecting the last component as the Wasp, [[@ava-starr|Ava Starr]], also known as Ghost, steals the lab, which Hank has shrunk to the size of a suitcase.",
     "An accident left Ava’s body constantly breaking apart and reassembling. [[@bill-foster|Bill Foster]], the physicist who took her in, thinks the quantum energy Janet has absorbed could heal Ava. Extracting it could kill Janet.",
     "The team recovers the lab. Janet speaks through Scott to give Hank her coordinates. He travels through the tunnel and finds his wife after thirty years apart. On their return, Janet transfers some of her energy to Ava, temporarily stabilizing her. Scott makes it home before the FBI arrives to end his house arrest."
@@ -34,6 +34,10 @@
     "bill-foster": {
       "name": "Bill Foster",
       "text": "A former colleague of Hank’s. He built a chamber that can temporarily stabilize Ava’s body."
+    },
+    "scott-lang": {
+      "name": "Scott Lang / Ant-Man",
+      "text": "Scott can change size using Hank Pym’s suit. Breaking the terms of his house arrest could send him back to prison for years."
     }
   }
 }

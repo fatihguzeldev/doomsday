@@ -7,7 +7,7 @@
     "To prevent another invasion, Tony works in secret with [[@bruce-banner-ruffalo|Bruce Banner]]. They use the intelligence inside the scepter to develop [[@ultron|Ultron]]. He decides the Avengers stand in the way of peace. Wanda and her twin [[@pietro-maximoff|Pietro]] join him because they blame Stark for their parents’ deaths.",
     "While Ultron is having a vibranium body built for himself, Wanda reads his mind. The twins switch sides when they learn he intends to wipe out humanity. The Avengers seize the body. With Bruce’s help, Tony uploads his AI assistant J.A.R.V.I.S. into the body. Thor brings it to life with lightning. The Mind Stone from the scepter sits in [[@vision|Vision]]’s forehead.",
     "Ultron lifts a city in Sokovia into the sky, planning to drop it and cause a mass extinction. Nick Fury helps evacuate the city. Pietro dies shielding [[@clint-barton|Clint Barton]] and a child. Tony and Thor break the city apart in midair. Vision destroys Ultron’s last drone.",
-    "Hulk flies off in a Quinjet. Steve and Natasha start training a new team of Wanda, Vision, Sam Wilson and Rhodey. Elsewhere, Thanos puts on the Infinity Gauntlet."
+    "Hulk flies off in a Quinjet. Steve and Natasha start training a new team of Wanda, Vision, [[@sam-wilson|Sam Wilson]] and Rhodey. Elsewhere, Thanos puts on the [[@gauntlet-empty|Infinity Gauntlet]]."
   ],
   "coverAlt": "The Avengers get ready to face Ultron in Sokovia.",
   "sceneAlt": "Vision with the Mind Stone in his forehead, with Steve Rogers behind him.",
@@ -39,6 +39,14 @@
     "clint-barton": {
       "name": "Clint Barton",
       "text": "The archer known as Hawkeye. He kept his family farm a secret even from most of the Avengers."
+    },
+    "gauntlet-empty": {
+      "name": "Infinity Gauntlet",
+      "text": "A gauntlet with a socket for each of the six Infinity Stones. All six are empty when Thanos puts it on."
+    },
+    "sam-wilson": {
+      "name": "Sam Wilson / Falcon",
+      "text": "An Air Force veteran who fought HYDRA alongside Steve Rogers. He flies with a pair of mechanical wings."
     }
   }
 }

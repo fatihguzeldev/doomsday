@@ -3,7 +3,7 @@
   "period": "2018",
   "summary": "Scott rüyasında küçük bir kızla saklambaç oynar. Hope, bu anının annesi Janet’e ait olduğunu fark eder.",
   "story": [
-    "Scott Lang, [[civil-war|Leipzig’de Steve’e yardım ettiği]] için ev hapsindedir. Bir gece rüyasında küçük bir kızla saklambaç oynar. Scott rüyasını anlatınca [[@hope-van-dyne|Hope van Dyne]] bunun annesi [[@janet-van-dyne|Janet]]’le paylaştığı bir anı olduğunu fark eder.",
+    "[[@scott-lang|Scott Lang]], [[civil-war|Leipzig’de Steve’e yardım ettiği]] için ev hapsindedir. Bir gece rüyasında küçük bir kızla saklambaç oynar. Scott rüyasını anlatınca [[@hope-van-dyne|Hope van Dyne]] bunun annesi [[@janet-van-dyne|Janet]]’le paylaştığı bir anı olduğunu fark eder.",
     "Hope ve babası [[@hank-pym|Hank Pym]], Scott’ın [[ant-man|Quantum Realm’den dönerken]] Janet’le zihinsel bir bağ kurduğunu düşünür. Janet’e ulaşmak için bir tünel inşa ederler. Hope, Wasp kostümüyle son parçayı almaya gittiğinde Ghost lakaplı [[@ava-starr|Ava Starr]] Hank’in bavul boyutuna kadar küçülttüğü laboratuvarı çalar.",
     "Ava’nın vücudu geçirdiği bir kaza yüzünden sürekli parçalanıp yeniden birleşir. Ona bakan fizikçi [[@bill-foster|Bill Foster]], Janet’in biriktirdiği kuantum enerjisiyle Ava’yı iyileştirebileceklerini düşünür. Ancak bu işlem Janet’i öldürebilir.",
     "Ekip laboratuvarı geri alır. Janet, Scott aracılığıyla Hank’e koordinatlarını iletir. Hank tünelden geçip otuz yıl sonra eşine kavuşur. Döndüklerinde Janet enerjisinin bir kısmını Ava’ya aktararak durumunu geçici olarak düzeltir. Scott, FBI’dan önce eve yetişir ve ev hapsi sona erer."
@@ -34,6 +34,10 @@
     "bill-foster": {
       "name": "Bill Foster",
       "text": "Hank’in eski çalışma arkadaşı. Ava’nın vücudunu bir süreliğine dengede tutan bir oda tasarladı."
+    },
+    "scott-lang": {
+      "name": "Scott Lang / Ant-Man",
+      "text": "Hank Pym’in tasarladığı kostümle boyutunu değiştirebiliyor. Ev hapsini ihlal ederse yıllarca hapse girebilir."
     }
   }
 }

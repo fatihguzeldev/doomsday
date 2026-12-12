@@ -3,12 +3,12 @@
   "period": "2018 ve 2023",
   "summary": "Snap’in üzerinden beş yıl geçer. Scott Lang, Avengers’a Infinity Stone’ları geçmişten alıp kaybolanları geri getirmeyi önerir.",
   "story": [
-    "[[@carol-danvers|Carol Danvers]], [[infinity-war|Fury’nin çağrısı]] üzerine Dünya’ya döner. Uzayda mahsur kalan Tony ve Nebula’yı kurtarır. Avengers, Thanos’u bulduğunda taşları çoktan yok ettiğini öğrenir. Thor, Thanos’u öldürür.",
+    "[[@carol-danvers|Carol Danvers]], [[infinity-war|Fury’nin çağrısı]] üzerine Dünya’ya döner. Uzayda mahsur kalan Tony ve [[@nebula|Nebula]]’yı kurtarır. Avengers, Thanos’u bulduğunda taşları çoktan yok ettiğini öğrenir. Thor, Thanos’u öldürür.",
     "Beş yıl sonra bir fare minibüsteki tüneli çalıştırınca [[@scott-lang|Scott Lang]] geri döner. Kızı Cassie artık bir gençtir ama Scott için [[ant-man-wasp|Quantum Realm’de]] sadece beş saat geçmiştir. Scott, Avengers’a geçmişe gidip taşları Thanos yok etmeden önce almayı önerir.",
     "Ailesini kaybeden [[@clint-barton|Clint]], Ronin adıyla suçluları öldürmeye başlamıştır. Natasha onu ekibe geri getirir. Tony, Quantum Realm üzerinden geçmişe gitmenin yolunu bulur. Ekip 2012’de New York’tan Mind Stone ve Time Stone’u alır. O yılın Loki’si Tesseract’la kaçınca Tony ve Steve, Space Stone’u almak için 1970’e gider. Tony orada babası Howard’la karşılaşır. Steve de Peggy’yi görür.",
     "Thor ve Rocket, 2013’te Asgard’dan Reality Stone’u alır. Thor yanına Mjölnir’i de alır. 2014’te Vormir’e giden [[@natasha-romanoff|Natasha Romanoff]], Clint’in Soul Stone’la dönebilmesi için kendini feda eder.",
-    "Aynı yıl Morag’da [[@nebula|Nebula]] ve Rhodey, Power Stone’u alır. İki Nebula’nın hafızası birbirine bağlanınca 2014’teki Thanos planı öğrenir. Kendi Nebula’sını diğerinin yerine 2023’e gönderir.",
-    "[[@bruce-banner-ruffalo|Bruce]], altı taşı kullanarak Snap’te kaybolanları geri getirir. Geçmişten gelen Nebula tüneli açar. Thanos ordusuyla tünelden geçip Avengers tesisini yıkar. 2014’ten gelen Gamora ise esir tutulan Nebula’yı kurtarır.",
+    "Aynı yıl Morag’da Nebula ve Rhodey, Power Stone’u alır. İki Nebula’nın hafızası birbirine bağlanınca 2014’teki Thanos planı öğrenir. Kendi Nebula’sını diğerinin yerine 2023’e gönderir.",
+    "[[@bruce-banner-ruffalo|Bruce]], altı taşı kullanarak Snap’te kaybolanları geri getirir. Geçmişten gelen Nebula tüneli açar. Thanos ordusuyla tünelden geçip Avengers tesisini yıkar. 2014’ten gelen [[@gamora|Gamora]] ise esir tutulan Nebula’yı kurtarır.",
     "[[@steve-rogers|Steve Rogers]], Mjölnir’i kaldırıp Thanos’a karşı kullanır. Strange ve diğer büyücüler geçitler açar. Snap’ten dönenler de savaşa katılır.",
     "Tony taşları kendi zırhına aktarır. Parmaklarını şıklattığında Thanos ve ordusu toza dönüşür. Tony taşların açığa çıkardığı enerji yüzünden ölür. Cenazesinde [[iron-man|mağarada yaptığı ilk reaktör]] bir çelenkle göle bırakılır.",
     "Thor, New Asgard’ın yönetimini [[@valkyrie|Valkyrie]]’ye bırakıp Guardians’la birlikte Dünya’dan ayrılır.",
@@ -60,6 +60,10 @@
     "sam-wilson": {
       "name": "Sam Wilson",
       "text": "Falcon adıyla Avengers’a katılan eski Hava Kuvvetleri mensubu. Sokovia Accords konusunda Steve’in yanında yer aldı."
+    },
+    "gamora": {
+      "name": "Gamora",
+      "text": "Bu Gamora, Thanos’un 2014’ten getirdiği kızı. Peter Quill’le henüz tanışmadı."
     }
   },
   "extraAlt": "Steve Rogers önderliğindeki Avengers ve müttefikleri Thanos’un ordusuna doğru koşuyor."

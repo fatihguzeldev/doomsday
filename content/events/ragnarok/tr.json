@@ -3,8 +3,8 @@
   "period": "2017–2018",
   "summary": "Thor, Asgard tahtında babasının yerine Loki’yi bulur. İki kardeş Doctor Strange’den yardım ister.",
   "story": [
-    "Thor, Asgard’ı yok edeceğini söyleyen [[@surtur|Surtur]]’u yenip tacını sarayın hazinesine götürür. Tahtta [[dark-world|Odin’in kılığına girmiş]] [[@loki|Loki]] oturur. İki kardeş Doctor Strange’in yardımıyla babalarını Norveç’te bulur.",
-    "Odin ölmeden önce onlara Hela adında bir ablaları olduğunu anlatır. Odin’in ölümüyle serbest kalan [[@hela|Hela]], Thor’un çekici [[@mjolnir|Mjölnir]]’i parçalar. Kardeşlerini [[@bifrost|Bifröst]]’ten aşağı atıp Asgard’a döner ve tahtı ele geçirir.",
+    "Thor, Asgard’ı yok edeceğini söyleyen [[@surtur|Surtur]]’u yenip tacını sarayın hazinesine götürür. Tahtta [[dark-world|Odin’in kılığına girmiş]] [[@loki|Loki]] oturur. İki kardeş [[@stephen-strange|Doctor Strange]]’in yardımıyla babalarını Norveç’te bulur.",
+    "Odin ölmeden önce onlara [[@hela|Hela]] adında bir ablaları olduğunu anlatır. Odin’in ölümüyle serbest kalan Hela, Thor’un çekici [[@mjolnir|Mjölnir]]’i parçalar. Kardeşlerini [[@bifrost|Bifröst]]’ten aşağı atıp Asgard’a döner ve tahtı ele geçirir.",
     "Thor ve Loki, Sakaar’a düşer. Asgardlı bir savaşçı olan [[@valkyrie|Valkyrie]], Thor’u gezegenin yöneticisi Grandmaster’a satar. Thor arenada [[age-of-ultron|Sokovia’dan sonra kaybolan Hulk]]’la dövüşür. Hulk iki yıl sonra ilk kez Bruce Banner’a dönüşür. Bruce ve Valkyrie, Thor’la Asgard’a döner.",
     "Thor, çekici olmadan da yıldırım çağırabildiğini keşfeder. Hela ise gücünü Asgard’dan aldığı için Thor önce halkı tahliye etmeye karar verir. [[@heimdall|Heimdall]] halkı Loki’nin getirdiği gemiye götürür.",
     "Loki, hazinedeki [[avengers|Tesseract]]’ı fark eder. Surtur’un tacını Ebedi Alev’e koyarak Ragnarök’ü başlatır. Surtur, Hela’yla birlikte Asgard’ı yok eder. Thor, Asgardlılarla birlikte Dünya’ya doğru yola çıkar. Yolda önlerini dev bir gemi keser."
@@ -43,6 +43,10 @@
     "bifrost": {
       "name": "Bifröst",
       "text": "Asgard’dan diğer diyarlara yolculuk etmeyi sağlayan köprü. Asgardlılar bu yolla Dünya’ya da ulaşabiliyor."
+    },
+    "stephen-strange": {
+      "name": "Doctor Strange",
+      "text": "New York’taki Sanctum’u koruyan büyücü. Loki’yi Dünya için tehdit olarak görüyor."
     }
   }
 }

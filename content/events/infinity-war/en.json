@@ -4,10 +4,10 @@
   "summary": "Thanos sets out to collect all six Infinity Stones and wipe out half the life in the universe. Two of the stones are on Earth.",
   "story": [
     "After taking the [[guardians-1|Power Stone]] from Xandar, [[@thanos|Thanos]] attacks [[ragnarok|the Asgardian refugee ship]]. Loki gives up the Tesseract to save Thor. Thanos adds the Space Stone inside it to his [[@infinity-gauntlet|Infinity Gauntlet]]. Heimdall sends Hulk to Earth. Thanos kills Heimdall, then Loki when he tries to stab him.",
-    "Hulk turns back into Bruce Banner and warns Doctor Strange. When Thanos’s forces abduct Strange for the Time Stone, Tony and Peter Parker board their ship. The Guardians rescue Thor, who travels to Nidavellir with Rocket and Groot to forge a new axe, [[@stormbreaker|Stormbreaker]].",
-    "On Knowhere, Thanos takes the Reality Stone, also known as the Aether, and captures his daughter [[@gamora|Gamora]]. To save her sister Nebula, Gamora leads him to Vormir. The stone’s keeper, the [[@johann-schmidt|Red Skull]], tells Thanos he must sacrifice someone he loves for the Soul Stone. Thanos throws Gamora off a cliff.",
-    "Tony’s team meets Peter Quill’s group on Titan. Strange examines 14,000,605 possible outcomes and sees only one victory. The team almost pulls the gauntlet off, but Peter Quill learns of Gamora’s death and hits Thanos, breaking their hold. Strange gives up the Time Stone to save Tony’s life.",
-    "Steve’s team takes Vision to Wakanda, where [[@shuri|Shuri]] tries to separate the final stone, the Mind Stone, from Vision without killing him. Out of time, Wanda destroys it at Vision’s request. Thanos rewinds time and tears the stone from Vision’s forehead. Thor wounds him, but Thanos snaps his fingers.",
+    "Hulk turns back into Bruce Banner and warns [[@stephen-strange|Doctor Strange]]. When Thanos’s forces abduct Strange for the Time Stone, Tony and Peter Parker board their ship. The Guardians rescue Thor, who travels to Nidavellir with Rocket and Groot to forge a new axe, [[@stormbreaker|Stormbreaker]].",
+    "On Knowhere, Thanos takes the Reality Stone, also known as the [[@aether|Aether]], and captures his daughter [[@gamora|Gamora]]. To save her sister Nebula, Gamora leads him to Vormir. The stone’s keeper, the [[@johann-schmidt|Red Skull]], tells Thanos he must sacrifice someone he loves for the Soul Stone. Thanos throws Gamora off a cliff.",
+    "Tony’s team meets [[@peter-quill|Peter Quill]]’s group on Titan. Strange examines 14,000,605 possible outcomes and sees only one victory. The team almost pulls the gauntlet off, but Peter Quill learns of Gamora’s death and hits Thanos, breaking their hold. Strange gives up the Time Stone to save Tony’s life.",
+    "Steve’s team takes [[@vision|Vision]] to Wakanda, where [[@shuri|Shuri]] tries to separate the final stone, the Mind Stone, from Vision without killing him. Out of time, Wanda destroys it at Vision’s request. Thanos rewinds time and tears the stone from Vision’s forehead. Thor wounds him, but Thanos snaps his fingers.",
     "The Snap turns half of all life in the universe to dust, including Bucky, T’Challa, Wanda, Strange and Peter Parker. Scott is collecting quantum energy for [[ant-man-wasp|Ava]] when Hank, Janet and Hope disappear, stranding him in the Quantum Realm.",
     "Nick Fury watches [[@maria-hill|Maria Hill]] vanish. Just before he turns to dust, he sends a message using [[captain-marvel|the pager Carol Danvers gave him]]."
   ],
@@ -45,6 +45,22 @@
     "maria-hill": {
       "name": "Maria Hill",
       "text": "Nick Fury’s former deputy at S.H.I.E.L.D. She continued working with him after the agency collapsed."
+    },
+    "aether": {
+      "name": "Aether / Reality Stone",
+      "text": "The fluid form of the Reality Stone once inhabited Jane Foster. The Asgardians entrusted it to the Collector on Knowhere."
+    },
+    "peter-quill": {
+      "name": "Peter Quill / Star-Lord",
+      "text": "The leader of the Guardians was taken from Earth as a child. He and Gamora have traveled together since the team formed."
+    },
+    "vision": {
+      "name": "Vision",
+      "text": "A synthetic being created in part from J.A.R.V.I.S. He carries the Mind Stone Thanos wants in his forehead."
+    },
+    "stephen-strange": {
+      "name": "Doctor Strange",
+      "text": "The sorcerer entrusted with the Time Stone wears it inside the Eye of Agamotto."
     }
   },
   "extraAlt": "Okoye, T’Challa, Steve Rogers, Natasha Romanoff and Bucky stand at the front of the Wakandan lines."

@@ -6,8 +6,8 @@
     "Avengers, Sokovia’daki HYDRA üssüne girip [[winter-soldier|Strucker’ın elindeki Loki’nin asasını]] alır. [[@wanda-maximoff|Wanda Maximoff]], Tony’ye arkadaşlarının öldüğü ve Dünya’nın yeniden işgale uğradığı bir görüntü gösterir.",
     "Tony, yeni bir saldırıyı önlemek için [[@bruce-banner-ruffalo|Bruce Banner]]’la gizlice çalışır. Asada buldukları yapay zekâyı kullanarak [[@ultron|Ultron]]’u geliştirirler. Ultron barışın önündeki asıl engelin Avengers olduğuna karar verir. Wanda ve ikizi [[@pietro-maximoff|Pietro]], ailelerinin ölümünden Stark’ı sorumlu tuttukları için Ultron’a katılır.",
     "Ultron kendine vibranyumdan bir beden yaptırırken Wanda zihnini okur. Ultron’un insanlığı yok etmek istediğini anlayan ikizler taraf değiştirir. Avengers bedeni ele geçirir. Tony, Bruce’un yardımıyla kendi yapay zekâsı J.A.R.V.I.S.’i bu bedene yükler. Thor’un yıldırımıyla canlanan [[@vision|Vision]]’ın alnında asadan çıkan Mind Stone vardır.",
-    "Ultron, Sokovia’da bir şehri yerinden koparıp göğe yükseltir. Şehir yere çarparsa etkisi bir göktaşınınki kadar yıkıcı olacaktır. Nick Fury tahliyeye yardım eder. Pietro, [[@clint-barton|Clint Barton]]’la bir çocuğu korurken ölür. Tony ve Thor şehri havada parçalar. Vision, Ultron’un son robotunu yok eder.",
-    "Hulk bir Quinjet’le uzaklaşır. Steve ve Natasha yeni Avengers ekibinin eğitimini üstlenir. Wanda, Vision, Sam Wilson ve Rhodey de ekibe katılır. Thanos ise Infinity Gauntlet’ı takar."
+    "Ultron, Sokovia’da bir şehri yerinden koparıp göğe yükseltir. Amacı şehri bir göktaşı gibi Dünya’ya çarptırmaktır. Nick Fury tahliyeye yardım eder. Pietro, [[@clint-barton|Clint Barton]]’la bir çocuğu korurken ölür. Tony ve Thor şehri havada parçalar. Vision, Ultron’un son robotunu yok eder.",
+    "Hulk bir Quinjet’le uzaklaşır. Steve ve Natasha yeni Avengers ekibinin eğitimini üstlenir. Wanda, Vision, [[@sam-wilson|Sam Wilson]] ve Rhodey de ekibe katılır. Thanos ise [[@gauntlet-empty|Infinity Gauntlet]]’ı takar."
   ],
   "coverAlt": "Avengers, Ultron’a karşı savaşmaya hazırlanıyor.",
   "sceneAlt": "Vision’ın alnında Mind Stone, arkasında ise Steve Rogers görünüyor.",
@@ -39,6 +39,14 @@
     "clint-barton": {
       "name": "Clint Barton",
       "text": "Hawkeye adıyla tanınan okçu. Ailesiyle birlikte yaşadığı çiftliği Avengers’tan bile gizli tuttu."
+    },
+    "gauntlet-empty": {
+      "name": "Infinity Gauntlet",
+      "text": "Altı Infinity Stone için ayrı ayrı yuvası olan eldiven. Thanos eldiveni taktığında yuvaların hepsi boş."
+    },
+    "sam-wilson": {
+      "name": "Sam Wilson / Falcon",
+      "text": "Steve Rogers’la birlikte HYDRA’ya karşı savaşan eski Hava Kuvvetleri mensubu. Uçmak için mekanik kanatlar kullanır."
     }
   }
 }

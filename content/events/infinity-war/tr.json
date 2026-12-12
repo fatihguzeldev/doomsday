@@ -3,11 +3,11 @@
   "period": "2018, Snap",
   "summary": "Thanos, evrendeki canlıların yarısını yok etmek için altı Infinity Stone’u toplamaya başlar. İki taş Dünya’dadır.",
   "story": [
-    "Xandar’dan [[guardians-1|Power Stone]]’u alan [[@thanos|Thanos]], [[ragnarok|Asgardlıların gemisine]] saldırır. Loki, Thor’u kurtarmak için Tesseract’ı teslim eder. Thanos içindeki Space Stone’u [[@infinity-gauntlet|Infinity Gauntlet]]’a takar. Heimdall, Hulk’ı Dünya’ya gönderir. Thanos önce Heimdall’ı, ardından ona saldıran Loki’yi öldürür.",
-    "Hulk yeniden Bruce Banner’a dönüşür ve Doctor Strange’i uyarır. Thanos’un adamları Time Stone için Strange’i kaçırınca Tony ve Peter Parker da gemiye biner. Guardians ise Thor’u kurtarır. Thor, Rocket ve Groot’la birlikte Nidavellir’e gider. Burada [[@stormbreaker|Stormbreaker]] adlı yeni baltasına kavuşur.",
-    "Thanos, Knowhere’da Aether olarak bilinen Reality Stone’u ele geçirir ve kızı [[@gamora|Gamora]]’yı kaçırır. Kardeşi Nebula’yı kurtarmak isteyen Gamora onu Vormir’e götürür. Burada [[@johann-schmidt|Red Skull]], Thanos’a Soul Stone’u alabilmek için sevdiği birini feda etmesi gerektiğini söyler. Thanos, Gamora’yı uçurumdan atar.",
-    "Titan’da Tony’nin ekibiyle Peter Quill’in ekibi buluşur. Strange, incelediği 14 milyon 605 olasılıktan yalnızca birinde Thanos’u yenebildiklerini görür. Ekip eldiveni çıkarmak üzereyken Peter Quill, Gamora’nın öldüğünü öğrenip Thanos’a saldırır. Thanos kurtulur. Strange, Tony’nin hayatı karşılığında Time Stone’u verir.",
-    "Steve’in ekibi, Vision’ı Wakanda’ya götürür. [[@shuri|Shuri]] son taş olan Mind Stone’u Vision’a zarar vermeden çıkarmaya çalışır. Zaman kalmayınca Wanda, Vision’ın isteğiyle taşı yok eder. Thanos zamanı geri sarar ve taşı Vision’ın alnından söker. Thor onu yaralasa da Thanos parmaklarını şıklatır.",
+    "Xandar’dan [[guardians-1|Power Stone]]’u alan [[@thanos|Thanos]], [[ragnarok|Asgardlıların gemisine]] saldırır. Loki, Thor’u kurtarmak için Tesseract’ı teslim eder. Thanos içindeki Space Stone’u [[@infinity-gauntlet|Infinity Gauntlet]]’a takar. Heimdall, Hulk’u Dünya’ya gönderir. Thanos önce Heimdall’ı, ardından ona saldıran Loki’yi öldürür.",
+    "Hulk yeniden Bruce Banner’a dönüşür ve [[@stephen-strange|Doctor Strange]]’i uyarır. Thanos’un adamları Time Stone için Strange’i kaçırınca Tony ve Peter Parker da gemiye biner. Guardians ise Thor’u kurtarır. Thor, Rocket ve Groot’la birlikte Nidavellir’e gider. Burada [[@stormbreaker|Stormbreaker]] adlı yeni baltasına kavuşur.",
+    "Thanos, Knowhere’da [[@aether|Aether]] olarak bilinen Reality Stone’u ele geçirir ve kızı [[@gamora|Gamora]]’yı kaçırır. Kardeşi Nebula’yı kurtarmak isteyen Gamora onu Vormir’e götürür. Burada [[@johann-schmidt|Red Skull]], Thanos’a Soul Stone’u alabilmek için sevdiği birini feda etmesi gerektiğini söyler. Thanos, Gamora’yı uçurumdan atar.",
+    "Titan’da Tony’nin ekibiyle [[@peter-quill|Peter Quill]]’in ekibi buluşur. Strange, incelediği 14.000.605 olasılıktan yalnızca birinde Thanos’u yenebildiklerini görür. Ekip eldiveni çıkarmak üzereyken Peter Quill, Gamora’nın öldüğünü öğrenip Thanos’a saldırır. Thanos kurtulur. Strange, Tony’nin hayatı karşılığında Time Stone’u verir.",
+    "Steve’in ekibi, [[@vision|Vision]]’ı Wakanda’ya götürür. [[@shuri|Shuri]] son taş olan Mind Stone’u Vision’a zarar vermeden çıkarmaya çalışır. Zaman kalmayınca Wanda, Vision’ın isteğiyle taşı yok eder. Thanos zamanı geri sarar ve taşı Vision’ın alnından söker. Thor onu yaralasa da Thanos parmaklarını şıklatır.",
     "Snap’le birlikte evrendeki canlıların yarısı toza dönüşür. Bucky, T’Challa, Wanda, Strange ve Peter Parker da kaybolur. Scott o sırada [[ant-man-wasp|Ava]] için kuantum enerjisi toplar. Onu geri getirecek olan Hank, Janet ve Hope kaybolunca Quantum Realm’de mahsur kalır.",
     "[[@maria-hill|Maria Hill]]’in de kaybolduğunu gören Nick Fury, toza dönüşmeden hemen önce [[captain-marvel|Carol Danvers’ın verdiği çağrı cihazıyla]] mesaj gönderir."
   ],
@@ -45,6 +45,22 @@
     "maria-hill": {
       "name": "Maria Hill",
       "text": "Nick Fury’nin eski S.H.I.E.L.D. yardımcısı. Kurum dağıldıktan sonra da Fury’yle çalışmaya devam etti."
+    },
+    "aether": {
+      "name": "Aether / Reality Stone",
+      "text": "Jane Foster’ın bedenine giren Reality Stone’un sıvı hâli. Asgardlılar onu Knowhere’deki Collector’a emanet etti."
+    },
+    "peter-quill": {
+      "name": "Peter Quill / Star-Lord",
+      "text": "Dünya’dan çocukken kaçırılan Guardians lideri. Ekip kurulduğundan beri Gamora’yla birlikte yolculuk ediyor."
+    },
+    "vision": {
+      "name": "Vision",
+      "text": "Ultron için hazırlanan bedende J.A.R.V.I.S.’in de katkısıyla oluşan yapay varlık. Alnındaki Mind Stone’u Thanos’tan korumaya çalışıyor."
+    },
+    "stephen-strange": {
+      "name": "Doctor Strange",
+      "text": "Time Stone’u korumakla görevli büyücü. Taşı boynunda taşıdığı Eye of Agamotto’nun içinde saklıyor."
     }
   },
   "extraAlt": "Okoye, T’Challa, Steve Rogers, Natasha Romanoff ve Bucky, Wakanda’da safların önünde duruyor."
