@@ -1,15 +1,27 @@
 {
   "title": "Avengers: Endgame · Encore",
   "period": "2026 re-release",
-  "summary": "Loki finds Steve and Peggy, Doom comes for Banner, and the TVA watches worlds collide.",
+  "summary": "The Avengers: Endgame rerelease brings us back to the front door of Steve and Peggy’s home.",
   "story": [
-    "In the re-release, [[#scene|Steve and Peggy’s dance]] is interrupted by a knock. Loki is at the door and says he can help. A separate scene shows Doom finding Bruce Banner and taking him away. The released footage doesn’t establish how the two visits fit together.",
-    "At [[loki-2|the TVA]], Mobius, Casey and O.B. watch Earth-10005 and Earth-1127 starting to collide. A flood of other warnings follows. Another piece of footage brings back the hammer blows from Iron Man and ends on Doom in his mask. The footage leaves both Earth-1127’s identity and the cause of the collisions open as we head into [[doomsday|Doomsday]]."
+    "Steve and Peggy are still slow-dancing in the house where [[endgame|we left them]]. There’s a knock. Steve hides while Peggy answers the door. [[@loki-tva|Loki]] is on the other side. He offers to help them, and Steve comes out.",
+    "Somewhere else, Bruce Banner is in a sealed room, working on a serum to suppress the Hulk. The camera feeds break up, and [[@doctor-doom|Doctor Doom]]’s voice comes through. He says he’s there to collect Banner. Green light floods the room, and the Hulk cries out. When the light fades, Doom’s mark is left behind.",
+    "At the [[loki-2|TVA]], a screen shows Earth-10005 and Earth-1127 firing on each other. Mobius, Casey, O.B. and Miss Minutes try to make sense of it as more collision warnings come in.",
+    "In the last of the new sequences, images flicker by to the sound of Tony [[iron-man|hammering out his first mask]]. The image that stays on the screen is Doom’s metal mask."
   ],
   "coverAlt": "Disney+ promotional artwork for Avengers Endgame: Encore.",
   "sceneAlt": "Steve Rogers and Peggy Carter dance in the original ending of Avengers: Endgame, the moment Encore revisits.",
   "sourceLabels": [
     "Disney · The Russo brothers on the new scenes",
     "TheWrap · Four added scenes"
-  ]
+  ],
+  "notes": {
+    "doctor-doom": {
+      "name": "Doctor Doom",
+      "text": "A man in a metal mask. In Banner’s room, we hear his voice first."
+    },
+    "loki-tva": {
+      "name": "Loki",
+      "text": "Thor’s brother. He shows up at Steve’s door offering to help."
+    }
+  }
 }

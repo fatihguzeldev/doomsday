@@ -1,16 +1,32 @@
 {
   "title": "Avengers: Doomsday",
   "period": "Türkiye vizyonu 18 Aralık 2026",
-  "summary": "Doctor Doom ortaya çıkarken Avengers, New Avengers, X-Men ve Fantastic Four’un yolları kesişir.",
+  "summary": "Yayımlanan sahnelerde yıllardır görüşmeyen dostlar buluşuyor ve başka dünyalardan gelen ekipler ilk kez karşı karşıya geliyor.",
   "story": [
-    "Disney, filmde üç evrenden kahramanların bir araya geldiğini açıkladı. Resmî klipte [[#scene|Thor ile Steve yeniden buluşur]]. X-Mansion’da karşı karşıya gelen iki ekip birbirine güvenmez. Fantastic Four’u da diğer kahramanlarla [[#cover|aynı salonda]] görürüz.",
-    "Filmden önce [[encore|TVA’nın çarpışmaları izlediğini]], [[brand-new-day-extended|Strange’in uyarısını]] ve Doom’un Banner’a, [[first-steps|Franklin’e]] ve [[visionquest-stinger|Wanda’ya]] ulaştığını gördük. Çarpışmaları neyin başlattığı, hangi evrenlerin nerede devreye girdiği ve bu sahnelerin tam sırası henüz açıklanmadı."
+    "[[first-steps|Fantastic Four]]’un gemisinde [[@steve-rogers|Steve]] elini [[@thor-avenger|Thor]]’a uzatır. Thor ona bakıp duraksar. Karşısındakinin tanıdığı dostu olduğundan emin olmak ister. Steve elini havaya kaldırır. Mjolnir uçarak avucuna oturur. Thor o zaman ona sarılır.",
+    "Xavier’ın malikanesinin önünde iki grup birbirini süzer. Cyclops, kaderlerini karşısındaki yabancılara bırakmaya hazır değildir. Hank McCoy öne çıkıp birlikte hareket etmeleri gerektiğini söyler. Gambit ile [[thunderbolts|Yelena]]’nın konuşması ise bir içkiyi nereden bulabileceklerine döner.",
+    "Başka bir klipte Thor, Stormbreaker’ı yere vurur. Şimşek [[@doctor-doom|Doctor Doom]]’a doğru ilerlerken Doom’un önünde yeşil ışık yükselir ve Thor havaya savrulur. Reed kolunu yıkıntıların üzerinden uzatıp Doom’u yakalar. Gördüklerinden onun sorumlu olup olmadığını sorduğunda Doom’un gözleri başka yerdedir."
   ],
   "coverAlt": "Fantastic Four, New Avengers ve Sam Wilson’ın ekibi aynı salonda.",
   "sceneAlt": "Avengers: Doomsday’den bir karede Steve Rogers, karşısına çıkan Thor’a elini uzatıyor.",
   "sourceLabels": [
     "Disney Türkiye • vizyon ve fragman",
     "Marvel • X-Mansion klibi",
-    "Marvel • Thor ve Steve klibi"
-  ]
+    "Marvel • Thor ve Steve klibi",
+    "ABC • Thor, Reed ve Doom klibi"
+  ],
+  "notes": {
+    "steve-rogers": {
+      "name": "Steve Rogers",
+      "text": "İlk Captain America. Thor’la New York’ta birlikte savaşır. Thanos’a karşı savaşın ardından kalkanını Sam’e verir."
+    },
+    "doctor-doom": {
+      "name": "Doctor Doom",
+      "text": "Yeşil pelerin ve metal maskeyle görünen Victor von Doom. Yayımlanan klipte Reed Richards onu yıkıntıların arasında karşısına alır."
+    },
+    "thor-avenger": {
+      "name": "Thor",
+      "text": "Asgardlı gök gürültüsü tanrısı. Stormbreaker’ı yanında taşır. Kendisini ilk tanıdığımızda elindeki silah Mjolnir’dir."
+    }
+  }
 }

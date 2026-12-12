@@ -1,14 +1,29 @@
 {
   "title": "Brand New Day · December 4 extended cut",
   "period": "December 4, 2026 re-release",
-  "summary": "Strange tells Wong that someone is targeting the people who could stop universes from colliding.",
+  "summary": "Two scenes from the December rerelease follow a chip and a wounded sorcerer through New York.",
   "story": [
-    "At the Sanctum, Doctor Strange and Wong investigate the collisions. Strange says the people who can intervene are being targeted. He names Bruce Banner and Carol Danvers. A green rift opens and something bursts into the room as the scene cuts away. We don’t see who opened it or what happens to the two sorcerers next.",
-    "In the other credits scene, Damage Control director [[#scene|Bill Metzger]] examines the power-suppressing chip Peter built in [[brand-new-day|Brand New Day]]. That scene picks up the main MCU’s story about Jean Grey and the experiments on mutants. The conversation at the Sanctum picks up the danger introduced in [[multiverse-of-madness|Multiverse of Madness]] and points toward [[doomsday|Doomsday]]."
+    "[[@bill-metzger|Bill Metzger]] is in the back seat of a car, listening to the radio. The newsreader says leaked Damage Control files have exposed secret genetic experiments. Metzger studies a little chip in his hand. It’s the power inhibitor [[brand-new-day|Peter made]].",
+    "[[@wong|Wong]] is searching a room in the Sanctum when [[@stephen-strange|Stephen Strange]] tumbles out of a mirror. He’s hurt and out of breath. He says someone is targeting the people who could stop realities from colliding. He names Bruce Banner and Carol Danvers and asks Wong to get everyone together.",
+    "A portal opens as Strange is talking. Green light spills into the room, and the scene cuts."
   ],
   "coverAlt": "Sony Pictures’ promotional artwork for the Spider-Man: [Brand New] Brand New Day re-release.",
   "sceneAlt": "Damage Control director Bill Metzger in a scene from the original Spider-Man: Brand New Day cut.",
   "sourceLabels": [
     "Variety · Two credits scenes in the December 4 cut"
-  ]
+  ],
+  "notes": {
+    "bill-metzger": {
+      "name": "Bill Metzger",
+      "text": "A Damage Control executive. After the events in New York, he gets hold of the chip Peter developed."
+    },
+    "stephen-strange": {
+      "name": "Stephen Strange",
+      "text": "A sorcerer with ties to the New York Sanctum. This time he comes back to warn Wong."
+    },
+    "wong": {
+      "name": "Wong",
+      "text": "The Sorcerer Supreme. He leads the sorcerers of Kamar-Taj and oversees Earth’s defenses against threats from other dimensions."
+    }
+  }
 }

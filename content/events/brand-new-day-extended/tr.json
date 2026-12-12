@@ -1,14 +1,29 @@
 {
   "title": "Brand New Day · 4 Aralık ek kurgusu",
   "period": "4 Aralık 2026 yeniden gösterimi",
-  "summary": "Strange, evrenlerin çarpışmasını engelleyebilecek kişilerin hedef alındığını Wong’a söyler.",
+  "summary": "Aralık gösterimine eklenen iki sahne, New York’ta bir çipin ve yaralı bir büyücünün izini sürüyor.",
   "story": [
-    "Sanctum’da Doctor Strange ve Wong, evrenlerin çarpışmasını araştırır. Strange, çöküşe müdahale edebilecek kişilerin hedef alındığını söyler. Bruce Banner ve Carol Danvers’ın adını verir. Yeşil bir geçit açılır ve içinden bir şey odaya girerken sahne kesilir. Geçidi kimin açtığını ya da iki büyücüye sonra ne olduğunu görmeyiz.",
-    "Diğer jenerik sahnesinde Damage Control yöneticisi [[#scene|Bill Metzger]], Peter’ın [[brand-new-day|Brand New Day]]’de yaptığı güç baskılayıcı çipi inceler. Bu sahne ana MCU’daki Jean Grey’in ve mutantlar üzerinde yapılan deneylerin hikâyesini sürdürür. Strange ile Wong’un konuşması ise [[multiverse-of-madness|Multiverse of Madness]]’ta karşımıza çıkan çarpışma tehlikesini [[doomsday|Doomsday]]’e taşır."
+    "[[@bill-metzger|Bill Metzger]] arabanın arka koltuğunda radyoyu dinler. Spiker, Damage Control’ün gizli kayıtlarının ve bu kayıtlardaki genetik deneylerin açığa çıktığını bildirir. Metzger elindeki küçük çipe bakar. Bu, [[brand-new-day|Peter’ın yaptığı güç baskılayıcıdır]].",
+    "[[@wong|Wong]], Sanctum’da bir odayı ararken [[@stephen-strange|Stephen Strange]] aynadan çıkar. Yaralıdır ve nefes nefesedir. Birbirine çarpan gerçeklikleri durdurabilecek insanların hedef alındığını söyler. Bruce Banner ve Carol Danvers’ın adını verir. Wong’dan herkesi bir araya getirmesini ister.",
+    "Strange daha sözünü bitiremeden bir geçit açılır. Odaya yeşil ışık taşar ve sahne kesilir."
   ],
   "coverAlt": "Spider-Man: [Brand New] Brand New Day’in Sony Pictures yeniden gösterim tanıtım görseli.",
   "sceneAlt": "Damage Control yöneticisi Bill Metzger, Spider-Man: Brand New Day’in ilk kurgusundan bir karede.",
   "sourceLabels": [
     "Variety • 4 Aralık kurgusundaki iki jenerik sahnesi"
-  ]
+  ],
+  "notes": {
+    "bill-metzger": {
+      "name": "Bill Metzger",
+      "text": "Damage Control’de yönetici. New York’taki olaylardan sonra Peter’ın geliştirdiği çip eline geçer."
+    },
+    "stephen-strange": {
+      "name": "Stephen Strange",
+      "text": "New York’taki Sanctum’la bağı olan bir büyücü. Şimdi oraya Wong’u uyarmak için dönüyor."
+    },
+    "wong": {
+      "name": "Wong",
+      "text": "Sorcerer Supreme. Kamar-Taj’da yetişen büyücülerin başında ve Dünya’yı başka boyutlardan gelen tehlikelerden korumakla görevli."
+    }
+  }
 }

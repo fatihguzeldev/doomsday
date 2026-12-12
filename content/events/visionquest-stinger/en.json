@@ -1,15 +1,26 @@
 {
   "title": "VisionQuest · Wundagore credits scene",
   "period": "November 2026 release",
-  "summary": "Under the rubble of Wundagore, Wanda opens her eyes at the sound of Doom’s voice.",
+  "summary": "When Vision’s family comes together, Tommy asks about his mother. After the credits, we return to Wundagore.",
   "story": [
-    "At the end of [[multiverse-of-madness|Multiverse of Madness]], Wanda brings down Wundagore to destroy the Darkhold. The VisionQuest credits take us back to those ruins. [[#scene|Doom calls to her]] and [[#cover|Wanda opens her eyes]]. This is the last piece of the finale, following the scenes in which her sons are reunited with Vision.",
-    "Kevin Feige said the team found a place for this brief return while they were working on [[doomsday|Doomsday]]. The credits scene shows Wanda waking up. What she does next, and what Doom intends to do with her, is still to come."
+    "The stones of Wundagore tumble down the mountainside again. We’ve seen [[multiverse-of-madness|the fortress come down]] before, with [[@wanda-westview|Wanda]] still inside. This time the camera stays among the ruins.",
+    "[[@doctor-doom|Doctor Doom]] raises his hands beneath a green cloak. Stones move in the green light as he calls to Wanda. He wants her to wake up. He has come for her power.",
+    "Wanda draws a deep breath and opens her eyes. The scene cuts on that breath."
   ],
   "coverAlt": "In the VisionQuest finale’s post-credits scene, Wanda opens her eyes in the rubble of Wundagore.",
   "sceneAlt": "Doctor Doom raises his hands amid rubble in the VisionQuest post-credits scene.",
   "sourceLabels": [
     "ABS-CBN · Interview with Kevin Feige",
     "ScreenCrush · The VisionQuest credits scene"
-  ]
+  ],
+  "notes": {
+    "doctor-doom": {
+      "name": "Doctor Doom",
+      "text": "The man in the green cloak and metal mask. He makes his way into the ruins of Wundagore to reach Wanda."
+    },
+    "wanda-westview": {
+      "name": "Wanda Maximoff",
+      "text": "Billy and Tommy’s mother. She destroys every copy of the Darkhold in her last encounter at Wundagore."
+    }
+  }
 }

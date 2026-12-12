@@ -1,16 +1,37 @@
 {
   "title": "The Fantastic Four: First Steps",
   "period": "Earth-828, a world modeled on the 1960s",
-  "summary": "Galactus offers to spare Earth in exchange for Franklin Richards. The Fantastic Four fight to keep their child and save their world.",
+  "summary": "The four astronauts New York calls its own are about to welcome someone new into the family when a visitor arrives from space.",
   "story": [
-    "The spaceflight that gives [[#cover|Reed, Sue, Johnny and Ben]] their powers turns them into Earth-828’s heroes. [[#scene|Shalla-Bal]] announces that Galactus is coming. He’ll leave the planet alone, he says, if Reed and Sue give up their unborn child.",
-    "Once Franklin is born, the family gives up on moving Earth itself. With Shalla-Bal’s help, they lure Galactus into a portal instead. Then Franklin brings Sue back to life, revealing the power Galactus wanted. Four years later, Sue finds Victor von Doom beside Franklin, holding his mask.",
-    "On Earth-616, [[thunderbolts|the New Avengers spot a ship bearing a 4]]. The official [[doomsday|Doomsday footage]] shows the Fantastic Four with the other heroes. The route their ship takes and what Doom does after finding Franklin remain open questions in the footage released so far."
+    "On television, New York is reliving the flight that made four astronauts famous. At home, [[@sue-storm|Sue]] and [[@reed-richards|Reed]] have some news of their own. They’re expecting a baby. Johnny and Ben get to imagine another chair at a dinner table they’ve shared for years. This is Earth-828, and the city is on a first-name basis with the people who look after it.",
+    "A woman on a silver surfboard descends into the city. [[@shalla-bal|Shalla-Bal]] tells the people gathered below that they have little time left to spend as they please. She takes off again. The four astronauts head into space to meet the being who sent her.",
+    "[[@galactus|Galactus]] offers to leave Earth alone in exchange for Sue’s unborn child. She and Reed refuse. Sue goes into labor while they’re trying to get the ship away. Franklin makes his first approach to Earth from inside a spacecraft, in his family’s arms.",
+    "Reed sets out to move the entire planet before Galactus arrives. Shalla-Bal destroys the machinery they’ve built across the world. Johnny stops her at the last gateway in Times Square. From transmissions he picked up in space, he’s learned her language and found out why she serves Galactus. It was the price of saving her home, Zenn-La. Once she leaves, the team tries to lure Galactus into the last gateway. He sees that the capsule is empty and finds Franklin in the Baxter Building.",
+    "Reed pulls Franklin away while Sue uses every ounce of her strength to push Galactus toward the gateway. When Galactus comes back through, Johnny is about to throw himself at him. Shalla-Bal gets there first and disappears through the gateway with Galactus. On the ground, Sue stops breathing. Franklin reaches out to touch her, and she takes another breath.",
+    "Four years later, Sue is reading to Franklin at home. She gets up to fetch the next book. When she comes back, someone in a green cloak is kneeling by her son. He has a silver mask in his hand."
   ],
   "coverAlt": "Ben Grimm, Sue Storm, Reed Richards and Johnny Storm onstage beneath a giant 4 emblem.",
   "sceneAlt": "Shalla-Bal, the Silver Surfer, hovers in the haze above the street.",
   "sourceLabels": [
     "Disney · First Steps press kit",
     "Marvel · From First Steps to Doomsday"
-  ]
+  ],
+  "notes": {
+    "sue-storm": {
+      "name": "Sue Storm",
+      "text": "An astronaut and founding member of the Fantastic Four. She can turn invisible and create force fields."
+    },
+    "reed-richards": {
+      "name": "Reed Richards",
+      "text": "The scientist who leads the team’s first spaceflight. He comes home with the ability to stretch his body."
+    },
+    "shalla-bal": {
+      "name": "Shalla-Bal",
+      "text": "A silver-skinned messenger who travels on a surfboard. She comes to Earth to say that Galactus is on his way."
+    },
+    "galactus": {
+      "name": "Galactus",
+      "text": "A giant who lives out in space and feeds on planets."
+    }
+  }
 }

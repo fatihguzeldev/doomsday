@@ -1,15 +1,27 @@
 {
   "title": "Avengers: Endgame · Encore",
   "period": "2026 yeniden gösterimi",
-  "summary": "Loki Steve ve Peggy’ye ulaşır, Doom Banner’ı alır ve TVA dünyaların çarpışmasını izler.",
+  "summary": "Yıllar sonra yeniden gösterime giren Avengers: Endgame, Steve ile Peggy’nin evinin kapısında başlıyor.",
   "story": [
-    "Yeniden gösterimde [[#scene|Steve ile Peggy’nin dansı]] kapının çalınmasıyla kesilir. Kapıda, yardım edebileceğini söyleyen Loki vardır. Ayrı bir sahnede Doom, Bruce Banner’ı bulup götürür. Yayımlanan görüntüler bu iki ziyaretin birbirine göre ne zaman gerçekleştiğini göstermez.",
-    "[[loki-2|TVA’da]] Mobius, Casey ve O.B. önce Earth-10005 ile Earth-1127’nin çarpışmaya başladığını görür. Ardından çok sayıda başka uyarı belirir. Bir başka ek görüntüde Iron Man’deki çekiç sesleri geri gelir ve montaj Doom’un maskesiyle biter. [[doomsday|Doomsday]] yaklaşırken Earth-1127’nin kimliği de çarpışmaları başlatan olay da açık kalır."
+    "Steve ile Peggy, onları [[endgame|en son baş başa bıraktığımız evde]] dans eder. Kapı çalınca Steve gözden çekilir ve Peggy kapıyı açar. Eşikte [[@loki-tva|Loki]] durur. Onlara yardım edebileceğini söyleyince Steve saklandığı yerden çıkar.",
+    "Başka bir yerde Bruce Banner kapalı bir odada Hulk’u baskılayacak bir serum üzerinde çalışır. Kamera görüntüsü bozulurken [[@doctor-doom|Doctor Doom]]’un sesi duyulur. Banner’ı almaya geldiğini söyler. Oda yeşil bir ışıkla dolar ve Hulk’un çığlığı duyulur. Işık çekilince odada Doom’un işareti kalır.",
+    "[[loki-2|TVA’nın]] ekranında Earth-10005 ile Earth-1127 birbirine ateş açar. Mobius, Casey, O.B. ve Miss Minutes durumu anlamaya çalışırken çarpışma uyarıları çoğalır.",
+    "Son görüntüler, [[iron-man|Tony’nin ilk maskesini dövdüğü]] çekiç sesleriyle akıp geçer. Ekranda Doom’un metal maskesi kalır."
   ],
   "coverAlt": "Avengers Endgame: Encore’un Disney+ tanıtım görseli.",
   "sceneAlt": "Steve Rogers ile Peggy Carter, Encore’un geri döndüğü Avengers: Endgame’in ilk finalinde dans ediyor.",
   "sourceLabels": [
     "Disney • Russo kardeşler yeni sahneleri anlatıyor",
     "TheWrap • dört ek sahne"
-  ]
+  ],
+  "notes": {
+    "doctor-doom": {
+      "name": "Doctor Doom",
+      "text": "Metal maskeli adam. Banner’ın çalıştığı odada ilk duyduğumuz şey sesi olur."
+    },
+    "loki-tva": {
+      "name": "Loki",
+      "text": "Thor’un kardeşi. Steve’in kapısına geldiğinde yardım teklif eder."
+    }
+  }
 }
