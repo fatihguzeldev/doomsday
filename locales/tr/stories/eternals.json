@@ -35,9 +35,8 @@
   },
   "connections": {
     "endgame": {
-      "topic": "Tiamut",
-      "then": "Bruce altı taşı kullanarak Thanos’un yok ettiği insanları geri getirir.",
-      "now": "Geri dönen insanların enerjisi, Dünya’nın içinde büyüyen Tiamut’un doğumunu hızlandırır."
+      "question": "Tiamut neden şimdi uyanıyor?",
+      "answer": "Tiamut, Dünya’daki zeki canlıların enerjisiyle büyüyor. Thanos nüfusun yarısını yok edince doğumu gecikti. Bruce’un tek seferde geri getirdiği milyarlarca insanın enerjisi doğumu başlatmaya yetti."
     }
   }
 }

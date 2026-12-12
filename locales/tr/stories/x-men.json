@@ -43,9 +43,8 @@
   },
   "connections": {
     "first-class": {
-      "topic": "Satranç",
-      "then": "Küba’daki çatışmanın ardından Charles ile Erik’in yolları ayrılır.",
-      "now": "Yıllar sonra Charles, Erik’i hapishanede ziyaret eder ve ikisi yine satranç oynar."
+      "question": "Satranç masasında hangi tartışma sürüyor?",
+      "answer": "Charles ve Erik, insanların mutantları kabul edip etmeyeceğini yıllar önce satranç oynarken tartışmıştı. Erik’in plastik hücresinde yine satranç tahtasının başındalar. Tartışma da kaldığı yerden sürüyor."
     }
   }
 }

@@ -22,9 +22,8 @@
   },
   "connections": {
     "multiverse-of-madness": {
-      "topic": "Wundagore",
-      "then": "Wanda, Wundagore’daki tapınağı yıkar ve Darkhold’un bütün kopyalarını yok eder.",
-      "now": "Tapınak çöktükten hemen sonra Doctor Doom, Wanda’nın üzerindeki taşları kaldırır."
+      "question": "Enkazın altında Wanda’ya ne oldu?",
+      "answer": "Wundagore’daki tapınak çökerken son gördüğümüz şey kırmızı bir parlamaydı. Bu kez enkazın altını görüyoruz. Doom taşları kaldırıyor ve Wanda gözlerini açıyor."
     }
   }
 }

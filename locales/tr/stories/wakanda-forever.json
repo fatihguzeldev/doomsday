@@ -47,9 +47,8 @@
   },
   "connections": {
     "black-panther": {
-      "topic": "Kalp biçimli ot",
-      "then": "Killmonger tahta geçince Black Panther’a gücünü veren kalp biçimli otları yaktırır.",
-      "now": "Shuri, Namor’un verdiği bileklikteki bitki liflerini kullanarak aynı otu yeniden üretir."
+      "question": "Shuri neden bitkiyi laboratuvarda yetiştiriyor?",
+      "answer": "Killmonger bahçeyi yaktırmıştı. Nakia’nın kurtarabildiği tek bitkiyi T’Challa’yı hayata döndürmek için kullandılar. Shuri, Namor’un bilekliğindeki bitki lifleri ve T’Challa’nın DNA’sıyla bitkiyi yeniden üretiyor."
     }
   }
 }

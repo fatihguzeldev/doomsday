@@ -52,9 +52,8 @@
   },
   "connections": {
     "wandavision": {
-      "topic": "Billy ve Tommy",
-      "then": "Wanda, Westview’in üzerindeki büyüyü kaldırınca oğulları Billy ve Tommy de kaybolur.",
-      "now": "Wanda, başka bir evrende oğullarıyla yaşayabilmek için America’nın gücünü ele geçirmek ister."
+      "question": "Bu çocuklar Westview’deki Billy ile Tommy mi?",
+      "answer": "Wanda, Westview’deki büyüyü kaldırırken ikizlerine veda etmişti. Bu evdeki çocukları Earth-838’in Wanda’sı büyüttü. Karşılarında annelerine tıpatıp benzeyen bir yabancı görünce korkuyorlar."
     }
   }
 }

@@ -50,9 +50,8 @@
   },
   "connections": {
     "brave-new-world": {
-      "topic": "The Avengers name",
-      "then": "President Ross asks Sam Wilson to rebuild the Avengers.",
-      "now": "Valentina introduces her own New Avengers to the press, and Sam contests the name."
+      "question": "Why does Sam object to the name New Avengers?",
+      "answer": "President Ross asked Sam Wilson to rebuild the Avengers. Then Valentina stood in front of the cameras and gave the name to a team Sam had no part in choosing."
     }
   }
 }

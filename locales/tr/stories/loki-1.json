@@ -57,13 +57,13 @@
   "connections": {
     "endgame": {
       "topic": "Loki’nin kaçışı",
-      "then": "Avengers ekibi 2012’ye döndüğünde Loki, Tesseract’ı kapıp kaçar.",
-      "now": "Loki’nin kaçışı yeni bir zaman çizgisi yaratınca TVA onu Gobi Çölü’nde tutuklar."
+      "question": "Loki, Gobi Çölü’ne nasıl düştü?",
+      "answer": "Avengers 2012’ye döndüğünde Tesseract lobide Loki’nin ayağına kadar kaymıştı. Loki onu alıp kaçtığında kendini doğruca Gobi Çölü’nde buldu. TVA da Loki’yi orada yakaladı."
     },
     "infinity-war": {
       "topic": "TVA kaydı",
-      "then": "Thanos, Asgard’dan kurtulanları taşıyan gemide Loki’yi öldürür.",
-      "now": "2012’de kaçan Loki, TVA’nın kayıtlarında Sacred Timeline’da nasıl öldüğünü izler."
+      "question": "Loki kendi ölümünü nasıl izliyor?",
+      "answer": "Thanos’un öldürdüğü Loki, Thor’la birlikte Asgard’dan kaçmıştı. TVA’daki Loki’nin yolu ise 2012’de ayrıldı. Kayıtta hiç yaşamadığı yılları izliyor."
     }
   }
 }

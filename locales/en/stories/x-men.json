@@ -43,9 +43,8 @@
   },
   "connections": {
     "first-class": {
-      "topic": "Chess",
-      "then": "Charles and Erik part ways after their confrontation in Cuba.",
-      "now": "Decades later, Charles visits Erik in prison to play chess."
+      "question": "What are Charles and Erik still debating?",
+      "answer": "At the mansion, Charles and Erik debated whether humans would ever accept mutants. Years later, in Erik’s plastic cell, they’re still having that argument over a chessboard."
     }
   }
 }

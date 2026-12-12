@@ -49,14 +49,14 @@
   },
   "connections": {
     "last-stand": {
-      "topic": "A different future",
-      "then": "At Alcatraz, Logan kills Jean at her request to stop Phoenix.",
-      "now": "Back in 2023 after changing the past, Logan finds Jean and Scott alive at Xavier’s school."
+      "topic": "The school",
+      "question": "Why is Logan so surprised to see Jean and Scott?",
+      "answer": "Logan remembers having to kill Jean after she killed Scott. Now both of them are back at the school. Of the three, only Logan remembers the world before he went back to 1973."
     },
     "the-wolverine": {
-      "topic": "The warning",
-      "then": "At the airport, Xavier and Magneto warn Logan about a new weapon targeting mutants.",
-      "now": "By 2023, Sentinel robots hunt down mutants and the people who shelter them."
+      "topic": "Trask Industries",
+      "question": "What was on the airport TV?",
+      "answer": "Just before Magneto and Xavier approached Logan, a Trask Industries ad played on a screen above him. The company in that ad built the first Sentinels."
     }
   }
 }

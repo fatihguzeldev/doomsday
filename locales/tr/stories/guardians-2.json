@@ -40,9 +40,8 @@
   },
   "connections": {
     "guardians-1": {
-      "topic": "Yondu’nun görevi",
-      "then": "Ravagers, annesinin öldüğü gece Peter’ı Dünya’dan kaçırır.",
-      "now": "Peter’ı Ego’ya götürmekle görevli Yondu, Ego’nun diğer çocuklarını öldürdüğünü öğrenince Peter’ı yanında tutar."
+      "question": "Yondu, Peter’ı neden babasına götürmedi?",
+      "answer": "Ego, çocuklarını getirmesi için Yondu’ya para ödüyordu. Yondu diğer çocukların öldürüldüğünü öğrenince Peter’ı babasına teslim etmedi. Uzayda kendi giysisini Peter’a verdiğinde onun hayatını ikinci kez kurtarıyordu."
     }
   }
 }

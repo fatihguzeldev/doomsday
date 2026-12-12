@@ -49,13 +49,13 @@
   "connections": {
     "guardians-2": {
       "topic": "Adam Warlock",
-      "then": "Ayesha creates a being she names Adam to take down the Guardians.",
-      "now": "Adam attacks the team on Knowhere and leaves Rocket gravely wounded."
+      "question": "What was inside Ayesha’s golden cocoon?",
+      "answer": "After the Guardians escaped her fleet, Ayesha named the being growing inside her golden cocoon. We finally meet Adam when he crashes into Knowhere looking for Rocket."
     },
     "endgame": {
       "topic": "Gamora",
-      "then": "The Gamora from 2014 turns against Thanos and frees the captive Nebula.",
-      "now": "That same Gamora helps the Guardians get the records they need to save Rocket."
+      "question": "Why doesn’t Gamora remember their life together?",
+      "answer": "The Gamora Peter loved died on Vormir. This Gamora came through the time tunnel with Thanos from 2014, before she’d even met Peter. She never lived the years he remembers."
     }
   }
 }

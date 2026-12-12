@@ -49,9 +49,8 @@
   },
   "connections": {
     "endgame": {
-      "topic": "Mjölnir",
-      "then": "Steve wields Thor’s hammer against Thanos in the battle at the Avengers compound.",
-      "now": "When Steve summons Mjölnir aboard the Fantastic Four’s ship, Thor recognizes him."
+      "question": "How does Thor know it’s Steve?",
+      "answer": "Thor saw Steve wield Mjölnir against Thanos. Aboard the Fantastic Four’s ship, Steve holds out his hand and the hammer flies to him again. That’s when Thor goes in for the hug."
     }
   }
 }

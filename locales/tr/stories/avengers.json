@@ -53,9 +53,8 @@
   },
   "connections": {
     "thor": {
-      "topic": "Selvig",
-      "then": "Fury, Erik Selvig’den Tesseract’ı incelemesini isterken camda Loki’nin yansıması belirir.",
-      "now": "Geçitten çıkan Loki, asasıyla Selvig’in zihnini ele geçirir."
+      "question": "Camda Selvig’in yanında kim vardı?",
+      "answer": "Fury, Selvig’e Tesseract’ı gösterdiğinde camda Loki’nin yansıması da vardı. Laboratuvarda ise Loki geçitten çıkıp asasıyla Selvig’i kontrolü altına alıyor."
     }
   }
 }

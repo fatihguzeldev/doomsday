@@ -40,9 +40,8 @@
   },
   "connections": {
     "infinity-war": {
-      "topic": "Westview",
-      "then": "Thanos, Wakanda’da Vision’ın alnından Mind Stone’u söküp onu öldürür.",
-      "now": "Wanda Westview’de kendi Vision’ını yaratırken S.W.O.R.D. da eski bedeni onarıp White Vision’ı çalıştırır."
+      "question": "Westview’de neden iki Vision var?",
+      "answer": "Thanos’un Wakanda’da öldürdüğü Vision’ın bedenini S.W.O.R.D. onardı. White Vision böyle ortaya çıktı. Diğer Vision’ı ise Wanda yarattı. Kütüphanede karşılaştıklarında Wanda’nın yarattığı Vision, White Vision’ın eski anılarına ulaşmasını sağlıyor."
     }
   }
 }

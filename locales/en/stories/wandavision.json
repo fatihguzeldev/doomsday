@@ -40,9 +40,8 @@
   },
   "connections": {
     "infinity-war": {
-      "topic": "Westview",
-      "then": "Thanos kills Vision in Wakanda when he tears the Mind Stone from his forehead.",
-      "now": "Wanda creates a new Vision in Westview while S.W.O.R.D. rebuilds the original body as White Vision."
+      "question": "Why are there two Visions in Westview?",
+      "answer": "S.W.O.R.D. rebuilt the body Thanos left in Wakanda. Wanda created the Vision she lives with in Westview. In the library, he gives White Vision access to the original’s memories."
     }
   }
 }

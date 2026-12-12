@@ -49,13 +49,13 @@
   "connections": {
     "x2": {
       "topic": "Alkali Lake",
-      "then": "Jean, X-Men’in uçağını kurtarırken Alkali Lake’in suları altında kalır.",
-      "now": "Göle dönen Scott, Jean’i sağ bulur ama Phoenix kontrolü ele geçirir."
+      "question": "Gölün içinde parlayan kuş neydi?",
+      "answer": "Jean, uçak havalanana kadar sel sularını durdurmuştu. Gözden kaybolduğunda suyun altında ateşten bir kuş belirmişti. Scott aynı gölde Jean’i sağ buluyor. Ardından Jean’in diğer kişiliği Phoenix kontrolü ele alıyor."
     },
     "x-men": {
-      "topic": "Rogue’un dokunuşu",
-      "then": "Rogue, öptüğü çocuğu komaya sokunca evden kaçar.",
-      "now": "Jimmy’nin DNA’sından geliştirilen tedavi sayesinde Bobby’ye zarar vermeden elini tutabilir."
+      "topic": "Rogue",
+      "question": "Bobby neden ellerine bakıyor?",
+      "answer": "Rogue’un öptüğü çocuk üç hafta komada kalmıştı. Tedaviden sonra Rogue, Bobby’ye zarar vermeden elini tutabiliyor. Üstelik eldivensiz."
     }
   }
 }

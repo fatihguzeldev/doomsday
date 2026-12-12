@@ -1,6 +1,6 @@
 import { expect, test } from '@playwright/test';
 
-test('follow both moments and return to the same subject and reading position', async ({
+test('follow the earlier scene and return to the same subject and reading position', async ({
   page,
 }) => {
   await page.goto('/events/endgame/');
@@ -23,20 +23,17 @@ test('follow both moments and return to the same subject and reading position', 
     .locator('img')
     .evaluateAll((images) => Promise.all(images.map((img) => (img as HTMLImageElement).decode())));
 
-  for (const [side, id, paragraph] of [
-    ['then', 'iron-man', 'p-4'],
-    ['now', 'endgame', 'p-8'],
-  ]) {
-    const link = page.locator(`#${side}-iron-man`);
-    await link.click();
-    await expect(page).toHaveURL(`/events/${id}/#${paragraph}`);
-    await expect(page.locator('#' + paragraph)).toBeFocused();
-    await expect(page.locator('#' + paragraph)).toBeInViewport();
-    await page.goBack();
-    await expect(link).toBeFocused();
-    await expect(selected).toHaveText('The arc reactor');
-    expect(await page.evaluate(() => scrollY)).toBe(y);
-  }
+  const link = panel.getByRole('link');
+  await expect(link).toHaveCount(1);
+  await expect(link).toHaveAccessibleName('Iron Man');
+  await link.click();
+  await expect(page).toHaveURL('/events/iron-man/#p-4');
+  await expect(page.locator('#p-4')).toBeFocused();
+  await expect(page.locator('#p-4')).toBeInViewport();
+  await page.goBack();
+  await expect(link).toBeFocused();
+  await expect(selected).toHaveText('The arc reactor');
+  expect(await page.evaluate(() => scrollY)).toBe(y);
   await selected.press('Home');
   await expect(selected).toHaveText('The dance');
   await page.getByRole('tab', { name: 'Five hours' }).click();
@@ -44,7 +41,7 @@ test('follow both moments and return to the same subject and reading position', 
   await page.locator('.languages a[hreflang="tr"]').click();
   await expect(selected).toHaveText('Beş saat');
   await expect(panel).toBeInViewport();
-  await expect(panel.locator('a').first()).toHaveAttribute('href', '/tr/events/ant-man-wasp/#p-5');
+  await expect(panel.getByRole('link')).toHaveAttribute('href', '/tr/events/ant-man-wasp/#p-5');
 });
 
 test('all connected moments are readable without scripts', async ({ browser, baseURL }) => {
@@ -53,10 +50,22 @@ test('all connected moments are readable without scripts', async ({ browser, bas
     await page.goto('/tr/events/loki-1/');
     await expect(page.getByRole('tablist')).toHaveCount(0);
     const moments = page.locator('#connections a:visible');
-    await expect(moments).toHaveCount(4);
+    await expect(moments).toHaveCount(2);
+    await expect(page.locator('#connections h3:visible')).toHaveCount(2);
+    await expect(page.locator('#connections img:visible')).toHaveCount(4);
     await moments.first().click();
     await expect(page).toHaveURL('/tr/events/endgame/#p-3');
   } finally {
     await page.close();
   }
+});
+
+test('a single connection has a question and no link to the current story', async ({ page }) => {
+  await page.goto('/tr/events/wandavision/');
+  const section = page.locator('#connections');
+  await expect(section.getByRole('tablist')).toHaveCount(0);
+  await expect(section.getByRole('heading', { level: 3 })).toHaveText(
+    'Westview’de neden iki Vision var?',
+  );
+  await expect(section.getByRole('link')).toHaveAttribute('href', '/tr/events/infinity-war/#p-5');
 });

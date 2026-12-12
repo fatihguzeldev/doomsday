@@ -48,9 +48,8 @@
   },
   "connections": {
     "first-avenger": {
-      "topic": "Tesseract",
-      "then": "Howard Stark, Steve’i ararken okyanusun dibinde Tesseract’ı bulur.",
-      "now": "Mar-Vell’in Tesseract’la çalışan motoru patlayınca Carol güçlerini kazanır."
+      "question": "Carol güçlerini nereden aldı?",
+      "answer": "Howard Stark, Steve’i ararken okyanusta Tesseract’ı buldu. Yıllar sonra Mar-Vell, Tesseract’ın enerjisiyle çalışan bir motor yaptı. Carol bu motoru yok ettiğinde patlamayla açığa çıkan enerjiyi emdi."
     }
   }
 }

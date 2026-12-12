@@ -4,7 +4,7 @@ import { catalog, locales } from '../src/content/catalog.js';
 import { storyPage } from '../src/site/story.js';
 import { escape } from '../src/text.js';
 
-await test('connected events pair the earlier moment with the current one in reading order', () => {
+await test('each connection explains two stills and links only to the earlier paragraph', () => {
   for (const locale of locales) {
     const model = catalog(locale);
     for (const entry of model.entries.values()) {
@@ -15,25 +15,32 @@ await test('connected events pair the earlier moment with the current one in rea
       const [section] = sections;
       if (!section) continue;
 
-      const links = section.match(/<a [^>]*class="moment"[^>]*>.*?<\/a>/gs) ?? [];
-      assert.equal(links.length, 2 * entry.connections.length, path);
-      for (const [index, { from, then, now, captions }] of entry.connections.entries()) {
+      const panels = section.split('<div class="moment-pair"').slice(1);
+      assert.equal(panels.length, entry.connections.length, path);
+      for (const [
+        index,
+        { from, then, now, topic, question, answer },
+      ] of entry.connections.entries()) {
+        const panel = panels[index];
         const earlier = `${model.base}events/${from}/#p-${then.paragraph}`;
+        assert.notEqual(entry.id, from, path);
+        assert.deepEqual(
+          [...panel.matchAll(/<a [^>]*href="([^"]+)"/g)].map((m) => m[1]),
+          [earlier],
+          path,
+        );
+        assert.ok(panel.includes(escape(model.entries.get(from)!.title)), path);
+        assert.ok(panel.includes(`<h3>${escape(question)}</h3>`), path);
+        assert.ok(panel.includes(`<p>${escape(answer)}</p>`), path);
+        assert.deepEqual(
+          [...panel.matchAll(/<img src="([^"]+)"[^>]+loading="lazy"/g)].map((m) => m[1]),
+          [`/${then.image}.webp`, `/${now.image}.webp`],
+          path,
+        );
+        if (entry.connections.length > 1) assert.ok(topic && section.includes(escape(topic)), path);
         if (entry.story[now.paragraph - 1].includes(`[[${from}|`)) {
           const paragraph = html.split(`<p id="p-${now.paragraph}">`)[1].split('</p>')[0];
           assert.ok(paragraph.includes(`href="${earlier}"`), path);
-        }
-        const current = `#p-${now.paragraph}`;
-        if (entry.connections.length > 1) assert.ok(section.includes(escape(captions.topic)), path);
-        for (const [link, href, image, caption] of [
-          [links[2 * index], earlier, then.image, captions.then],
-          [links[2 * index + 1], current, now.image, captions.now],
-        ]) {
-          assert.equal(link.match(/href="([^"]+)"/)?.[1], href, path);
-          const img = link.match(/<img [^>]*>/)?.[0];
-          assert.ok(img?.includes(`src="/${image}.webp"`), path);
-          assert.ok(img?.includes('loading="lazy"'), path);
-          assert.ok(link.includes(`<p>${escape(caption)}</p>`), path);
         }
       }
     }

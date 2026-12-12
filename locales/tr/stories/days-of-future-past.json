@@ -49,14 +49,14 @@
   },
   "connections": {
     "last-stand": {
-      "topic": "Değişen gelecek",
-      "then": "Alcatraz’da Jean, Phoenix’i durdurması için Logan’dan kendisini öldürmesini ister.",
-      "now": "Logan değişen zaman çizgisinde 2023’e döndüğünde Jean ve Scott’ı okulda sağ bulur."
+      "topic": "Okul",
+      "question": "Logan, Jean ile Scott’ı görünce neden şaşırıyor?",
+      "answer": "Logan’ın hatırladığı geçmişte Jean, Scott’ı öldürmüş, Logan da Jean’i öldürmek zorunda kalmıştı. Logan’ın uyandığı okulda ikisi de hayatta. Üçü arasında o günleri hatırlayan tek kişi Logan."
     },
     "the-wolverine": {
-      "topic": "Logan’a uyarı",
-      "then": "Xavier ve Magneto havalimanında Logan’ı mutantları hedef alan yeni bir silah konusunda uyarır.",
-      "now": "2023’e gelindiğinde Sentinel robotları hem mutantları hem de onlara yardım edenleri avlar."
+      "topic": "Trask Industries",
+      "question": "Havalimanındaki reklamı fark ettin mi?",
+      "answer": "Magneto ve Xavier, Logan’ın karşısına çıkmadan hemen önce ekranda Trask Industries’in reklamı dönüyordu. İlk Sentinel’leri üreten şirket o reklamdaydı."
     }
   }
 }

@@ -48,9 +48,8 @@
   },
   "connections": {
     "avengers": {
-      "topic": "Alien salvage",
-      "then": "The Chitauri pour through a portal over Manhattan, leaving alien technology scattered across the city.",
-      "now": "Adrian Toomes and his crew turn the wreckage into weapons for sale."
+      "question": "What happened to the wreckage in Manhattan?",
+      "answer": "Toomes bought trucks and hired a crew to clear the Chitauri wreckage. When Damage Control took over, his crew kept a load of debris. It became the raw material for their first alien weapons."
     }
   }
 }

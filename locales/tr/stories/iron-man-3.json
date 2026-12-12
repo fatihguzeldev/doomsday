@@ -42,9 +42,8 @@
   },
   "connections": {
     "avengers": {
-      "topic": "New York",
-      "then": "Tony, nükleer füzeyi Manhattan’ın üzerindeki geçitten geçirir ve son anda geri döner.",
-      "now": "Saldırının ardından panik ataklar geçiren Tony, uyuyamadığı gecelerde yeni zırhlar yapar."
+      "question": "Tony neden panik atak geçiriyor?",
+      "answer": "Bir çocuk Tony’ye solucan deliğinden nasıl çıktığını soruyor. Tony, New York’taki geçitten füzeyle birlikte geçmiş, uzayda zırhının gücü tükenmişti. Düşerken onu Hulk yakalamıştı."
     }
   }
 }

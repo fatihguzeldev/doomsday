@@ -49,13 +49,13 @@
   "connections": {
     "x2": {
       "topic": "Alkali Lake",
-      "then": "Jean disappears under the water at Alkali Lake while saving the X-Men’s jet.",
-      "now": "Scott returns to the lake and finds Jean alive, with Phoenix taking control."
+      "question": "What did the bird beneath the water mean?",
+      "answer": "Jean held back the flood long enough for the jet to escape. After she disappeared, a fiery bird took shape beneath the water. Scott finds her alive there, just as Phoenix takes over."
     },
     "x-men": {
-      "topic": "Rogue’s touch",
-      "then": "Rogue runs away from home after a single kiss puts a boy in a coma.",
-      "now": "A treatment derived from Jimmy’s DNA lets her hold Bobby’s hand safely."
+      "topic": "Rogue",
+      "question": "Why does Bobby look down at their hands?",
+      "answer": "Rogue’s first kiss put a boy in a coma. After the treatment she takes Bobby’s hand without a glove, and nothing happens to him."
     }
   }
 }

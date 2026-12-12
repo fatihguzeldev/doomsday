@@ -64,18 +64,18 @@
   "connections": {
     "first-avenger": {
       "topic": "Red Skull",
-      "then": "Red Skull disappears through a portal the moment he picks up the Tesseract.",
-      "now": "On Vormir, he’s the one who tells Thanos what the Soul Stone costs."
+      "question": "How did Red Skull get to Vormir?",
+      "answer": "When Red Skull touched the Tesseract on Steve’s plane, the stone inside banished him to Vormir. Now he guides others to the Soul Stone but can never claim it himself."
     },
     "ragnarok": {
       "topic": "The Tesseract",
-      "then": "Loki stops to look at the Tesseract in Asgard’s vault.",
-      "now": "Loki hands it over to save Thor, and Thanos takes the Space Stone inside."
+      "question": "How did the Tesseract survive Ragnarök?",
+      "answer": "Loki went into the vault to fetch Surtur’s crown and paused at the Tesseract. We only find out he took it when Thanos threatens Thor aboard the refugee ship."
     },
     "captain-marvel": {
       "topic": "Fury’s pager",
-      "then": "Carol leaves Fury a pager to reach her in an emergency.",
-      "now": "Fury gets a message out to Carol just before he turns to dust."
+      "question": "Who got Fury’s last message?",
+      "answer": "In 1995 Carol upgraded Fury’s pager so he could reach her galaxies away in an emergency. After Fury turns to dust, her star lights up on the screen."
     }
   }
 }

@@ -55,9 +55,8 @@
   "extraAlt": "Steve blocks a blast from Tony’s armor with his shield in Siberia.",
   "connections": {
     "age-of-ultron": {
-      "topic": "Sokovia",
-      "then": "Tony and Thor destroy the city Ultron lifted into the sky over Sokovia.",
-      "now": "Zemo lost his family there and wants the Avengers to destroy each other."
+      "question": "Why does Zemo blame the Avengers?",
+      "answer": "The Avengers destroyed the city in midair to stop Ultron. It took Zemo two days to find the bodies of his father, his wife and his son in the rubble."
     }
   }
 }

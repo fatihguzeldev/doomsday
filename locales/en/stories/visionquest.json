@@ -41,13 +41,13 @@
   "connections": {
     "agatha": {
       "topic": "Tommy",
-      "then": "With Agatha’s help, Billy gives his twin Tommy a new life in another boy’s body.",
-      "now": "Vision meets Thomas, a teenager who remembers growing up as Tommy in Westview."
+      "question": "Why does Thomas remember Westview?",
+      "answer": "With Agatha’s help, Billy found a new home for his twin’s soul in the body of a boy drowning in a pool. That boy was Thomas. His memories of Wanda and Vision belong to Tommy."
     },
     "age-of-ultron": {
       "topic": "Ultron",
-      "then": "In Sokovia, Vision destroys the last drone under Ultron’s control.",
-      "now": "A copy of Ultron lives inside Vision’s mind alongside Tony Stark’s other AI programs."
+      "question": "Didn’t Vision destroy Ultron in Sokovia?",
+      "answer": "Vision destroyed Ultron’s last robot in Sokovia, but he also saved a copy of Ultron’s code. When they speak again, the conversation takes place inside Vision’s mind."
     }
   }
 }

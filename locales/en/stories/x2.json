@@ -56,9 +56,8 @@
   },
   "connections": {
     "first-class": {
-      "topic": "Cerebro",
-      "then": "Hank builds Cerebro so Charles can find other mutants across the world.",
-      "now": "Stryker builds a replica to use that same reach to kill every mutant."
+      "question": "Why does Stryker need Xavier alive?",
+      "answer": "With Cerebro, Charles could reach other mutants anywhere in the world. Stryker’s replica gives him the same reach. By controlling Charles, Stryker can target every mutant at once."
     }
   }
 }

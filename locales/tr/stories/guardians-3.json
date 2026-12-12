@@ -49,13 +49,13 @@
   "connections": {
     "guardians-2": {
       "topic": "Adam Warlock",
-      "then": "Ayesha, Guardians’ı yenmek için bir varlık yaratır ve ona Adam adını verir.",
-      "now": "Adam, Knowhere’da ekibe saldırıp Rocket’ı ağır yaralar."
+      "question": "Ayesha’nın altın kozasında ne vardı?",
+      "answer": "Guardians filosundan kaçmayı başarınca Ayesha, onlarla başa çıkması için altın bir kozanın içinde yeni bir varlık yarattı. Ona Adam adını verdi. Rocket’ı ararken Knowhere’e saldıran da o."
     },
     "endgame": {
       "topic": "Gamora",
-      "then": "2014’ten gelen Gamora, Thanos’a karşı çıkıp tutsak Nebula’yı kurtarır.",
-      "now": "Rocket’ı kurtarmak için gereken kayıtlara ulaşmalarında ekibe yardım eden de bu Gamora’dır."
+      "question": "Gamora, Peter’la geçirdiği yılları neden hatırlamıyor?",
+      "answer": "Peter’ın âşık olduğu Gamora, Vormir’de öldü. Karşısındaki Gamora ise 2014’ten Thanos’la birlikte geldi. O sırada Peter’la henüz tanışmamıştı. Peter’ın anlattığı yılları hiç yaşamadı."
     }
   }
 }

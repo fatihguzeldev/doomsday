@@ -48,9 +48,8 @@
   },
   "connections": {
     "avengers": {
-      "topic": "Chitauri enkazı",
-      "then": "Manhattan’ın üzerindeki geçitten giren Chitauri ordusundan geriye şehre dağılmış teknoloji parçaları kalır.",
-      "now": "Adrian Toomes ve ekibi, enkazdan topladıkları parçaları silaha dönüştürüp satar."
+      "question": "Manhattan’daki enkaz kime kaldı?",
+      "answer": "Toomes, Chitauri enkazını temizlemek için kamyon aldı, işçi tuttu. Damage Control işi devralınca ekibi bir kamyon dolusu enkazı sakladı. Satmaya başladıkları silahları bu parçalardan yaptılar."
     }
   }
 }

@@ -44,9 +44,8 @@
   },
   "connections": {
     "ragnarok": {
-      "topic": "Mjölnir",
-      "then": "Hela catches Mjölnir in one hand and crushes it in Norway.",
-      "now": "The pieces come back together for Jane Foster, giving her Thor’s powers."
+      "question": "Why does Mjölnir choose Jane?",
+      "answer": "Long before Hela shattered Mjölnir, Thor asked the hammer to protect Jane. Without realizing it, he cast an enchantment. When Jane visits New Asgard, the pieces come back together."
     }
   }
 }

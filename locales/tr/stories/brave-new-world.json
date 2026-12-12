@@ -44,13 +44,13 @@
   "connections": {
     "incredible-hulk": {
       "topic": "Samuel Sterns",
-      "then": "Bruce Banner’ın kanı Samuel Sterns’in alnındaki yaraya damlar.",
-      "now": "Yıllar sonra Sterns, Ross’u kalp ilacıyla gizlice gama radyasyonuna maruz bırakır."
+      "question": "Sterns, Sam’in bir sonraki hamlesini nasıl tahmin ediyor?",
+      "answer": "Laboratuvarda Sterns’in alnındaki yaraya Banner’ın kanı damladı. Kandaki gama radyasyonu Sterns’in beynini değiştirdi. Artık olasılıkları hesaplayarak insanların bir sonraki hamlesini öngörebiliyor."
     },
     "eternals": {
       "topic": "Tiamut",
-      "then": "Sersi, Tiamut’u taşa çevirerek Dünya’nın yok olmasını önler.",
-      "now": "Başkan Ross, Tiamut’un bedeninden çıkarılan adamantiumun paylaşımı için uluslararası bir anlaşma önerir."
+      "question": "Tiamut nasıl uluslararası bir krize yol açtı?",
+      "answer": "Hint Okyanusu’ndan yükselen dev el, Sersi’nin taşa çevirdiği Tiamut’a ait. Bedeninde adamantium bulununca ülkeler bu metali kimin çıkaracağı konusunda anlaşmazlığa düştü."
     }
   }
 }

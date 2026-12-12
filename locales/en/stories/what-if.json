@@ -36,9 +36,8 @@
   },
   "connections": {
     "age-of-ultron": {
-      "topic": "Vision’s body",
-      "then": "The Avengers seize the body Ultron built for himself and bring Vision to life.",
-      "now": "In another universe, Ultron gets that body and the Mind Stone with it."
+      "question": "Why does Ultron look like Vision?",
+      "answer": "Ultron designed that body for himself. The Avengers managed to seize it and upload J.A.R.V.I.S., giving us Vision. In this universe, Ultron finishes transferring his mind before they can stop him."
     }
   }
 }

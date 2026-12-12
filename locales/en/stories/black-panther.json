@@ -49,9 +49,8 @@
   },
   "connections": {
     "eyes-of-wakanda": {
-      "topic": "The museum axe",
-      "then": "In 1896, Tafari and Kuda decide to leave a vibranium axe in Ethiopia.",
-      "now": "Over a century later, Killmonger and Klaue steal that very axe from a London museum."
+      "question": "Why did Wakanda leave the axe behind?",
+      "answer": "A Black Panther from the future warned two Wakandan agents that taking the axe home would leave Wakanda isolated. They left it in Ethiopia in 1896. It’s the same axe Killmonger spots in London."
     }
   }
 }

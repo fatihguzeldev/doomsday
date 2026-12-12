@@ -33,9 +33,8 @@
   },
   "connections": {
     "iron-man-3": {
-      "topic": "Trevor Slattery",
-      "then": "Tony, televizyondaki Mandarin’i İngiliz oyuncu Trevor Slattery’nin canlandırdığını öğrenir.",
-      "now": "Hollywood’a dönen Trevor, Wonder Man seçmelerine hazırlanan Simon’la prova yapar."
+      "question": "Trevor neden yeniden Mandarin rolüne giriyor?",
+      "answer": "Killian, kendi yol açtığı patlamaları Mandarin kılığında üstlenmesi için Trevor’a para vermişti. Bu kez Trevor aynı rolü Simon’ı korumak için kendi isteğiyle oynuyor."
     }
   }
 }

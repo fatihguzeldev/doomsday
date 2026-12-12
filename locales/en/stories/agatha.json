@@ -36,9 +36,8 @@
   },
   "connections": {
     "wandavision": {
-      "topic": "Billy",
-      "then": "Wanda loses her twins when she lifts the spell over Westview.",
-      "now": "Billy survives in William Kaplan’s body and sets out to find his brother Tommy."
+      "question": "How can Billy also be William Kaplan?",
+      "answer": "As Wanda’s spell faded over Westview, William died in a car crash outside town. Billy’s soul entered William’s body. That’s why the boy who wakes up in the back seat calls out for Tommy."
     }
   }
 }

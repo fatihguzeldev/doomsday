@@ -57,13 +57,13 @@
   "connections": {
     "endgame": {
       "topic": "Loki’s escape",
-      "then": "During the Avengers’ trip back to 2012, Loki grabs the Tesseract and escapes.",
-      "now": "The escape creates a new timeline, and the TVA arrests Loki in the Gobi Desert."
+      "question": "How did Loki end up in the Gobi Desert?",
+      "answer": "During the Avengers’ trip back to 2012, the Tesseract slid to Loki’s feet. That escape took him straight from the tower lobby to the Gobi Desert, where the TVA arrested him."
     },
     "infinity-war": {
       "topic": "The recording",
-      "then": "Thanos kills Loki aboard the ship carrying the survivors of Asgard.",
-      "now": "A TVA recording shows the Loki who escaped in 2012 how he died on the Sacred Timeline."
+      "question": "How can Loki watch his own death?",
+      "answer": "Thanos killed the Loki who escaped Asgard with Thor. The Loki at the TVA broke away in 2012. He’s watching the years he never lived."
     }
   }
 }

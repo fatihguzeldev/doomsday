@@ -70,18 +70,18 @@
   "connections": {
     "first-avenger": {
       "topic": "The dance",
-      "then": "Over the radio, Steve and Peggy make plans to go dancing on Saturday.",
-      "now": "After returning the stones, Steve stays in the past and finally gets that dance with Peggy."
+      "question": "When was Steve’s date with Peggy?",
+      "answer": "As his plane goes down, Steve asks to postpone their dance. Peggy picks the Stork Club, a week from Saturday at eight. They finally get that dance in their living room."
     },
     "ant-man-wasp": {
       "topic": "Five hours",
-      "then": "Scott is in the Quantum Realm when his entire support team turns to dust.",
-      "now": "Scott returns after five years, but only five hours have passed for him."
+      "question": "Why was Scott trapped for five years?",
+      "answer": "Scott was ready to come back when the Snap took Hope, Hank and Janet. With nobody left to switch the tunnel on, it took a rat in the van five years later to bring him home. For Scott, only five hours had passed."
     },
     "iron-man": {
       "topic": "The arc reactor",
-      "then": "Tony and Yinsen build a miniature arc reactor in a cave to keep Tony alive.",
-      "now": "At Tony’s funeral, that first reactor floats across the lake in a wreath."
+      "question": "Which reactor is in the wreath?",
+      "answer": "Pepper kept the reactor Tony built in the cave and had it engraved with the words “Proof That Tony Stark Has a Heart.” Look closely at the wreath on the lake and you can see the same inscription."
     }
   }
 }

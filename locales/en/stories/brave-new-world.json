@@ -44,13 +44,13 @@
   "connections": {
     "incredible-hulk": {
       "topic": "Samuel Sterns",
-      "then": "Bruce Banner’s blood drips into a cut on Samuel Sterns’ forehead.",
-      "now": "Years later, Sterns secretly doses Ross with gamma radiation through his heart medication."
+      "question": "How does Sterns predict Sam’s next move?",
+      "answer": "In the lab, a drop of Banner’s blood fell into the cut on Sterns’ forehead. The gamma radiation changed his brain. Sterns can now calculate the odds of what someone will do next."
     },
     "eternals": {
       "topic": "Tiamut",
-      "then": "Sersi turns Tiamut to stone before the Celestial can destroy Earth.",
-      "now": "President Ross proposes a treaty to share the adamantium found in Tiamut’s body."
+      "question": "Why are countries fighting over Tiamut?",
+      "answer": "The giant hand in the Indian Ocean belongs to the Celestial that Sersi turned to stone. The discovery of adamantium in his body sets off an international dispute over who can mine it."
     }
   }
 }

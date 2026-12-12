@@ -48,9 +48,8 @@
   },
   "connections": {
     "origins-wolverine": {
-      "topic": "Weapon XI",
-      "then": "Stryker sends Weapon XI, a version of Wade Wilson, after Logan on Three Mile Island.",
-      "now": "Wade uses Cable’s time device to go back and shoot the other Wade."
+      "question": "Who’s the other Wade Wilson?",
+      "answer": "In Logan’s story, Stryker sealed Wade’s mouth and turned him into Weapon XI. Deadpool uses Cable’s time device to step into that very scene and shoot the other Wade."
     }
   }
 }

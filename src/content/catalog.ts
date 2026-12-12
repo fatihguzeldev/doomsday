@@ -16,7 +16,7 @@ type Story = {
   extraAlt?: string;
   closingAlt?: string;
   sourceLabels: string[];
-  connections?: Record<string, { topic: string; then: string; now: string }>;
+  connections?: Record<string, { topic?: string; question: string; answer: string }>;
 };
 
 export type Entry = Omit<Story, 'connections'> &
@@ -72,9 +72,15 @@ function connect(
     throw new Error(`Mismatched connections in ${file}`);
   return pairs.map(([from, moments]) => {
     const earlier = previous.get(from);
-    const captions = copy.connections?.[from];
-    if (!earlier || !captions?.topic.trim() || moments.then.image === moments.now.image)
+    const caption = copy.connections?.[from];
+    if (!earlier || moments.then.image === moments.now.image)
       throw new Error(`Invalid or future connection in ${file}: ${from}`);
+    if (
+      !caption?.question?.trim() ||
+      !caption.answer?.trim() ||
+      (pairs.length > 1 && !caption.topic?.trim())
+    )
+      throw new Error(`Incomplete connection in ${file}: ${from}`);
     for (const side of ['then', 'now'] as const) {
       const { paragraph, image } = moments[side];
       const target = side === 'then' ? earlier : copy;
@@ -86,13 +92,13 @@ function connect(
       if (
         !Number.isInteger(paragraph) ||
         !target.story[paragraph - 1] ||
-        !captions[side]?.trim() ||
         (!isStill && !isGuide) ||
         !statSync(`content/${image}.webp`).size
       )
         throw new Error(`Invalid ${side} moment for ${from} in ${file}`);
     }
-    return { from, ...moments, captions };
+    const { topic, question, answer } = caption;
+    return { from, ...moments, topic, question, answer };
   });
 }
 

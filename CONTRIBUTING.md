@@ -17,6 +17,6 @@ translate `ui.json` and `stories/iron-man.json`. the other stories stay in engli
 
 keep the paragraph breaks and links. in `[[iron-man|the first suit]]`, translate only the words after `|`.
 
-in `connections`, translate the text in `topic`, `then` and `now`. keep the story IDs as they are.
+in `connections`, translate the question and answer together. if there’s a `topic`, keep it short enough for a tab. leave the story IDs as they are.
 
 run `npm run format` and `npm run check` before opening a pull request.

@@ -36,9 +36,8 @@
   },
   "connections": {
     "wandavision": {
-      "topic": "Billy",
-      "then": "Wanda, Westview üzerindeki büyüyü kaldırınca ikizlerini kaybeder.",
-      "now": "William Kaplan’ın bedeninde yaşamaya devam eden Billy, ikizi Tommy’yi aramaya çıkar."
+      "question": "Billy nasıl William Kaplan oldu?",
+      "answer": "Westview’deki büyü çözülürken William, kasabanın dışında bir trafik kazasında öldü. Billy’nin ruhu William’ın bedenine geçti. Arka koltukta gözlerini açan çocuğun Tommy’ye seslenmesinin nedeni bu."
     }
   }
 }

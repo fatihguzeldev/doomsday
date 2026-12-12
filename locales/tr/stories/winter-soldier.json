@@ -48,9 +48,8 @@
   },
   "connections": {
     "first-avenger": {
-      "topic": "Bucky",
-      "then": "Steve, Zola’yı yakalama görevinde Bucky’nin trenden düştüğünü görür.",
-      "now": "Steve, Winter Soldier’ın maskesini çıkarınca Bucky’yi tanır ama Bucky onu hatırlamaz."
+      "question": "Steve maskenin altında kimi tanıyor?",
+      "answer": "Alpler’deki trenden düşerken Bucky, Steve’in uzattığı ele yetişememişti. Yıllar sonra Winter Soldier’ın maskesi düşünce Steve karşısında öldüğünü sandığı arkadaşını buluyor."
     }
   }
 }

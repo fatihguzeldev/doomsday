@@ -36,13 +36,13 @@
   "connections": {
     "avengers": {
       "topic": "Kate’in yayı",
-      "then": "Clint, New York’ta diğer Avengers üyeleriyle birlikte Chitauri ordusuna karşı savaşır.",
-      "now": "Clint’i evinden izleyen Kate Bishop o gün okçuluğa başlamaya karar verir."
+      "question": "Clint’in çatıdan atlayışını kim izliyordu?",
+      "answer": "Kate Bishop, evlerinin yıkılan duvarından Clint’in çatıdan atlayıp halatlı bir okla kendini kurtarışını izledi. Babasının cenazesinde annesinden ok ve yay istedi."
     },
     "endgame": {
       "topic": "Vormir",
-      "then": "Natasha, Clint’in Soul Stone’la eve dönebilmesi için Vormir’de kendini feda eder.",
-      "now": "Yelena, Vormir’de olanları Clint’ten dinleyene kadar ablasının ölümünden onu sorumlu tutar."
+      "question": "Yelena, Vormir hakkında neyi bilmiyordu?",
+      "answer": "Valentina, Yelena’ya ablasının ölümünden Clint’in sorumlu olduğunu söylemişti. Oysa uçurumun başında ikisi de diğerini kurtarmak için atlamaya çalışmıştı. Natasha kendini bıraktığında Clint hâlâ onu tutuyordu."
     }
   }
 }

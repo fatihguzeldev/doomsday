@@ -47,9 +47,8 @@
   },
   "connections": {
     "black-panther": {
-      "topic": "Heart-shaped herb",
-      "then": "Killmonger orders the garden of heart-shaped herbs burned after taking the throne.",
-      "now": "Shuri recreates the herb using plant fibers from Namor’s bracelet."
+      "question": "Why does Shuri have to recreate the herb?",
+      "answer": "Killmonger had the garden burned. Nakia saved one herb and used it to revive T’Challa. Shuri finally recreates it using plant fibers from Namor’s bracelet and T’Challa’s DNA."
     }
   }
 }

@@ -56,9 +56,8 @@
   },
   "connections": {
     "thor": {
-      "topic": "Selvig",
-      "then": "Fury asks Erik Selvig to study the Tesseract as Loki appears in the reflection.",
-      "now": "Loki steps through the portal and takes control of Selvig’s mind with his scepter."
+      "question": "Who appeared beside Selvig in the glass?",
+      "answer": "When Fury showed Selvig the Tesseract, Loki appeared beside the scientist in the glass. At the lab, Loki steps through the portal and takes control of Selvig with his scepter."
     }
   }
 }

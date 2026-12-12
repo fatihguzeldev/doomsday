@@ -44,13 +44,13 @@
   "connections": {
     "guardians-2": {
       "topic": "Peter’ın kardeşi",
-      "then": "Peter, babası Ego’nun yardımcısı Mantis’le tanışır.",
-      "now": "Noel’de Mantis, Peter’a kendi babasının da Ego olduğunu söyler."
+      "question": "Peter, Mantis’in kardeşi olduğunu ne zaman öğrendi?",
+      "answer": "Ego’nun gemisinde Mantis, Peter’ın elini tutup ne hissettiğini söylemişti. Peter onu babasının yardımcısı olarak tanıyordu. Mantis ancak Noel’de ikisinin de babasının Ego olduğunu söylüyor."
     },
     "guardians-1": {
       "topic": "Kevin Bacon",
-      "then": "Peter, Gamora’ya Footloose’u anlatırken Kevin Bacon’dan gerçek bir kahraman gibi söz eder.",
-      "now": "Drax ve Mantis, Gamora’nın ölümüne üzülen Peter’ı neşelendirmek için Kevin Bacon’ı kaçırır."
+      "question": "Neden özellikle Kevin Bacon?",
+      "answer": "Peter, Gamora’ya dans ederek bir kasabayı kurtaran kahramanı anlatırken aslında Footloose’un konusunu özetliyordu. Drax ve Mantis bu hikâyeyi gerçek sanıp başrol oyuncusunun kapısına dayanıyor."
     }
   }
 }

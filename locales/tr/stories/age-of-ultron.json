@@ -48,9 +48,8 @@
   },
   "connections": {
     "avengers": {
-      "topic": "Loki’nin asası",
-      "then": "Loki, asasıyla Clint Barton ve Erik Selvig’in zihinlerini ele geçirir.",
-      "now": "Aynı asadan çıkan Mind Stone artık Vision’ın alnındadır."
+      "question": "Vision’ın alnındaki taş nereden geldi?",
+      "answer": "Loki, Clint’i kontrolü altına almak için asasını kullanmıştı. Asanın mavi kabuğunun içindeki sarı Mind Stone’u Ultron çıkardı ve kendisi için yaptırdığı bedenin alnına yerleştirdi."
     }
   }
 }

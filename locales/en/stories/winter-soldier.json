@@ -51,9 +51,8 @@
   },
   "connections": {
     "first-avenger": {
-      "topic": "Bucky",
-      "then": "Steve watches Bucky fall from a train during the mission to capture Zola.",
-      "now": "When Steve unmasks the Winter Soldier, he recognizes Bucky, but Bucky doesn’t recognize him."
+      "question": "Who does Steve recognize behind the mask?",
+      "answer": "Steve reached for Bucky as he fell from a train in the Alps. Decades later, the Winter Soldier’s mask comes off and Steve recognizes the friend he thought he’d lost."
     }
   }
 }

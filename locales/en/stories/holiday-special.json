@@ -47,13 +47,13 @@
   "connections": {
     "guardians-2": {
       "topic": "Peter’s sister",
-      "then": "Peter meets Mantis, who works for his father, Ego.",
-      "now": "At Christmas, Mantis tells Peter they have the same father."
+      "question": "When did Peter find out Mantis was his sister?",
+      "answer": "On Ego’s ship, Mantis took Peter’s hand and read his feelings. As far as Peter knew, she worked for his father. At Christmas she finally tells him Ego was her father too."
     },
     "guardians-1": {
       "topic": "Kevin Bacon",
-      "then": "Peter tells Gamora about Footloose as if Kevin Bacon were a real hero.",
-      "now": "To cheer Peter up after losing Gamora, Drax and Mantis kidnap his hero, Kevin Bacon."
+      "question": "Why Kevin Bacon of all people?",
+      "answer": "Peter once told Gamora about a hero who saved a town by dancing. He was describing Footloose. Drax and Mantis take the story literally and turn up at the actor’s front door."
     }
   }
 }

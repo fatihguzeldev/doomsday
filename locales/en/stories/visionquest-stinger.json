@@ -25,9 +25,8 @@
   },
   "connections": {
     "multiverse-of-madness": {
-      "topic": "Wundagore",
-      "then": "Wanda brings down the temple on Mount Wundagore and destroys every copy of the Darkhold.",
-      "now": "Moments after the collapse, Doctor Doom lifts the rubble off Wanda."
+      "question": "What happened to Wanda under the rubble?",
+      "answer": "The last thing we saw on Mount Wundagore was a flash of red as the temple collapsed. Now we see the same moment from underneath. Doom lifts the stones and Wanda opens her eyes."
     }
   }
 }

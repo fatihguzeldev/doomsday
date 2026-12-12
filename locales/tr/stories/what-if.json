@@ -36,9 +36,8 @@
   },
   "connections": {
     "age-of-ultron": {
-      "topic": "Vision’ın bedeni",
-      "then": "Avengers ekibi, Ultron’un kendisi için yaptırdığı bedeni ele geçirip Vision’a hayat verir.",
-      "now": "Başka bir evrende Ultron, Mind Stone’u taşıyan o bedene yerleşmeyi başarır."
+      "question": "Ultron neden Vision’a benziyor?",
+      "answer": "Ultron o bedeni kendisi için tasarlamıştı. Avengers bedeni ele geçirip J.A.R.V.I.S.’i yükleyince Vision doğdu. Bu evrende Ultron onlardan önce davranıp kendi zihnini bedene aktarıyor."
     }
   }
 }

@@ -52,9 +52,8 @@
   },
   "connections": {
     "wandavision": {
-      "topic": "Billy and Tommy",
-      "then": "When Wanda lifts the spell over Westview, her sons Billy and Tommy disappear.",
-      "now": "Wanda wants America’s power so she can live with the boys in another universe."
+      "question": "Are these the boys Wanda raised in Westview?",
+      "answer": "Wanda said goodbye to her sons when she lifted the spell on Westview. The Billy and Tommy of Earth-838 have their own mother. The woman chasing them looks exactly like her."
     }
   }
 }

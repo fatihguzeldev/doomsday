@@ -8,9 +8,9 @@
   display: flex;
   align-items: center;
   gap: 10px;
-  font-size: 22px;
+  font-size: 17px;
   font-weight: 720;
-  letter-spacing: -0.035em;
+  letter-spacing: -0.02em;
 }
 #connections h2 svg {
   color: var(--green);
@@ -46,19 +46,13 @@
   transform: scaleX(1);
 }
 .topics button:is([aria-selected='true'], :hover, :focus-visible),
-.moment:is(:hover, :focus-visible) strong {
+.moment:is(:hover, :focus-visible) {
   color: var(--accent);
 }
 .moments {
   display: grid;
   gap: 30px;
   margin-top: 22px;
-}
-.moment-pair {
-  --bridge: 42px;
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: var(--bridge);
 }
 /* Stack panels to reserve the space of the longest translation when switching topics. */
 .js .moment-pair {
@@ -71,69 +65,71 @@
 .js .moment-pair[data-active] {
   transition: opacity 0.26s var(--ease);
 }
-.moment-frame {
+.moment-frames {
+  --bridge: clamp(24px, 5vw, 40px);
   position: relative;
-  display: block;
-  margin-bottom: 15px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--bridge);
+  margin-bottom: clamp(16px, 3vw, 22px);
 }
-.moment img {
-  position: relative;
-  display: block;
+.moment-frames img {
   width: 100%;
   height: auto;
-  aspect-ratio: 16 / 9;
+  aspect-ratio: 2;
   object-fit: cover;
-  object-position: 50% 38%;
   border-radius: 6px;
   background: #17201f;
-  transition: filter 0.3s var(--ease);
 }
-.moment:is(:hover, :focus-visible) img {
-  filter: brightness(1.14);
-}
-.moment:first-child .moment-frame::before,
-.moment:first-child .moment-frame::after {
+.moment-frames::before,
+.moment-frames::after {
   content: '';
   position: absolute;
   top: 50%;
-  left: 100%;
+  left: 50%;
   width: var(--bridge);
   height: 1px;
+  transform: translate(-50%, -50%);
   background: #a6d9bb85;
 }
-.moment:first-child .moment-frame::after {
-  left: calc(100% + var(--bridge) / 2);
-  transform: translate(-50%, -50%) rotate(45deg);
+.moment-frames::after {
   width: 6px;
   height: 6px;
+  transform: translate(-50%, -50%) rotate(45deg);
   background: var(--green);
   box-shadow: 0 0 10px #8cf29e70;
 }
-.moment strong {
-  display: block;
+.moment-pair h3 {
+  font-size: clamp(20px, 3.6vw, 24px);
+  letter-spacing: -0.035em;
+  line-height: 1.26;
   text-wrap: balance;
-  font-size: 16px;
-  font-weight: 720;
-  letter-spacing: -0.02em;
-  line-height: 1.35;
+}
+.moment-pair p {
+  margin-top: 8px;
+  line-height: 1.6;
+  color: #c5ccc8;
+  text-wrap: pretty;
+}
+.moment {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  margin-top: 6px;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--green);
   transition: color 0.2s;
 }
-.moment strong svg {
-  width: 15px;
-  height: 15px;
-  margin: -3px 0 0 2px;
-  color: var(--green);
+.moment svg {
+  width: 19px;
+  height: 19px;
   transition: transform 0.25s var(--ease);
 }
 .moment:is(:hover, :focus-visible) svg {
-  transform: translate(2px, -2px);
-}
-.moment p {
-  margin-top: 6px;
-  font-size: 15px;
-  line-height: 1.55;
-  color: #c5ccc8;
-  text-wrap: pretty;
+  transform: translateX(-3px);
 }
 .prose p:focus {
   outline: none;
@@ -141,52 +137,18 @@
     -10px 0 var(--bg),
     -12px 0 var(--green);
 }
-
 @media (max-width: 600px) {
   #connections {
     margin-top: 34px;
     padding-top: 24px;
   }
-  #connections h2 {
-    font-size: 20px;
-  }
-  .topics button,
-  .moment p {
+  .topics button {
     font-size: 14px;
   }
-  .moment-pair {
-    --bridge: 26px;
-    grid-template-columns: minmax(0, 1fr);
-    align-content: start;
+  .moment-frames img {
+    aspect-ratio: 16 / 9;
   }
-  .moment {
-    display: grid;
-    grid-template-columns: 34% minmax(0, 1fr);
-    gap: 14px;
-  }
-  .moment-frame {
-    display: grid;
-    grid-template-rows: auto 1fr;
-    margin: 0;
-  }
-  .moment img {
-    aspect-ratio: 1.5;
-  }
-  .moment:first-child .moment-frame::before {
-    top: 0;
-    left: 50%;
-    width: 1px;
-    height: calc(100% + var(--bridge));
-  }
-  .moment:first-child .moment-frame::after {
-    grid-row: 2;
-    left: 50%;
-    top: calc(50% + var(--bridge) / 2);
-  }
-  .moment strong {
+  .moment-pair p {
     font-size: 15px;
-  }
-  .moment p {
-    margin-top: 4px;
   }
 }

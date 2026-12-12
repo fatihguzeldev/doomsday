@@ -49,9 +49,8 @@
   },
   "connections": {
     "eyes-of-wakanda": {
-      "topic": "Müzedeki balta",
-      "then": "Tafari ve Kuda, 1896’da buldukları vibranyum baltayı Etiyopya’da bırakmaya karar verir.",
-      "now": "Bir asırdan uzun süre sonra Killmonger ve Klaue aynı baltayı Londra’daki bir müzeden çalar."
+      "question": "Wakanda ajanları baltayı neden geride bıraktı?",
+      "answer": "Gelecekten gelen Black Panther, baltayı geri alırlarsa Wakanda’nın müttefiksiz kalacağını iki ajana gösterdi. Ajanlar 1896’da baltayı Etiyopya’da bıraktı. Killmonger’ın Londra’da bulduğu balta da o."
     }
   }
 }

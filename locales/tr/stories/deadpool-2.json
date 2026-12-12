@@ -48,9 +48,8 @@
   },
   "connections": {
     "origins-wolverine": {
-      "topic": "Weapon XI",
-      "then": "Stryker, Three Mile Island’da Weapon XI adını verdiği Wade Wilson’ı Logan’ın peşine salar.",
-      "now": "Wade, Cable’ın cihazıyla geçmişe gidip Weapon XI’e dönüşen diğer Wade’i vurur."
+      "question": "Karşımızdaki ikinci Wade Wilson kim?",
+      "answer": "Logan’ın hikâyesinde Stryker, Wade’in ağzını kapatıp onu Weapon XI’e dönüştürmüştü. Deadpool, Cable’ın zaman cihazıyla tam o sahneye girip diğer Wade’i vuruyor."
     }
   }
 }

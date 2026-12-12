@@ -39,9 +39,8 @@
   },
   "connections": {
     "avengers": {
-      "topic": "New York",
-      "then": "Tony barely makes it back after flying a nuclear missile through the portal over Manhattan.",
-      "now": "He starts having panic attacks and spends his sleepless nights building more suits."
+      "question": "What sets off Tony’s panic attack?",
+      "answer": "A boy asks Tony how he got out of the wormhole. Over New York, Tony’s suit lost power on the far side of the portal. He fell back through just before it closed and only survived because Hulk caught him."
     }
   }
 }

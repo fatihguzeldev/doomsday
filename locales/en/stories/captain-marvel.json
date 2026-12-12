@@ -48,9 +48,8 @@
   },
   "connections": {
     "first-avenger": {
-      "topic": "The Tesseract",
-      "then": "Searching for Steve, Howard Stark pulls the Tesseract from the ocean.",
-      "now": "Mar-Vell uses it to power the engine that gives Carol her abilities."
+      "question": "What gave Carol her powers?",
+      "answer": "Howard Stark found the Tesseract while searching the ocean for Steve. Decades later, Mar-Vell used it to power her engine. Carol absorbed that energy when she blew up the engine."
     }
   }
 }

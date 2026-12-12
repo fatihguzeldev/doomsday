@@ -56,9 +56,8 @@
   },
   "connections": {
     "first-class": {
-      "topic": "Cerebro",
-      "then": "Hank, Charles’ın dünyadaki diğer mutantları bulabilmesi için Cerebro’yu yapar.",
-      "now": "Stryker, bütün mutantları aynı anda öldürmek için cihazın bir kopyasını yaptırır."
+      "question": "Stryker neden Xavier’ı sağ istiyor?",
+      "answer": "Xavier, Cerebro’yla dünyanın her yerindeki mutantların zihnine ulaşabiliyordu. Stryker cihazın bir kopyasını yapıp Xavier’ı kontrolü altına alarak hepsini aynı anda öldürmeyi planlıyor."
     }
   }
 }

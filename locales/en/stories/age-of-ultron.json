@@ -48,9 +48,8 @@
   },
   "connections": {
     "avengers": {
-      "topic": "Loki’s scepter",
-      "then": "Loki uses his scepter to take control of Clint Barton and Erik Selvig.",
-      "now": "The Mind Stone from that scepter now sits in Vision’s forehead."
+      "question": "Where did Vision’s stone come from?",
+      "answer": "Loki used his scepter to take over Clint’s mind. Inside its blue casing was the yellow Mind Stone that Ultron set into the forehead of the body he meant to occupy."
     }
   }
 }

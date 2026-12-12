@@ -39,13 +39,13 @@
   "connections": {
     "avengers": {
       "topic": "Kate’s bow",
-      "then": "Clint fights the Chitauri alongside the other Avengers in New York.",
-      "now": "Kate Bishop sees him from her apartment and decides to take up archery."
+      "question": "Who saw Clint jump from the roof?",
+      "answer": "Through a hole in the wall of her apartment, Kate Bishop saw Clint leap from a rooftop and swing to safety on a cable arrow. At her father’s funeral, she asked her mother for a bow and arrow."
     },
     "endgame": {
       "topic": "Vormir",
-      "then": "Natasha gives her life on Vormir so Clint can go home with the Soul Stone.",
-      "now": "Yelena holds Clint responsible for her sister’s death until she hears his account of Vormir."
+      "question": "What didn’t Yelena know about Vormir?",
+      "answer": "Valentina blamed Clint for Natasha’s death. On Vormir each of them tried to jump to save the other. When Yelena confronts Clint, he tells her how hard he fought to take her sister’s place."
     }
   }
 }

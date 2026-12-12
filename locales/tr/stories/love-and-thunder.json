@@ -44,9 +44,8 @@
   },
   "connections": {
     "ragnarok": {
-      "topic": "Mjölnir",
-      "then": "Hela, Norveç’te Thor’un fırlattığı Mjölnir’i tek eliyle yakalayıp parçalar.",
-      "now": "Jane Foster’ın çağrısıyla parçalar yeniden birleşir ve Jane, Thor’un güçlerini kazanır."
+      "question": "Mjölnir neden Jane’i seçiyor?",
+      "answer": "Hela çekici parçalamadan yıllar önce Thor, Mjölnir’den Jane’i korumasını istemişti. O sırada farkında olmadan çekice bir büyü yaptı. Jane, New Asgard’a geldiğinde parçalar yeniden birleşti."
     }
   }
 }

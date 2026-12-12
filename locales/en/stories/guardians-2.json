@@ -43,9 +43,8 @@
   },
   "connections": {
     "guardians-1": {
-      "topic": "Yondu’s orders",
-      "then": "The Ravagers take Peter from Earth the night his mother dies.",
-      "now": "Once Yondu learns Ego has killed his other children, he refuses to hand Peter over."
+      "question": "Why did Yondu keep Peter?",
+      "answer": "Ego paid Yondu to collect his children. When Yondu learned Ego had killed the others, he kept Peter aboard. Years before he gave Peter his spacesuit, Yondu had already saved his life."
     }
   }
 }

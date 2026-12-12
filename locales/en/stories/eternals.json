@@ -35,9 +35,8 @@
   },
   "connections": {
     "endgame": {
-      "topic": "Tiamut",
-      "then": "Bruce uses all six stones to bring back the people Thanos erased.",
-      "now": "Their return gives Tiamut the energy to grow faster inside Earth."
+      "question": "Why does Tiamut start to wake up now?",
+      "answer": "Tiamut feeds on the energy of intelligent life. When Thanos wiped out half the population, his birth stalled. Bruce brought billions of people back at once, providing enough energy for the Emergence."
     }
   }
 }

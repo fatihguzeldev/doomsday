@@ -54,8 +54,7 @@ export function navigate(setup: () => void) {
   let pending: AbortController | undefined;
   history.replaceState(active, '');
 
-  async function visit(url: URL, restore?: Visit, link?: HTMLAnchorElement) {
-    const language = link?.hasAttribute('hreflang');
+  async function visit(url: URL, restore?: Visit, language = false) {
     pending?.abort();
     const request = new AbortController();
     pending = request;
@@ -96,7 +95,7 @@ export function navigate(setup: () => void) {
       }
       if (connection) restoreConnection(connection);
       const destination = language ? translatedPosition(translated) : (restore ?? origin ?? {});
-      const smooth = !incoming && !restore && !language && !link?.matches('.moment');
+      const smooth = !incoming && !restore && !language;
       place(url, destination, smooth, origin?.offset);
       if (incoming) setup();
       if (restore?.query !== undefined) {
@@ -131,7 +130,8 @@ export function navigate(setup: () => void) {
       return;
     event.preventDefault();
     const url = new URL(link.href);
-    if (link.hasAttribute('hreflang')) {
+    const language = link.hasAttribute('hreflang');
+    if (language) {
       url.hash = location.hash;
       url.search = location.search;
       rememberLanguage(link.hreflang);
@@ -152,7 +152,7 @@ export function navigate(setup: () => void) {
       void visit(url, { ...current, ...positions.get(current.entry) });
       return;
     }
-    void visit(url, undefined, link);
+    void visit(url, undefined, language);
   });
 
   window.addEventListener('popstate', (event) => {

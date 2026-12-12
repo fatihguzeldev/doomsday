@@ -49,9 +49,8 @@
   },
   "connections": {
     "endgame": {
-      "topic": "Mjölnir",
-      "then": "Steve, Avengers üssündeki savaşta Thanos’a karşı Thor’un çekicini kullanır.",
-      "now": "Fantastic Four’un gemisinde Steve, Mjölnir’i yeniden çağırınca Thor onu tanır."
+      "question": "Thor karşısındakinin Steve olduğunu nasıl anlıyor?",
+      "answer": "Thor, Steve’in Thanos’a karşı savaşırken Mjölnir’i kullandığını görmüştü. Fantastic Four’un gemisinde Steve elini uzatınca çekiç yine ona geliyor. Thor o an Steve’e sarılıyor."
     }
   }
 }

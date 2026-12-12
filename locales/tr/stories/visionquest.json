@@ -44,13 +44,13 @@
   "connections": {
     "agatha": {
       "topic": "Tommy",
-      "then": "Agatha’nın yardımıyla Billy, ikizi Tommy’yi başka bir çocuğun bedeninde hayata döndürür.",
-      "now": "Vision, Westview’de Tommy olarak geçirdiği günleri hatırlayan Thomas’la tanışır."
+      "question": "Thomas, Westview’i nasıl hatırlıyor?",
+      "answer": "Billy, Agatha’nın yardımıyla ikizi Tommy’nin ruhunu havuzda boğulan Thomas’ın bedenine aktardı. Thomas bu yüzden Wanda ve Vision’la büyüdüğü günleri hatırlıyor."
     },
     "age-of-ultron": {
       "topic": "Ultron",
-      "then": "Vision, Sokovia’da Ultron’un son robotunu yok eder.",
-      "now": "Vision’ın zihninde Tony Stark’ın diğer yapay zekâlarıyla birlikte Ultron’un bir kopyası da vardır."
+      "question": "Vision, Ultron’u yok etmemiş miydi?",
+      "answer": "Vision, Sokovia’da Ultron’un son robotunu yok etti ama yazılımının bir kopyasını kendi zihninde sakladı. İkisi bu kez orada karşılaşıyor."
     }
   }
 }
