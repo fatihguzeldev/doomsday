@@ -53,7 +53,7 @@ function search({ ui, base }: Catalog) {
 }
 
 export function page(model: Catalog, route: string, title: string, description: string, content: string) {
-  const { code, ui, base } = model;
+  const { code, ui } = model;
   const headTitle = route ? e(title) + ' | ' + e(ui.title) : e(ui.title);
   return `<!doctype html>
 <html lang="${code}">
@@ -83,7 +83,7 @@ export function page(model: Catalog, route: string, title: string, description: 
         <summary>${e(ui.credits)}</summary>
         <div>${chapterCredits.map(c => `<a href="${e(c.source)}">${e(c.name)} ${icon('external')}</a>`).join('')}</div>
       </details>
-      <a href="${base}" data-top aria-label="${e(ui.home)}">${icon('top')}</a>
+      <a href="#main" data-top aria-label="${e(ui.top)}">${icon('top')}</a>
     </footer>
     ${search(model)}
     <div id="preview" hidden></div>
