@@ -7,7 +7,11 @@
   ],
   "cover": {
     "credit": "Marvel Studios / Disney",
-    "url": "https://movies.disney.com/avengers-doomsday"
+    "url": "https://movies.disney.com/avengers-doomsday",
+    "focal": [
+      50,
+      56
+    ]
   },
   "sources": [
     {

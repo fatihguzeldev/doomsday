@@ -43,9 +43,10 @@ function turnPage({ui,base,entries}: Catalog, id: string) {
 export function storyPage(model: Catalog, entry: Entry) {
   const {ui, base} = model;
   const {id, world, title} = entry;
+  const [x,y] = entry.cover.focal ?? [50,32];
   return page(model, `events/${id}/`, title, entry.summary, `
     <article lang="${entry.lang}">
-      <div class="still">
+      <div class="still${entry.cover.fit ? ' poster' : ''}" style="--focal:${x}% ${y}%">
         <img src="/events/${id}/cover.webp" alt="${e(entry.coverAlt)}" fetchpriority="high">
       </div>
       <div class="column">

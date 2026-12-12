@@ -429,6 +429,7 @@ footer a:hover, footer summary:hover { color: var(--white) }
 .still {
   position: relative;
   height: clamp(375px, 56svh, 740px);
+  padding-top: 44px;
   z-index: -1;
   max-width: 1900px;
   margin-inline: auto;
@@ -440,7 +441,11 @@ footer a:hover, footer summary:hover { color: var(--white) }
   inset: 0;
   background: linear-gradient(#040606a6, transparent 29%), linear-gradient(90deg, var(--bg), transparent 20% 80%, var(--bg));
 }
-.still img { height: 100%; object-fit: cover; object-position: 50% 32% }
+.still img { height: 100%; object-fit: cover; object-position: var(--focal); mask-image: linear-gradient(transparent,black 14%) }
+.still.poster { padding-block: var(--bar) 72px; mask-image: none }
+.still.poster img, .event img.contain { object-fit: contain; mask-image: none }
+.still.poster::after { display: none }
+.still.poster + .column { margin-top: -48px }
 .column { width: min(670px, 100% - var(--pad) * 2); margin: -112px auto 86px }
 .byline { display: flex; gap: 14px; align-items: center; color: var(--white); font-size: 14px; font-weight: 650 }
 .byline > span { color: #beb9ae }
@@ -509,7 +514,7 @@ footer a:hover, footer summary:hover { color: var(--white) }
 .turn .next { font-size: 19px; margin-left: auto; max-width: 74% }
 .turn small { display: block; color: var(--muted); font-size: 14px; font-weight: 550; margin-bottom: 6px }
 @media (max-width: 760px) {
-  .still { height: clamp(290px, 46svh, 420px) }
+  .still { height: clamp(290px, 46svh, 420px); padding-top: 38px }
   .still::after { background: linear-gradient(#0506079e,transparent 60%) }
   .column { margin-top: -100px }
   .column h1 { font-size: clamp(33px, 8vw, 48px) }

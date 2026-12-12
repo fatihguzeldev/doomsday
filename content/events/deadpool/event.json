@@ -6,7 +6,11 @@
   ],
   "cover": {
     "credit": "20th Century Fox",
-    "url": "https://www.20thcenturystudios.com/movies/deadpool"
+    "url": "https://www.20thcenturystudios.com/movies/deadpool",
+    "focal": [
+      56,
+      4
+    ]
   },
   "sources": [
     {

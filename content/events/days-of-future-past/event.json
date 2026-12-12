@@ -7,7 +7,11 @@
   ],
   "cover": {
     "credit": "Alan Markfield / 20th Century Fox",
-    "url": "https://www.inquirer.com/philly/entertainment/20140523__X-Men__Days_of_Future_Past___Trippy_mutant_time-travel.html"
+    "url": "https://www.inquirer.com/philly/entertainment/20140523__X-Men__Days_of_Future_Past___Trippy_mutant_time-travel.html",
+    "focal": [
+      50,
+      59
+    ]
   },
   "sources": [
     {

@@ -32,7 +32,7 @@ export function cover({ui, base, entries}: Catalog) {
 function row(model: Catalog, entry: Entry) {
   return `<li id="event-${entry.id}">
     <a href="${model.base}events/${entry.id}/" class="event" lang="${entry.lang}">
-      <img loading="lazy" decoding="async" src="/events/${entry.id}/cover.webp" alt="">
+      <img class="${entry.cover.fit ?? ''}" loading="lazy" decoding="async" src="/events/${entry.id}/cover.webp" alt="">
       <span><small>${e(entry.period)}</small><strong>${e(entry.title)}</strong></span>
       ${icon('arrow')}
     </a>

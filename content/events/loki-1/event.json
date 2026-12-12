@@ -7,7 +7,11 @@
   ],
   "cover": {
     "credit": "Marvel / Disney+",
-    "url": "https://press.disneyplus.com/disney-plus/loki/images"
+    "url": "https://press.disneyplus.com/disney-plus/loki/images",
+    "focal": [
+      89,
+      26
+    ]
   },
   "sources": [
     {

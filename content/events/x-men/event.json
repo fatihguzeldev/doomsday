@@ -6,7 +6,11 @@
   ],
   "cover": {
     "credit": "20th Century Fox",
-    "url": "https://www.disneyplus.com/explore/articles/countdown-to-avengers-doomsday"
+    "url": "https://www.disneyplus.com/explore/articles/countdown-to-avengers-doomsday",
+    "focal": [
+      48,
+      9
+    ]
   },
   "sources": [
     {

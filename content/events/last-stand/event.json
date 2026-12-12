@@ -6,7 +6,8 @@
   ],
   "cover": {
     "credit": "20th Century Fox",
-    "url": "https://www.20thcenturystudios.com/movies/x-men-the-last-stand"
+    "url": "https://www.20thcenturystudios.com/movies/x-men-the-last-stand",
+    "fit": "contain"
   },
   "sources": [
     {

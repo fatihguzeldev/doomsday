@@ -6,7 +6,8 @@
   ],
   "cover": {
     "credit": "20th Century Fox",
-    "url": "https://family.20thcenturystudios.com/movies/x-men-apocalypse"
+    "url": "https://family.20thcenturystudios.com/movies/x-men-apocalypse",
+    "fit": "contain"
   },
   "sources": [
     {

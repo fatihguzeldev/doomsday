@@ -1,4 +1,5 @@
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
+import { segments } from './text.js';
 import english from '../../content/locales/en.json' with { type: 'json' };
 
 export type UI = typeof english;
@@ -10,7 +11,7 @@ type Credit = { url: string; credit: string };
 type EventMeta = {
   type: keyof UI['types'];
   related: string[];
-  cover: Credit;
+  cover: Credit & { focal?: [number, number]; fit?: 'contain' };
   sources: { label: string; url: string }[];
 };
 type Story = {
@@ -86,11 +87,18 @@ export function catalog(locale: Locale): Catalog {
         for (const key of ['title','period','summary','coverAlt','sceneAlt'] as const) {
           if (!copy[key]?.trim()) throw new Error(`Missing ${dir}${lang}.${key}`);
         }
-        if (!copy.story?.length || copy.story.some(text => !text.trim()) || !locale.ui.types[meta.type]) {
+        if (!copy.story || copy.story.length < 2 || copy.story.some(text => !text.trim()) || !locale.ui.types[meta.type]) {
           throw new Error(`Invalid story: ${dir}${lang}`);
         }
         for (const image of ['cover', 'scene']) {
           if (!statSync(dir + image + '.webp').size) throw new Error(dir + image);
+        }
+        const {focal, fit} = meta.cover;
+        if ((fit && fit !== 'contain') || (focal && (focal.length !== 2 || focal.some(n => !Number.isFinite(n) || n < 0 || n > 100)))) {
+          throw new Error(`Invalid focal point: ${dir}`);
+        }
+        if (readFileSync(dir + 'cover.webp').equals(readFileSync(dir + 'scene.webp'))) {
+          throw new Error(`Duplicate still: ${dir}`);
         }
         for (const source of [meta.cover, scene, ...meta.sources]) {
           if (!('credit' in source ? source.credit : source.label) || new URL(source.url).protocol !== 'https:') {
@@ -105,7 +113,12 @@ export function catalog(locale: Locale): Catalog {
     if (!entries.has(id)) throw new Error(`Event missing from timeline: ${id}`);
   }
   for (const event of entries.values()) {
-    for (const id of event.related) {
+    const links = event.story.flatMap(segments).flatMap(part => part.target ? [part.target] : []);
+    const references = links.filter(id => !id.startsWith('#'));
+    if (!references.length || references.length === links.length) {
+      throw new Error(`Missing inline photo or story reference: ${event.id} (${event.lang})`);
+    }
+    for (const id of [...event.related, ...references]) {
       if (id === event.id || !entries.has(id)) throw new Error(`Invalid link: ${event.id} → ${id}`);
     }
   }
