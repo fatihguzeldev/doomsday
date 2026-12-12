@@ -45,5 +45,22 @@
       "name": "Sam Wilson (Falcon)",
       "text": "Steve Rogers’la birlikte HYDRA’ya karşı savaşan eski Hava Kuvvetleri mensubu. Uçmak için mekanik kanatlar kullanır."
     }
+  },
+  "connections": {
+    "avengers": {
+      "topic": "Loki’nin asası",
+      "then": "Loki, asasıyla Clint Barton ve Erik Selvig’in zihinlerini ele geçirir.",
+      "now": "Aynı asadan çıkan Mind Stone artık Vision’ın alnındadır."
+    },
+    "iron-man-3": {
+      "topic": "Tony’nin korkusu",
+      "then": "New York saldırısından sonra Tony, gecelerini yeni zırhlar yaparak geçirir.",
+      "now": "Tony ve Bruce, yeni bir istilaya karşı bütün gezegeni korumak için Ultron’u geliştirir."
+    },
+    "winter-soldier": {
+      "topic": "İkizler",
+      "then": "İki kardeş, Strucker’ın HYDRA üssünde Loki’nin asasıyla yaptığı deneylerden sağ çıkar.",
+      "now": "Avengers üsse baskın düzenlediğinde ikizlerden Wanda, Tony’nin zihnine girer."
+    }
   }
 }

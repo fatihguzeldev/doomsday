@@ -39,5 +39,12 @@
       "name": "Bruce Banner",
       "text": "Tony’nin New York Savaşı’nda birlikte çalıştığı bilim insanı. Avengers onu Hulk olarak da tanıyor."
     }
+  },
+  "connections": {
+    "avengers": {
+      "topic": "New York",
+      "then": "Tony, nükleer füzeyi Manhattan’ın üzerindeki geçitten geçirir ve son anda geri döner.",
+      "now": "Saldırının ardından panik ataklar geçiren Tony, uyuyamadığı gecelerde yeni zırhlar yapar."
+    }
   }
 }

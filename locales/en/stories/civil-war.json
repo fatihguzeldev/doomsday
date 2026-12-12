@@ -52,5 +52,22 @@
       "text": "A synthetic being powered by the Mind Stone. He sides with Tony on the Sokovia Accords."
     }
   },
-  "extraAlt": "Steve blocks a blast from Tony’s armor with his shield in Siberia."
+  "extraAlt": "Steve blocks a blast from Tony’s armor with his shield in Siberia.",
+  "connections": {
+    "age-of-ultron": {
+      "topic": "Sokovia",
+      "then": "Tony and Thor destroy the city Ultron lifted into the sky over Sokovia.",
+      "now": "Zemo lost his family there and wants the Avengers to destroy each other."
+    },
+    "winter-soldier": {
+      "topic": "HYDRA’s control",
+      "then": "HYDRA wipes Bucky’s memory so often that he no longer recognizes Steve.",
+      "now": "In Berlin, Zemo reads HYDRA’s trigger words to put Bucky back under orders."
+    },
+    "ant-man": {
+      "topic": "Scott’s invitation",
+      "then": "Scott gets past Sam Wilson while stealing a device from the Avengers compound.",
+      "now": "When Steve needs reinforcements in Leipzig, Sam calls the man who beat him."
+    }
+  }
 }

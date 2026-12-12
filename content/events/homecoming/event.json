@@ -1,7 +1,6 @@
 {
   "type": "film",
   "searchYears": [2016],
-  "related": ["avengers", "infinity-war", "far-from-home"],
   "cover": {
     "credit": "Sony Pictures / Marvel Studios",
     "url": "https://www.themoviedb.org/movie/315635-spider-man-homecoming/images/backdrops",
@@ -11,5 +10,27 @@
     {
       "url": "https://www.sonypictures.com/movies/spidermanhomecoming"
     }
-  ]
+  ],
+  "connections": {
+    "avengers": {
+      "then": {
+        "paragraph": 4,
+        "image": "guide/chitauri"
+      },
+      "now": {
+        "paragraph": 2,
+        "image": "guide/adrian-toomes"
+      }
+    },
+    "civil-war": {
+      "then": {
+        "paragraph": 4,
+        "image": "events/civil-war/cover"
+      },
+      "now": {
+        "paragraph": 1,
+        "image": "events/homecoming/cover"
+      }
+    }
+  }
 }

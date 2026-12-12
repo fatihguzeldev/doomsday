@@ -1,6 +1,5 @@
 {
   "type": "film",
-  "related": ["apocalypse", "last-stand"],
   "cover": {
     "credit": "20th Century Fox via TMDB",
     "url": "https://image.tmdb.org/t/p/original/oySIHaIC3p32cxZigAtCSRJ8xtj.jpg",
@@ -10,5 +9,27 @@
     {
       "url": "https://www.20thcenturystudios.com/movies/dark-phoenix"
     }
-  ]
+  ],
+  "connections": {
+    "apocalypse": {
+      "then": {
+        "paragraph": 5,
+        "image": "guide/jean-grey-young"
+      },
+      "now": {
+        "paragraph": 1,
+        "image": "events/dark-phoenix/scene"
+      }
+    },
+    "last-stand": {
+      "then": {
+        "paragraph": 3,
+        "image": "guide/jean-grey"
+      },
+      "now": {
+        "paragraph": 2,
+        "image": "events/dark-phoenix/cover"
+      }
+    }
+  }
 }

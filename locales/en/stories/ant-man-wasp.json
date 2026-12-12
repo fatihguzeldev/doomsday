@@ -36,5 +36,17 @@
       "name": "Scott Lang (Ant-Man)",
       "text": "Scott can change size using Hank Pym’s suit. Breaking the terms of his house arrest could send him back to prison for years."
     }
+  },
+  "connections": {
+    "ant-man": {
+      "topic": "Janet’s return",
+      "then": "Scott finds a way out of the Quantum Realm, where Hank lost Janet.",
+      "now": "With coordinates Janet sends through Scott, Hank finds his wife after thirty years."
+    },
+    "civil-war": {
+      "topic": "House arrest",
+      "then": "Scott answers Sam’s call and joins Steve’s team at Leipzig airport.",
+      "now": "For his part in the fight, Scott ends up under house arrest."
+    }
   }
 }

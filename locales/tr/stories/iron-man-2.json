@@ -45,5 +45,12 @@
       "name": "Nick Fury",
       "text": "S.H.I.E.L.D. direktörü. Tony dünyaya Iron Man olduğunu açıkladığı gece onunla Avengers hakkında konuştu."
     }
+  },
+  "connections": {
+    "iron-man": {
+      "topic": "Ark reaktörü",
+      "then": "Tony ve Yinsen, esir tutuldukları mağarada Tony’yi hayatta tutacak küçük bir reaktör yapar.",
+      "now": "Reaktördeki paladyum Tony’yi yavaş yavaş zehirler."
+    }
   }
 }

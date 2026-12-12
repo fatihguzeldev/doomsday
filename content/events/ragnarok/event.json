@@ -1,7 +1,6 @@
 {
   "type": "film",
   "searchYears": [2017, 2018],
-  "related": ["dark-world", "infinity-war", "endgame"],
   "cover": {
     "credit": "Marvel Studios / Disney via TMDB",
     "url": "https://image.tmdb.org/t/p/original/jY0bDIfFAXzL7hiieqLtr2ec1Gs.jpg",
@@ -14,5 +13,37 @@
     {
       "url": "https://d23.com/lokis-mcu-origins-explained/"
     }
-  ]
+  ],
+  "connections": {
+    "age-of-ultron": {
+      "then": {
+        "paragraph": 5,
+        "image": "guide/bruce-banner-ruffalo"
+      },
+      "now": {
+        "paragraph": 3,
+        "image": "events/ragnarok/scene"
+      }
+    },
+    "thor": {
+      "then": {
+        "paragraph": 4,
+        "image": "guide/mjolnir"
+      },
+      "now": {
+        "paragraph": 2,
+        "image": "events/ragnarok/cover"
+      }
+    },
+    "doctor-strange": {
+      "then": {
+        "paragraph": 5,
+        "image": "events/doctor-strange/cover"
+      },
+      "now": {
+        "paragraph": 1,
+        "image": "guide/odin"
+      }
+    }
+  }
 }

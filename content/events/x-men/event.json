@@ -1,6 +1,5 @@
 {
   "type": "film",
-  "related": ["first-class", "x2"],
   "cover": {
     "credit": "20th Century Fox",
     "url": "https://www.disneyplus.com/explore/articles/countdown-to-avengers-doomsday",
@@ -10,5 +9,27 @@
     {
       "url": "https://www.disneyplus.com/explore/articles/countdown-to-avengers-doomsday"
     }
-  ]
+  ],
+  "connections": {
+    "origins-wolverine": {
+      "then": {
+        "paragraph": 4,
+        "image": "guide/stryker-young"
+      },
+      "now": {
+        "paragraph": 4,
+        "image": "guide/logan"
+      }
+    },
+    "first-class": {
+      "then": {
+        "paragraph": 5,
+        "image": "events/first-class/scene"
+      },
+      "now": {
+        "paragraph": 4,
+        "image": "events/x-men/scene"
+      }
+    }
+  }
 }

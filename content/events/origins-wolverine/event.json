@@ -1,6 +1,5 @@
 {
   "type": "film",
-  "related": ["x2", "deadpool-2"],
   "cover": {
     "credit": "20th Century Fox",
     "url": "https://www.themoviedb.org/movie/2080-x-men-origins-wolverine/images/backdrops",

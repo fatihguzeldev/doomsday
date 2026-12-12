@@ -40,5 +40,17 @@
       "name": "Jean Grey",
       "text": "A doctor at Xavier’s school who can read minds and move objects with her thoughts."
     }
+  },
+  "connections": {
+    "origins-wolverine": {
+      "topic": "Logan’s memories",
+      "then": "Stryker shoots Logan with adamantium bullets and wipes out his memories.",
+      "now": "After saving Rogue, Logan heads back to Canada to piece together his past."
+    },
+    "first-class": {
+      "topic": "Chess",
+      "then": "Charles and Erik part ways after their confrontation in Cuba.",
+      "now": "Decades later, Charles visits Erik in prison to play chess."
+    }
   }
 }

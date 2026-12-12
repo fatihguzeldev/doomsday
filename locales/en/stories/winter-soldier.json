@@ -48,5 +48,17 @@
       "name": "S.H.I.E.L.D.",
       "text": "The intelligence agency charged with protecting Earth from extraordinary threats. Nick Fury assembled the Avengers here."
     }
+  },
+  "connections": {
+    "first-avenger": {
+      "topic": "Bucky",
+      "then": "Steve watches Bucky fall from a train during the mission to capture Zola.",
+      "now": "When Steve unmasks the Winter Soldier, he recognizes Bucky, but Bucky doesn’t recognize him."
+    },
+    "agent-carter": {
+      "topic": "S.H.I.E.L.D.",
+      "then": "Howard Stark invites Peggy to help lead S.H.I.E.L.D. after the war.",
+      "now": "Zola reveals that HYDRA has spent decades growing inside the very agency they built."
+    }
   }
 }

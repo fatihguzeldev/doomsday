@@ -1,7 +1,6 @@
 {
   "type": "film",
   "searchYears": [2015],
-  "related": ["civil-war", "ant-man-wasp", "endgame"],
   "cover": {
     "credit": "Marvel Studios / Disney",
     "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
@@ -13,5 +12,17 @@
     {
       "url": "https://d23.com/everything-you-need-to-know-before-seeing-marvel-studios-avengers-endgame/"
     }
-  ]
+  ],
+  "connections": {
+    "age-of-ultron": {
+      "then": {
+        "paragraph": 5,
+        "image": "guide/sam-wilson"
+      },
+      "now": {
+        "paragraph": 3,
+        "image": "events/ant-man/scene"
+      }
+    }
+  }
 }

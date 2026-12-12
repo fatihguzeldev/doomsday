@@ -44,5 +44,12 @@
       "name": "Erik Selvig",
       "text": "An astrophysicist who works with Jane. He helped build the portal Loki opened in New York."
     }
+  },
+  "connections": {
+    "avengers": {
+      "topic": "Loki’s sentence",
+      "then": "Thor takes Loki back to Asgard to answer for the attack on New York.",
+      "now": "After Frigga dies, Thor breaks Loki out of his cell to help him leave Asgard."
+    }
   }
 }

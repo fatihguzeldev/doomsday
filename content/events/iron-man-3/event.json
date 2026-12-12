@@ -1,6 +1,5 @@
 {
   "type": "film",
-  "related": ["avengers", "age-of-ultron", "shang-chi"],
   "cover": {
     "credit": "Marvel Studios / Disney",
     "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
@@ -13,5 +12,17 @@
     {
       "url": "https://d23.com/exploring-shang-chis-ties-to-the-larger-mcu/"
     }
-  ]
+  ],
+  "connections": {
+    "avengers": {
+      "then": {
+        "paragraph": 5,
+        "image": "guide/avengers-missile"
+      },
+      "now": {
+        "paragraph": 1,
+        "image": "events/iron-man-3/cover"
+      }
+    }
+  }
 }

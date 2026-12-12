@@ -1,6 +1,5 @@
 {
   "type": "film",
-  "related": ["iron-man-2", "avengers", "endgame"],
   "cover": {
     "credit": "Marvel Studios / Disney",
     "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
@@ -13,5 +12,17 @@
     {
       "url": "https://d23.com/exploring-shang-chis-ties-to-the-larger-mcu/"
     }
-  ]
+  ],
+  "connections": {
+    "captain-marvel": {
+      "then": {
+        "paragraph": 5,
+        "image": "events/captain-marvel/scene"
+      },
+      "now": {
+        "paragraph": 5,
+        "image": "guide/nick-fury-patch"
+      }
+    }
+  }
 }

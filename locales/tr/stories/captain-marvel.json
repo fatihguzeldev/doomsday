@@ -45,5 +45,17 @@
       "name": "Goose",
       "text": "Kediye benzeyen bir Flerken. Fury’nin sol gözündeki yaranın sebebi Goose’un tırmığı."
     }
+  },
+  "connections": {
+    "first-avenger": {
+      "topic": "Tesseract",
+      "then": "Howard Stark, Steve’i ararken okyanusun dibinde Tesseract’ı bulur.",
+      "now": "Mar-Vell’in Tesseract’la çalışan motoru patlayınca Carol güçlerini kazanır."
+    },
+    "agent-carter": {
+      "topic": "S.H.I.E.L.D.",
+      "then": "Howard Stark, Peggy Carter’a yeni kurulan S.H.I.E.L.D.’ı birlikte yönetmeyi teklif eder.",
+      "now": "Yaklaşık elli yıl sonra Nick Fury, aynı kurumda çalışırken Carol’la tanışır."
+    }
   }
 }

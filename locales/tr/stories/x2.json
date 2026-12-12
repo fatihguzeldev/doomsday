@@ -53,5 +53,17 @@
       "name": "Charles Xavier",
       "text": "Professor X olarak da bilinen telepat. Okulunda genç mutantlara güçlerini kontrol etmeyi öğretir."
     }
+  },
+  "connections": {
+    "first-class": {
+      "topic": "Cerebro",
+      "then": "Hank, Charles’ın dünyadaki diğer mutantları bulabilmesi için Cerebro’yu yapar.",
+      "now": "Stryker, bütün mutantları aynı anda öldürmek için cihazın bir kopyasını yaptırır."
+    },
+    "origins-wolverine": {
+      "topic": "Weapon X",
+      "then": "Stryker’ın ekibi Weapon X deneyinde Logan’ın kemiklerini adamantiumla kaplar.",
+      "now": "Stryker, Xavier’ı bu deneyin yapıldığı Alkali Lake’teki tesise götürür."
+    }
   }
 }

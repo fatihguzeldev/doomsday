@@ -1,7 +1,6 @@
 {
   "type": "film",
   "searchYears": [2017],
-  "related": ["ragnarok", "infinity-war", "endgame"],
   "cover": {
     "credit": "Marvel Studios / Disney via TMDB",
     "url": "https://image.tmdb.org/t/p/original/6tZsUwxPAtKjfhudoNuFR2Gzk2u.jpg",
@@ -11,5 +10,17 @@
     {
       "url": "https://d23.com/doctor-stranges-maddening-journey-through-the-mcu/"
     }
-  ]
+  ],
+  "connections": {
+    "dark-world": {
+      "then": {
+        "paragraph": 4,
+        "image": "guide/loki"
+      },
+      "now": {
+        "paragraph": 5,
+        "image": "guide/stephen-strange"
+      }
+    }
+  }
 }

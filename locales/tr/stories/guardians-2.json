@@ -37,5 +37,12 @@
       "name": "Yondu Udonta",
       "text": "Peter’ı büyüten Ravagers kaptanı. Bir ıslıkla okunun yönünü değiştirebiliyor."
     }
+  },
+  "connections": {
+    "guardians-1": {
+      "topic": "Yondu’nun görevi",
+      "then": "Ravagers, annesinin öldüğü gece Peter’ı Dünya’dan kaçırır.",
+      "now": "Peter’ı Ego’ya götürmekle görevli Yondu, Ego’nun diğer çocuklarını öldürdüğünü öğrenince Peter’ı yanında tutar."
+    }
   }
 }

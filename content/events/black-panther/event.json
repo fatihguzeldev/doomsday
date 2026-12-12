@@ -1,7 +1,6 @@
 {
   "type": "film",
   "searchYears": [2016],
-  "related": ["eyes-of-wakanda", "infinity-war", "wakanda-forever"],
   "cover": {
     "credit": "Marvel Studios / Disney via TMDB",
     "url": "https://image.tmdb.org/t/p/original/leMWEmYFEC1tLvPAg9tDWomy6QE.jpg",
@@ -14,5 +13,27 @@
     {
       "url": "https://d23.com/5-things-you-need-to-know-about-black-panther-wakanda-forever/"
     }
-  ]
+  ],
+  "connections": {
+    "eyes-of-wakanda": {
+      "then": {
+        "paragraph": 4,
+        "image": "guide/wakanda-axe"
+      },
+      "now": {
+        "paragraph": 3,
+        "image": "guide/museum-axe"
+      }
+    },
+    "civil-war": {
+      "then": {
+        "paragraph": 2,
+        "image": "guide/tchaka"
+      },
+      "now": {
+        "paragraph": 2,
+        "image": "events/black-panther/scene"
+      }
+    }
+  }
 }

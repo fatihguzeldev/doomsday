@@ -33,5 +33,12 @@
       "name": "Samuel Sterns",
       "text": "Bruce’un internette “Mr. Blue” adıyla yazıştığı hücre biyoloğu."
     }
+  },
+  "connections": {
+    "iron-man-2": {
+      "topic": "Danışmanlık",
+      "then": "Fury, Natasha’nın raporunu okuduktan sonra Tony’ye Avengers için danışmanlık teklif eder.",
+      "now": "Tony, General Ross’u bir barda bulup ona kurdukları ekipten bahseder."
+    }
   }
 }

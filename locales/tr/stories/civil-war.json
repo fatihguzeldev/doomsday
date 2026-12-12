@@ -52,5 +52,22 @@
       "text": "Mind Stone’dan güç alan yapay varlık. Sokovia Accords konusunda Tony’nin yanında yer alıyor."
     }
   },
-  "extraAlt": "Steve, Sibirya’daki tesiste Tony’nin saldırısını kalkanıyla durduruyor."
+  "extraAlt": "Steve, Sibirya’daki tesiste Tony’nin saldırısını kalkanıyla durduruyor.",
+  "connections": {
+    "age-of-ultron": {
+      "topic": "Sokovia",
+      "then": "Tony ve Thor, Ultron’un Sokovia’da göğe kaldırdığı şehri havada parçalar.",
+      "now": "Ailesini orada kaybeden Zemo, Avengers üyelerini birbirine düşürmek ister."
+    },
+    "winter-soldier": {
+      "topic": "HYDRA’nın emirleri",
+      "then": "HYDRA, Bucky’nin hafızasını o kadar çok siler ki Bucky artık Steve’i tanımaz.",
+      "now": "Zemo, Berlin’de HYDRA’nın belirlediği kelimeleri okuyarak Bucky’yi yeniden kontrol altına alır."
+    },
+    "ant-man": {
+      "topic": "Scott’ın daveti",
+      "then": "Scott, Avengers tesisinden bir cihaz çalarken karşısına çıkan Sam Wilson’ı alt eder.",
+      "now": "Steve’in Leipzig’de desteğe ihtiyacı olunca Sam, kendisini alt eden Scott’ı arar."
+    }
+  }
 }

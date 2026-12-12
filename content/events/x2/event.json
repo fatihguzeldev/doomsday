@@ -1,6 +1,5 @@
 {
   "type": "film",
-  "related": ["origins-wolverine", "last-stand"],
   "cover": {
     "credit": "20th Century Fox via TMDB",
     "url": "https://image.tmdb.org/t/p/original/2bd2YczRP9BynjIaPqSdnC3xE79.jpg",
@@ -10,5 +9,27 @@
     {
       "url": "https://www.disneyplus.com/explore/articles/countdown-to-avengers-doomsday"
     }
-  ]
+  ],
+  "connections": {
+    "first-class": {
+      "then": {
+        "paragraph": 3,
+        "image": "guide/cerebro-1962"
+      },
+      "now": {
+        "paragraph": 3,
+        "image": "guide/cerebro"
+      }
+    },
+    "origins-wolverine": {
+      "then": {
+        "paragraph": 3,
+        "image": "events/origins-wolverine/scene"
+      },
+      "now": {
+        "paragraph": 2,
+        "image": "guide/william-stryker"
+      }
+    }
+  }
 }

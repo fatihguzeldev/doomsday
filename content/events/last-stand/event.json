@@ -1,6 +1,5 @@
 {
   "type": "film",
-  "related": ["the-wolverine", "days-of-future-past"],
   "cover": {
     "credit": "20th Century Fox",
     "url": "https://www.themoviedb.org/movie/36668-x-men-the-last-stand/images/backdrops",
@@ -10,5 +9,27 @@
     {
       "url": "https://www.20thcenturystudios.com/movies/x-men-the-last-stand"
     }
-  ]
+  ],
+  "connections": {
+    "x2": {
+      "then": {
+        "paragraph": 5,
+        "image": "guide/jean-grey"
+      },
+      "now": {
+        "paragraph": 3,
+        "image": "guide/cyclops"
+      }
+    },
+    "x-men": {
+      "then": {
+        "paragraph": 1,
+        "image": "guide/rogue"
+      },
+      "now": {
+        "paragraph": 5,
+        "image": "guide/leech"
+      }
+    }
+  }
 }

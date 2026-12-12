@@ -44,5 +44,12 @@
       "name": "Nick Fury",
       "text": "The director of S.H.I.E.L.D. began planning a team of people with extraordinary abilities after meeting Carol Danvers."
     }
+  },
+  "connections": {
+    "captain-marvel": {
+      "topic": "Avengers Initiative",
+      "then": "Carol’s call sign, Avenger, gives Fury a name for his proposed team.",
+      "now": "The night Tony reveals he’s Iron Man, Fury visits him to discuss the Avengers Initiative."
+    }
   }
 }

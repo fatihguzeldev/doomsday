@@ -1,7 +1,6 @@
 {
   "type": "film",
   "searchYears": [1945],
-  "related": ["agent-carter", "winter-soldier", "endgame"],
   "cover": {
     "credit": "Marvel Studios / Disney",
     "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
@@ -14,5 +13,17 @@
     {
       "url": "https://d23.com/the-falcon-and-the-winter-soldiers-mcu-origins-explained/"
     }
-  ]
+  ],
+  "connections": {
+    "eyes-of-wakanda": {
+      "then": {
+        "paragraph": 2,
+        "image": "guide/vibranium"
+      },
+      "now": {
+        "paragraph": 5,
+        "image": "events/first-avenger/cover"
+      }
+    }
+  }
 }

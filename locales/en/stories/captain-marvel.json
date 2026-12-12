@@ -45,5 +45,17 @@
       "name": "Goose",
       "text": "A catlike alien called a Flerken. A scratch from Goose costs Fury the use of his left eye."
     }
+  },
+  "connections": {
+    "first-avenger": {
+      "topic": "The Tesseract",
+      "then": "Searching for Steve, Howard Stark pulls the Tesseract from the ocean.",
+      "now": "Mar-Vell uses it to power the engine that gives Carol her abilities."
+    },
+    "agent-carter": {
+      "topic": "S.H.I.E.L.D.",
+      "then": "Howard Stark asks Peggy Carter to run the new S.H.I.E.L.D. agency with him.",
+      "now": "Nearly fifty years later, Nick Fury meets Carol while working for that same agency."
+    }
   }
 }

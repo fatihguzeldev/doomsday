@@ -33,5 +33,12 @@
       "name": "Samuel Sterns",
       "text": "The cellular biologist who has been corresponding with Bruce online under the name Mr. Blue."
     }
+  },
+  "connections": {
+    "iron-man-2": {
+      "topic": "The consultant",
+      "then": "After reading Natasha’s assessment, Fury offers Tony a job advising the Avengers.",
+      "now": "Tony finds General Ross in a bar and brings up the team they’re assembling."
+    }
   }
 }

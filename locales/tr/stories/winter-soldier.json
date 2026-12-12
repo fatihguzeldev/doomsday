@@ -45,5 +45,17 @@
       "name": "S.H.I.E.L.D.",
       "text": "Dünya’yı olağanüstü tehditlere karşı korumakla görevli istihbarat teşkilatı. Nick Fury, Avengers’ı burada bir araya getirdi."
     }
+  },
+  "connections": {
+    "first-avenger": {
+      "topic": "Bucky",
+      "then": "Steve, Zola’yı yakalama görevinde Bucky’nin trenden düştüğünü görür.",
+      "now": "Steve, Winter Soldier’ın maskesini çıkarınca Bucky’yi tanır ama Bucky onu hatırlamaz."
+    },
+    "agent-carter": {
+      "topic": "S.H.I.E.L.D.",
+      "then": "Howard Stark savaştan sonra Peggy’ye S.H.I.E.L.D.’ı birlikte yönetmeyi teklif eder.",
+      "now": "Zola, HYDRA’nın onlarca yıldır ikisinin kurduğu teşkilatın içinde örgütlendiğini açıklar."
+    }
   }
 }

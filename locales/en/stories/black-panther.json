@@ -46,5 +46,17 @@
       "name": "Bucky Barnes",
       "text": "T’Challa offered Bucky sanctuary after learning he had been framed for the bombing in Vienna."
     }
+  },
+  "connections": {
+    "eyes-of-wakanda": {
+      "topic": "The museum axe",
+      "then": "In 1896, Tafari and Kuda decide to leave a vibranium axe in Ethiopia.",
+      "now": "Over a century later, Killmonger and Klaue steal that very axe from a London museum."
+    },
+    "civil-war": {
+      "topic": "The throne",
+      "then": "King T’Chaka dies in the bombing at the signing of the Sokovia Accords in Vienna.",
+      "now": "His son T’Challa returns to Wakanda and faces M’Baku for the throne."
+    }
   }
 }

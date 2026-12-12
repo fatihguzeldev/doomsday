@@ -1,7 +1,6 @@
 {
   "type": "film",
   "searchYears": [2016],
-  "related": ["age-of-ultron", "black-widow", "black-panther"],
   "cover": {
     "credit": "Marvel Studios / Disney via TMDB",
     "url": "https://image.tmdb.org/t/p/original/cJGXeC2nPWBC2dZdA1i3MI5aRZC.jpg",
@@ -14,5 +13,37 @@
     {
       "url": "https://d23.com/the-falcon-and-the-winter-soldiers-mcu-origins-explained/"
     }
-  ]
+  ],
+  "connections": {
+    "age-of-ultron": {
+      "then": {
+        "paragraph": 4,
+        "image": "events/age-of-ultron/cover"
+      },
+      "now": {
+        "paragraph": 5,
+        "image": "guide/helmut-zemo"
+      }
+    },
+    "winter-soldier": {
+      "then": {
+        "paragraph": 3,
+        "image": "events/winter-soldier/cover"
+      },
+      "now": {
+        "paragraph": 3,
+        "image": "guide/bucky-barnes-winter"
+      }
+    },
+    "ant-man": {
+      "then": {
+        "paragraph": 3,
+        "image": "events/ant-man/scene"
+      },
+      "now": {
+        "paragraph": 4,
+        "image": "events/civil-war/cover"
+      }
+    }
+  }
 }

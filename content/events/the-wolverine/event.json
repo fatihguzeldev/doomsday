@@ -1,6 +1,5 @@
 {
   "type": "film",
-  "related": ["last-stand", "days-of-future-past"],
   "cover": {
     "credit": "20th Century Fox",
     "url": "https://www.themoviedb.org/movie/76170-the-wolverine/images/backdrops",
@@ -13,5 +12,17 @@
     {
       "url": "https://www.cinemablend.com/new/What-Going-End-Credits-Wolverine-38743.html"
     }
-  ]
+  ],
+  "connections": {
+    "last-stand": {
+      "then": {
+        "paragraph": 4,
+        "image": "guide/jean-grey"
+      },
+      "now": {
+        "paragraph": 2,
+        "image": "events/the-wolverine/scene"
+      }
+    }
+  }
 }

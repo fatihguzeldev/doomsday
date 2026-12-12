@@ -53,5 +53,17 @@
       "name": "Charles Xavier",
       "text": "A telepath who goes by Professor X. His school teaches young mutants to control their abilities."
     }
+  },
+  "connections": {
+    "first-class": {
+      "topic": "Cerebro",
+      "then": "Hank builds Cerebro so Charles can find other mutants across the world.",
+      "now": "Stryker builds a replica to use that same reach to kill every mutant."
+    },
+    "origins-wolverine": {
+      "topic": "Weapon X",
+      "then": "Stryker’s team bonds adamantium to Logan’s skeleton during the Weapon X experiment.",
+      "now": "The same officer takes Xavier to Alkali Lake, where Logan underwent the procedure."
+    }
   }
 }

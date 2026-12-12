@@ -40,5 +40,12 @@
       "name": "Yondu Udonta",
       "text": "The Ravager captain who raised Peter. He steers his arrow by whistling."
     }
+  },
+  "connections": {
+    "guardians-1": {
+      "topic": "Yondu’s orders",
+      "then": "The Ravagers take Peter from Earth the night his mother dies.",
+      "now": "Once Yondu learns Ego has killed his other children, he refuses to hand Peter over."
+    }
   }
 }

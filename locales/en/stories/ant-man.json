@@ -37,5 +37,12 @@
       "name": "Quantum Realm",
       "text": "A dimension where space and time work differently, accessible by shrinking to a subatomic scale."
     }
+  },
+  "connections": {
+    "age-of-ultron": {
+      "topic": "Falcon",
+      "then": "Steve and Natasha start training a new Avengers team that includes Sam Wilson.",
+      "now": "Sam is on guard when Scott breaks into the Avengers compound to steal a device."
+    }
   }
 }

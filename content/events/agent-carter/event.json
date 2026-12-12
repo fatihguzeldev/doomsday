@@ -1,6 +1,5 @@
 {
   "type": "short",
-  "related": ["first-avenger", "captain-marvel", "endgame"],
   "cover": {
     "credit": "Marvel Studios / Disney via TMDB",
     "url": "https://image.tmdb.org/t/p/original/gpeWMh3rzbTn9auEZO6TLIzaMVl.jpg",
@@ -13,5 +12,17 @@
     {
       "url": "https://www.thewrap.com/russo-brothers-agent-carter-edwin-jarvis-avengers-endgame-james-darcy/"
     }
-  ]
+  ],
+  "connections": {
+    "first-avenger": {
+      "then": {
+        "paragraph": 4,
+        "image": "events/first-avenger/scene"
+      },
+      "now": {
+        "paragraph": 2,
+        "image": "events/agent-carter/cover"
+      }
+    }
+  }
 }

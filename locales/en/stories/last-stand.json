@@ -45,5 +45,17 @@
       "name": "Logan",
       "text": "Also known as Wolverine. He heals rapidly and has claws coated in adamantium."
     }
+  },
+  "connections": {
+    "x2": {
+      "topic": "Alkali Lake",
+      "then": "Jean disappears under the water at Alkali Lake while saving the X-Men’s jet.",
+      "now": "Scott returns to the lake and finds Jean alive, with Phoenix taking control."
+    },
+    "x-men": {
+      "topic": "Rogue’s touch",
+      "then": "Rogue runs away from home after a single kiss puts a boy in a coma.",
+      "now": "A treatment derived from Jimmy’s DNA lets her hold Bobby’s hand safely."
+    }
   }
 }

@@ -27,5 +27,12 @@
       "name": "S.H.I.E.L.D.",
       "text": "Savaş sonrasında kurulan uluslararası istihbarat teşkilatı. Kurucuları arasında Peggy Carter, Howard Stark ve Chester Phillips var."
     }
+  },
+  "connections": {
+    "first-avenger": {
+      "topic": "Saha görevi",
+      "then": "Peggy, Bucky ve silah arkadaşlarını kurtarmak isteyen Steve’in düşman hattını geçmesine yardım eder.",
+      "now": "Savaştan sonra masa başına çekilen Peggy, bir ekibin yapacağı işi tek başına üstlenir."
+    }
   }
 }

@@ -1,6 +1,5 @@
 {
   "type": "film",
-  "related": ["winter-soldier", "civil-war", "wandavision"],
   "cover": {
     "credit": "Marvel Studios / Disney via TMDB",
     "url": "https://image.tmdb.org/t/p/original/xnqust9Li4oxfhXD5kcPi3UC8i4.jpg",
@@ -13,5 +12,37 @@
     {
       "url": "https://d23.com/what-to-know-before-you-watch-hawkeye/"
     }
-  ]
+  ],
+  "connections": {
+    "avengers": {
+      "then": {
+        "paragraph": 1,
+        "image": "events/avengers/scene"
+      },
+      "now": {
+        "paragraph": 3,
+        "image": "events/age-of-ultron/scene"
+      }
+    },
+    "iron-man-3": {
+      "then": {
+        "paragraph": 1,
+        "image": "events/iron-man-3/cover"
+      },
+      "now": {
+        "paragraph": 2,
+        "image": "guide/ultron"
+      }
+    },
+    "winter-soldier": {
+      "then": {
+        "paragraph": 5,
+        "image": "guide/hydra"
+      },
+      "now": {
+        "paragraph": 1,
+        "image": "guide/wanda-maximoff"
+      }
+    }
+  }
 }

@@ -36,5 +36,12 @@
       "name": "Bruce Banner",
       "text": "The scientist who worked alongside Tony during the Battle of New York. His fellow Avengers also know him as the Hulk."
     }
+  },
+  "connections": {
+    "avengers": {
+      "topic": "New York",
+      "then": "Tony barely makes it back after flying a nuclear missile through the portal over Manhattan.",
+      "now": "He starts having panic attacks and spends his sleepless nights building more suits."
+    }
   }
 }

@@ -63,5 +63,12 @@
       "text": "The director of S.H.I.E.L.D. His agents recreate a 1940s hospital room to ease Steve into the present."
     }
   },
-  "extraAlt": "Peggy at the radio in the command room."
+  "extraAlt": "Peggy at the radio in the command room.",
+  "connections": {
+    "eyes-of-wakanda": {
+      "topic": "Vibranium",
+      "then": "Wakanda sends agents across the world to recover vibranium that leaves its borders.",
+      "now": "Howard Stark makes Steve’s shield from the same metal."
+    }
+  }
 }

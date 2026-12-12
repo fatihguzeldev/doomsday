@@ -1,6 +1,5 @@
 {
   "type": "film",
-  "related": ["first-class", "apocalypse", "dark-phoenix"],
   "cover": {
     "credit": "Alan Markfield / 20th Century Fox",
     "url": "https://www.themoviedb.org/movie/127585-x-men-days-of-future-past/images/backdrops",
@@ -13,5 +12,37 @@
     {
       "url": "https://www.denofgeek.com/movies/simon-kinberg-interview-writing-x-men-days-of-future-past/"
     }
-  ]
+  ],
+  "connections": {
+    "last-stand": {
+      "then": {
+        "paragraph": 4,
+        "image": "guide/jean-grey"
+      },
+      "now": {
+        "paragraph": 5,
+        "image": "events/days-of-future-past/scene"
+      }
+    },
+    "the-wolverine": {
+      "then": {
+        "paragraph": 5,
+        "image": "events/the-wolverine/cover"
+      },
+      "now": {
+        "paragraph": 1,
+        "image": "guide/sentinel"
+      }
+    },
+    "first-class": {
+      "then": {
+        "paragraph": 5,
+        "image": "events/first-class/scene"
+      },
+      "now": {
+        "paragraph": 3,
+        "image": "events/days-of-future-past/cover"
+      }
+    }
+  }
 }

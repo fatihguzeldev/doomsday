@@ -1,7 +1,6 @@
 {
   "type": "film",
   "searchYears": [2010],
-  "related": ["avengers", "civil-war", "brave-new-world"],
   "cover": {
     "credit": "Marvel Studios / Universal Pictures",
     "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
@@ -14,5 +13,17 @@
     {
       "url": "https://www.youtube.com/watch?v=FtRWaMHrP1I"
     }
-  ]
+  ],
+  "connections": {
+    "iron-man-2": {
+      "then": {
+        "paragraph": 5,
+        "image": "guide/nick-fury-patch"
+      },
+      "now": {
+        "paragraph": 5,
+        "image": "guide/ross-2008"
+      }
+    }
+  }
 }

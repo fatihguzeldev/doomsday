@@ -60,5 +60,12 @@
       "text": "Steve’in yeni döneme alışması için 1940’lardan bir hastane odası hazırlatan S.H.I.E.L.D. direktörü."
     }
   },
-  "extraAlt": "Peggy, karargâhta telsizin başında."
+  "extraAlt": "Peggy, karargâhta telsizin başında.",
+  "connections": {
+    "eyes-of-wakanda": {
+      "topic": "Vibranyum",
+      "then": "Wakanda, ülke dışına çıkan vibranyumu geri almak için dünyanın dört bir yanına ajan gönderir.",
+      "now": "Howard Stark, Steve’in kalkanını bu metalden yapar."
+    }
+  }
 }

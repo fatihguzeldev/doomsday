@@ -41,5 +41,12 @@
       "name": "Dreykov",
       "text": "Red Room’un yöneticisi. Natasha, S.H.I.E.L.D.’a katılmak için Budapeşte’de ona bir suikast düzenledi."
     }
+  },
+  "connections": {
+    "civil-war": {
+      "topic": "Kaçış",
+      "then": "Natasha, Leipzig Havalimanı’nda Steve ve Bucky’nin kaçmasına izin verir.",
+      "now": "Onlara yardım ettiği için aranan Natasha, Norveç’te saklanır."
+    }
   }
 }

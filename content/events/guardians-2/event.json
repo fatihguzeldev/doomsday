@@ -1,7 +1,6 @@
 {
   "type": "film",
   "searchYears": [2014],
-  "related": ["guardians-1", "infinity-war", "guardians-3"],
   "cover": {
     "credit": "Marvel Studios / Disney via TMDB",
     "url": "https://image.tmdb.org/t/p/original/8sbCa7ziMXY9YhfNZ2xvlBAjyR.jpg",
@@ -14,5 +13,17 @@
     {
       "url": "https://d23.com/what-we-know-about-star-lords-father-in-guardians-of-the-galaxy-vol-2/"
     }
-  ]
+  ],
+  "connections": {
+    "guardians-1": {
+      "then": {
+        "paragraph": 1,
+        "image": "guide/peter-quill"
+      },
+      "now": {
+        "paragraph": 5,
+        "image": "guide/yondu"
+      }
+    }
+  }
 }

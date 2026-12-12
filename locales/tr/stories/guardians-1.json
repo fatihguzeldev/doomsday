@@ -45,5 +45,17 @@
       "name": "Thanos",
       "text": "Loki’ye New York’a saldırması için Chitauri ordusunu veren Titan. Şimdi Ronan’la çalışıyor."
     }
+  },
+  "connections": {
+    "dark-world": {
+      "topic": "Collector",
+      "then": "Asgardlılar iki Infinity Stone’u ayrı tutmak için Aether’ı Collector’a emanet eder.",
+      "now": "Knowhere’da Peter’ın getirdiği küreyi açan Collector, içinden bir başka Infinity Stone çıkarır."
+    },
+    "captain-marvel": {
+      "topic": "Ronan",
+      "then": "Carol, 1995’te Ronan’ın filosunun Dünya’yı bombalamasını engeller.",
+      "now": "Yıllar sonra Ronan, Power Stone’u kullanarak başka bir gezegene, Xandar’a saldırır."
+    }
   }
 }

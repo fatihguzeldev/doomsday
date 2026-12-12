@@ -1,6 +1,5 @@
 {
   "type": "film",
-  "related": ["iron-man", "incredible-hulk", "thor"],
   "cover": {
     "credit": "Marvel Studios / Disney",
     "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
@@ -13,5 +12,17 @@
     {
       "url": "https://d23.com/lokis-mcu-origins-explained/"
     }
-  ]
+  ],
+  "connections": {
+    "iron-man": {
+      "then": {
+        "paragraph": 2,
+        "image": "events/iron-man/scene"
+      },
+      "now": {
+        "paragraph": 1,
+        "image": "events/iron-man-2/cover"
+      }
+    }
+  }
 }

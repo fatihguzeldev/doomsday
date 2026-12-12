@@ -1,7 +1,6 @@
 {
   "type": "film",
   "searchYears": [2014],
-  "related": ["first-avenger", "age-of-ultron", "civil-war"],
   "cover": {
     "credit": "Marvel Studios / Disney",
     "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
@@ -14,5 +13,27 @@
     {
       "url": "https://d23.com/road-avengers-infinity-war-told-end-credits/"
     }
-  ]
+  ],
+  "connections": {
+    "first-avenger": {
+      "then": {
+        "paragraph": 5,
+        "image": "guide/bucky-barnes"
+      },
+      "now": {
+        "paragraph": 3,
+        "image": "guide/bucky-barnes-winter"
+      }
+    },
+    "agent-carter": {
+      "then": {
+        "paragraph": 3,
+        "image": "guide/shield"
+      },
+      "now": {
+        "paragraph": 2,
+        "image": "guide/hydra"
+      }
+    }
+  }
 }
