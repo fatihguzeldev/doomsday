@@ -1,13 +1,12 @@
 {
   "title": "Shang-Chi and the Legend of the Ten Rings",
   "period": "After the Blip · San Francisco and Ta Lo",
-  "summary": "Shang-Chi lives in San Francisco under another name. Then a stranger on the bus demands the pendant his mother left him.",
+  "summary": "Shang-Chi works as a valet in San Francisco until his father’s men steal his mother’s pendant. He sets out to warn his sister.",
   "story": [
-    "A San Francisco bus hurtles downhill. A man with a blade reaches for the green pendant around [[@shang-chi|Shaun]]’s neck. Katy watches the friend she parks cars with fight his way through a bus full of passengers. She gets behind the wheel. By the time the bus stops, he has lost the necklace his mother left him.",
-    "Shaun is Shang-Chi. The men who took the necklace work for his father, [[@xu-wenwu|Xu Wenwu]], whose organization [[iron-man|once abducted Tony Stark]]. Shang-Chi and Katy go to Macau for his sister, Xialing, whom he left behind as a child. She has built a fight club of her own. She stopped expecting her brother to show up a long time ago.",
-    "At home, Wenwu tells his children that someone behind a gate in Ta Lo is speaking in their mother’s voice. He means to break it open and rescue Ying Li. The thing behind the gate knows how to use the voices people miss most. With help from [[iron-man-3|Trevor, the fake Mandarin]], and his companion Morris, Shang-Chi and Xialing reach Ta Lo ahead of their father.",
-    "By the lake, Shang-Chi fights Wenwu and pulls the rings away from him one by one. He uses movements his mother taught him alongside those he learned from his father. When the creature gets out and catches Wenwu, he gives his son the rings he has left. Ta Lo’s dragon rises out of the water. Katy’s arrow leaves the creature open for Shang-Chi to finish the fight.",
-    "Back in San Francisco, the pair are telling their friends what happened when Wong steps through a portal. Bruce Banner and Carol Danvers can’t work out where the rings are sending their signal. Back at her father’s compound, Xialing is having the walls repainted. The Ten Rings answer to her now."
+    "Men attack [[@shang-chi|Shang-Chi]] on a San Francisco bus and steal the pendant his mother left him. He and his friend [[@katy|Katy]] travel to Macau to warn his sister [[@xialing|Xialing]], who has a matching pendant.",
+    "Their father, [[@xu-wenwu|Xu Wenwu]], ordered the attack. Wenwu leads the [[@ten-rings|Ten Rings]], the organization that [[iron-man|kidnapped Tony Stark]]. He uses both pendants to find the village of Ta Lo. He’s heard the voice of his late wife Ying Li and believes she’s trapped behind a gate there.",
+    "[[iron-man-3|Trevor Slattery, the actor who played the Mandarin]], and his companion Morris guide the siblings to Ta Lo. Wenwu breaks the gate and releases the creature that imitated his wife. Before he dies, he passes his ten rings to Shang-Chi, who kills the creature with help from Katy and the village’s guardian dragon.",
+    "[[@wong|Wong]], Bruce Banner and [[@carol-danvers|Carol Danvers]] discover the rings are sending a signal to an unknown destination. Xialing takes over the Ten Rings organization."
   ],
   "coverAlt": "Shang-Chi and Wenwu fight for control of the Ten Rings in Ta Lo.",
   "sceneAlt": "Shang-Chi braces himself to fight on a bus in San Francisco.",
@@ -18,11 +17,31 @@
   "notes": {
     "shang-chi": {
       "name": "Shang-Chi",
-      "text": "He has been working as Shaun in San Francisco. The bus ride is the first time Katy sees what he was trained to do."
+      "text": "His father trained him as an assassin from childhood. He took the name Shaun after leaving home."
+    },
+    "katy": {
+      "name": "Katy Chen",
+      "text": "Shang-Chi’s friend since high school and fellow valet. Until the attack she only knew him as Shaun."
+    },
+    "xialing": {
+      "name": "Xu Xialing",
+      "text": "Barred from training by her father, she taught herself to fight. She runs an underground fight club in Macau."
     },
     "xu-wenwu": {
       "name": "Xu Wenwu",
-      "text": "The leader of the Ten Rings has lived for centuries through their power. Since losing Ying Li, he and his children have grown estranged."
+      "text": "Ten rings worn on his arms give Wenwu extraordinary strength and a long life. He named his organization after them."
+    },
+    "wong": {
+      "name": "Wong",
+      "text": "A sorcerer and former librarian at Kamar-Taj. He brings in other specialists to help identify the rings."
+    },
+    "ten-rings": {
+      "name": "Ten Rings",
+      "text": "The organization Wenwu founded centuries ago. Its Afghanistan branch kidnapped Tony."
+    },
+    "carol-danvers": {
+      "name": "Carol Danvers / Captain Marvel",
+      "text": "An Avenger familiar with Kree technology. She has never seen anything like the Ten Rings in her travels through space."
     }
   }
 }

@@ -1,13 +1,12 @@
 {
   "title": "Spider-Man: Far From Home",
   "period": "Blip’ten sekiz ay sonra",
-  "summary": "Peter, okul gezisinde birkaç gün boyunca Spider-Man’i unutmak ister. Venedik’te sudan yükselen bir şey buna izin vermez.",
+  "summary": "Peter Avrupa gezisinde MJ’le vakit geçirmek ister. Venedik’teki saldırı onu Mysterio’yla tanıştırır.",
   "story": [
-    "Venedik’te kanallar taşarken [[@peter-parker|Peter]] okul arkadaşlarıyla sokaktadır. [[endgame|Tony öldüğünden]] beri herkes bir sonraki Iron Man olup olmayacağını sorar. Peter’ın aklında birkaç günlüğüne MJ’le vakit geçirmek vardır. Suyun üzerinde yeşil ışıklar belirince başını kanala çevirir.",
-    "Nick Fury olduğunu sandığı adam Peter’ı [[@mysterio|Quentin Beck]]’le tanıştırır. Kendini başka bir Dünya’dan gelen bir savaşçı olarak tanıtan Beck, Elemental’ların peşinde olduğunu söyler. Peter, Prag’da bir masanın başında ona içini açar. Sonra Tony’nin bıraktığı E.D.I.T.H. gözlüklerini çıkarıp Beck’e verir. Birinin o gözlüklerle ne yapacağını biliyor gibi görünmesi Peter’a iyi gelir.",
-    "Peter gidince bardaki müşteriler kadeh kaldırır. Hepsi Beck için çalışır. Aralarında Tony’nin eski çalışanları da vardır. Dronlar ve projektörlerle hem saldırıları hem de saldırılara yetişen kahramanı yaratırlar. Gözlükler şimdi Beck’e Stark uydularının kontrolünü verir. MJ, saldırılardan birinde düşen küçük bir projektörü bulup Peter’a gösterir.",
-    "Londra’da Peter bir yanılsamanın arasına girip dronları birer birer bozar. Gördüklerine güvenemediği için hareketi hissedene kadar bekler. Beck vurulur. Peter gözlükleri alıp MJ’in yanına döner.",
-    "New York’ta bir sokak ekranında J. Jonah Jameson’ın yüzü belirir. Beck’in ölümünden sonra yayımlanan kurgu, saldırıları Peter’ın üstüne yıkar. Jameson, Spider-Man’in gerçek adını okurken Peter’la MJ başlarını ekrana kaldırır. Fury’nin yüzü ise başka yerde çözülür. Dünya’daki adam Talos, Hill olarak dolaşan da eşi Soren’dir. Gerçek Fury bir Skrull gemisinin içindedir."
+    "[[endgame|Tony’nin ölümünden sonra]] herkes [[@peter-parker|Peter]]’ın yeni Iron Man olup olmayacağını merak eder. Peter ise Avrupa’daki okul gezisinde [[@mj|MJ]]’e ondan hoşlandığını söylemeyi planlar.",
+    "Venedik’teki saldırıdan sonra [[@nick-fury-patch|Nick Fury]], Peter’ı [[@mysterio|Quentin Beck]]’le tanıştırır. Mysterio adıyla tanınan Beck, başka bir evrenden geldiğini ve Elemental’larla savaştığını söyler. Peter ona güvenip Tony’den kalan E.D.I.T.H. gözlüğünü verir. Böylece Beck, Stark’ın uydu ağına ve dronlarına erişir.",
+    "MJ bir projektör bulunca Peter saldırıların sahte olduğunu anlar. Beck ve Stark’ın eski çalışanları, Mysterio’yu kahraman gibi göstermek için dronlarla yanılsamalar yaratmıştır. Peter, [[@happy-hogan|Happy Hogan]]’ın yardımıyla Londra’ya ulaşır. Çatışmada kendi dronlarından biri Beck’i ölümcül şekilde yaralar. Peter gözlüğü geri alıp saldırıyı durdurur.",
+    "J. Jonah Jameson, Beck’in saldırılardan Spider-Man’i sorumlu tuttuğu montajlı videoyu yayımlar ve Peter’ın kimliğini açıklar. Gezi boyunca Fury ve [[@maria-hill|Maria Hill]]’in yerine [[@talos|Talos]] ve eşi Soren geçmiştir. Gerçek Fury bir Skrull gemisindedir."
   ],
   "coverAlt": "Quentin Beck ve Peter Parker, Prag’daki bir barda karşılıklı oturuyor.",
   "sceneAlt": "Mysterio’nun cam küre biçimindeki kaskının etrafını yeşil duman sarıyor.",
@@ -18,11 +17,31 @@
   "notes": {
     "peter-parker": {
       "name": "Peter Parker",
-      "text": "Queens’te okula giden Peter, Tony Stark onu Avengers saflarına çağırdığından beri iki ayrı hayatı bir arada yürütür."
+      "text": "Queens’te liseye gidiyor. Tony Stark ona ilk gelişmiş Spider-Man kostümünü vermişti."
+    },
+    "mj": {
+      "name": "Michelle Jones · MJ",
+      "text": "Peter’ın sınıf arkadaşı. Gezi boyunca Peter’ın ortadan kaybolduğu anlarla Spider-Man’in ortaya çıktığı anlar arasındaki bağlantıyı fark ediyor."
     },
     "mysterio": {
-      "name": "Quentin Beck",
-      "text": "Venedik’te saldırı başladığında ortaya çıkar. Fury’ye, bu yaratıklarla daha önce kendi dünyasında karşılaştığını söyler."
+      "name": "Quentin Beck · Mysterio",
+      "text": "Venedik’te sudan çıkan yaratıkla savaşan adam. Fury’ye kendi dünyasının benzer saldırılarla yok olduğunu söylüyor."
+    },
+    "talos": {
+      "name": "Talos",
+      "text": "Fury’nin 1995’te tanıştığı Skrull lideri. Skrull’lar başka insanların görünüşünü ve sesini taklit edebiliyor."
+    },
+    "happy-hogan": {
+      "name": "Happy Hogan",
+      "text": "Tony Stark’ın eski koruması ve yakın arkadaşı. Peter’ı Hollanda’dan alıp Londra’ya götürürken ona yeni bir kostüm yapması için Stark’ın ekipmanlarını veriyor."
+    },
+    "maria-hill": {
+      "name": "Maria Hill",
+      "text": "Nick Fury’nin S.H.I.E.L.D.’daki yardımcısıydı. Kurum dağıldıktan sonra da birlikte çalışmaya devam ettiler."
+    },
+    "nick-fury-patch": {
+      "name": "Nick Fury",
+      "text": "Avengers’ı bir araya getiren eski S.H.I.E.L.D. direktörü. Peter, Avrupa tatili boyunca onun aramalarını yanıtsız bırakıyor."
     }
   }
 }

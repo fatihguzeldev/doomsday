@@ -1,13 +1,13 @@
 {
   "title": "The Falcon and the Winter Soldier",
   "period": "Blip sonrası · 2024",
-  "summary": "Steve’in kalkanı bir müzeye teslim edilir. Çok geçmeden onu televizyonda başka bir adam taşır.",
+  "summary": "Sam Wilson, Steve’in kalkanını müzeye verir. ABD hükümeti kalkanı yeni Captain America olarak seçtiği John Walker’a teslim eder.",
   "story": [
-    "[[@sam-wilson|Sam Wilson]], [[endgame|Steve’in kendisine bıraktığı]] kalkanı Smithsonian’a teslim eder. Kalkanı orada bırakırsa Steve’in hikâyesinin bir parçası olarak kalacağını düşünür. Televizyonda Amerikan yönetiminin yeni Captain America’yı takdim edişini izler. Kürsüye çıkan [[@john-walker|John Walker]]’ın kolunda aynı kalkan vardır.",
-    "Blip sırasında başka ülkelere yerleşen insanlar, kaybolanlar geri gelince evlerinden çıkarılır. Flag Smashers buna karşı ayaklanır. İçlerinden bazıları süper asker serumu kullanır. Sam ile Bucky serumun kaynağını ararken Baltimore’daki bir evin kapısını çalar.",
-    "Kapıyı açan [[@isaiah-bradley|Isaiah Bradley]], Bucky’yi Kore Savaşı’ndan tanır. Sam, ordunun Isaiah’a da süper asker serumu verdiğini ve ardından onu otuz yıl hapiste tutup üzerinde deney yaptığını öğrenir. Isaiah konuşmayı orada keser. Sam ile Bucky, serumun izini sürmek için [[civil-war|Zemo]]’nun yardımıyla Madripoor’a gider. Sharon Carter, aradıkları kişiye orada ulaşmalarını sağlar.",
-    "Walker gizlice serum alır. Ortağı Lemar öldürülünce bir Flag Smasher’ı meydanda yere düşürüp kalkanla öldürür. Etrafındaki insanlar telefonlarını kaldırır. Sam ile Bucky kalkanı geri almak için Walker’la dövüşür. Sam kalkanı eline aldığında üzerindeki kanı siler. Eski uçuş takımının hasarlı kanatlarını Joaquin Torres’e bırakır.",
-    "Sam kalkanı geri aldıktan sonra Isaiah’ya döner. Bu kez Isaiah, arkadaşlarını esir kampından kurtardığı için hapse atıldığını anlatır. Sam yeni kostümüyle insanları evlerinden eden kararları herkesin önünde eleştirir. Sonra Isaiah’yı Smithsonian’a götürür. Orada kendi hikâyesini gören Isaiah, Sam’e sarılır. Başka bir odada Valentina, Walker’a U.S. Agent adını verir. Affedildiğini öğrenen Sharon ise bir telefon açar. Madripoor’da Power Broker olarak kurduğu iş için artık hükümetin kapıları açıktır."
+    "[[@sam-wilson|Sam Wilson]], [[endgame|Steve’in kendisine bıraktığı]] kalkanı Smithsonian’a bağışlar. ABD hükümeti kalkanı yeni Captain America olarak seçtiği [[@john-walker|John Walker]]’a verir.",
+    "Blip sırasında başka ülkelere yerleşen insanlar zorla başka yerlere gönderilmek üzeredir. [[@karli-morgenthau|Karli Morgenthau]]’nun liderliğindeki Flag Smashers bu karara karşı çıkar. Sam ve [[winter-soldier|Bucky]], grubun kullandığı süper asker serumunun kaynağını araştırır.",
+    "Bucky, Sam’i süper asker [[@isaiah-bradley|Isaiah Bradley]]’yle tanıştırır. ABD ordusu, esir arkadaşlarını kurtaran Isaiah’yı otuz yıl hapiste tutup üzerinde deney yapmıştır. Sam ve Bucky, [[civil-war|Zemo]] ile [[@sharon-carter|Sharon Carter]] sayesinde Madripoor’da serumu üreten bilim insanını bulur.",
+    "Walker da serumu alır. Karli, Walker’ın ortağı Lemar’ı öldürünce Walker grubun başka bir üyesini kalkanla öldürür. Sam ve Bucky kalkanı geri alır. Sam hasarlı kanatlarını [[@joaquin-torres|Joaquin Torres]]’e bırakır.",
+    "Sam, Captain America olarak ilk görevinde Karli’nin rehinelerini kurtarır. Sharon, Sam’e silah doğrultan Karli’yi öldürür. Sam yetkililerden planı değiştirmelerini ister ve müzede Isaiah’ya bir bölüm ayrılmasını sağlar. [[@valentina-allegra-de-fontaine|Valentina]], Walker’a U.S. Agent adını verir. Serumun üretimini finanse eden Power Broker’ın Sharon olduğu ortaya çıkar. Başkanlık affıyla görevine dönen Sharon artık devlet sırlarına da erişebilir."
   ],
   "coverAlt": "Sam Wilson ve Bucky Barnes, The Falcon and the Winter Soldier’dan bir karede.",
   "sceneAlt": "Mor maskesini takan Zemo, alevlerin arkasında duruyor.",
@@ -18,15 +18,31 @@
   "notes": {
     "sam-wilson": {
       "name": "Sam Wilson",
-      "text": "Eski bir hava kuvvetleri kurtarma personeli. Steve’den kalan kalkanın kendisinden ne isteyeceğini tartar."
+      "text": "Falcon adıyla Steve Rogers’ın yanında savaşan eski bir hava kuvvetleri mensubu. Kurtarma görevlerinde mekanik kanatlar kullanıyor."
     },
     "john-walker": {
       "name": "John Walker",
-      "text": "Amerikan yönetimi, çok kez madalya almış bu askeri Captain America olarak görevlendirir."
+      "text": "Afganistan’da görev yapan ve üç kez Medal of Honor alan asker. Hükümet onu Steve’in halefi olarak seçti."
+    },
+    "karli-morgenthau": {
+      "name": "Karli Morgenthau",
+      "text": "Yerinden edilenler için yiyecek ve ilaç topluyor. Blip sırasında açılan sınırların yeniden kapanmasına karşı çıkıyor."
     },
     "isaiah-bradley": {
       "name": "Isaiah Bradley",
-      "text": "Bucky’yi eski bir görevden hatırlayan Isaiah, kendi süper asker geçmişini yıllardır ailesiyle sessizce taşır."
+      "text": "Kore Savaşı’nda gizli görevlerde yer alan ve o dönemde Winter Soldier’la karşılaşan Amerikalı asker."
+    },
+    "sharon-carter": {
+      "name": "Sharon Carter",
+      "text": "Peggy Carter’ın yeğeninin kızı ve eski CIA ajanı. Steve’le Bucky’ye yardım ettikten sonra ABD’den kaçtı."
+    },
+    "joaquin-torres": {
+      "name": "Joaquin Torres",
+      "text": "Sam’e hava görevlerinde destek veren ve Flag Smashers’ın izini süren hava kuvvetleri subayı."
+    },
+    "valentina-allegra-de-fontaine": {
+      "name": "Valentina Allegra de Fontaine",
+      "text": "Walker, Captain America unvanını kaybedince ona yeni bir iş teklif eden kontes."
     }
   }
 }

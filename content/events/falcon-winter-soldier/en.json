@@ -1,13 +1,13 @@
 {
   "title": "The Falcon and the Winter Soldier",
   "period": "After the Blip · 2024",
-  "summary": "Steve’s shield goes into a museum. Soon another man is carrying it on television.",
+  "summary": "Sam Wilson donates Steve’s shield to a museum. The US government hands it to a new Captain America.",
   "story": [
-    "[[@sam-wilson|Sam Wilson]] gives [[endgame|the shield Steve left him]] to the Smithsonian, where it can stay a part of Steve’s history. Then he watches the U.S. government introduce a new Captain America on television. [[@john-walker|John Walker]] walks out with the same shield on his arm.",
-    "People who moved across borders during the Blip are being cleared out of their homes to make room for those who have returned. The Flag Smashers rise up against the expulsions. Some of them have taken super-soldier serum. Looking for its source, Sam and Bucky knock on a door in Baltimore.",
-    "[[@isaiah-bradley|Isaiah Bradley]] opens it. He knows Bucky from the Korean War. Sam learns the Army gave Isaiah the serum, then imprisoned him and ran tests on him for thirty years. Isaiah stops there. Sam and Bucky follow the trail to Madripoor with [[civil-war|Zemo]], and Sharon Carter helps them find the man they’re looking for.",
-    "Walker takes the serum in secret. When his partner Lemar is killed, he brings the shield down on a Flag Smasher in a public square. People around him raise their phones. Sam and Bucky fight him to get it back. When Sam picks the shield up again, he wipes the blood off himself. He tells Joaquin Torres to keep the battered wings from his old gear.",
-    "After getting the shield back, Sam returns to Isaiah. This time Isaiah tells him what put him in prison. He’d saved friends from a POW camp. In a new suit, Sam challenges the officials making people leave their homes. Then he takes Isaiah to the Smithsonian, where Isaiah sees a place for his story and pulls Sam into a hug. Elsewhere, Valentina gives Walker the name U.S. Agent. Sharon makes a call after receiving a pardon. She has a way back into government as Madripoor’s Power Broker."
+    "[[@sam-wilson|Sam Wilson]] donates [[endgame|the shield Steve gave him]] to the Smithsonian. The US government hands it to [[@john-walker|John Walker]], its new Captain America.",
+    "People who settled abroad during the Blip face forced relocation. [[@karli-morgenthau|Karli Morgenthau]] leads the Flag Smashers against the resettlement program. Sam and [[winter-soldier|Bucky]] investigate the group’s supply of super soldier serum.",
+    "Bucky introduces Sam to [[@isaiah-bradley|Isaiah Bradley]], a super soldier. After he rescued fellow soldiers from captivity, the US military jailed him for thirty years and experimented on him. With help from [[civil-war|Zemo]] and [[@sharon-carter|Sharon Carter]], Sam and Bucky find the scientist making the serum in Madripoor.",
+    "Walker takes the serum. When Karli kills his partner Lemar, Walker uses the shield to kill another member of her group. Sam and Bucky take it back. Sam leaves his damaged wings with [[@joaquin-torres|Joaquin Torres]].",
+    "In his first mission as Captain America, Sam saves Karli’s hostages. Sharon shoots Karli when she aims at Sam. Sam publicly challenges the resettlement plan and gets Isaiah an exhibit at the Smithsonian. [[@valentina-allegra-de-fontaine|Valentina]] recruits Walker as U.S. Agent. Sharon, the Power Broker who funded the serum, accepts a pardon that restores her access to government secrets."
   ],
   "coverAlt": "Sam Wilson and Bucky Barnes in a scene from The Falcon and the Winter Soldier.",
   "sceneAlt": "Zemo, in his purple mask, stands behind a line of flames.",
@@ -18,15 +18,31 @@
   "notes": {
     "sam-wilson": {
       "name": "Sam Wilson",
-      "text": "A former Air Force pararescueman. He’s still working out what carrying Steve’s shield would ask of him."
+      "text": "An Air Force veteran who flew alongside Steve Rogers as Falcon. He uses mechanical wings in rescue missions."
     },
     "john-walker": {
       "name": "John Walker",
-      "text": "A highly decorated soldier handed the shield by the U.S. government."
+      "text": "An Afghanistan veteran awarded three Medals of Honor. The government picked him to succeed Steve."
+    },
+    "karli-morgenthau": {
+      "name": "Karli Morgenthau",
+      "text": "She supplies displaced families with food and medicine and opposes closing borders that opened during the Blip."
     },
     "isaiah-bradley": {
       "name": "Isaiah Bradley",
-      "text": "Bucky remembers Isaiah from an old mission. Isaiah and his family have lived quietly with his history as a super-soldier."
+      "text": "An American soldier who ran covert missions during the Korean War and once fought the Winter Soldier."
+    },
+    "sharon-carter": {
+      "name": "Sharon Carter",
+      "text": "Peggy Carter’s great-niece and a former CIA agent. She fled the US after helping Steve and Bucky."
+    },
+    "joaquin-torres": {
+      "name": "Joaquin Torres",
+      "text": "An Air Force lieutenant who supports Sam on missions and tracks the Flag Smashers."
+    },
+    "valentina-allegra-de-fontaine": {
+      "name": "Valentina Allegra de Fontaine",
+      "text": "The countess who offered Walker a job after the government stripped him of the Captain America title."
     }
   }
 }

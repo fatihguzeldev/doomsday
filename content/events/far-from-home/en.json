@@ -1,13 +1,12 @@
 {
   "title": "Spider-Man: Far From Home",
   "period": "Eight months after the Blip",
-  "summary": "Peter wants a few days away from being Spider-Man on a school trip. Then something rises from a canal in Venice.",
+  "summary": "Peter wants to spend his school trip with MJ. An attack in Venice introduces him to Mysterio.",
   "story": [
-    "The canals overflow in Venice while [[@peter-parker|Peter]] is out with his classmates. Since [[endgame|Tony died]], people keep asking whether he’ll be the next Iron Man. Peter’s hoping for a few days with MJ. Then green light flashes across the water.",
-    "The man Peter takes for Nick Fury introduces him to [[@mysterio|Quentin Beck]]. Beck says he came from another Earth and has fought these Elementals before. In a bar in Prague, Peter tells him how exhausted he is. He takes off the E.D.I.T.H. glasses Tony left him and hands them to Beck. It feels good to leave the weight of them with someone who seems to know what he’s doing.",
-    "As soon as Peter leaves, the other people in the bar raise their glasses. They all work with Beck, and some used to work for Tony Stark. Their drones and projectors stage the attacks and create the hero who swoops in to stop them. E.D.I.T.H. gives Beck control of Stark’s satellites, too. MJ finds a small projector left after one of the attacks and brings it to Peter.",
-    "In London, Peter steps into an illusion and starts disabling the drones inside it. His eyes are no help, so he waits until he can feel what’s coming. Beck is shot. Peter takes back the glasses and goes to find MJ.",
-    "Back in New York, J. Jonah Jameson appears on a screen above the street. An edited video Beck left behind lays the blame on Peter, and Jameson reads out Spider-Man’s name. Peter and MJ stare up at him. Elsewhere, Fury’s face gives way to Talos’s. Soren, his wife, has been posing as Hill. The real Fury is aboard a Skrull ship."
+    "[[endgame|Since Tony’s death]], everyone’s been asking if [[@peter-parker|Peter]] will be the next Iron Man. Peter’s plan for his school trip to Europe is to tell [[@mj|MJ]] he likes her.",
+    "After an attack in Venice, [[@nick-fury-patch|Nick Fury]] introduces Peter to [[@mysterio|Quentin Beck]]. Known as Mysterio, Beck claims he’s battling creatures called Elementals from another universe. Peter trusts him with Tony’s E.D.I.T.H. glasses, giving Beck control of Stark’s satellites and drones.",
+    "A projector MJ finds exposes the hoax. Beck and other former Stark employees used drones to stage attacks and make Mysterio look like a hero. [[@happy-hogan|Happy Hogan]] flies Peter to London. One of Beck’s own drones fatally wounds him in the fight. Peter gets the glasses back and calls off the attack.",
+    "J. Jonah Jameson airs an edited video in which Beck blames Spider-Man for the attacks and reveals Peter’s identity. [[@talos|Talos]] and his wife Soren have been impersonating Fury and [[@maria-hill|Maria Hill]] on the trip. Fury himself is aboard a Skrull ship."
   ],
   "coverAlt": "Quentin Beck and Peter Parker sit across from each other in a bar in Prague.",
   "sceneAlt": "Green smoke swirls around Mysterio and lights up his spherical helmet.",
@@ -18,11 +17,31 @@
   "notes": {
     "peter-parker": {
       "name": "Peter Parker",
-      "text": "Peter has been balancing school in Queens with a second life ever since Tony Stark called him up to fight alongside the Avengers."
+      "text": "A high school student from Queens. Tony Stark gave him his first high-tech Spider-Man suit."
+    },
+    "mj": {
+      "name": "Michelle Jones · MJ",
+      "text": "Peter’s classmate. She notices how often Spider-Man appears just as Peter disappears."
     },
     "mysterio": {
-      "name": "Quentin Beck",
-      "text": "He appears during the attack in Venice and tells Fury that he’s already fought these creatures on his own Earth."
+      "name": "Quentin Beck · Mysterio",
+      "text": "The man who fought the water creature in Venice. He tells Fury that similar attacks destroyed his world."
+    },
+    "talos": {
+      "name": "Talos",
+      "text": "A Skrull leader Fury met in 1995. Skrulls can copy a person’s appearance and voice."
+    },
+    "happy-hogan": {
+      "name": "Happy Hogan",
+      "text": "Tony Stark’s former bodyguard and close friend. He picks Peter up in the Netherlands and gives him Stark equipment to make a new suit on the way to London."
+    },
+    "maria-hill": {
+      "name": "Maria Hill",
+      "text": "Fury’s deputy at S.H.I.E.L.D. They continued working together after the agency collapsed."
+    },
+    "nick-fury-patch": {
+      "name": "Nick Fury",
+      "text": "The former S.H.I.E.L.D. director who assembled the Avengers. Peter has been avoiding his calls."
     }
   }
 }

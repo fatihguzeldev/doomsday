@@ -1,13 +1,12 @@
 {
   "title": "Eternals",
   "period": "From antiquity to the aftermath of the Blip",
-  "summary": "In London, Sersi comes face to face with something she thought had died out centuries ago.",
+  "summary": "A Deviant attack in London reunites the Eternals after centuries apart.",
   "story": [
-    "The ground shakes near a London museum. In the street at night, [[@sersi|Sersi]] comes face to face with a Deviant, a creature of a species she thought had died out. Ikaris arrives in time. The animal escapes into the water. The Eternals, who have lived on Earth for thousands of years and slowly gone their separate ways, have a reason to find each other again.",
-    "They find Ajak dead outside her home in South Dakota. Later, Arishem brings Sersi before him among the stars. There’s a Celestial growing beneath Earth’s surface. Tiamut needs a planet with a big enough population to be born. [[endgame|The return of the people lost in the Blip]] has sped things up. The Eternals were sent to protect humanity until that day.",
-    "Ajak has spent thousands of years among humans and can’t accept that they have to die. Ikaris stays loyal to Arishem. He leaves her to the Deviants and covers up what he did. Once the others learn the truth, the Eternals split again over whether to let Earth die.",
-    "A giant hand rises from the ocean. Sersi gathers the others’ power and moves toward the water. At her touch the emerging Celestial turns to stone. Ikaris looks at Sersi and cannot bring himself to kill her. He flies up and into the Sun. All that breaks the surface of the ocean now is [[@tiamut|Tiamut]]’s stone face and hand. With the power she has left, Sersi turns Sprite into a human. After thousands of years of looking the same age, Sprite can grow up.",
-    "Arishem takes Sersi, Kingo and Phastos. He’ll look through their memories before deciding what to do with Earth. Out in space, Eros and Pip visit the remaining Eternals. In London, Dane Whitman opens a box passed down through his family and reaches for the Ebony Blade. In the quiet of the room, a voice asks if he’s ready."
+    "For millennia, the Eternals protected Earth from creatures called Deviants. They believe they wiped them out until one attacks [[@sersi|Sersi]] in London. She and [[@ikaris|Ikaris]] find their leader [[@ajak|Ajak]] dead outside her home.",
+    "[[@arishem|Arishem]], who sent the team to Earth, tells Sersi that a Celestial named Tiamut is growing inside the planet. It feeds on the energy of intelligent life. [[endgame|The return of everyone lost in the Blip]] brings its birth closer. The process will destroy Earth.",
+    "When Ajak tried to prevent the birth, Ikaris sided with Arishem and handed her over to the Deviants. Sersi channels the team’s combined power to turn [[@tiamut|Tiamut]] to stone. Ikaris flies into the Sun. Sersi also makes Sprite human so she can finally grow up.",
+    "Arishem takes Sersi, Kingo and Phastos away to judge humanity through their memories. Thanos’s brother Eros and his companion Pip offer the others help in space. In London, a voice warns Sersi’s boyfriend Dane Whitman as he reaches for his family’s Ebony Blade."
   ],
   "coverAlt": "The Eternals stand together on a beach.",
   "sceneAlt": "Sersi stands in a crowd on a city street.",
@@ -18,11 +17,23 @@
   "notes": {
     "sersi": {
       "name": "Sersi",
-      "text": "An Eternal who can change matter by touching it. She chooses to live among the people she was sent to protect."
+      "text": "An Eternal working at a London museum. She can change one nonliving substance into another by touch."
+    },
+    "ikaris": {
+      "name": "Ikaris",
+      "text": "Sersi’s former husband. He can fly and project beams of energy from his eyes."
+    },
+    "ajak": {
+      "name": "Ajak",
+      "text": "The team’s healer and its direct link to Arishem."
+    },
+    "arishem": {
+      "name": "Arishem",
+      "text": "Celestials are enormous beings that create stars. Arishem created the Eternals and assigned them to planets across the universe."
     },
     "tiamut": {
       "name": "Tiamut",
-      "text": "A Celestial growing inside Earth. Its birth is part of what Arishem sees as a cycle through which new stars are made."
+      "text": "The Celestial growing inside Earth. Parts of its head and hand have broken through the ocean’s surface."
     }
   }
 }
