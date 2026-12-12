@@ -1,18 +1,14 @@
 {
   "title": "The Avengers",
   "period": "2012",
-  "summary": "When the Tesseract is stolen from a S.H.I.E.L.D. facility, Nick Fury turns to people who have never worked together.",
+  "summary": "When Loki steals the Tesseract, Nick Fury brings the Avengers together for the first time.",
   "story": [
-    "Deep inside a S.H.I.E.L.D. facility, [[@tesseract|the Tesseract]] begins to glow. [[@loki|Loki]] steps through the opening. He touches the tip of his scepter to the people nearest him, taking control of Clint Barton and Erik Selvig. Fury tries to get his people out as Loki escapes with the Tesseract and the facility collapses.",
-    "Fury finds [[first-avenger|Steve Rogers]] alone in a gym. Steve knocks a punching bag clean off its chain. Half a dozen more are waiting on the floor. Fury has a photograph of the Tesseract, the object Steve watched fall into the ocean nearly seventy years ago.",
-    "In Kolkata, [[@natasha-romanoff|Natasha Romanoff]] sits down across from [[incredible-hulk|Bruce Banner]]. Bruce has a pretty good idea why she’s here. Then she tells him about the gamma signature the Tesseract gives off. Someone has come all this way to ask for his help as a scientist.",
-    "It’s almost too easy for Steve and Tony Stark to capture Loki. Lightning hits the plane taking him away. Thor flies off with his brother, Tony gives chase, and it takes a collision between Thor’s hammer and Steve’s shield to end the fight in the woods. Loki sits on a rock and watches.",
-    "Aboard S.H.I.E.L.D.’s flying carrier, something is bothering Bruce. Loki’s scepter works a lot like the Tesseract. In the middle of an argument Steve asks Bruce what he’s holding. Bruce can’t remember picking up the scepter.",
-    "Barton’s attack rocks the ship. Bruce changes. While Natasha knocks Barton free of Loki’s control, Phil Coulson steps into Loki’s path at the cell door. The figure facing him is an illusion. The real Loki is behind him.",
-    "Fury scatters the Captain America trading cards Coulson never worked up the nerve to ask Steve to sign. There’s blood on them. Tony walks out onto the deck. He’s the first to realize that Loki wants an audience, and he knows just the stage. He put his own name on it high above New York.",
-    "Selvig activates the Tesseract atop Stark Tower. A hole opens in the sky and the Chitauri pour through. By the time Bruce rolls up on a borrowed motorcycle, the other five are at the intersection. A vast creature bears down on them. Steve finally learns the secret of Bruce’s composure. The anger is always there. Bruce turns around. The Hulk stops the creature with a single punch.",
-    "The Council sends a nuclear missile toward New York. Tony catches it and steers it up through the opening toward the Chitauri ship. He calls Pepper. While her phone rings she’s watching the battle on television. His suit goes dark in space. Down below, Natasha closes the portal with the scepter. At the last second a speck falls out of the sky. Hulk leaps off a building and catches Tony.",
-    "Thor takes Loki and the Tesseract back to Asgard. The scepter stays on Earth. A man somewhere far away smiles when he hears the attack on Earth has failed. In New York, six Avengers sit around the same table in a damaged restaurant and eat without a word."
+    "At a S.H.I.E.L.D. facility, the [[@tesseract|Tesseract]] opens a portal. [[@loki|Loki]] steps through and uses his scepter to take control of agent [[@clint-barton|Clint Barton]] and physicist [[@erik-selvig|Erik Selvig]]. He escapes with both men and the Tesseract.",
+    "Nick Fury calls in [[first-avenger|Steve Rogers]] and [[iron-man|Tony Stark]]. [[@natasha-romanoff|Natasha Romanoff]] recruits [[incredible-hulk|Bruce Banner]] to trace the gamma radiation from the Tesseract. Steve and Tony capture Loki in Germany, where [[thor|Thor]] comes looking for his brother.",
+    "Barton attacks S.H.I.E.L.D.’s Helicarrier. Natasha breaks Loki’s hold over him, but Loki kills [[@phil-coulson|Phil Coulson]] during his escape. Tony works out that Loki is heading for Stark Tower in New York.",
+    "Selvig uses the Tesseract to open a portal above the tower. The six Avengers fight together for the first time as the [[@chitauri|Chitauri]] invade Manhattan. Steve coordinates the defense and the Hulk takes down Loki.",
+    "The World Security Council launches a nuclear missile at New York. Tony redirects it through the portal into the Chitauri mothership. Natasha closes the portal with Loki’s scepter. Tony falls back through just in time for the Hulk to catch him.",
+    "Thor takes Loki and the Tesseract to Asgard. The scepter stays on Earth. [[@thanos|Thanos]], who backed the invasion, receives word of the defeat."
   ],
   "coverAlt": "The six Avengers assemble in New York during the Chitauri attack.",
   "sceneAlt": "Loki stands in the dark with his glowing blue scepter.",
@@ -27,11 +23,31 @@
     },
     "loki": {
       "name": "Loki",
-      "text": "Thor’s brother fell from Asgard. He arrives on Earth through a portal with a new scepter in his hand."
+      "text": "Thor’s brother survived his fall from Asgard. His backers have promised him Earth in exchange for the Tesseract."
+    },
+    "clint-barton": {
+      "name": "Clint Barton / Hawkeye",
+      "text": "A S.H.I.E.L.D. archer assigned to guard the Tesseract project and Natasha’s longtime partner in the field."
+    },
+    "erik-selvig": {
+      "name": "Erik Selvig",
+      "text": "The physicist Thor met in New Mexico. Fury brought him in to study the Tesseract."
     },
     "natasha-romanoff": {
-      "name": "Natasha Romanoff",
-      "text": "Fury sends her into the field. She knows Bruce is a scientist, and she knows what could happen if she makes him feel cornered."
+      "name": "Natasha Romanoff / Black Widow",
+      "text": "The agent who went undercover at Stark Industries as Natalie Rushman. Clint once defied orders to kill her and recruited her instead."
+    },
+    "phil-coulson": {
+      "name": "Phil Coulson",
+      "text": "Fury’s liaison to Tony Stark and Thor. He’s collected Captain America trading cards since childhood."
+    },
+    "chitauri": {
+      "name": "Chitauri",
+      "text": "An alien army lent to Loki for the invasion of Earth. Its soldiers and machines depend on a link to their mothership."
+    },
+    "thanos": {
+      "name": "Thanos",
+      "text": "The Titan who supplied Loki with an army and a scepter in return for the Tesseract."
     }
   }
 }

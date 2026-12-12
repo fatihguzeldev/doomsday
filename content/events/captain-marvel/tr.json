@@ -1,13 +1,13 @@
 {
   "title": "Captain Marvel",
   "period": "1989 ve 1995",
-  "summary": "Kree askerlerinden biri Dünya’ya düşer. Burada onu yıllar önce kaybetmiş insanlar vardır.",
+  "summary": "1995’te Dünya’ya düşen Kree askeri Vers, altı yıl önce kaybolan bir pilotun fotoğraflarında kendini görür.",
   "story": [
-    "1995’te bir gece Los Angeles’ta bir video dükkânının çatısı delinir. Rafların arasına Kree üniformalı bir kadın düşer. Az önce bir Skrull gemisinden kaçan kadın kendini Vers diye tanıtır. Genç S.H.I.E.L.D. ajanı [[@nick-fury|Nick Fury]], Vers’in peşine düştüğünde bir Skrull’un kendi çalışma arkadaşının kılığına girdiğini fark eder.",
-    "İzler onları askerî bir tesise, oradan Louisiana’daki bir eve götürür. Maria Rambeau kapısında altı yıl önce kaybettiği arkadaşını görünce gözlerine inanamaz. Kızı Monica, Vers’e eski fotoğrafları gösterir. Fotoğraflardaki pilotun yüzü tanıdıktır. Adıysa [[@carol-danvers|Carol Danvers]].",
-    "Skrull lideri [[@talos|Talos]], Carol’ın 1989’daki son uçuşunun ses kaydını getirir. Carol dinledikçe o günü hatırlar. Yanında, Skrull ailelerini savaştan uzaklaştırmanın bir yolunu arayan Dr. Wendy Lawson vardır. Asıl adı Mar-Vell olan bu Kree bilim insanı, [[first-avenger|Tesseract]]’ın enerjisiyle çalışan bir motor geliştirmiştir. Uçak düşünce Yon-Rogg, Mar-Vell’i öldürür. Carol motoru ona bırakmamak için ateş eder. Patlama anında açığa çıkan enerji Carol’a geçer.",
-    "Yon-Rogg o gün Carol’ı Kree’ye götürmüştür. Talos’un ailesi ise bunca zaman Mar-Vell’in Dünya yörüngesindeki laboratuvarında saklanmıştır. Carol onları bulduğunda peşinden Kree askerleri de gelir. Güçlerini sınırlayan aygıtı söküp atan Carol, Ronan’ın gemilerinden Dünya’ya doğru gelen füzeleri uzayda durdurur. Skrull’larla birlikte yeni bir yurt aramaya karar verir.",
-    "Carol gitmeden önce Fury’ye bir çağrı cihazı bırakır. Yalnızca acil durumda kullanmasını ister. Fury kurmayı düşündüğü ekibin dosyası üzerinde çalışırken gözü Carol’ın eski bir fotoğrafına takılır. Uçağın üstünde pilotun çağrı adı yazılıdır. Avenger. Fury dosyanın başlığına “Avengers Initiative” yazar."
+    "1995’te Kree askeri Vers, kendisini esir alan Skrull’lardan kaçıp Los Angeles’a düşer. S.H.I.E.L.D. ajanı [[@nick-fury|Nick Fury]], bir Skrull’un meslektaşının kılığına girdiğini görünce Vers’e yardım etmeye karar verir.",
+    "İkili, Louisiana’da pilot [[@maria-rambeau|Maria Rambeau]]’yu bulur. Maria, Vers’i altı yıl önce bir test uçuşunda kaybolan arkadaşı [[@carol-danvers|Carol Danvers]] olarak tanır. Skrull lideri [[@talos|Talos]]’un getirdiği uçuş kaydı Carol’ın hafızasını tazeler.",
+    "Carol’ın o gün birlikte uçtuğu Dr. Wendy Lawson aslında [[@mar-vell|Mar-Vell]] adında bir Kree bilim insanıdır. Skrull’ları savaştan uzaklaştırmak için [[first-avenger|Tesseract]]’ın enerjisiyle çalışan bir motor geliştirmiştir. Carol’ın şimdiki komutanı [[@yon-rogg|Yon-Rogg]], Mar-Vell’i öldürünce Carol motoru imha eder. Patlamada açığa çıkan enerji ona güçlerini kazandırır.",
+    "Carol, Kree’nin kendisine yalan söylediğini anlar. Talos’un ailesini yörüngedeki laboratuvardan kurtarır ve [[@ronan|Ronan]]’ın saldırısını durdurur. [[@goose|Goose]] laboratuvarda Tesseract’ı yutar. Daha sonra Fury’nin masasına kusar.",
+    "Skrull’lara yeni bir yurt aramaya giden Carol, acil durumlarda kendisine ulaşabilmesi için Fury’ye bir çağrı cihazı bırakır. Fury, ekip için Avengers adını seçer. Carol’ın pilotken kullandığı çağrı adı “Avenger”dır."
   ],
   "coverAlt": "Carol Danvers, Captain Marvel filminden Dünya’da geçen bir sahnede.",
   "sceneAlt": "Genç Nick Fury’nin kaşında küçük yara bantları var.",
@@ -18,15 +18,35 @@
   "notes": {
     "nick-fury": {
       "name": "Nick Fury",
-      "text": "Dünya’da gizli görevler yürüten S.H.I.E.L.D.’ın bir ajanı. Carol’la karşılaşana dek işi onu uzaya çıkarmamıştır."
+      "text": "S.H.I.E.L.D. ajanı. Los Angeles’a gelen Vers, görev başında karşılaştığı ilk uzaylı."
+    },
+    "maria-rambeau": {
+      "name": "Maria Rambeau",
+      "text": "Carol’la birlikte ABD Hava Kuvvetleri’nde test uçuşlarına katılan pilot. Kızı Monica da Carol’ı yakından tanıyor."
     },
     "carol-danvers": {
       "name": "Carol Danvers",
-      "text": "Uçuş geçmişine ait anıları kopuk. Kree birliğinde kendisine Vers adını veriyorlar."
+      "text": "ABD Hava Kuvvetleri pilotu. Kree’lerle geçirdiği altı yıl boyunca kendini Vers olarak tanıdı."
     },
     "talos": {
       "name": "Talos",
-      "text": "Bir Skrull lideri. Türünün başka birinin yüzünü alabilmesi, Dünya’da kimliğini ele vermeden dolaşmasını sağlıyor."
+      "text": "Şekil değiştirebilen Skrull’ların lideri. Kree’lerle savaşta ailesinden ayrı düştü."
+    },
+    "mar-vell": {
+      "name": "Mar-Vell",
+      "text": "Dünya’da Project P.E.G.A.S.U.S. bünyesinde çalışan bilim insanı. Işık hızında yolculuk üzerine araştırmalar yapıyor."
+    },
+    "yon-rogg": {
+      "name": "Yon-Rogg",
+      "text": "Kree’nin özel birliği Starforce’un komutanı. Carol’ı eğiten ve ona Skrull’ları düşman olarak tanıtan kişi."
+    },
+    "ronan": {
+      "name": "Ronan",
+      "text": "Kree filosuna komuta eden bir Accuser. Yon-Rogg, Dünya’daki Skrull’lara karşı ondan destek ister."
+    },
+    "goose": {
+      "name": "Goose",
+      "text": "Kediye benzeyen bir Flerken. Fury’nin sol gözündeki yaranın sebebi Goose’un tırmığı."
     }
   }
 }

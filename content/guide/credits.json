@@ -43,6 +43,10 @@
     "source": "https://www.imdb.com/title/tt0800080/mediaviewer/rm2814029824",
     "image": "https://m.media-amazon.com/images/M/MV5BMTYzOTcwMjQzNV5BMl5BanBnXkFtZTcwMzc3NTAyNw%40%40._V1_.jpg"
   },
+  "bifrost": {
+    "source": "https://buf.com/films/thor/",
+    "image": "https://buf.com/wordpress/wp-content/uploads/2013/08/THOR_013.jpg"
+  },
   "bill-metzger": {
     "source": "https://www.looper.com/2227131/spider-man-brand-new-day-ending-explaind/",
     "image": "https://www.looper.com/img/gallery/spider-man-brand-new-day-ending-explaind/who-is-bill-metzger-1785521777.jpg"
@@ -107,6 +111,14 @@
     "source": "https://www.allocine.fr/article/fichearticle_gen_carticle%3D18697992.html",
     "image": "https://fr.web.img2.acsta.net/newsv7/21/03/23/09/30/2987240.jpg"
   },
+  "chitauri": {
+    "source": "https://shazoo.ru/2018/12/29/74268/fanatskaya-teoriya-obyasnyaet-prichinu-vtorzheniya-chitauri-v-pervyh-mstitelyah",
+    "image": "https://cdn.shazoo.ru/310887_I3PFbC6Ld5_chitauri3_avengers.png"
+  },
+  "clint-barton": {
+    "source": "https://kincir.com/movie/cinema/rekomendasi-film-tampilkan-pemanah-ikonis-gEajSRQpvXXw/",
+    "image": "https://d1tgyzt3mf06m9.cloudfront.net/v3-staging/2021/11/rekomendasi-film-tampilkan-pemanah-ikonis34e02da5-a42d-49a8-b888-dbb1ccc6c2af.jpg"
+  },
   "colonel-phillips": {
     "source": "https://elcomercio.pe/mag/fama/capitan-america-que-paso-con-el-coronel-chester-phillips-de-tommy-lee-jones-despues-de-el-primer-vengador-captain-america-the-first-avenger-peliculas-nnda-nnlt-noticia/",
     "image": "https://elcomercio.pe/resizer/v2/2VV6NBV5GZGBNJETCR4T3EQ6PQ.jpg?auth=0c56b1737c0c667c1a93844c538def0dfeddd2e4409d7b14e6cc98dd54902c94&height=1200&quality=75&smart=true&width=1200"
@@ -143,6 +155,10 @@
     "source": "https://bamfstyle.com/2021/07/15/x-men-first-class-fassbender-white-polo/",
     "image": "https://i0.wp.com/bamfstyle.com/wp-content/uploads/2021/07/X1CWhitePolo-CL-Hat.jpg?ssl=1"
   },
+  "erik-selvig": {
+    "source": "https://www.imdb.com/title/tt0800369/mediaviewer/rm103462912",
+    "image": "https://m.media-amazon.com/images/M/MV5BMTkwNDM2NzA1Ml5BMl5BanBnXkFtZTcwNDY4MjIwNQ%40%40._V1_.jpg"
+  },
   "eye-of-agamotto": {
     "source": "https://www.theodysseyonline.com/eleven-of-doctor-stranges-comics-references",
     "image": "https://4.bp.blogspot.com/-TrWWcdqFtRs/V5OTYIv1ZwI/AAAAAAAAHM8/6Sl_CfI5LHATzz7dFva0Z2LWkKB96iMrQCLcB/s1600/IMG_20160723_094840.jpg"
@@ -158,6 +174,10 @@
   "giah": {
     "source": "https://www.gq.com.mx/articulo/secret-invasion-quien-es-giah-personaje-de-emilia-clarke",
     "image": "https://media.gq.com.mx/photos/64270fee6858c52e23507f10/3%3A2/w_1890%2Ch_1260%2Cc_limit/secret%20invasion.jpg"
+  },
+  "goose": {
+    "source": "https://duniaku.idntimes.com/film/marvel/seberapa-kuat-goose-kucing-marvel-00-lld2p-vtcmzg",
+    "image": "https://image.idntimes.com/post/20220112/nick-fury-dan-goose-31fd03ddf70c2ff0582022d2f266756b.png"
   },
   "gorr": {
     "source": "https://movies.disney.com/thor-love-and-thunder",
@@ -323,6 +343,18 @@
     "source": "https://www.looper.com/442403/the-most-useful-mcu-power-or-gadget-for-everyday-life/",
     "image": "https://www.looper.com/img/gallery/the-most-useful-mcu-power-or-gadget-for-everyday-life/mantis-empath-abilities-1624288038.jpg"
   },
+  "mar-vell": {
+    "source": "https://www.actitudfem.com/vida-y-estilo/quien-es-mar-vell-en-capitana-marvel-te-lo-explicamos",
+    "image": "https://www.actitudfem.com/media/files/styles/big_img/public/field/image/quien-es-mar-vell-marvell.jpg"
+  },
+  "maria-rambeau": {
+    "source": "https://www.looper.com/322862/we-finally-know-what-happened-to-captain-marvels-maria-rambeau/",
+    "image": "https://www.looper.com/img/gallery/we-finally-know-what-happened-to-captain-marvels-maria-rambeau/maria-had-a-huge-impact-on-the-mcu-1611938467.jpg"
+  },
+  "mjolnir": {
+    "source": "https://mubi.com/en/us/films/thor",
+    "image": "https://images.mubicdn.net/images/film/32251/cache-58132-1745491173/image-w1280.jpg?size=800x"
+  },
   "mobius": {
     "source": "https://medium.com/%40WhosWhoMarvelVillainsUnveiled/who-who-mobius-m-mobius-the-enigmatic-709c190633b4",
     "image": "https://miro.medium.com/v2/resize%3Afit%3A900/1%2AzOykk1lWt2JW7fKlOqZRdQ.jpeg"
@@ -362,6 +394,10 @@
   "obadiah-stane": {
     "source": "https://www.imdb.com/title/tt0371746/mediaviewer/rm1168321024/",
     "image": "https://m.media-amazon.com/images/M/MV5BNzZiNGFkMDgtNjA4Yy00YTA0LWIxNjktMjE0NDZkYTIwZGZhXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg"
+  },
+  "odin": {
+    "source": "https://7days.ru/kino/movie-news/entoni-khopkins-raskritikoval-marvel-za-rabotu-s-akterami.htm",
+    "image": "https://cdn.7days.ru/pic/afa/992231/1510784/86.jpg"
   },
   "ouroboros": {
     "source": "https://www.gamesradar.com/loki-season-2-theory-ouroboros/",
@@ -422,6 +458,10 @@
   "rogue": {
     "source": "https://comicbook.com/movies/news/10-most-powerful-mutants-marvel-x-men-movies/",
     "image": "https://comicbook.com/wp-content/uploads/sites/4/2025/06/rogue-x-men.jpg"
+  },
+  "ronan": {
+    "source": "https://www.looper.com/1280456/guardians-galaxy-who-plays-ronan/",
+    "image": "https://www.looper.com/img/gallery/who-plays-ronan-in-guardians-of-the-galaxy/l-intro-1683628555.jpg"
   },
   "ross-2008": {
     "source": "https://www.cineserie.com/news/cinema/lincroyable-hulk-lambiance-etait-explosive-sur-le-tournage-6167723/",
@@ -626,6 +666,10 @@
   "yelena-belova": {
     "source": "https://www.gamesradar.com/black-widow-florence-pugh-interview-mcu/",
     "image": "https://cdn.mos.cms.futurecdn.net/v2/t%3A0%2Cl%3A420%2Ccw%3A1080%2Cch%3A1080%2Cq%3A80%2Cw%3A1080/DutdUvMP5bXxszKiC3rLQN.jpg"
+  },
+  "yon-rogg": {
+    "source": "https://www.yahoo.com/entertainment/captain-marvel-jude-law-may-170702062.html",
+    "image": "https://s.yimg.com/ny/api/res/1.2/3rjcYLm.jqyWE_5zcLuPQQ--/YXBwaWQ9aGlnaGxhbmRlcjt3PTIwNDg7aD0xMTUyO2NmPXdlYnA-/https%3A/media.zenfs.com/en/superherohype_979/efeb8cd02f80e748df6d80659333cf1b"
   },
   "yondu": {
     "source": "https://www.imdb.com/title/tt2015381/characters/nm0740264",

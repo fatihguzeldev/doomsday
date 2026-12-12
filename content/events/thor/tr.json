@@ -1,13 +1,13 @@
 {
   "title": "Thor",
   "period": "2010",
-  "summary": "Jane Foster, New Mexico’da gökyüzündeki ışıkları incelerken minibüsüyle bir adama çarpar. Adam gözünü açar açmaz babasına seslenir.",
+  "summary": "Odin, Jotunheim’la barışı bozan Thor’un güçlerini elinden alıp onu Dünya’ya sürer.",
   "story": [
-    "New Mexico’da [[@jane-foster|Jane Foster]] gökyüzünde beliren ışıkları daha yakından incelemek için minibüsüyle fırtınanın içine dalar. Bir adama çarpar. Adam kendine gelir gelmez Odin’e seslenir.",
-    "Biraz önce Asgard’da [[@thor|Thor]] tahta çıkmaya hazırlanır. Birkaç Buz Devi saraya sızınca babasının emrine karşı gelip Jotunheim’a gider. Orada kılıçlar çekilir ve iki ülkenin barışı bozulur. Odin oğlunu evine getirir, güçlerini elinden alır ve Dünya’ya sürer. Mjölnir de peşinden düşer. Thor çölde çekice ulaştığında onu topraktan bir santim oynatamaz.",
-    "Asgard’da [[@loki|Loki]], Odin’in onu savaş sırasında bulduğunu öğrenir. Bir Buz Devi’nin oğludur. Odin derin bir uykuya dalınca Loki tahta geçer. Dünya’ya gidip Thor’a babalarının öldüğünü söyler. O gece ateşin başında Thor, Jane’in defterine bir ağaç çizer. Dallarında birbirine bağlanan dokuz âlemden biri Dünya, bir diğeri Asgard’dır.",
-    "Loki, Destroyer’ı kasabaya gönderir. Thor kaçan insanları gördükçe çekiçsiz de olsa kendini öne atar. Darbeyle yere yığılınca Mjölnir çölden kalkıp avucuna gelir. Gücünü geri kazanan Thor, Asgard’a geçer ve Loki’nin Jotunheim’a doğrulttuğu Bifröst’ü kırar. Odin, Thor’u düşerken yakalar. Loki kendini boşluğa bırakır.",
-    "Köprü parçalanınca Thor’un Jane’e giden yolu da kapanır. Jane Dünya’da gökyüzünü araştırmayı sürdürür. Fury ise, Erik Selvig’e çantadaki [[first-avenger|Tesseract]]’ı gösterir. Camda Selvig’in yanında gördüğümüz başka bir yüz vardır. Loki ona bakar."
+    "Buz Devleri Asgard sarayına sızınca [[@thor|Thor]], babası [[@odin|Odin]]’in emrine karşı gelip Jotunheim’a saldırır. Odin, iki ülkeyi savaşın eşiğine getiren oğlunun güçlerini elinden alır ve onu Dünya’ya sürer.",
+    "New Mexico’da bir fırtınayı inceleyen [[@jane-foster|Jane Foster]] ve [[@erik-selvig|Erik Selvig]] Thor’u bulur. Thor, [[iron-man-2|Coulson’ın bulduğu kraterde]] çekici [[@mjolnir|Mjölnir]]’e ulaşır ama onu kaldıramaz. Jane’e Dünya ile Asgard’ın birbirine bağlı dokuz âlemden ikisi olduğunu anlatır.",
+    "Asgard’da [[@loki|Loki]], Buz Devleri’nin kralı Laufey’in oğlu olduğunu öğrenir. Odin derin bir uykuya dalınca tahta geçer. Thor’un dönmesini engellemek için Dünya’ya Destroyer adlı zırhlı muhafızı gönderir.",
+    "Thor kasaba halkını korumak için kendini feda etmeyi göze alınca Mjölnir ona geri döner. Loki, Odin’in gözüne girmek için Laufey’i öldürür ve Jotunheim’ı yok etmeye çalışır. Asgard’a dönen Thor, Loki’yi durdurmak için [[@bifrost|Bifröst]]’ü kırar. Loki kendini boşluğa bırakır.",
+    "Nick Fury, Selvig’den [[first-avenger|Tesseract]]’ı incelemesini ister. Selvig teklifi kabul ederken camda yanında Loki’nin de yansıması belirir."
   ],
   "coverAlt": "Thor ve babası Odin, Asgard’da karşı karşıya.",
   "sceneAlt": "Jane Foster ile Thor, New Mexico’da ateşin başında konuşuyor.",
@@ -16,17 +16,33 @@
     "D23, Tesseract jenerik bağlantısı"
   ],
   "notes": {
-    "jane-foster": {
-      "name": "Jane Foster",
-      "text": "New Mexico’da gökyüzündeki sıra dışı olayları ölçen astrofizikçi. Gece çıkan ışıkların kaynağını yerinde görmek istiyor."
-    },
     "thor": {
       "name": "Thor",
-      "text": "Odin’in oğlu ve Asgard tahtının varisi. Çekici Mjölnir’i savaşta taşıyor."
+      "text": "Asgard tahtının varisi ve gök gürültüsü tanrısı. Buz Devleri saraya girdiğinde taç giyme töreni yarıda kalır."
+    },
+    "odin": {
+      "name": "Odin",
+      "text": "Asgard kralı. Yıllar önce Buz Devleri’yle savaşı bitiren anlaşmayı yaptı."
+    },
+    "jane-foster": {
+      "name": "Jane Foster",
+      "text": "New Mexico’da gökyüzünde beliren ışıklarla atmosferdeki değişimler arasındaki ilişkiyi araştıran astrofizikçi."
+    },
+    "erik-selvig": {
+      "name": "Erik Selvig",
+      "text": "Jane’in babasının eski çalışma arkadaşı. Jane’e araştırmasında yardımcı olan bir astrofizikçi."
+    },
+    "mjolnir": {
+      "name": "Mjölnir",
+      "text": "Odin’in büyüsü sayesinde yalnızca Thor’un gücüne layık olanların kaldırabildiği çekiç."
     },
     "loki": {
       "name": "Loki",
-      "text": "Thor’un kardeşi. Odin’in evinde büyür ve kendisi de tahtın nasıl yönetileceğine dair fikir sahibidir."
+      "text": "Thor’la kardeş olarak büyüyen Asgard prensi. Büyüyle kendi görüntüsünü başka yerlerde gösterebilir."
+    },
+    "bifrost": {
+      "name": "Bifröst",
+      "text": "Asgard’ı diğer âlemlere bağlayan köprü. Geçişleri Heimdall yönetir."
     }
   }
 }

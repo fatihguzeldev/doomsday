@@ -1,13 +1,13 @@
 {
   "title": "Thor",
   "period": "2010",
-  "summary": "After Thor is banished to Earth, a team of scientists in New Mexico tries to make sense of the man who fell from the sky.",
+  "summary": "Odin strips Thor of his powers and sends him to Earth for breaking the peace with Jotunheim.",
   "story": [
-    "In New Mexico, [[@jane-foster|Jane Foster]] drives her van into a storm to get a closer look at the lights in the sky. She hits a man. As soon as he comes to, he calls out for Odin.",
-    "A little earlier in Asgard, [[@thor|Thor]] is about to take the throne. Frost Giants break into the palace. Thor defies his father and goes to Jotunheim, where he starts a fight that breaks the peace with its people. Odin brings him home, strips him of his powers and sends him to Earth. Mjölnir lands in the desert. When Thor reaches it, he can’t move it an inch.",
-    "In Asgard, Odin tells [[@loki|Loki]] he found him during the war, the infant son of a Frost Giant. When Odin falls into a deep sleep, Loki takes the throne. He visits Thor on Earth and tells him their father is dead. That night by the fire, Thor draws a tree in Jane’s notebook. Its branches connect the Nine Realms. Earth is one of them. Asgard is another.",
-    "Loki sends the Destroyer into town. Thor sees people running and steps in its path without his hammer. The blow knocks him down. Mjölnir rises from the desert and flies into his hand. With his powers back, Thor returns to Asgard and breaks the Bifröst that Loki has aimed at Jotunheim. Odin catches Thor as he falls. Loki lets himself drop.",
-    "With the bridge gone, Thor’s way back to Jane is gone with it. Jane keeps studying the sky. Fury opens a case to show Erik Selvig [[first-avenger|the Tesseract]]. In the glass, there’s another face beside Selvig’s. Loki is watching."
+    "When Frost Giants break into Asgard’s palace, [[@thor|Thor]] defies his father [[@odin|Odin]] and attacks Jotunheim. With the two realms on the brink of war, Odin strips his son of his powers and banishes him to Earth.",
+    "[[@jane-foster|Jane Foster]] and [[@erik-selvig|Erik Selvig]] find Thor while investigating a storm in New Mexico. Thor reaches his hammer, [[@mjolnir|Mjölnir]], in [[iron-man-2|the crater Coulson found]] but can’t lift it. He explains to Jane that Earth and Asgard are two of nine connected realms.",
+    "Back in Asgard, [[@loki|Loki]] learns that his biological father is Laufey, king of the Frost Giants. When Odin falls into a deep sleep, Loki takes the throne. He sends an armored guardian called the Destroyer to Earth to keep Thor from returning.",
+    "Thor offers his life to protect the townspeople and Mjölnir returns to him. To win Odin’s approval, Loki kills Laufey and tries to destroy Jotunheim. Thor returns to Asgard and breaks the [[@bifrost|Bifröst]] to stop him. Loki lets himself fall into space.",
+    "Nick Fury asks Selvig to study the [[first-avenger|Tesseract]]. As Selvig accepts, Loki appears beside him in the reflection."
   ],
   "coverAlt": "Thor and his father Odin face each other in Asgard.",
   "sceneAlt": "Jane Foster and Thor talk beside a fire in New Mexico.",
@@ -16,17 +16,33 @@
     "D23 · The Tesseract in the credits"
   ],
   "notes": {
-    "jane-foster": {
-      "name": "Jane Foster",
-      "text": "An astrophysicist studying unusual activity in the skies over New Mexico, she goes out to measure the lights herself."
-    },
     "thor": {
       "name": "Thor",
-      "text": "Odin’s son and heir to the throne of Asgard. He carries the hammer Mjölnir into battle."
+      "text": "The god of thunder and heir to Asgard’s throne. The Frost Giants interrupt his coronation."
+    },
+    "odin": {
+      "name": "Odin",
+      "text": "The king of Asgard negotiated the truce that ended the war with the Frost Giants."
+    },
+    "jane-foster": {
+      "name": "Jane Foster",
+      "text": "An astrophysicist studying the link between atmospheric disturbances and unusual lights in the New Mexico sky."
+    },
+    "erik-selvig": {
+      "name": "Erik Selvig",
+      "text": "An astrophysicist and former colleague of Jane’s father who helps her with her research."
+    },
+    "mjolnir": {
+      "name": "Mjölnir",
+      "text": "Odin has enchanted the hammer so that only someone worthy of Thor’s power can lift it."
     },
     "loki": {
       "name": "Loki",
-      "text": "Thor’s brother grew up in Odin’s household and has ideas of his own about how Asgard should be ruled."
+      "text": "An Asgardian prince raised as Thor’s brother. He can project illusions of himself."
+    },
+    "bifrost": {
+      "name": "Bifröst",
+      "text": "The bridge between Asgard and the other realms. Heimdall controls passage across it."
     }
   }
 }
