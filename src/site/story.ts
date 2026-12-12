@@ -1,5 +1,6 @@
 import type { Catalog, Entry } from '../content/catalog.js';
 import { worlds } from '../content/events.js';
+import { connections } from './connections.js';
 import { page } from './layout.js';
 import { icon } from './icons.js';
 import { coverPreviews, srcset } from './images.js';
@@ -102,6 +103,7 @@ export function storyPage(model: Catalog, entry: Entry) {
             })
             .join('')}
         </div>
+        ${connections(model, entry)}
         ${glossary(model, entry)}
         ${turnPage(model, id)}
       </div>

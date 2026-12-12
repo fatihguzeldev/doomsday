@@ -1,4 +1,5 @@
 import { syncAudio } from './audio.js';
+import { setupConnections } from './connections.js';
 import { setupCountdown } from './countdown.js';
 import { navigate } from './navigation.js';
 import { hidePreview, setupPreviews } from './preview.js';
@@ -59,6 +60,7 @@ let update: (remember?: boolean) => void;
 function setup() {
   hidePreview();
   setupCountdown();
+  setupConnections();
   setupSearch();
   setupPreviews();
   syncAudio();

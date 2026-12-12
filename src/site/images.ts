@@ -5,6 +5,11 @@ type Candidate = { path: string; width: number };
 
 export const eventImages = new Map<string, { reader: Candidate[]; thumbnails: Candidate[] }>();
 export const coverPreviews = new Map<string, string>();
+const moments = new Set(
+  [...events.values()].flatMap(({ connections }) =>
+    Object.values(connections ?? {}).flatMap(({ then, now }) => [then.image, now.image]),
+  ),
+);
 
 for (const { id, stills } of events.values()) {
   const dir = `events/${id}`;
@@ -15,7 +20,8 @@ for (const { id, stills } of events.values()) {
   coverPreviews.set(id, 'data:image/webp;base64,' + preview.toString('base64'));
   for (const { name, width } of [{ name: 'cover', width: cover.width }, ...stills]) {
     const base = `${dir}/${name}`;
-    const reader = [900, 1440]
+    const sizes = name !== 'cover' && moments.has(base) ? [420, 900, 1440] : [900, 1440];
+    const reader = sizes
       .filter((size) => size < width)
       .map((size) => ({ path: `${base}-${size}.webp`, width: size }));
     reader.push({ path: `${base}.webp`, width });

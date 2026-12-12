@@ -1,4 +1,6 @@
 const paths = {
+  branch:
+    '<path d="M6 3v12m3 3c6 0 9-3 9-9"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="6" r="3"/>',
   search: '<circle cx="10.5" cy="10.5" r="7.25"/><path d="m16 16 5 5"/>',
   next: '<path d="M3 12h17m-7-7 7 7-7 7"/>',
   back: '<path d="M21 12H4m7-7-7 7 7 7"/>',
