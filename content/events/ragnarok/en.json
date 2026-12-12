@@ -1,16 +1,32 @@
 {
   "title": "Thor: Ragnarok",
   "period": "2017–2018",
-  "summary": "Unable to save Asgard from Hela, Thor evacuates its people, only for their ship to cross paths with Thanos.",
+  "summary": "Thor follows a prophecy about the fall of Asgard, and a sister he never knew returns to claim the palace.",
   "story": [
-    "Thor finds Loki on the throne of Asgard [[dark-world|disguised as Odin]] and takes him to look for their father. When Odin dies, his imprisoned daughter [[#cover|Hela]] is released. She shatters Mjölnir and returns to Asgard. Thor and Loki are flung to Sakaar. In the arena, Thor is matched against [[#scene|the Hulk]], who hasn’t returned to Earth since Sokovia.",
-    "Thor makes it back to Asgard with the Hulk and Valkyrie. Once he realizes Hela draws her power from Asgard itself, he focuses on getting the people out and asks Loki to raise Surtur. Loki spots the Tesseract in the vault. Surtur razes Asgard with Hela still there, and Thor escapes aboard a ship bound for Earth with the refugees.",
-    "In the mid-credits scene, a much larger ship blocks their way. [[infinity-war|Infinity War]] begins just after Thanos has attacked them. Loki will hand over the Tesseract he took from the vault, and Thor will lose some of the people he saved on the way. The surviving Asgardians settle on Earth."
+    "Hanging in chains in a cavern, Thor listens to Surtur describe how he will destroy Asgard. Thor breaks free, takes Surtur’s crown and brings it back to the vault. The man on the throne is [[@loki|Loki]], who has [[dark-world|been wearing Odin’s face]]. Thor gets him to give up the act. They find their father on the coast of Norway, looking out at the sea.",
+    "Before Odin dies, he tells them they have a sister. As he closes his eyes, [[@hela|Hela]] returns from the prison that has held her for years. She catches Mjölnir out of the air and crushes it. She casts the brothers out of the bridge and goes to Asgard. At the palace, she tears down a mural and uncovers the image beneath. She was beside Odin when he conquered other worlds.",
+    "Thor lands in a scrap heap on Sakaar. The warrior who sells him to the Grandmaster is [[@valkyrie|a Valkyrie]] of Asgard. In the arena, Thor’s opponent is [[age-of-ultron|the Hulk who disappeared after Sokovia]]. Thor calls out to his old friend, but the Hulk has spent years learning what the crowd wants. Once Thor gets through to him, he persuades Valkyrie to go back to Asgard too.",
+    "Hela reaches the bridge where people are trying to flee. At first, Thor fights like a man who has lost the weapon he needs. Remembering Odin by the sea, he calls up lightning of his own. Hela draws her strength from Asgard itself. While Thor gets his people onto a ship, Loki puts Surtur’s crown into the flame in the vault. On his way out, he notices the blue cube.",
+    "Surtur rises and takes Asgard and Hela down in flames. Aboard the ship, Thor sits among his people and sets a course for Earth. In the credits, the brothers watch a much larger ship move across their window."
   ],
   "coverAlt": "Hela in Thor: Ragnarok.",
   "sceneAlt": "Thor and the armored Hulk leap at each other in the Sakaar arena.",
   "sourceLabels": [
     "D23 · Thor: Ragnarok film guide",
     "D23 · The refugee ship and Thanos"
-  ]
+  ],
+  "notes": {
+    "loki": {
+      "name": "Loki",
+      "text": "Thor’s brother has taken the throne in Odin’s guise. Thor needs him to say where their father is."
+    },
+    "hela": {
+      "name": "Hela",
+      "text": "Odin’s first child has spent years imprisoned away from Asgard. Her father’s death ends her confinement."
+    },
+    "valkyrie": {
+      "name": "Valkyrie",
+      "text": "A warrior who finds fighters for the Grandmaster’s arena on Sakaar. Thor recognizes a sign from her past."
+    }
+  }
 }

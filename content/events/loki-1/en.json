@@ -1,14 +1,35 @@
 {
   "title": "Loki · Season 1",
   "period": "Outside time, after the 2012 divergence",
-  "summary": "The TVA arrests the Loki who escaped with the Tesseract. He and Sylvie find out who decides which timelines get to survive.",
+  "summary": "Loki gets away from the Avengers with the Tesseract. Where he lands, a different set of people are waiting to arrest him.",
   "story": [
-    "When the Avengers go back to New York in 2012 during [[endgame|Endgame]], Loki gets his hands on the Tesseract and escapes. The TVA arrests him, and [[#cover|Mobius]] asks for his help tracking a different Loki variant. Watching the TVA’s recordings, Loki sees exactly how his own life would have ended on the main timeline.",
-    "[[#scene|Sylvie and Loki]] find out that the people the TVA prunes are sent to the Void, and that the TVA’s own workers are variants. At the Citadel, He Who Remains tells them about an earlier multiversal war. Sylvie kills him. The branches multiply, and [[loki-2|Loki heads back to the TVA]] to find out what’s happened to the place and the people he left there."
+    "When the Avengers return to [[endgame|New York in 2012]], the Tesseract slides to [[@loki-tva|Loki]]’s feet. He grabs it and disappears. He opens his eyes in the sand. An orange door appears and uniformed officers step through to take him away.",
+    "At the TVA, the sort of thing a person might use to escape sits in a clerk’s drawer. Loki recognizes Infinity Stones inside it. None of them work here. [[@mobius|Mobius]] takes him into a room and plays the recording of his life. Loki sees the day his mother died, and then watches Thanos kill him.",
+    "Mobius is looking for another Loki. Loki finds [[@sylvie|Sylvie]] hiding in places about to meet disaster. Together, they learn that the Time-Keepers who supposedly run the TVA are machines. Sylvie also knows its employees once had lives elsewhere. When Loki is pruned, he finds himself in the Void, where people and things he thought were erased have ended up.",
+    "Sylvie follows him there on purpose. They enchant Alioth, which roams the wreckage, and reach a citadel at the end of time. [[@he-who-remains|He Who Remains]] tells them about a multiversal war. They can take over the TVA or kill him and leave themselves open to his other variants. Sylvie sends Loki through a door back to the TVA and kills the man.",
+    "Outside the citadel, the timeline splits in every direction. Loki tries to tell Mobius what he’s seen. Mobius doesn’t recognize him. Across the hall, a statue of one man stands where the Time-Keepers used to be."
   ],
   "coverAlt": "Mobius questions Loki across a table at the TVA.",
   "sceneAlt": "At the Citadel at the End of Time, Sylvie and Loki face the glowing Miss Minutes.",
   "sourceLabels": [
     "D23 · Loki and the TVA’s debut"
-  ]
+  ],
+  "notes": {
+    "mobius": {
+      "name": "Mobius",
+      "text": "An agent at the TVA. To catch a Loki variant, he thinks it will help to learn what a Loki who has just escaped can imagine doing next."
+    },
+    "sylvie": {
+      "name": "Sylvie",
+      "text": "A Loki variant who has been running from the TVA since childhood. She can get inside other people’s minds."
+    },
+    "he-who-remains": {
+      "name": "He Who Remains",
+      "text": "A man living in a citadel at the end of time. Loki and Sylvie hear how the TVA began from him."
+    },
+    "loki-tva": {
+      "name": "Loki",
+      "text": "The Loki arrested in New York in 2012 picks up the Tesseract and uses it to escape custody."
+    }
+  }
 }

@@ -1,14 +1,30 @@
 {
   "title": "What If…?",
-  "period": "İki alternatif zaman çizgisi",
-  "summary": "Infinity Ultron ve Captain Carter, tanıdık Marvel hikâyelerinin başka bir dalda nasıl değişebildiğini gösterir.",
+  "period": "Çeşitli alternatif evrenler",
+  "summary": "Bir dünyada Ultron, Vision’ın bedenini ele geçirir. Başka bir dalda Captain Carter, Watcher’ın yanında daha önce görmediği bir yere gider.",
   "story": [
-    "İlk sezonda bir Ultron varyantı, Vision’ın bedenini ele geçirip Sonsuzluk Taşları’na ulaşır. Kendi evrenini yok ettikten sonra [[#scene|Watcher’ı fark eder]]. [[age-of-ultron|Age of Ultron]]’da Avengers’ın engellediği plan bu dünyada gerçekleşir.",
-    "İkinci sezon finalinde [[#cover|Captain Carter]] ve Watcher, zaman dallarına benzeyen bir ağaç görür. Bu görüntü, [[loki-2|Loki’nin ikinci sezon finalinde oluşturduğu yapıyı]] hatırlatır. Carter bu ağacı çoklu evrenin kendi animasyon dalından görür."
+    "Thanos, elinde Infinity Gauntlet’la bir geçitten çıkar. Karşısında Vision için hazırlanan bedene yerleşmiş [[@infinity-ultron|Ultron]] vardır. Bu dünyada Ultron, [[age-of-ultron|Avengers’ın durdurduğu planı]] gerçekleştirip nükleer füzelerle insanlığın büyük kısmını yok eder. Ultron şimdi Thanos’u öldürüp eldivenindeki taşları alır.",
+    "Başka dünyaların varlığını fark edene dek Ultron kendi evreninde ilerler. Sonra hikâyeyi seyreden [[@the-watcher|Watcher]]’ın sesini duyar. Kendisine bakanın nerede olduğunu aramaya başlar. Ultron, Watcher’ı farklı gerçeklikler boyunca kovalar. Watcher ilk kez yalnızca bakarak olanları durduramayacağını kabul etmek zorunda kalır.",
+    "Watcher farklı dünyalardan insanları bir araya getirir. Aralarında [[@captain-carter|Captain Carter]] da vardır. Ultron’la savaşlarında Arnim Zola’nın programını onun sistemine yerleştirirler. Zola ile taşları isteyen Killmonger’ın kavgası, dışarıya çıkamayacakları küçük bir evrenin içine kapatılır.",
+    "Daha sonra Carter, kaybettiği dünyasını geri almak için başkalarını feda etmeye çalışan Strange Supreme’le karşılaşır. Kahhori’yle birlikte ona engel olur. Ardından Watcher onu evine götürmeyi teklif eder. Carter acele etmez. Önlerine [[loki-2|yeşil dallardan oluşan, zamanı taşıyan ağaç]] çıkana kadar birlikte yol alırlar."
   ],
   "coverAlt": "Captain Carter, What If…? dizisinin animasyon karesinde.",
   "sceneAlt": "Watcher ve Infinity Ultron, parçalanan gerçekliklerin arasında karşı karşıya.",
   "sourceLabels": [
     "Disney+ • What If…?"
-  ]
+  ],
+  "notes": {
+    "infinity-ultron": {
+      "name": "Infinity Ultron",
+      "text": "Bu zaman çizgisinde Ultron, kendisi için hazırlanan bedene geçmeyi başarır. Alnında Mind Stone vardır."
+    },
+    "the-watcher": {
+      "name": "The Watcher",
+      "text": "Farklı dünyalarda olup bitenleri gözlemleyen bir varlık. Ultron onun sesini duyunca kendi izlediği olayın içine çekilir."
+    },
+    "captain-carter": {
+      "name": "Captain Carter",
+      "text": "Bir zaman çizgisinde süper asker serumunu Peggy Carter alır. Kalkanında Birleşik Krallık bayrağı vardır."
+    }
+  }
 }

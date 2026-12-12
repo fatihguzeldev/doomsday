@@ -1,14 +1,30 @@
 {
   "title": "What If…?",
-  "period": "Two alternate timelines",
-  "summary": "Infinity Ultron and Captain Carter show two ways a familiar Marvel story can play out on a different branch.",
+  "period": "Across alternate timelines",
+  "summary": "In one world, Ultron takes Vision’s body. In another, Captain Carter follows the Watcher somewhere she’s never been.",
   "story": [
-    "In the first season, a variant of Ultron takes Vision’s body and gets the Infinity Stones. After destroying his own universe, he [[#scene|becomes aware of the Watcher]]. His plan succeeds here, whereas the Avengers stop it in [[age-of-ultron|Age of Ultron]].",
-    "In the second-season finale, [[#cover|Captain Carter]] and the Watcher see a tree that looks like the branching timelines. It echoes the structure [[loki-2|Loki creates at the end of his second season]]. Carter sees it from within her own animated branch of the multiverse."
+    "Thanos steps through a portal wearing the Infinity Gauntlet. Waiting for him is [[@infinity-ultron|Ultron]], already inside the body built for Vision. The plan [[age-of-ultron|the Avengers stopped]] has gone ahead in this world. Ultron has launched nuclear missiles and wiped out most of humanity. Now Ultron kills Thanos and takes the stones from his gauntlet.",
+    "Ultron moves through what’s left of his universe until he hears someone narrating his story. It’s [[@the-watcher|the Watcher]]. Ultron looks for the person who’s been looking at him, and then pursues him through one reality after another. The Watcher has to admit that watching won’t be enough this time.",
+    "The Watcher finds allies in other worlds. One of them is [[@captain-carter|Captain Carter]]. During the fight, they get Arnim Zola’s program into Ultron. Zola and Killmonger, who wants the stones too, are trapped in a little universe where they can fight over them without doing any further harm outside it.",
+    "Later, Carter meets Strange Supreme trying to sacrifice people from other worlds to get back the one he lost. She and Kahhori stop him. Afterward, the Watcher offers to take her home. Carter is in no rush. They take the long way and come upon [[loki-2|a tree made of green, branching timelines]]."
   ],
   "coverAlt": "Captain Carter holding her shield in an animated scene from What If…?",
   "sceneAlt": "The Watcher and Infinity Ultron face off through shattered layers of reality.",
   "sourceLabels": [
     "Disney+ · What If…?"
-  ]
+  ],
+  "notes": {
+    "infinity-ultron": {
+      "name": "Infinity Ultron",
+      "text": "In this timeline, Ultron succeeds in taking possession of the body he was building. The Mind Stone is in his forehead."
+    },
+    "the-watcher": {
+      "name": "The Watcher",
+      "text": "He observes what happens in different worlds. When Ultron hears his voice, he’s drawn into the story he’s been watching."
+    },
+    "captain-carter": {
+      "name": "Captain Carter",
+      "text": "In her world, Peggy Carter takes the super-soldier serum. Her shield carries the Union Jack."
+    }
+  }
 }

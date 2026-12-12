@@ -1,15 +1,36 @@
 {
   "title": "Loki · Season 2",
   "period": "The TVA and its branching timelines",
-  "summary": "As the Temporal Loom fails, Loki goes to the end of time to keep the timelines alive himself.",
+  "summary": "Loki keeps landing in the same TVA hallways at different points in time. He can’t tell where the next jump will take him.",
   "story": [
-    "Loki starts slipping between different points in the TVA’s history. Mobius, O.B. and the others try to keep the growing number of branches from overwhelming the Temporal Loom. They [[#scene|travel to the nineteenth century]] to bring in Victor Timely. Loki lives through the same events over and over to understand the machine’s limits.",
-    "The Loom was designed to erase any branch outside the Sacred Timeline. Loki breaks it and takes hold of the dying timelines himself. The branches gather into [[#cover|a tree at the end of time]]. The TVA stops pruning them and starts monitoring the variants of He Who Remains and other threats. That’s the TVA we see in [[encore|Endgame Encore]], where Mobius, Casey and O.B. track universes as they begin colliding."
+    "[[@loki-tva|Loki]] is walking down a TVA hallway when he flickers out of sight. He comes back in the same place at a different time. The people who walk through the doors and the faces on the walls keep changing. Outside the TVA, more timelines are growing from [[loki-1|the choice Sylvie made at the citadel]].",
+    "[[@mobius|Mobius]] takes him to O.B., the one person who understands the TVA’s machinery. The [[@temporal-loom|Temporal Loom]] can no longer keep up with all the timelines it has to hold. Looking for a solution, they find [[@victor-timely|Victor Timely]] at a fair in Chicago in 1893, showing off a time machine of his own. They bring him back with them.",
+    "Victor steps out to repair the Loom and comes apart in threads. Loki goes back a little further each time. He learns what O.B. knows, memorizes everyone’s movements, and finally gets Victor across in time. The machine still can’t withstand the branches piling up against it.",
+    "Loki goes back to the citadel, to the moment before Sylvie kills He Who Remains. The man tells him how the Loom was built. At its limit, it wipes out everything except the Sacred Timeline. Loki has spent centuries learning how to repair the machine. Now he understands whose lives it was built to protect.",
+    "Loki opens the door alone and walks out among the timelines. He breaks the Loom, gathers the branches as they go dark, and watches them turn green in his hands. He carries them to the end of time, where they grow into one another. The TVA begins looking for threats instead of pruning. Mobius stands outside a house watching the children of a man he could have been. At the end of time, Loki holds the branches."
   ],
   "coverAlt": "On a throne at the end of time, Loki holds the green branches of the timelines.",
   "sceneAlt": "Loki and Mobius wear period hats and suits on their visit to 1893.",
   "sourceLabels": [
     "Marvel · A scene from the Loki finale",
     "The director and producer on the finale"
-  ]
+  ],
+  "notes": {
+    "mobius": {
+      "name": "Mobius",
+      "text": "Loki’s friend at the TVA. When Loki keeps disappearing from the hallways, Mobius works with O.B. to bring him back."
+    },
+    "temporal-loom": {
+      "name": "Temporal Loom",
+      "text": "The machine that the timelines run through at the TVA. More branches are growing than it can process."
+    },
+    "victor-timely": {
+      "name": "Victor Timely",
+      "text": "A nineteenth-century inventor. Loki and Mobius see him demonstrate one of his machines at the fair in Chicago."
+    },
+    "loki-tva": {
+      "name": "Loki",
+      "text": "When Loki starts slipping between different moments at the TVA, he uses his ability to return to the same moment to try to save his friends."
+    }
+  }
 }

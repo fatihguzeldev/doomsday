@@ -1,16 +1,36 @@
 {
   "title": "Avengers: Infinity War",
   "period": "2018, Snap",
-  "summary": "Thanos altı Sonsuzluk Taşı’nı toplar ve evrendeki yaşamın yarısını tek bir parmak şıklatmasıyla siler.",
+  "summary": "Asgardlıları taşıyan gemiye çıkan Thanos, Loki’den teslim etmeye yanaşmadığı bir şey ister.",
   "story": [
-    "Thanos, Xandar’dan Güç Taşı’nı aldıktan sonra [[ragnarok|Asgardlıların gemisine]] saldırır. Thor’u öldürmekle tehdit edince Loki Tesseract’ı verir. Thanos küpü kırıp Uzay Taşı’nı alır, ardından Loki’yi öldürür. Collector’dan aldığı Gerçeklik Taşı’yla Knowhere’de Guardians’ı tuzağa düşürür. Vormir’de Ruh Taşı’na ulaşmak için Gamora’yı feda eder.",
-    "Titan’da Strange, incelediği 14.000.605 olasılığın yalnızca birinde kazanabildiklerini görür. Ekip Thanos’un eldivenini çıkarmaya yaklaşır ama Gamora’nın öldüğünü öğrenen Quill müdahale edince Thanos kurtulur. Strange, Thanos’un Tony’yi öldürmesini engellemek için Zaman Taşı’nı teslim eder. Dünya’daki son taş, Shuri’nin [[#scene|Wakanda’da]] ayırmaya çalıştığı Vision’ın alnındadır.",
-    "Wanda taşı yok ederken Vision da ölür. Thanos zamanı geri sarar, taşı Vision’ın alnından çıkarır ve Thor’un son saldırısına rağmen parmaklarını şıklatır. Bucky, Peter ve Wanda dâhil milyarlarca kişi toza dönüşür. Jenerikte Nick Fury de silinmeden hemen önce [[captain-marvel|Carol Danvers’a]] yıllardır sakladığı cihazdan çağrı yollar."
+    "[[ragnarok|Asgard’dan kaçanların gemisi]] enkaza dönmüştür. [[@thanos|Thanos]], eldivenindeki mor taşı Thor’un şakağına bastırır. Loki’nin elinde birden Tesseract belirir. Asgard’ın hazinesinden aldığı küpü kardeşinin canına karşılık uzatır. Thanos küpü avucunda kırar. İçinden çıkan Space Stone’u, [[guardians-1|Xandar’dan aldığı Power Stone]]’un yanına yerleştirir. Loki son bir hamleyle Thanos’u öldürmeye çalışır. Thanos onu Thor’un gözleri önünde öldürür.",
+    "Heimdall’ın son anda Dünya’ya gönderdiği Hulk, Strange’in evinin çatısından içeri düşer. Bruce Banner yeniden kendine geldiğinde Strange’i uyarır. Thanos altı taşı da ele geçirirse tek bir parmak şıklatmasıyla evrendeki canlıların yarısını yok edebilir. Strange, Tony ve Peter Parker uzaya giderken Steve’in ekibi Wanda’yla Vision’ı bulur. Thor’u enkazdan kurtaran Guardians da ikiye ayrılır. Nidavellir’de Thor’un yeni baltası Stormbreaker dövülürken Groot bir kolunu feda edip baltaya sap yapar. Quill’le Knowhere’e giden [[@gamora|Gamora]] ise Thanos’un Reality Stone’u çoktan ele geçirdiğini anlar.",
+    "Thanos, Gamora’yı Vormir’e götürür. Soul Stone’a ulaşmak için sevdiği birinin canını vermesi gerektiğini öğrenince Gamora ona gülümser. Onun kimseyi sevebileceğine inanmaz. Thanos ağlamaya başlayınca Gamora karşısındaki uçurumun kendisi için ne anlama geldiğini fark eder. Thanos onu oradan aşağı bırakır.",
+    "Titan’da Strange milyonlarca gelecek görür ve yalnızca birinde kazanabildiklerini söyler. Quill, Thanos’un ne yaptığını öğrenince ona vurur. Diğerleri [[@infinity-gauntlet|eldiveni]] parmaklarından sıyırmak üzereyken Thanos kurtulur. Tony yerde kalınca Strange, onu öldürmemesi karşılığında Time Stone’u verir.",
+    "Wakanda’da Shuri, Vision’ın alnındaki Mind Stone’u ayırmaya çalışır. Thanos ulaşınca Wanda, Vision’ın isteğini yerine getirip taşı onunla birlikte yok eder. Thanos zamanı geri sarar. Vision bir an yeniden canlıdır. Thanos taşı alnından çeker. Yeni baltasıyla yetişen Thor, onu göğsünden vurur. Eldiven hâlâ Thanos’un elindedir. Parmaklarını şıklatır.",
+    "Bucky, Steve’e doğru yürürken toza dönüşür. Titan’da Peter, Tony’ye tutunur. Birkaç saniye sonra Tony’nin kolları boştur.",
+    "San Francisco’da bir çatıda Hank, Hope ve Janet bir minibüsün arkasına kurdukları tünelin başındadır. Scott, [[ant-man-wasp|Ava]] için enerji toplamaya Quantum Realm’e girmiştir. Tam geri dönecekken kulaklığındaki geri sayım kesilir. Çatıda üç kişinin durduğu yerde toz savrulur. Scott hâlâ cevap bekler.",
+    "Nick Fury’nin önünde sürücüsüz bir araba durur. Maria Hill gözlerinin önünde kaybolur. Fury de toza dönüşmeden hemen önce [[captain-marvel|Carol’ın yıllar önce bıraktığı çağrı cihazından]] bir mesaj gönderir. Cihaz yere düşer. Ekranda bir yıldız belirir.",
+    "Çok uzakta, Thanos evinin eşiğine oturup güneşin doğuşunu seyreder."
   ],
   "coverAlt": "Thanos ile Iron Man Titan’da karşı karşıya.",
   "sceneAlt": "Okoye, T’Challa, Steve Rogers, Natasha Romanoff ve Bucky, Wakanda’da safların önünde duruyor.",
   "sourceLabels": [
     "Marvel, Snap sahnesi",
     "D23, Thanos’un zaferinin ardından"
-  ]
+  ],
+  "notes": {
+    "thanos": {
+      "name": "Thanos",
+      "text": "Kendi gezegeni Titan’da kaynakların tükenişine tanık oldu. Evrendeki nüfusu yarıya indirirse başka dünyaların aynı sona sürüklenmeyeceğine inanıyor."
+    },
+    "gamora": {
+      "name": "Gamora",
+      "text": "Çocukken Thanos’un kendi halkına ne yaptığını görür. Thanos onu yanında yetiştirse de Guardians’a katılıp ondan uzaklaşır."
+    },
+    "infinity-gauntlet": {
+      "name": "Infinity Gauntlet",
+      "text": "Taşları bir arada tutabilen eldiven. Thor, Nidavellir’de onu döven Eitri’yle karşılaşır."
+    }
+  }
 }

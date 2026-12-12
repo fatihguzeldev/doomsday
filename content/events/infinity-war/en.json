@@ -1,16 +1,36 @@
 {
   "title": "Avengers: Infinity War",
   "period": "2018, the Snap",
-  "summary": "Thanos collects all six Infinity Stones and erases half of all life in the universe with a snap of his fingers.",
+  "summary": "Thanos boards the Asgardian refugees’ ship and knows exactly what Loki is willing to give up for his brother.",
   "story": [
-    "After taking the Power Stone from Xandar, Thanos attacks [[ragnarok|the Asgardian refugees’ ship]]. He threatens to kill Thor, and Loki hands over the Tesseract. Thanos crushes the cube to take the Space Stone, then kills Loki. Using the Reality Stone he took from the Collector, he ambushes the Guardians on Knowhere. On Vormir, he sacrifices Gamora to claim the Soul Stone.",
-    "On Titan, Strange looks at 14,000,605 possible futures and finds only one they can win. The team nearly pulls off the Infinity Gauntlet, but Quill lashes out after learning that Gamora is dead, and Thanos breaks free. Strange hands over the Time Stone to save Tony. The last Stone is in Vision’s forehead, where Shuri is trying to remove it in [[#scene|Wakanda]].",
-    "Destroying the Stone also kills Vision. Thanos reverses time, tears it from his forehead and snaps his fingers despite Thor’s last attack. Bucky, Peter and Wanda are among the billions who turn to dust. In the credits, Nick Fury pulls out the pager he has kept for years and calls [[captain-marvel|Carol Danvers]] just before he vanishes."
+    "[[ragnarok|The Asgardian refugees’ ship]] lies in ruins. [[@thanos|Thanos]] presses the purple Stone in his gauntlet against Thor’s temple. The Tesseract appears in Loki’s hand. He offers the cube he took from the vault in exchange for his brother’s life. Thanos crushes it and sets the Space Stone beside [[guardians-1|the Power Stone he took from Xandar]]. Loki makes one last attempt on Thanos’s life. Thanos kills him in front of Thor.",
+    "Heimdall sends the Hulk to Earth just in time. He crashes through the roof of Strange’s Sanctum. Back in human form, Bruce Banner delivers a warning. With all six Stones, Thanos could wipe out half of all life in the universe with a snap of his fingers. Strange, Tony and Peter Parker head into space while Steve’s team finds Wanda and Vision. The Guardians rescue Thor from the wreckage and split up. On Nidavellir, Groot gives up an arm to make a handle for Thor’s new axe, Stormbreaker. On Knowhere, [[@gamora|Gamora]] realizes Thanos already has the Reality Stone.",
+    "Thanos takes Gamora to Vormir. When he learns that the Soul Stone requires the life of someone he loves, Gamora smiles. She doesn’t think he can love anyone. Then he starts crying. She realizes what the cliff means for her, and he throws her over it.",
+    "On Titan, Strange sees millions of futures and says they win in just one. Quill strikes Thanos as soon as he learns what happened to Gamora. The others nearly have [[@infinity-gauntlet|the gauntlet]] over his fingers when he breaks free. Tony goes down, and Strange offers the Time Stone in exchange for his life.",
+    "In Wakanda, Shuri tries to remove the Mind Stone from Vision. When Thanos arrives, Wanda destroys it at Vision’s request. Thanos turns back time. Vision is alive for a moment before Thanos pulls the Stone from his head. Thor arrives with his new axe and buries it in Thanos’s chest. The gauntlet is still on his hand. He snaps his fingers.",
+    "Bucky turns to dust as he walks toward Steve. On Titan, Peter clings to Tony. A few seconds later, Tony’s arms are empty.",
+    "On a rooftop in San Francisco, Hank, Hope and Janet stand beside the tunnel they’ve built in the back of a van. Scott has gone into the Quantum Realm to collect energy for [[ant-man-wasp|Ava]]. Just as he’s about to come back, the countdown in his earpiece cuts out. Dust drifts across the rooftop where the three of them stood. Scott waits for an answer.",
+    "A car with no one behind the wheel cuts across Nick Fury’s path. Maria Hill disappears before his eyes. Just before he turns to dust himself, Fury sends a message on [[captain-marvel|the pager Carol gave him years ago]]. The pager hits the ground. A star appears on the screen.",
+    "Far away, Thanos sits on his doorstep and watches the sun rise."
   ],
   "coverAlt": "Thanos faces Iron Man on Titan.",
   "sceneAlt": "Okoye, T’Challa, Steve Rogers, Natasha Romanoff and Bucky stand at the front of the Wakandan lines.",
   "sourceLabels": [
     "Marvel · The Snap",
     "D23 · The aftermath of Thanos’s victory"
-  ]
+  ],
+  "notes": {
+    "thanos": {
+      "name": "Thanos",
+      "text": "Thanos watched his home world, Titan, run out of resources. He believes cutting the population of the universe in half will spare other worlds the same fate."
+    },
+    "gamora": {
+      "name": "Gamora",
+      "text": "As a girl, she saw what Thanos did to her people. He raised her himself, and she eventually left him to join the Guardians."
+    },
+    "infinity-gauntlet": {
+      "name": "Infinity Gauntlet",
+      "text": "A glove built to hold the Stones together. Thor meets its maker, Eitri, at the forge on Nidavellir."
+    }
+  }
 }

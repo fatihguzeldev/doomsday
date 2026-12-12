@@ -1,15 +1,36 @@
 {
   "title": "Loki · 2. sezon",
   "period": "TVA ve zaman dalları",
-  "summary": "Temporal Loom dalları taşıyamaz hâle gelince Loki, zaman çizgilerini kendisi yaşatmak için zamanın sonuna gider.",
+  "summary": "TVA’nın koridorlarında aynı anı iki farklı zamanda yaşayan Loki, bir sonraki sıçrayışında nereye düşeceğini bilemiyor.",
   "story": [
-    "Loki, TVA’nın geçmişindeki farklı anlara kaymaya başlar. Mobius, O.B. ve diğerleri, çoğalan dalların Temporal Loom’u aşmasını engellemeye çalışır. Bunun için [[#scene|19. yüzyıla giderler]] ve Victor Timely’yi getirirler. Loki, düzeneğin sınırını anlayabilmek için aynı olayları defalarca yaşar.",
-    "Loom, Sacred Timeline dışındaki dalları silmek için tasarlanmıştır. Loki düzeneği parçalar ve ölmeye başlayan zaman çizgilerini eline alır. Dallar, [[#cover|zamanın sonunda bir ağaç gibi]] toplanır. TVA onları budamak yerine He Who Remains’in varyantlarını ve diğer tehditleri izlemeye başlar. [[encore|Endgame Encore]]’da dünyaların çarpışmasını takip eden Mobius, Casey ve O.B. bu yeni TVA’da çalışır."
+    "[[@loki-tva|Loki]] TVA’nın koridorunda yürürken görüntüsü bir anda kayar. Aynı koridora başka bir zamanda düşer. Burada kapılardan kimin geçtiği ve duvarlarda kimin resminin asılı olduğu değişebilir. [[loki-1|Sylvie’nin kalede yaptığı seçimden]] sonra kurumun dışında da dallar çoğalıyordur.",
+    "[[@mobius|Mobius]] onu, kurumun makinelerini en iyi bilen O.B.’ye götürür. Zaman çizgilerini bir arada tutan [[@temporal-loom|Temporal Loom]] yeni dallara yetişemez. Çözüm ararken 1893 Chicago’sunda [[@victor-timely|Victor Timely]]’yi bulurlar. Victor bir fuarda kendi zaman düzeneğinin nasıl çalıştığını gösteriyordur. Onu TVA’ya götürürler.",
+    "Victor, dışarı çıkıp makineyi onarmaya çalıştığında bir anda ipliklerine ayrılır. Loki her seferinde biraz daha erken bir ana döner. O.B.’nin bildiklerini öğrenir, düzeneğin önündeki herkesin hareketlerini ezberler ve Victor’u sonunda zamanında karşıya ulaştırır. Makine bu kez de dalların ağırlığına dayanamaz.",
+    "Loki yeniden kaleye, Sylvie’nin He Who Remains’i öldürmesinden hemen öncesine gider. Adam, Loom’un nasıl çalıştığını anlatır. Yük fazla gelince Sacred Timeline dışındaki çizgileri siler. Loki yüzyıllarını bu makineyi onarmayı öğrenmeye vermiştir. Şimdi tamir etmeye çalıştığı şeyin kimi hayatta tutmak üzere kurulduğunu anlar.",
+    "Loki kapıyı açıp zaman çizgilerinin arasına tek başına çıkar. Makineyi parçaladıktan sonra kararan dalları toplar. Eline aldıkları yeniden yeşile döner. Onları zamanın sonuna kadar taşır ve büyüyüp birbirine dolanmalarını izler. TVA’da budama emirlerinin yerini tehditleri izleme işi alır. Bir evin önünde duran Mobius, orada yaşayabilecek olan kendisinin çocuklarına bakar. Zamanın sonunda Loki’nin elinde dallar vardır."
   ],
   "coverAlt": "Loki, zaman çizgilerinin yeşil dallarını tutarak zamanın sonundaki tahtında oturuyor.",
   "sceneAlt": "Loki ile Mobius, 1893’e giderken dönemin şapkaları ve takımlarıyla görülüyor.",
   "sourceLabels": [
     "Marvel • Loki finalinden sahne",
     "Yönetmen ve yapımcıyla final söyleşisi"
-  ]
+  ],
+  "notes": {
+    "mobius": {
+      "name": "Mobius",
+      "text": "Loki’nin TVA’daki arkadaşı. Koridorlarda kaybolan Loki’yi geri getirmek için O.B.’yle çalışır."
+    },
+    "temporal-loom": {
+      "name": "Temporal Loom",
+      "text": "Zaman çizgilerinin geçtiği TVA düzeneği. Dallar çoğaldıkça kapasitesinin sınırına ulaşır."
+    },
+    "victor-timely": {
+      "name": "Victor Timely",
+      "text": "On dokuzuncu yüzyılda yaşayan bir mucit. Loki ve Mobius, zamanla ilgili bir aygıtını Chicago’daki fuarda görür."
+    },
+    "loki-tva": {
+      "name": "Loki",
+      "text": "TVA içinde başka zamanlara kaymaya başlayan Loki, aynı ana geri dönebildiğinde arkadaşlarına yetişmek için bunu kullanır."
+    }
+  }
 }

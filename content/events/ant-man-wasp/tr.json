@@ -1,16 +1,32 @@
 {
   "title": "Ant-Man and the Wasp",
-  "period": "2018, Snap öncesi",
-  "summary": "Scott ve Hope, Janet’i Kuantum Âlemi’nden çıkarır, ardından Thanos’un Snap’i Scott’ı içeride mahsur bırakır.",
+  "period": "2018",
+  "summary": "Scott Lang rüyasında küçük bir kızla saklambaç oynar. Rüyayı anlattığında Hope, o günü hatırlar.",
   "story": [
-    "Scott, [[civil-war|Civil War’a katıldığı]] için ev hapsindedir. Kuantum Âlemi’ne yaptığı yolculuğun ardından Janet’in anılarını görmeye başlayınca Hank ve Hope, Janet’in canlı olduğunu anlar. Onu bulmak için bir tünel kurarlar. Geçmişteki bir deney yüzünden bedeni maddenin içinden geçen [[#scene|Ava Starr]] da iyileşmek için aynı teknolojiye ihtiyaç duyar.",
-    "Ava, yıllardır süren acısına son vermek için Janet’in Kuantum Âlemi’nde biriktirdiği enerjiyi çekmeyi planlar. Hank, Janet’i bulup geri getirir. Janet, Ava’yı eliyle yatıştırır ve bedenini geçici olarak dengeler. Scott ev hapsi bitmeden eve yetişir, Hope da ailesiyle yıllar sonra yeniden bir aradadır.",
-    "Jenerikte Scott, Ava için enerji toplamak üzere tekrar Kuantum Âlemi’ne girer. Tam o sırada [[infinity-war|Infinity War’daki Snap]] gerçekleşir. Dışarıdaki Hope, Hank ve Janet kaybolur. Tüneli çalıştıracak kimse kalmayınca içeride mahsur kalan Scott, [[endgame|Endgame’e döndüğünde]] dışarıda beş yıl geçtiğini öğrenir."
+    "Scott Lang, kızı Cassie için evin içinde karton kutulardan bir tünel kurar. Dışarıda oynayamazlar. Scott, [[civil-war|Leipzig’de Steve’e yardım ettiği]] için ev hapsindedir. Bir gece rüyasında küçük bir kızla saklambaç oynar. Bu kez karşısındaki kız Cassie değildir. Scott, yıllar önce kaybolan Janet’in gözünden bakmaktadır. Uyandığında Hank Pym’i arar.",
+    "[[@hope-van-dyne|Hope van Dyne]] o küçük kızın kendisi olduğunu anlar. Annesi [[@janet-van-dyne|Janet]]’le oynadığı bir oyunu Scott başka nasıl bilebilir? Hank’le Hope, Scott’ın [[ant-man|Quantum Realm’den dönerken]] Janet’le bir bağ kurmuş olabileceğini düşünür. Hope, annesine ulaşmak için yaptıkları tünelin son parçasını almaya gider. Tam o sırada duvarların içinden geçebilen maskeli biri ortaya çıkar ve Hank’in küçülttüğü laboratuvarı çalar.",
+    "Maskenin altındaki [[@ava-starr|Ava Starr]] çocukken geçirdiği bir kazadan beri bedenini bir arada tutmakta zorlanır. Janet’in yıllar içinde biriktirdiği kuantum enerjisi Ava’yı kurtarabilir. Ama bu enerjiyi çekip almak Janet’i öldürebilir. Laboratuvarı geri aldıklarında Scott birden Hank’in elini tutar. Janet, Scott’ın ağzından konuşarak Hank’e kendisini nerede bulacağını söyler.",
+    "Hank, Quantum Realm’de otuz yıldır görmediği eşiyle buluşur. Döndüklerinde Janet, Ava’ya yaklaşır ve ellerini yüzüne koyar. Ava’nın titreyen görüntüsü sabitlenir. Ağrısı diner.",
+    "Scott, FBI ajanlarından önce eve yetişir. Ev hapsi sona erdiğinde Cassie’yle nihayet dışarı çıkabilir. Hope da onlara katılır. Üçü birden küçücük bir arabanın içinde, karşılarına diktikleri dizüstü bilgisayardan film izlerler."
   ],
   "coverAlt": "Scott Lang ve Hope van Dyne, laboratuvarda yan yana.",
   "sceneAlt": "Ava Starr, açık renkli Ghost zırhı, kapüşonu ve maskesiyle.",
   "sourceLabels": [
     "D23, Ant-Man and the Wasp",
-    "D23, Snap sırasında Pym ailesi"
-  ]
+    "D23, Scott Lang ve Pym ailesi"
+  ],
+  "notes": {
+    "hope-van-dyne": {
+      "name": "Hope van Dyne",
+      "text": "Hank ile Janet’in kızı. Babası annesini ararken ona yardım ediyor ve Wasp kıyafetini kullanmayı öğrenmiş."
+    },
+    "janet-van-dyne": {
+      "name": "Janet van Dyne",
+      "text": "Hank’le yıllar önce bir füzeyi durdururken atomdan daha küçük boyuta inen ilk Wasp. Hope onu çocukluğundan beri görmüyor."
+    },
+    "ava-starr": {
+      "name": "Ava Starr",
+      "text": "Bir laboratuvar kazası vücudunu istikrarsız hâle getiriyor. Katı maddenin içinden geçebiliyor ama her dönüş acı veriyor."
+    }
+  }
 }
