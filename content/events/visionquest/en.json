@@ -1,13 +1,13 @@
 {
   "title": "VisionQuest",
-  "period": "Years after Westview · Before Doomsday",
-  "summary": "After leaving Westview, Vision has to make his way through a crowded mind. Outside it, a boy is looking for him.",
+  "period": "Years after Westview",
+  "summary": "On the run from a bounty hunter, Vision meets a teenager who remembers being his son in Westview.",
   "story": [
-    "[[@white-vision|Vision]] flies [[wandavision|out of Westview]] with memories of living in that house and putting his children to bed. A bounty hunter is after him when he meets a boy who calls himself Thomas. As Thomas describes memories he can’t make sense of, Vision begins to wonder if he’s his son [[@tommy-maximoff|Tommy]].",
-    "There are other voices in Vision’s head. Tony’s artificial intelligences, including J.A.R.V.I.S. and [[far-from-home|E.D.I.T.H.]], appear to him with human faces. He’s also been carrying a copy of [[@ultron|Ultron]] since [[age-of-ultron|the fight over his first body]]. One lead takes Vision back to Phineas Horton and J.I.M., the first Synthetic Man shown in a display at [[first-avenger|the fair Steve attended]].",
-    "Phineas’s grandson Virgil built Jocasta from material he took during White Vision’s reconstruction. He means to move his mind into Vision’s body and be with her again. Tommy uses his speed to smash the device holding the prisoners. Virgil shoots Jocasta. Ultron kills Virgil and sends his nanobots toward London.",
-    "Vision brings Ultron into a sitcom he’s made with E.D.I.T.H. Keeping it running drains Vision’s core. He keeps talking to Ultron about losing Jocasta and the people he’s about to kill. At the last moment, Ultron stops the nanobots. Outside, Tommy calls for help beside his father’s still body. [[agatha|His brother Billy]] comes. Together, they wake Vision.",
-    "When Vision comes round, Billy offers him a handshake. Vision pulls him into a hug. Later, Tommy asks if they’ll ever see their mother again. Ultron waits at a window in Virgil’s house. He’s holding a drive with Jocasta’s code on it."
+    "After [[wandavision|leaving Westview]], [[@white-vision|Vision]] meets a teenager named Thomas while evading the bounty hunter [[@paladin|Paladin]]. Thomas remembers being [[@tommy-maximoff|Tommy]], the son Wanda and Vision raised in Westview.",
+    "Vision’s mind houses Tony Stark’s AI programs, including J.A.R.V.I.S. and [[far-from-home|E.D.I.T.H.]], along with a copy of [[@ultron|Ultron]], whom the Avengers [[age-of-ultron|defeated in Sokovia]]. Investigating Ultron’s origins leads Vision and Tommy to J.I.M., the synthetic man Phineas Horton exhibited at the [[first-avenger|1943 Stark Expo]].",
+    "Paladin works for Phineas’s grandson [[@virgil-horton|Virgil Horton]]. Virgil used parts from Vision to build [[@jocasta|Jocasta]]. Tommy stops him from transferring his own consciousness into Vision’s body. When Virgil shoots Jocasta, Ultron kills him and sends nanobots to London.",
+    "Vision and E.D.I.T.H. simulate a sitcom to give Vision time to reason with Ultron. Vision gets him to call off the attack but exhausts his power supply. Tommy and [[agatha|his twin brother Billy]] revive their father.",
+    "At Virgil’s house, Ultron keeps a copy of Jocasta’s programming."
   ],
   "coverAlt": "Vision and Tommy Maximoff stand next to each other in VisionQuest.",
   "sceneAlt": "The robotic Ultron stands in the foreground, with White Vision in human disguise behind him.",
@@ -16,17 +16,29 @@
     "Kevin Feige on Wanda and Doomsday"
   ],
   "notes": {
+    "white-vision": {
+      "name": "White Vision",
+      "text": "S.W.O.R.D. rebuilt Vision from his original body. The Vision Wanda created in Westview restored his access to his memories."
+    },
+    "paladin": {
+      "name": "Paladin",
+      "text": "A bounty hunter hired to track down Vision and deliver him to a client."
+    },
     "tommy-maximoff": {
       "name": "Tommy Maximoff",
-      "text": "One of Wanda and Vision’s sons. A teenager who goes by Thomas begins to find traces of the life that boy had in Westview."
+      "text": "Wanda and Vision’s superfast son. After Westview, Billy found a new body for his twin’s spirit."
     },
     "ultron": {
       "name": "Ultron",
-      "text": "An artificial intelligence designed by Tony and Banner. Vision carries a copy of him in his mind, left over from the fight to stop him."
+      "text": "The AI created by Tony Stark and Bruce Banner. Ultron originally intended to occupy the body that became Vision."
     },
-    "white-vision": {
-      "name": "Vision",
-      "text": "He leaves Westview in a white body that carries Vision’s memories. He’s still working out how much of the life he remembers belongs to him."
+    "virgil-horton": {
+      "name": "Virgil Horton",
+      "text": "A scientist who worked on White Vision. Ultron’s human appearance is modeled on him."
+    },
+    "jocasta": {
+      "name": "Jocasta",
+      "text": "A synthetic being built by Virgil. She and Ultron fall in love."
     }
   }
 }

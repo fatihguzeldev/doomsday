@@ -1,13 +1,13 @@
 {
   "title": "Spider-Man: Brand New Day",
   "period": "Four years after No Way Home",
-  "summary": "Peter has spent four years behind the mask in New York. One morning, he looks down at his wrists and realizes he needs help.",
+  "summary": "After four years on his own, Peter Parker turns to Bruce Banner for help when his powers start to change.",
   "story": [
-    "It’s been four years since [[no-way-home|the world forgot Peter Parker]]. [[@peter-parker|Peter]] sees MJ and Ned back in New York but doesn’t introduce himself. The next day he finds he can make webs with his own wrists. He goes to [[@bruce-banner-ruffalo|Bruce Banner]], who has built a chip to suppress the Hulk, hoping for a way to control his new abilities.",
-    "[[@jean-grey-mcu|Jean Grey]] is trying to find Sara, her sister, who was taken by Damage Control. Jean takes over Banner’s mind and brings him to the agency’s headquarters. He turns into the Hulk when his chip comes out. Peter calms him down, then uses a chip like Banner’s to block Jean’s powers. Bill Metzger, the head of Damage Control, tranquilizes her and takes her away.",
-    "Peter breaks into the facility where Metzger is experimenting on Jean. When she finds out Sara died there, she goes after Metzger. Peter takes out his own inhibitor to stop her. He lets her into his mind, where she sees a memory of May and realizes he’s lost someone, too. Then Peter senses Frank Castle firing from a distance. He steps in front of Jean. When Peter wakes in the hospital, Frank tells him Jean kept him alive.",
-    "Peter runs into Ned again. This time he introduces himself and offers his hand. Ned finishes their old handshake without missing a beat. Peter stands still for a moment. He doesn’t ask what else Ned remembers.",
-    "On a screen, an app Ned made to find Spider-Man starts up. The marker appears in New York. The screen glitches, the map pulls back, and Earth gets smaller. This time the signal stops among the stars."
+    "Four years after [[no-way-home|Strange’s spell]], [[@peter-parker|Peter Parker]] sees [[@mj|MJ]] and [[@ned-leeds|Ned]] back in New York. Neither remembers him. When Peter starts producing his own webbing, he consults [[@bruce-banner-ruffalo|Bruce Banner]], who has developed a chip to suppress the Hulk.",
+    "Searching for her missing sister Sara, [[@jean-grey-mcu|Jean Grey]] takes control of Banner’s mind and brings him to [[@damage-control|Damage Control]] headquarters. When the chip comes out, Banner turns into the Hulk. Peter calms him down and uses a similar chip to suppress Jean’s powers. Director [[@bill-metzger|Bill Metzger]] takes her away.",
+    "Peter tracks Jean to a facility where Damage Control conducts experiments. When Jean learns Sara is dead, she immobilizes much of New York and goes after Metzger. Peter lets her into his mind. She sees how he lost [[@aunt-may|Aunt May]].",
+    "When [[@frank-castle|Frank Castle]] fires at Jean, Peter takes the bullet. Jean keeps him alive. After recovering, Peter introduces himself to Ned. Without thinking, they slip into their old handshake.",
+    "Ned’s Spider-Man tracking app picks up a signal in New York, then another in space."
   ],
   "coverAlt": "Spider-Man sits high on a ledge overlooking New York.",
   "sceneAlt": "Spider-Man faces MJ on a rooftop at night.",
@@ -20,13 +20,37 @@
       "name": "Peter Parker",
       "text": "The city still knows Spider-Man. Since Strange cast the spell, Peter is the only one who remembers who Peter Parker is."
     },
+    "mj": {
+      "name": "Michelle Jones-Watson / MJ",
+      "text": "Peter’s former girlfriend. After the spell, Peter decided against telling her about their life together."
+    },
+    "ned-leeds": {
+      "name": "Ned Leeds",
+      "text": "Peter’s best friend in high school used to help Spider-Man on missions from his computer."
+    },
     "bruce-banner-ruffalo": {
-      "name": "Bruce Banner",
-      "text": "A scientist, an Avenger and the other half of the Hulk. Peter turns to him when the changes in his body stop making sense to him."
+      "name": "Bruce Banner / Hulk",
+      "text": "A specialist in gamma radiation and one of the founding Avengers."
     },
     "jean-grey-mcu": {
       "name": "Jean Grey",
       "text": "A young telepath who can enter other minds. When her path crosses Peter’s, she’s trying to find her missing older sister, Sara."
+    },
+    "damage-control": {
+      "name": "Department of Damage Control",
+      "text": "The federal agency investigating people with enhanced abilities previously kept Simon Williams under surveillance."
+    },
+    "bill-metzger": {
+      "name": "Bill Metzger",
+      "text": "The director of Damage Control oversees the operation to apprehend Jean."
+    },
+    "aunt-may": {
+      "name": "May Parker",
+      "text": "The aunt who raised Peter. She died in the Green Goblin’s attack."
+    },
+    "frank-castle": {
+      "name": "Frank Castle / Punisher",
+      "text": "A former Marine who hunts criminals in New York. He’s willing to kill Jean to free the people under her control."
     }
   }
 }

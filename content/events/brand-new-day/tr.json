@@ -1,13 +1,13 @@
 {
   "title": "Spider-Man: Brand New Day",
   "period": "No Way Home’dan dört yıl sonra",
-  "summary": "Peter dört yıldır New York’ta çoğu geceyi maskesiyle geçirir. Bir sabah bileklerinde bir değişim fark edince Bruce Banner’dan yardım ister.",
+  "summary": "Dört yıldır tek başına çalışan Peter Parker, güçleri değişmeye başlayınca Bruce Banner’dan yardım ister.",
   "story": [
-    "[[no-way-home|Peter Parker adının]] unutulmasının üzerinden dört yıl geçer. [[@peter-parker|Peter]], MJ ile Ned’in New York’a döndüğünü görür ama yanlarına gidip kendisini tanıtmaz. Ertesi gün bileklerinden ağ çıktığını fark eder. Bu değişimi denetleyebilmek için [[@bruce-banner-ruffalo|Bruce Banner]]’ı bulur. Banner, Hulk’u baskılayan bir çip geliştirmiştir.",
-    "[[@jean-grey-mcu|Jean Grey]], Damage Control’ün kaçırdığı ablası Sara’yı arar. Banner’ın zihnine girip onu kurumun merkezine götürür. Çipi çıkarılınca Banner Hulk’a dönüşür. Peter Hulk’u sakinleştirip Banner’ınkine benzer bir çiple Jean’in gücünü keser. Damage Control’ün başındaki Bill Metzger da onu bayıltıp götürür.",
-    "Peter, Metzger’ın Jean’i deney için tuttuğu tesise girer. Jean, ablasının orada öldüğünü öğrenince Metzger’ı öldürmek ister. Peter kendi gücünü baskılayan çipi çıkarır ve Jean’i durdurur. Sonunda Jean’in zihnine girmesine izin verir. Jean de birini kaybetmiş olan Peter’ın May’le ilgili anısını görür. O anda Peter, Frank Castle’ın uzaktan ateş ettiğini sezer. Jean’in önüne geçer. Hastanede gözlerini açtığında Frank, Jean’in onu hayatta tuttuğunu söyler.",
-    "Peter, Ned’le tekrar karşılaştığında bu kez kendini tanıtır ve elini uzatır. Ned, eskiden selamlaşırken yaptıkları hareketi hiç duraksamadan tamamlar. Peter bir anlığına yerine çakılır. Ned’e başka ne hatırladığını sormaz.",
-    "Bir ekranda Ned’in Spider-Man’i bulması için hazırladığı uygulama açılır. İşaret önce New York’a düşer. Ekran titrer, harita uzaklaşır ve Dünya küçülür. Bu kez sinyal yıldızların arasında durur."
+    "[[no-way-home|Strange’in büyüsünden]] dört yıl sonra [[@peter-parker|Peter Parker]], [[@mj|MJ]] ile [[@ned-leeds|Ned]]’in New York’a döndüğünü görür. İkisi de onu hatırlamaz. Peter artık ağlarını kendi vücudunun ürettiğini fark eder. Yeni yeteneğini kontrol edebilmek için [[@bruce-banner-ruffalo|Bruce Banner]]’a danışır. Banner, Hulk’a dönüşmesini önleyen bir çip geliştirmiştir.",
+    "[[@jean-grey-mcu|Jean Grey]], kayıp ablası Sara’yı ararken Banner’ın zihnine girip onu [[@damage-control|Damage Control]] merkezine götürür. Çip çıkınca Banner Hulk’a dönüşür. Peter, Hulk’u sakinleştirir ve benzer bir çiple Jean’in güçlerini baskılar. Kurumun yöneticisi [[@bill-metzger|Bill Metzger]] Jean’i alıp götürür.",
+    "Peter, Jean’i bulduğunda Damage Control’ün deneyler yaptığını öğrenir. Sara’nın öldüğünü anlayan Jean, Metzger’ı öldürmek için şehrin büyük bölümünü hareketsiz bırakır. Peter kendi zihnini Jean’e açar. Jean, Peter’ın [[@aunt-may|May]]’i nasıl kaybettiğini görür.",
+    "[[@frank-castle|Frank Castle]] Jean’e ateş edince Peter önüne atılır. Jean, Peter’ı hayatta tutar. Peter iyileşince Ned’le yeniden tanışır. İkisi farkında olmadan eskisi gibi el sıkışır.",
+    "Ned’in Spider-Man’i bulmak için geliştirdiği uygulama önce New York’tan, ardından uzaydan sinyal alır."
   ],
   "coverAlt": "Spider-Man yüksek bir binanın kenarına oturmuş, yüzünü New York’a dönmüş.",
   "sceneAlt": "Spider-Man ve MJ gece bir çatıda karşı karşıya duruyor.",
@@ -20,13 +20,37 @@
       "name": "Peter Parker",
       "text": "Şehir Spider-Man’i tanır. Peter’ın kim olduğunu ise Strange’in büyüsünden beri kendisi dışında kimse hatırlamaz."
     },
+    "mj": {
+      "name": "Michelle Jones-Watson / MJ",
+      "text": "Peter’ın eski kız arkadaşı. Peter, Strange’in büyüsünden sonra MJ’e geçmişlerini anlatmaktan vazgeçti."
+    },
+    "ned-leeds": {
+      "name": "Ned Leeds",
+      "text": "Peter’ın lisedeki en yakın arkadaşı. Spider-Man’e görevlerinde bilgisayar başından yardım ederdi."
+    },
     "bruce-banner-ruffalo": {
-      "name": "Bruce Banner",
-      "text": "Bilim insanı, Avenger ve Hulk’un diğer yarısı. Peter, bedenindeki değişimin ne olduğunu anlayabilecek birini aradığında Banner’a gider."
+      "name": "Bruce Banner / Hulk",
+      "text": "Gama ışınları üzerine çalışan bilim insanı ve Avengers’ın kurucu üyelerinden biri."
     },
     "jean-grey-mcu": {
       "name": "Jean Grey",
       "text": "Başkalarının zihnine girebilen genç bir telepat. Peter’la yolları kesiştiğinde kayıp ablası Sara’yı bulmaya çalışır."
+    },
+    "damage-control": {
+      "name": "Department of Damage Control",
+      "text": "Özel güçleri olan kişileri soruşturan federal kurum. Daha önce Simon Williams’ı da izledi."
+    },
+    "bill-metzger": {
+      "name": "Bill Metzger",
+      "text": "Damage Control’ün başındaki yönetici. Jean’in peşindeki operasyonu yürütüyor."
+    },
+    "aunt-may": {
+      "name": "May Parker",
+      "text": "Peter’ı büyüten halası. Green Goblin’in saldırısı sırasında hayatını kaybetti."
+    },
+    "frank-castle": {
+      "name": "Frank Castle / Punisher",
+      "text": "New York’ta suçluların peşine düşen eski deniz piyadesi. Jean’in kontrolündeki insanları kurtarmak için onu öldürmeyi göze alıyor."
     }
   }
 }

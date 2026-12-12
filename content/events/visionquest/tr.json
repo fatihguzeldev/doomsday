@@ -1,13 +1,13 @@
 {
   "title": "VisionQuest",
   "period": "Westview’den yıllar sonra",
-  "summary": "Vision’ın zihninde Tony Stark’ın bıraktığı yapay zekâlar yaşar. Dışarıda, geçmişinden tanıyor olabileceği bir gençle karşılaşır.",
+  "summary": "Vision, kendisini takip eden ödül avcısından kaçarken Westview’deki oğlunun anılarına sahip bir gençle tanışır.",
   "story": [
-    "[[@white-vision|Vision]] [[wandavision|Westview’den uçup giderken]] o evde yaşamış, çocuklarını yatırmış birinin anılarını da taşır. Bir ödül avcısı peşindeyken karşısına Thomas adını kullanan bir genç çıkar. Vision, Thomas’ın kendisine ait olmadığını sandığı anıları duyunca onun oğlu [[@tommy-maximoff|Tommy]] olabileceğini düşünür.",
-    "Vision’ın zihninde başka sesler de vardır. Tony’nin J.A.R.V.I.S. ve [[far-from-home|E.D.I.T.H.]] gibi yapay zekâları insan yüzleriyle karşısına çıkar. [[age-of-ultron|İlk bedeni için verdikleri mücadeleden]] beri [[@ultron|Ultron]]’un bir kopyasını da içinde taşır. Aradıkları bir ipucu onları Phineas Horton’a ve [[first-avenger|Steve’in gittiği fuarda]] sergilenen ilk Synthetic Man J.I.M.’e götürür.",
-    "Phineas’ın torunu Virgil, White Vision yapılırken ayırdığı parçalarla Jocasta’yı kurmuştur. Vision’ın bedenine kendi bilincini aktarıp Jocasta’yla yeniden bir araya gelmek ister. Tommy, onu denetleyen aygıtı paramparça ederek tutsakları kurtarır. Virgil, Jocasta’yı vurur. Ultron, Virgil’i öldürür ve nanobotlarını Londra’ya yollar.",
-    "Vision, Ultron’u E.D.I.T.H.’le birlikte kurduğu bir televizyon komedisinin içine alır. Yayın, Vision’ın çekirdeğini tüketir. Yine de Vision, Jocasta için duyduğu acıyla başkalarına ne yapmak üzere olduğunu Ultron’a anlatmaya devam eder. Ultron son anda nanobotları durdurur. Dışarıda Tommy, babasının hareketsiz bedenini görünce yardım ister. [[agatha|Kardeşi Billy]] yanına gelir. Birlikte Vision’ı uyandırırlar.",
-    "Vision kendine geldiğinde Billy elini uzatır. Vision elini sıkmak yerine oğluna sarılır. Daha sonra Tommy ona annelerini bir daha görüp göremeyeceklerini sorar. Ultron, Virgil’in evinin penceresinde bekler. Elindeki küçük sürücüde Jocasta’nın verileri vardır."
+    "[[wandavision|Westview’den ayrılan]] [[@white-vision|Vision]], peşindeki ödül avcısı [[@paladin|Paladin]]’den kaçarken Thomas adında bir gençle tanışır. Thomas, Westview’de Wanda ve Vision’ın oğlu [[@tommy-maximoff|Tommy]] olarak yaşadığı günleri hatırlar.",
+    "Vision’ın zihninde Tony Stark’ın yapay zekâları J.A.R.V.I.S. ve [[far-from-home|E.D.I.T.H.]] ile [[age-of-ultron|Sokovia’da yenilen]] [[@ultron|Ultron]]’un bir kopyası vardır. Vision ve Tommy, Ultron’un geçmişini araştırırken Phineas Horton’ın [[first-avenger|1943 Stark Expo’da]] sergilediği yapay insan J.I.M.’in izini sürer.",
+    "Paladin, Phineas’ın torunu [[@virgil-horton|Virgil Horton]] için çalışır. Virgil, Vision’ın parçalarından yararlanarak [[@jocasta|Jocasta]]’yı yapmıştır. Kendi bilincini Vision’ın bedenine aktarmak ister. Tommy bunu engeller. Virgil, Jocasta’yı vurunca Ultron onu öldürür ve Londra’ya nanobotlar gönderir.",
+    "Vision ve E.D.I.T.H., Ultron’la konuşabilmek için bir sitcom’u simüle eder. Vision, Ultron’u saldırıyı durdurmaya ikna ederken enerjisini tüketir. Tommy ve [[agatha|ikiz kardeşi Billy]], Vision’ı yeniden çalıştırır.",
+    "Ultron, Virgil’in evinde Jocasta’nın yazılımının bir kopyasını saklar."
   ],
   "coverAlt": "Vision ve Tommy Maximoff, VisionQuest’ten bir karede yan yana.",
   "sceneAlt": "Robot bedenindeki Ultron önde, insan kılığındaki White Vision ise arkasında duruyor.",
@@ -16,17 +16,29 @@
     "Kevin Feige · Wanda ve Doomsday bağlantısı"
   ],
   "notes": {
+    "white-vision": {
+      "name": "White Vision",
+      "text": "S.W.O.R.D. tarafından eski bedeninden yeniden inşa edilen Vision. Westview’de Wanda’nın yarattığı Vision, onun anılarına yeniden erişmesini sağladı."
+    },
+    "paladin": {
+      "name": "Paladin",
+      "text": "Vision’ı bulup müşterisine teslim etmek için tutulan ödül avcısı."
+    },
     "tommy-maximoff": {
       "name": "Tommy Maximoff",
-      "text": "Wanda ile Vision’ın oğullarından biri. Westview sonrasında Thomas adını kullanan bir gençte o çocuğun geçmişine ait izler belirir."
+      "text": "Wanda ve Vision’ın süper hıza sahip oğlu. Billy, Westview’den sonra kardeşinin ruhuna yeni bir beden buldu."
     },
     "ultron": {
       "name": "Ultron",
-      "text": "Tony ve Banner’ın tasarladığı yapay zekâ. Vision, onu durdurdukları günden bir kopyayı zihninde taşır."
+      "text": "Tony Stark ve Bruce Banner’ın yarattığı yapay zekâ. Vision’ın ilk bedeni aslında Ultron için tasarlanmıştı."
     },
-    "white-vision": {
-      "name": "Vision",
-      "text": "Westview’den Vision’ın anılarını taşıyan beyaz bir bedenle ayrılır. Anıların hangisinin kendi hayatı sayılacağını çözmeye çalışır."
+    "virgil-horton": {
+      "name": "Virgil Horton",
+      "text": "White Vision projesinde çalışan bilim insanı. Ultron’un insan görünümü Virgil’e dayanıyor."
+    },
+    "jocasta": {
+      "name": "Jocasta",
+      "text": "Virgil’in yarattığı yapay varlık. Ultron ve Jocasta birbirlerine âşık olur."
     }
   }
 }
