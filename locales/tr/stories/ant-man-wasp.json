@@ -45,7 +45,7 @@
     },
     "civil-war": {
       "topic": "Ev hapsi",
-      "then": "Sam’in çağrısı üzerine Scott, Leipzig Havalimanı’nda Steve’in ekibine katılır.",
+      "then": "Scott, Sam’in önerisiyle Leipzig Havalimanı’nda Steve’in ekibine katılır.",
       "now": "Bu çatışmaya katıldığı için Scott ev hapsine mahkûm edilir."
     }
   }

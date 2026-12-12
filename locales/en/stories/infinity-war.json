@@ -69,7 +69,7 @@
     },
     "ragnarok": {
       "topic": "The Tesseract",
-      "then": "On his way out of Asgard’s vault, Loki stops to look at the Tesseract.",
+      "then": "Loki stops to look at the Tesseract in Asgard’s vault.",
       "now": "Loki hands it over to save Thor, and Thanos takes the Space Stone inside."
     },
     "captain-marvel": {

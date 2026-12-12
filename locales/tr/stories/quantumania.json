@@ -1,11 +1,11 @@
 {
   "title": "Ant-Man and the Wasp: Quantumania",
   "period": "Janet eve döndükten yıllar sonra",
-  "summary": "Cassie’nin Quantum Realm’e gönderdiği sinyal, bütün aileyi Janet’ın yıllarca mahsur kaldığı dünyaya çeker.",
+  "summary": "Cassie’nin Quantum Realm’e gönderdiği sinyal, bütün aileyi Janet’in yıllarca mahsur kaldığı dünyaya çeker.",
   "story": [
-    "[[@cassie-lang|Cassie Lang]]’in [[@quantum-realm|Quantum Realm]]’i haritalamak için gönderdiği sinyali [[@darren-cross|Darren Cross]] alır. Artık M.O.D.O.K. adını kullanan Cross, açtığı geçitten Cassie, [[@scott-lang|Scott]], Hope, Hank ve Janet’ı içeri çeker.",
+    "[[@cassie-lang|Cassie Lang]]’in [[@quantum-realm|Quantum Realm]]’i haritalamak için gönderdiği sinyali [[@darren-cross|Darren Cross]] alır. Artık M.O.D.O.K. adını kullanan Cross, açtığı geçitten Cassie, [[@scott-lang|Scott]], Hope, Hank ve Janet’i içeri çeker.",
     "[[@janet-van-dyne|Janet]], [[ant-man-wasp|burada geçirdiği otuz yıl]] içinde sürgündeki [[@kang|Kang]]’le tanışmıştır. Birlikte Kang’in zaman makinesini onarırlar. Janet, Kang’in başka dünyaları yok ettiğini öğrenince makinenin çekirdeğini dev boyutlara getirerek kaçmasını engeller.",
-    "Kang, Scott’tan çekirdeği küçültmesini ister. Karşılığında [[endgame|Cassie’yle kaybettiği yılları]] geri vermeyi teklif eder. Scott kabul etmeyince Kang, Cassie’yi öldürmekle tehdit eder. Scott ve Hope çekirdeği geri getirir.",
+    "Kang, Scott’a [[endgame|kaybettiği yılları]] hatırlatır. Çekirdeği geri getirirse onu eve göndereceğini söyler. Scott reddedince Kang, Cassie’yi öldürmekle tehdit eder. Scott ve Hope çekirdeği küçültüp getirir.",
     "Cassie yerel direnişi harekete geçirir ve Cross’u taraf değiştirmeye ikna eder. Cross, Kang’e karşı savaşırken ölür. Scott ve Hope, Kang’i bozulan çekirdeğe iter. Cassie geçidi yeniden açarak ikisini eve getirir.",
     "Diğer Kang varyantları, sürgündeki Kang’in öldüğü haberi üzerine toplanır. 1893’te Chicago’da ise [[loki-2|Loki ve Mobius]], başka bir varyant olan [[@victor-timely|Victor Timely]]’nin sunumunu izler."
   ],
@@ -44,13 +44,13 @@
   },
   "connections": {
     "endgame": {
-      "topic": "Kayıp yıllar",
+      "topic": "Cassie Lang",
       "then": "Scott, Quantum Realm’de beş saat geçirip eve döndüğünde Cassie beş yaş büyümüştür.",
-      "now": "Kang, Scott’a zaman makinesinin çekirdeğini küçültürse kızıyla geçiremediği yılları geri vermeyi teklif eder."
+      "now": "Kang, zaman makinesinin çekirdeğini geri almak için Scott’ı Cassie’nin hayatıyla tehdit eder."
     },
     "ant-man-wasp": {
-      "topic": "Janet’ın sırrı",
-      "then": "Hank, otuz yıldır Quantum Realm’de mahsur kalan Janet’ı sağ bulur.",
+      "topic": "Janet’in sırrı",
+      "then": "Hank, otuz yıldır Quantum Realm’de mahsur kalan Janet’i sağ bulur.",
       "now": "Janet oradayken Kang’in zaman makinesini onarmasına yardım ettiğini açıklar."
     },
     "loki-2": {

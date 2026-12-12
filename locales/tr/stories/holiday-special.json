@@ -44,7 +44,7 @@
   "connections": {
     "guardians-2": {
       "topic": "Peter’ın kardeşi",
-      "then": "Peter, babasının gezegeninde Ego’nun yardımcısı Mantis’le tanışır.",
+      "then": "Peter, babası Ego’nun yardımcısı Mantis’le tanışır.",
       "now": "Noel’de Mantis, Peter’a kendi babasının da Ego olduğunu söyler."
     },
     "infinity-war": {

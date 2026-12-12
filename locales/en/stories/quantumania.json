@@ -5,7 +5,7 @@
   "story": [
     "[[@cassie-lang|Cassie Lang]] sends a signal to map the [[@quantum-realm|Quantum Realm]]. [[@darren-cross|Darren Cross]], now known as M.O.D.O.K., picks it up and draws Cassie, [[@scott-lang|Scott]], Hope, Hank and Janet through a portal.",
     "During [[ant-man-wasp|her thirty years here]], [[@janet-van-dyne|Janet]] met an exile named [[@kang|Kang]]. They repaired his time machine together. When Janet discovered he’d destroyed entire worlds, she enlarged its power core to trap him there.",
-    "Kang offers Scott [[endgame|the years he missed with Cassie]] in exchange for shrinking the core. When Scott refuses, Kang threatens Cassie’s life. Scott and Hope retrieve the core.",
+    "Kang reminds Scott of [[endgame|the time he lost]] and offers him a way home in exchange for the core. When Scott refuses, Kang threatens to kill Cassie. Scott and Hope shrink the core and bring it back.",
     "Cassie rallies the local resistance and convinces Cross to switch sides. Cross dies fighting Kang. Scott and Hope push Kang into the malfunctioning core. Cassie reopens the portal to bring them home.",
     "Kang’s variants gather after hearing that the Kang they exiled is dead. In Chicago in 1893, [[loki-2|Loki and Mobius]] watch another variant, [[@victor-timely|Victor Timely]], demonstrate his invention."
   ],
@@ -44,9 +44,9 @@
   },
   "connections": {
     "endgame": {
-      "topic": "Cassie’s childhood",
+      "topic": "Cassie Lang",
       "then": "Scott comes home after five hours in the Quantum Realm to find Cassie five years older.",
-      "now": "Kang offers Scott those years back if he’ll shrink the core of his time machine."
+      "now": "Kang threatens to kill Cassie unless Scott brings him the core of his time machine."
     },
     "ant-man-wasp": {
       "topic": "Janet’s secret",

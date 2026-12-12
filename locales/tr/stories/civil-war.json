@@ -6,7 +6,7 @@
     "Avengers, Lagos’ta eski HYDRA ajanı Crossbones’u köşeye sıkıştırır. Crossbones üzerindeki bombayı patlatır. Wanda patlamayı sokaktan uzaklaştırırken yakındaki bir binada siviller ölür. 117 ülke, Avengers’ı Birleşmiş Milletler denetimine sokacak [[@sokovia-accords|Sokovia Accords]]’u destekler. Tony ekibin hesap vermesi gerektiğini düşünür. Steve ise hangi görevlere katılacaklarına ekibin karar vermesini ister.",
     "Viyana’daki imza töreninde bir bomba Wakanda Kralı [[@tchaka|T’Chaka]]’yı öldürür. Oğlu [[@tchalla|T’Challa]], saldırıyla suçlanan [[@bucky-barnes-winter|Bucky Barnes]]’ın peşine düşer. Steve, [[winter-soldier|HYDRA’nın yıllarca kontrol ettiği arkadaşını]] korumaya çalışır.",
     "Berlin’de psikiyatrist kılığına giren [[@helmut-zemo|Helmut Zemo]], gözaltındaki Bucky’nin zihnini kontrol etmek için HYDRA’nın komutlarını kullanır. Bucky kendine gelince Steve’e Sibirya’da hâlâ beş süper askerin uyutulduğunu anlatır. İkisi Zemo’nun bu askerleri uyandıracağını düşünür.",
-    "Sam, [[ant-man|Avengers tesisinde tanıştığı Scott Lang]]’den yardım ister. Tony de Queens’te yaşayan lise öğrencisi [[@peter-parker|Peter Parker]]’ı ekibine alır. CIA ajanı [[@sharon-carter|Sharon Carter]], Steve’in kalkanını ve Sam’in kanatlarını gizlice geri getirir. İki taraf Leipzig Havalimanı’nda çatışır. Natasha, Steve’le Bucky’nin kaçmasına yardım eder. [[@vision|Vision]] yanlışlıkla [[@james-rhodes|Rhodey]]’yi vurur. Düşüşte Rhodey’nin omurgası hasar görür.",
+    "Sam, [[ant-man|Avengers tesisinde tanıştığı Scott Lang]]’i ekibe almayı önerir. Tony de Queens’te yaşayan lise öğrencisi [[@peter-parker|Peter Parker]]’ı ekibine alır. CIA ajanı [[@sharon-carter|Sharon Carter]], Steve’in kalkanını ve Sam’in kanatlarını gizlice geri getirir. İki taraf Leipzig Havalimanı’nda çatışır. Natasha, Steve’le Bucky’nin kaçmasına yardım eder. [[@vision|Vision]] yanlışlıkla [[@james-rhodes|Rhodey]]’yi vurur. Düşüşte Rhodey’nin omurgası hasar görür.",
     "Tony, saldırıyı Zemo’nun düzenlediğini öğrenip Sibirya’ya gider. [[age-of-ultron|Sokovia’da ailesini kaybeden]] Zemo, askerleri öldürmüştür. Amacı Avengers’ı birbirine düşürmektir.",
     "Zemo onlara 1991’den bir kayıt izletir. Görüntülerde Bucky, HYDRA’nın emriyle Tony’nin anne babasını öldürür. Steve, ölümlerinin kaza olmadığını bildiğini itiraf eder. Tony Bucky’ye saldırır. Steve, Tony’nin zırhını devre dışı bırakır. Kalkanını orada bırakıp Bucky’yle gider.",
     "T’Challa, Zemo’yu yakalar. Steve, Leipzig’de tutuklanan arkadaşlarını hapisten kaçırır. Wakanda’ya sığınan Bucky, HYDRA’nın komutlarından kurtulana kadar yeniden uyutulmayı ister."
@@ -65,9 +65,9 @@
       "now": "Zemo, Berlin’de HYDRA’nın belirlediği kelimeleri okuyarak Bucky’yi yeniden kontrol altına alır."
     },
     "ant-man": {
-      "topic": "Scott’ın daveti",
+      "topic": "Sam’in önerisi",
       "then": "Scott, Avengers tesisinden bir cihaz çalarken karşısına çıkan Sam Wilson’ı alt eder.",
-      "now": "Steve’in Leipzig’de desteğe ihtiyacı olunca Sam, kendisini alt eden Scott’ı arar."
+      "now": "Steve’e destek gerektiğinde Sam, kendisini alt eden Scott’ı önerir."
     }
   }
 }

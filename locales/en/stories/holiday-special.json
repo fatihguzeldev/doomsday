@@ -47,7 +47,7 @@
   "connections": {
     "guardians-2": {
       "topic": "Peter’s sister",
-      "then": "When Peter visits his father’s planet, he gets to know Ego’s assistant Mantis.",
+      "then": "Peter meets Mantis, who works for his father, Ego.",
       "now": "At Christmas, Mantis tells Peter they have the same father."
     },
     "infinity-war": {

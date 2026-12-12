@@ -6,7 +6,7 @@
     "Cornered by the Avengers in Lagos, former HYDRA agent Crossbones detonates a bomb. Wanda redirects the blast away from the street, killing civilians in a nearby building. A coalition of 117 countries backs the [[@sokovia-accords|Sokovia Accords]], placing the Avengers under UN oversight. Tony wants accountability. Steve wants the team to decide when and where to intervene.",
     "A bomb at the signing in Vienna kills King [[@tchaka|T’Chaka]] of Wakanda. His son [[@tchalla|T’Challa]] hunts the suspect, [[@bucky-barnes-winter|Bucky Barnes]]. Steve tries to protect [[winter-soldier|the friend HYDRA controlled for years]].",
     "Posing as a psychiatrist, [[@helmut-zemo|Helmut Zemo]] visits Bucky in custody in Berlin and reads him HYDRA’s trigger words. Once Bucky recovers, he tells Steve about five more super soldiers in suspended animation in Siberia. They suspect Zemo plans to wake them.",
-    "Sam calls [[ant-man|Scott Lang, whom he met at the Avengers compound]]. Tony recruits [[@peter-parker|Peter Parker]], a high school student from Queens. CIA agent [[@sharon-carter|Sharon Carter]] retrieves Steve’s shield and Sam’s wings from custody and secretly returns them. The two sides clash at Leipzig airport. Natasha lets Steve and Bucky escape. [[@vision|Vision]] accidentally hits [[@james-rhodes|Rhodey]], who suffers a spinal injury in the fall.",
+    "Sam suggests bringing in [[ant-man|Scott Lang, whom he met at the Avengers compound]]. Tony recruits [[@peter-parker|Peter Parker]], a high school student from Queens. CIA agent [[@sharon-carter|Sharon Carter]] retrieves Steve’s shield and Sam’s wings from custody and secretly returns them. The two sides clash at Leipzig airport. Natasha lets Steve and Bucky escape. [[@vision|Vision]] accidentally hits [[@james-rhodes|Rhodey]], who suffers a spinal injury in the fall.",
     "Tony discovers Zemo was behind the bombing and follows Steve to Siberia. Zemo has killed the soldiers. He [[age-of-ultron|lost his family in Sokovia]] and wants the Avengers to turn on each other.",
     "Zemo plays footage from 1991 of Bucky killing Tony’s parents on HYDRA’s orders. Steve admits he knew their deaths were no accident. Tony attacks Bucky. Steve disables Tony’s armor, leaves his shield behind and walks out with Bucky.",
     "T’Challa captures Zemo. Steve breaks the teammates arrested in Leipzig out of prison. Bucky takes refuge in Wakanda and asks to be put back under until someone can undo HYDRA’s conditioning."
@@ -65,9 +65,9 @@
       "now": "In Berlin, Zemo reads HYDRA’s trigger words to put Bucky back under orders."
     },
     "ant-man": {
-      "topic": "Scott’s invitation",
+      "topic": "Sam’s pick",
       "then": "Scott gets past Sam Wilson while stealing a device from the Avengers compound.",
-      "now": "When Steve needs reinforcements in Leipzig, Sam calls the man who beat him."
+      "now": "When Steve needs reinforcements, Sam suggests the man who beat him."
     }
   }
 }
