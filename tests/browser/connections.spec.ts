@@ -36,6 +36,11 @@ test('follow the earlier scene and return to the same subject and reading positi
   expect(await page.evaluate(() => scrollY)).toBe(y);
   await selected.press('Home');
   await expect(selected).toHaveText('The dance');
+  await page.goForward();
+  await expect(page.locator('#p-4')).toBeFocused();
+  await page.goBack();
+  await expect(selected).toHaveText('The dance');
+  await expect(selected).toBeFocused();
   await page.getByRole('tab', { name: 'Five hours' }).click();
   await page.locator('.languages summary').click();
   await page.locator('.languages a[hreflang="tr"]').click();

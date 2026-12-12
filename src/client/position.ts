@@ -1,11 +1,14 @@
 import { readingLine } from './reading.js';
 
+function selectedTopic() {
+  return document.querySelector<HTMLButtonElement>('[data-connection][aria-selected="true"]');
+}
+
 export function snapshot() {
   return {
     y: scrollY,
     expanded: Boolean(document.querySelector('main details[open]')),
-    connection: document.querySelector<HTMLElement>('[data-connection][aria-selected="true"]')
-      ?.dataset.connection,
+    connection: selectedTopic()?.dataset.connection,
   };
 }
 
@@ -57,7 +60,8 @@ export function place(url: URL, restore: Position, smooth: boolean, offset?: num
   else if (target) target.scrollIntoView({ behavior });
   else scrollTo({ top: 0, behavior });
 
-  const focus = row ?? target;
+  // A later tab choice can hide the link recorded on the first visit.
+  const focus = row?.closest('.moment-pair:not([data-active])') ? selectedTopic() : row ?? target;
   const destination = focus?.matches('li') ? focus.querySelector('a') : focus;
   if (destination && !destination.matches('a, [tabindex]')) destination.tabIndex = -1;
   (destination ?? document.querySelector('main'))?.focus({ preventScroll: true });
