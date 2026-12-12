@@ -6,10 +6,11 @@ export type World = keyof UI['worlds'];
 export type ChapterId = keyof UI['chapterTitles'];
 export type Chapter = { id: ChapterId; tracks: Partial<Record<World, string[]>> };
 type Credit = { url: string; credit: string };
+type Moment = { paragraph: number; image: string };
 type EventMeta = {
   type: keyof UI['types'];
   searchYears?: number[];
-  related: string[];
+  connections?: Record<string, { then: Moment; now: Moment }>;
   cover: Credit & { focal?: [number, number]; fit?: 'contain' };
   sources: { url: string }[];
 };
@@ -89,11 +90,6 @@ export function loadEvents() {
     .filter((f) => f.isDirectory())
     .map((f) => f.name)) {
     if (!events.has(id)) throw new Error(`Event missing from timeline: ${id}`);
-  }
-  for (const event of events.values()) {
-    for (const id of event.related) {
-      if (id === event.id || !events.has(id)) throw new Error(`Invalid link: ${event.id} → ${id}`);
-    }
   }
   return events;
 }

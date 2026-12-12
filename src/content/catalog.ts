@@ -16,11 +16,13 @@ type Story = {
   extraAlt?: string;
   closingAlt?: string;
   sourceLabels: string[];
+  connections?: Record<string, { topic: string; then: string; now: string }>;
 };
 
-export type Entry = Story &
-  Omit<EventData, 'stills'> & {
+export type Entry = Omit<Story, 'connections'> &
+  Omit<EventData, 'stills' | 'connections'> & {
     lang: string;
+    connections: ReturnType<typeof connect>;
     stills: (EventData['stills'][number] & { alt: string })[];
   };
 export type Catalog = Locale & { entries: Map<string, Entry> };
@@ -59,6 +61,41 @@ export function hasStory(code: string, id: string) {
   return code === 'en' || code === 'tr' || existsSync(storyPath(code, id));
 }
 
+function connect(
+  event: EventData,
+  copy: Story,
+  previous: Map<string, { story: string[] }>,
+  file: string,
+) {
+  const pairs = Object.entries(event.connections ?? {});
+  if (pairs.length !== Object.keys(copy.connections ?? {}).length)
+    throw new Error(`Mismatched connections in ${file}`);
+  return pairs.map(([from, moments]) => {
+    const earlier = previous.get(from);
+    const captions = copy.connections?.[from];
+    if (!earlier || !captions?.topic.trim() || moments.then.image === moments.now.image)
+      throw new Error(`Invalid or future connection in ${file}: ${from}`);
+    for (const side of ['then', 'now'] as const) {
+      const { paragraph, image } = moments[side];
+      const target = side === 'then' ? earlier : copy;
+      const id = side === 'then' ? from : event.id;
+      const isStill = ['cover', 'scene', 'extra', 'closing'].some(
+        (name) => image === `events/${id}/${name}`,
+      );
+      const isGuide = image.startsWith('guide/') && Object.hasOwn(guide, image.slice(6));
+      if (
+        !Number.isInteger(paragraph) ||
+        !target.story[paragraph - 1] ||
+        !captions[side]?.trim() ||
+        (!isStill && !isGuide) ||
+        !statSync(`content/${image}.webp`).size
+      )
+        throw new Error(`Invalid ${side} moment for ${from} in ${file}`);
+    }
+    return { from, ...moments, captions };
+  });
+}
+
 function translate(event: EventData, code: string, previous: Map<string, Entry>): Entry {
   const { id } = event;
   const lang = hasStory(code, id) ? code : 'en';
@@ -85,7 +122,7 @@ function translate(event: EventData, code: string, previous: Map<string, Entry>)
     return { ...still, alt };
   });
   checkStory(copy, previous, file);
-  return { ...copy, ...event, lang, stills };
+  return { ...copy, ...event, lang, stills, connections: connect(event, copy, previous, file) };
 }
 
 export function catalog(locale: Locale): Catalog {

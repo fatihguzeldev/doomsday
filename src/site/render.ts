@@ -65,6 +65,11 @@ export function renderSite() {
         summary: entry.summary,
         text: [
           ...entry.story.map(plainText),
+          ...entry.connections.flatMap(({ captions }) => [
+            captions.topic,
+            captions.then,
+            captions.now,
+          ]),
           ...Object.values(entry.notes).flatMap((n) => [n.name, n.text]),
           ...(entry.searchYears ?? []),
         ].join(' '),
