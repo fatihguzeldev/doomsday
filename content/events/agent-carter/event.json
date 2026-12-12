@@ -6,8 +6,12 @@
     "endgame"
   ],
   "cover": {
-    "credit": "Marvel Studios / Disney+",
-    "url": "https://www.disneyplus.com/en-as/browse/entity-5e7f5aa1-b3ea-4cd3-983f-c5cda970fb0a"
+    "credit": "Marvel Studios / Disney via TMDB",
+    "url": "https://image.tmdb.org/t/p/original/gpeWMh3rzbTn9auEZO6TLIzaMVl.jpg",
+    "focal": [
+      41,
+      15
+    ]
   },
   "sources": [
     {

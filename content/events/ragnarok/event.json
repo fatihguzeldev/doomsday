@@ -7,8 +7,12 @@
     "endgame"
   ],
   "cover": {
-    "credit": "Marvel Studios / Disney",
-    "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+    "credit": "Marvel Studios / Disney via TMDB",
+    "url": "https://image.tmdb.org/t/p/original/jY0bDIfFAXzL7hiieqLtr2ec1Gs.jpg",
+    "focal": [
+      62,
+      31
+    ]
   },
   "sources": [
     {

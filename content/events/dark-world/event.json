@@ -8,7 +8,11 @@
   ],
   "cover": {
     "credit": "Marvel Studios / Disney",
-    "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+    "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
+    "focal": [
+      50,
+      0
+    ]
   },
   "sources": [
     {

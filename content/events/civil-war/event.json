@@ -7,8 +7,12 @@
     "black-panther"
   ],
   "cover": {
-    "credit": "Marvel Studios / Disney",
-    "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+    "credit": "Marvel Studios / Disney via TMDB",
+    "url": "https://image.tmdb.org/t/p/original/cJGXeC2nPWBC2dZdA1i3MI5aRZC.jpg",
+    "focal": [
+      54,
+      10
+    ]
   },
   "sources": [
     {

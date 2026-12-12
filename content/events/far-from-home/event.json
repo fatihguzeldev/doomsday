@@ -6,8 +6,12 @@
     "visionquest"
   ],
   "cover": {
-    "credit": "Sony Pictures / Marvel Studios",
-    "url": "https://www.presse-citron.net/spider-man-far-from-home-mysterio-et-multivers/"
+    "credit": "Sony Pictures / Marvel Studios via TMDB",
+    "url": "https://image.tmdb.org/t/p/original/3o4NzKxeGSSsrrHnwGKrd3qHK0V.jpg",
+    "focal": [
+      56,
+      18
+    ]
   },
   "sources": [
     {
