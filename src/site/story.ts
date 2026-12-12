@@ -6,8 +6,8 @@ import { icon } from './icons.js';
 import { coverPreviews, srcset } from './images.js';
 import { escape as e, segments } from '../text.js';
 
-function paragraph(model: Catalog, entry: Entry, text: string) {
-  return segments(text)
+function paragraph(model: Catalog, entry: Entry, index: number) {
+  return segments(entry.story[index])
     .map(({ text, target }) => {
       if (!target) return e(text);
       if (target.startsWith('@')) {
@@ -18,7 +18,11 @@ function paragraph(model: Catalog, entry: Entry, text: string) {
         data-caption="${e(note.name)}" data-note="${e(note.text)}" aria-label="${e(text)}, ${e(model.ui.preview)}">${e(text)}</a>`;
       }
       const other = model.entries.get(target)!;
-      return `<a class="reference" href="${model.base}events/${target}/" data-preview="/events/${target}/thumb.webp"
+      const pair = entry.connections.find(
+        ({ from, now }) => from === target && now.paragraph === index + 1,
+      );
+      const anchor = pair ? `#p-${pair.then.paragraph}` : '';
+      return `<a class="reference" href="${model.base}events/${target}/${anchor}" data-preview="/events/${target}/thumb.webp"
       data-caption="${e(other.title)}" data-note="${e(other.summary)}" data-alt="${e(other.coverAlt)}">${e(text)}</a>`;
     })
     .join('');
@@ -91,9 +95,9 @@ export function storyPage(model: Catalog, entry: Entry) {
         <p class="period">${e(entry.period)}</p>
         <div class="prose">
           ${entry.story
-            .map((p, i) => {
+            .map((_, i) => {
               const still = stills.find((image) => image.after === i + 1);
-              const prose = `<p id="p-${i + 1}">${paragraph(model, entry, p)}</p>`;
+              const prose = `<p id="p-${i + 1}">${paragraph(model, entry, i)}</p>`;
               return still
                 ? prose +
                     `<figure><img src="/events/${id}/${still.name}.webp" alt="${e(still.alt)}"

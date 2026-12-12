@@ -124,7 +124,7 @@ await test('renders local timelines, stories, universe routes, search, and Turki
       assert.match(prose, /data-preview="\/guide\/[a-z0-9-]+\.webp"[^>]+data-note="[^"]+"/);
       assert.match(prose, /<figure><img [^>]*width="[1-9]\d+" height="[1-9]\d+"/);
       for (const [, target] of prose.matchAll(
-        /href="\/(?:[a-z0-9-]+\/)?events\/([a-z0-9-]+)\/"/g,
+        /href="\/(?:[a-z0-9-]+\/)?events\/([a-z0-9-]+)\/(?:#p-\d+)?"/g,
       )) {
         assert.ok(
           eventIds.slice(0, eventIds.indexOf(entry.id)).includes(target),

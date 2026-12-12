@@ -19,6 +19,10 @@ await test('connected events pair the earlier moment with the current one in rea
       assert.equal(links.length, 2 * entry.connections.length, path);
       for (const [index, { from, then, now, captions }] of entry.connections.entries()) {
         const earlier = `${model.base}events/${from}/#p-${then.paragraph}`;
+        if (entry.story[now.paragraph - 1].includes(`[[${from}|`)) {
+          const paragraph = html.split(`<p id="p-${now.paragraph}">`)[1].split('</p>')[0];
+          assert.ok(paragraph.includes(`href="${earlier}"`), path);
+        }
         const current = `#p-${now.paragraph}`;
         if (entry.connections.length > 1) assert.ok(section.includes(escape(captions.topic)), path);
         for (const [link, href, image, caption] of [
