@@ -14,6 +14,7 @@ type EventMeta = {
   cover: Credit & { focal?: [number, number]; fit?: 'contain' };
   sources: { url: string }[];
 };
+type Still = Credit & { after: number; width: number; height: number };
 type Story = {
   title: string;
   period: string;
@@ -22,6 +23,7 @@ type Story = {
   notes: Record<string, { name: string; text: string }>;
   coverAlt: string;
   sceneAlt: string;
+  extraAlt?: string;
   sourceLabels: string[];
 };
 export type Entry = Story & EventMeta & {
@@ -29,7 +31,7 @@ export type Entry = Story & EventMeta & {
   lang: string;
   chapter: ChapterId;
   world: World;
-  scene: Credit & { after: number; width: number; height: number };
+  stills: (Still & { name: string; alt: string })[];
 };
 export type Catalog = Locale & { entries: Map<string, Entry> };
 
@@ -74,11 +76,24 @@ export const chapterCredits = ['content/art/credits.json', 'content/art/chapters
 
 const guide = read<Record<string, { source: string; image: string }>>('content/guide/credits.json');
 
-function checkStory(copy: Story, scene: Entry['scene'], previous: Map<string, Entry>, file: string) {
-  // The same scene can land on a different line in each translation.
-  if (![scene.after, scene.width, scene.height].every(n => Number.isInteger(n) && n > 0)
-      || scene.after > copy.story.length) throw new Error(`Invalid scene placement: ${file}`);
+function readStills(dir: string, copy: Story): Entry['stills'] {
+  const names = existsSync(dir + 'extra.json') ? ['scene', 'extra'] as const : ['scene'] as const;
+  const images = [readFileSync(dir + 'cover.webp')];
+  let last = 0;
+  return names.map(name => {
+    const still = read<Still>(dir + name + '.json');
+    const alt = copy[`${name}Alt`];
+    if (!alt?.trim() || !still.credit?.trim() || ![still.after, still.width, still.height].every(n => Number.isInteger(n) && n > 0)
+        || still.after <= last || still.after > copy.story.length) throw new Error(`Invalid ${dir}${name}`);
+    const bytes = readFileSync(dir + name + '.webp');
+    if (!bytes.length || images.some(image => image.equals(bytes))) throw new Error(`Empty or duplicate still: ${dir}${name}`);
+    images.push(bytes);
+    last = still.after;
+    return { ...still, name, alt };
+  });
+}
 
+function checkStory(copy: Story, previous: Map<string, Entry>, file: string) {
   const used = new Set<string>();
   for (const { target } of copy.story.flatMap(segments)) {
     if (!target) continue;
@@ -110,7 +125,6 @@ export function catalog(locale: Locale): Catalog {
         if (entries.has(id) || !/^[a-z0-9-]+$/.test(id)) throw new Error(`Invalid or duplicate event: ${id}`);
         const dir = `content/events/${id}/`;
         const meta = read<EventMeta>(dir + 'event.json');
-        const scene = read<Entry['scene']>(dir + 'scene.json');
         const lang = locale.code === 'tr' || existsSync(dir + locale.code + '.json') ? locale.code : 'en';
         const copy = read<Story>(dir + lang + '.json');
         for (const key of ['title','period','summary','coverAlt','sceneAlt'] as const) {
@@ -119,27 +133,23 @@ export function catalog(locale: Locale): Catalog {
         if (!copy.story || copy.story.length < 2 || copy.story.some(text => !text.trim()) || !locale.ui.types[meta.type]) {
           throw new Error(`Invalid story: ${dir}${lang}`);
         }
-        for (const image of ['cover', 'scene']) {
-          if (!statSync(dir + image + '.webp').size) throw new Error(dir + image);
-        }
+        if (!statSync(dir + 'cover.webp').size) throw new Error(dir + 'cover');
+        const stills = readStills(dir, copy);
         const {focal, fit} = meta.cover;
         if ((fit && fit !== 'contain') || (focal && (focal.length !== 2 || focal.some(n => !Number.isFinite(n) || n < 0 || n > 100)))) {
           throw new Error(`Invalid focal point: ${dir}`);
         }
-        if (readFileSync(dir + 'cover.webp').equals(readFileSync(dir + 'scene.webp'))) {
-          throw new Error(`Duplicate still: ${dir}`);
-        }
-        if (!meta.cover.credit?.trim() || !scene.credit?.trim() || !meta.sources.length ||
+        if (!meta.cover.credit?.trim() || !meta.sources.length ||
             copy.sourceLabels?.length !== meta.sources.length || copy.sourceLabels.some(label => !label.trim())) {
           throw new Error(`Missing credit: ${dir}${lang}`);
         }
-        for (const source of [meta.cover, scene, ...meta.sources]) {
+        for (const source of [meta.cover, ...stills, ...meta.sources]) {
           if (new URL(source.url).protocol !== 'https:') {
             throw new Error(`Invalid credit: ${dir}`);
           }
         }
-        checkStory(copy, scene, entries, dir + lang);
-        entries.set(id, { ...meta, ...copy, id, lang, scene, world, chapter });
+        checkStory(copy, entries, dir + lang);
+        entries.set(id, { ...meta, ...copy, id, lang, stills, world, chapter });
       }
     }
   }

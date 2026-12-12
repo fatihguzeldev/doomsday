@@ -9,10 +9,11 @@
     "Vormir’de [[@natasha-romanoff|Natasha Romanoff]] ve Clint, Soul Stone’un bedelini öğrenir. İkisi de diğerini kurtarmak için kendini uçurumdan atmaya çalışır. Clint, Natasha’yı son anda bileğinden yakalar. Natasha ayağıyla kayadan güç alıp kendini boşluğa bırakır. Clint gözlerini açtığında taş avucundadır.",
     "Nebula, Power Stone’u almak için 2014’e gider. İki Nebula’nın bellekleri birbirine bağlanınca o yılın Thanos’u, yıllar sonra başına gelecekleri görür. Emrindeki Nebula’yı diğerinin yerine 2023’e yollar. Bruce altı taşı kullanıp kaybolanları geri getirdiğinde Clint’in telefonu çalar. Ekranda karısının adı vardır. Aynı anda geçmişten gelen Nebula tüneli açar. Thanos’un gemisi tesisi yerle bir eder.",
     "Thor yerdeyken Mjölnir havalanır. Thanos’a çarpıp geri döndüğünde çekici [[@steve-rogers|Steve Rogers]] yakalar. Birkaç dakika sonra Steve, elinde kırık kalkanıyla koca bir ordunun karşısında tek başına kalır. Telsizinden Sam’in sesi gelir. Steve’in solunda bir geçit açılır. Ardından bir tane daha.",
-    "Beş yıl önce kaybolanlar geçitlerden çıkıp arkadaşlarına katılır. Thanos yeniden parmaklarını şıklatır. Hiçbir şey olmaz. Altı taş bu kez Tony’nin zırhındadır. Tony parmaklarını şıklatınca Thanos’la ordusu toza dönüşür. Peter yanına koşar. Pepper, Tony’nin yüzünü okşarken Tony son nefesini verir. Göl kıyısındaki cenazede, [[iron-man|mağarada yaptığı ilk reaktör]] bir çelengin içinde suyun yüzünde uzaklaşır.",
+    "Beş yıl önce kaybolanlar geçitlerden çıkıp arkadaşlarına katılır Steve, savaşın başladığı günden beri ilk kez bütün ekibine seslenebilir.",
+    "Thanos, eldiveni ele geçirir. Tony son bir kez koluna yapışır. Thanos onu savurup yeniden parmaklarını şıklatır. Hiçbir şey olmaz. Altı taş bu kez Tony’nin zırhındadır. Tony parmaklarını şıklatınca Thanos’la ordusu toza dönüşür. Peter yanına koşar. Pepper, Tony’nin yüzünü okşarken Tony son nefesini verir. Göl kıyısındaki cenazede, [[iron-man|mağarada yaptığı ilk reaktör]] bir çelengin içinde suyun yüzünde uzaklaşır.",
     "Steve, taşları ve Mjölnir’i aldıkları yerlere götürür. Bekledikleri anda dönmez. Sam, gölün kıyısındaki bankta yaşlı bir adam fark eder. Yanına gidince Steve’i tanır. Steve kalkanını ona verir. Bir evin açık penceresinden müzik sesi gelir. Steve ile Peggy [[first-avenger|telsizde sözleştikleri]] gibi, nihayet birlikte dans ederler."
   ],
-  "coverAlt": "Steve Rogers önderliğindeki Avengers ve müttefikleri Thanos’un ordusuna doğru koşuyor.",
+  "coverAlt": "Steve Rogers, yüzünde is ve elinde kalkanıyla savaş alanında.",
   "sceneAlt": "Scott Lang, minibüsünün önünde yukarı bakıyor.",
   "sourceLabels": [
     "D23, kalkanın Sam’e geçişi ve taşların iadesi",
@@ -31,5 +32,6 @@
       "name": "Steve Rogers",
       "text": "Steve daha önce arkadaşlarıyla Thor’un çekicini kaldırmayı denemişti. O gece çekici yerinden biraz olsun oynatabilen tek kişi oydu."
     }
-  }
+  },
+  "extraAlt": "Steve Rogers önderliğindeki Avengers ve müttefikleri Thanos’un ordusuna doğru koşuyor."
 }

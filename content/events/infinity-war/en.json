@@ -14,7 +14,7 @@
     "Far away, Thanos sits on his doorstep and watches the sun rise."
   ],
   "coverAlt": "Thanos faces Iron Man on Titan.",
-  "sceneAlt": "Okoye, T’Challa, Steve Rogers, Natasha Romanoff and Bucky stand at the front of the Wakandan lines.",
+  "sceneAlt": "The Red Skull meets Thanos and Gamora on Vormir.",
   "sourceLabels": [
     "Marvel · The Snap",
     "D23 · The aftermath of Thanos’s victory"
@@ -32,5 +32,6 @@
       "name": "Infinity Gauntlet",
       "text": "A glove built to hold the Stones together. Thor meets its maker, Eitri, at the forge on Nidavellir."
     }
-  }
+  },
+  "extraAlt": "Okoye, T’Challa, Steve Rogers, Natasha Romanoff and Bucky stand at the front of the Wakandan lines."
 }

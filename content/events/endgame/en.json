@@ -9,10 +9,11 @@
     "On Vormir, [[@natasha-romanoff|Natasha Romanoff]] and Clint learn the price of the Soul Stone. Each tries to go over the edge to save the other. Clint catches Natasha by the wrist. She pushes off the rock and slips out of his grasp. When Clint wakes, the Stone is in his palm.",
     "When Nebula travels to 2014 for the Power Stone, her memories sync with those of her younger self. Thanos sees what lies ahead for him and sends the Nebula who still serves him to 2023 in the other’s place. Bruce uses all six Stones to bring back the missing. Clint’s phone lights up with his wife’s name. Meanwhile, the Nebula from 2014 opens the tunnel. Thanos’s ship levels the compound.",
     "Thor is down when Mjölnir rises off the ground. The hammer strikes Thanos and flies back into the hand of [[@steve-rogers|Steve Rogers]]. Minutes later Steve stands alone before an army, his shield broken. Sam’s voice comes over the radio. A portal opens on Steve’s left. Then another.",
-    "The people who vanished five years ago step through the portals to join their friends. Thanos snaps his fingers again. Nothing happens. All six Stones are in Tony’s armor. Tony snaps, and Thanos and his army turn to dust. Peter runs to him. Pepper rests a hand on Tony’s face as he takes his last breath. At the funeral, [[iron-man|the first reactor he built in the cave]] floats out across the lake on a wreath.",
+    "The people who vanished five years ago step through the portals to join their friends For the first time since the battle began, Steve can call the whole team together.",
+    "Thanos gets the gauntlet on. Tony grabs his arm one last time. Thanos throws him off and snaps his fingers. Nothing happens. All six Stones are in Tony’s armor. Tony snaps, and Thanos and his army turn to dust. Peter runs to him. Pepper rests a hand on Tony’s face as he takes his last breath. At the funeral, [[iron-man|the first reactor he built in the cave]] floats out across the lake on a wreath.",
     "Steve leaves to return the Stones and Mjölnir. When he doesn’t show up where they expect him, Sam spots an old man on a bench by the water. It’s Steve. He hands Sam the shield. Through the window of another house, we see Steve and Peggy finally keep [[first-avenger|their date for a dance]]."
   ],
-  "coverAlt": "Steve Rogers leads the Avengers and their allies in a charge toward Thanos’s army.",
+  "coverAlt": "Steve Rogers, his face streaked with soot, holds his shield on the battlefield.",
   "sceneAlt": "Scott Lang looks up in front of his van.",
   "sourceLabels": [
     "D23 · Sam gets the shield and Steve returns the Stones",
@@ -31,5 +32,6 @@
       "name": "Steve Rogers",
       "text": "Steve once tried to lift Thor’s hammer at a party with the other Avengers. He was the only one of Thor’s guests who could make it budge."
     }
-  }
+  },
+  "extraAlt": "Steve Rogers leads the Avengers and their allies in a charge toward Thanos’s army."
 }

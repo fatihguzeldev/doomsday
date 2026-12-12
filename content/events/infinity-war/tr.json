@@ -14,7 +14,7 @@
     "Çok uzakta, Thanos evinin eşiğine oturup güneşin doğuşunu seyreder."
   ],
   "coverAlt": "Thanos ile Iron Man Titan’da karşı karşıya.",
-  "sceneAlt": "Okoye, T’Challa, Steve Rogers, Natasha Romanoff ve Bucky, Wakanda’da safların önünde duruyor.",
+  "sceneAlt": "Vormir’de Thanos ve Gamora’nın önüne çıkan Red Skull.",
   "sourceLabels": [
     "Marvel, Snap sahnesi",
     "D23, Thanos’un zaferinin ardından"
@@ -32,5 +32,6 @@
       "name": "Infinity Gauntlet",
       "text": "Taşları bir arada tutabilen eldiven. Thor, Nidavellir’de onu döven Eitri’yle karşılaşır."
     }
-  }
+  },
+  "extraAlt": "Okoye, T’Challa, Steve Rogers, Natasha Romanoff ve Bucky, Wakanda’da safların önünde duruyor."
 }

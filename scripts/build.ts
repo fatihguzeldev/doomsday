@@ -44,10 +44,12 @@ export function renderSite() {
 </html>`);
   }
 
-  return { files, eventIds: [...turkish.entries.keys()] };
+  const images = [...turkish.entries.values()].flatMap(entry =>
+    ['cover', ...entry.stills.map(still => still.name)].map(name => `events/${entry.id}/${name}.webp`));
+  return { files, images, eventIds: [...turkish.entries.keys()] };
 }
 
-async function publish({ files, eventIds }: ReturnType<typeof renderSite>) {
+async function publish({ files, images }: ReturnType<typeof renderSite>) {
   const stage = await mkdtemp('.doomsday-dist-');
   try {
     await cp('public/fonts', join(stage, 'fonts'), { recursive: true });
@@ -57,12 +59,7 @@ async function publish({ files, eventIds }: ReturnType<typeof renderSite>) {
     await cp('content/guide', join(stage, 'guide'), { recursive: true });
     await cp('content/audio', join(stage, 'audio'), { recursive: true });
 
-    for (const id of eventIds) {
-      for (const name of ['cover.webp', 'scene.webp']) {
-        const asset = `events/${id}/${name}`;
-        await cp(`content/${asset}`, join(stage, asset));
-      }
-    }
+    for (const asset of images) await cp(`content/${asset}`, join(stage, asset));
     for (const [path, html] of files) {
       const file = join(stage, path);
       await mkdir(dirname(file), { recursive: true });

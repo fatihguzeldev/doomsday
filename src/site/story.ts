@@ -35,7 +35,7 @@ function turnPage({ui,base,entries}: Catalog, id: string) {
 
 export function storyPage(model: Catalog, entry: Entry) {
   const {ui, base} = model;
-  const {id, world, title, scene} = entry;
+  const {id, world, title, stills} = entry;
   const [x,y] = entry.cover.focal ?? [50,32];
   return page(model, `events/${id}/`, title, entry.summary, `
     <article lang="${entry.lang}" data-event="${id}">
@@ -53,9 +53,12 @@ export function storyPage(model: Catalog, entry: Entry) {
         <h1>${e(title)}</h1>
         <div class="period">${e(ui.types[entry.type])} <span>·</span> ${e(entry.period)}</div>
         <div class="prose">
-          ${entry.story.map((p,i) => `<p id="p-${i+1}">${paragraph(model,entry,p)}</p>` + (i + 1 === scene.after ?
-            `<figure><img src="/events/${id}/scene.webp" alt="${e(entry.sceneAlt)}" loading="lazy"
-              width="${scene.width}" height="${scene.height}"></figure>` : '')).join('')}
+          ${entry.story.map((p,i) => {
+            const still = stills.find(image => image.after === i+1);
+            const prose = `<p id="p-${i+1}">${paragraph(model,entry,p)}</p>`;
+            return still ? prose + `<figure><img src="/events/${id}/${still.name}.webp" alt="${e(still.alt)}"
+              loading="lazy" width="${still.width}" height="${still.height}"></figure>` : prose;
+          }).join('')}
         </div>
         ${turnPage(model,id)}
       </div>
