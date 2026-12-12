@@ -1,4 +1,7 @@
 {
   "url": "https://www.20thcenturystudios.com/movies/deadpool",
-  "credit": "20th Century Fox"
+  "credit": "20th Century Fox",
+  "after": 2,
+  "width": 1800,
+  "height": 968
 }

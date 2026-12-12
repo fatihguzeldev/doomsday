@@ -6,8 +6,11 @@
   ],
   "cover": {
     "credit": "20th Century Fox",
-    "url": "https://family.20thcenturystudios.com/movies/x-men-apocalypse",
-    "fit": "contain"
+    "url": "https://www.themoviedb.org/movie/246655-x-men-apocalypse/images/backdrops",
+    "focal": [
+      50,
+      40
+    ]
   },
   "sources": [
     {

@@ -1,4 +1,7 @@
 {
   "url": "https://movies.disney.com/avengers-doomsday",
-  "credit": "Marvel Studios / Disney"
+  "credit": "Marvel Studios / Disney",
+  "after": 1,
+  "width": 1300,
+  "height": 730
 }

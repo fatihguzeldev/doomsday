@@ -1,4 +1,7 @@
 {
   "credit": "Marvel Studios / Disney",
-  "url": "https://movies.disney.com/guardians-of-the-galaxy-vol-2"
+  "url": "https://movies.disney.com/guardians-of-the-galaxy-vol-2",
+  "after": 4,
+  "width": 1200,
+  "height": 560
 }

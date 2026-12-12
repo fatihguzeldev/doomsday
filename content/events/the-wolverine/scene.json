@@ -1,4 +1,7 @@
 {
   "url": "https://www.moviemeter.nl/film/90565",
-  "credit": "20th Century Fox"
+  "credit": "20th Century Fox",
+  "after": 2,
+  "width": 1920,
+  "height": 1080
 }

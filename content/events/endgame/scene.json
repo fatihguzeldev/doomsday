@@ -1,4 +1,7 @@
 {
   "credit": "Marvel Studios / Disney",
-  "url": "https://movies.disney.com/avengers-endgame"
+  "url": "https://movies.disney.com/avengers-endgame",
+  "after": 2,
+  "width": 1200,
+  "height": 560
 }

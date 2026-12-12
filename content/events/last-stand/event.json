@@ -6,8 +6,11 @@
   ],
   "cover": {
     "credit": "20th Century Fox",
-    "url": "https://www.20thcenturystudios.com/movies/x-men-the-last-stand",
-    "fit": "contain"
+    "url": "https://www.themoviedb.org/movie/36668-x-men-the-last-stand/images/backdrops",
+    "focal": [
+      50,
+      30
+    ]
   },
   "sources": [
     {

@@ -1,4 +1,7 @@
 {
   "credit": "Marvel Studios / Disney",
-  "url": "https://movies.disney.com/avengers-infinity-war"
+  "url": "https://movies.disney.com/avengers-infinity-war",
+  "after": 5,
+  "width": 1200,
+  "height": 560
 }

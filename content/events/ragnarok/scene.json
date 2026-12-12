@@ -1,4 +1,7 @@
 {
   "credit": "Marvel Studios / Disney",
-  "url": "https://movies.disney.com/thor-ragnarok"
+  "url": "https://movies.disney.com/thor-ragnarok",
+  "after": 3,
+  "width": 1200,
+  "height": 560
 }

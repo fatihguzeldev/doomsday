@@ -1,4 +1,7 @@
 {
   "credit": "Marvel Studios / Disney",
-  "url": "https://movies.disney.com/doctor-strange"
+  "url": "https://movies.disney.com/doctor-strange",
+  "after": 2,
+  "width": 955,
+  "height": 537
 }

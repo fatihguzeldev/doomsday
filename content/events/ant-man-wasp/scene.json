@@ -1,4 +1,7 @@
 {
   "credit": "Marvel Studios / Disney",
-  "url": "https://movies.disney.com/ant-man-and-the-wasp"
+  "url": "https://movies.disney.com/ant-man-and-the-wasp",
+  "after": 3,
+  "width": 1200,
+  "height": 560
 }

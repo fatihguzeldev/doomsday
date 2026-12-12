@@ -1,4 +1,7 @@
 {
   "url": "https://www.20thcenturystudios.com/movies/dark-phoenix",
-  "credit": "20th Century Fox"
+  "credit": "20th Century Fox",
+  "after": 2,
+  "width": 1720,
+  "height": 968
 }
