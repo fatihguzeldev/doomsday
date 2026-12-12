@@ -343,7 +343,7 @@ main:focus { outline: none }
   transition: transform .45s var(--ease);
 }
 .event strong { display: block; font-size: clamp(20px, 1.75vw, 30px); line-height: 1.28; letter-spacing: -.03em; text-wrap: pretty }
-.event small { display: block; color: var(--muted); font-size: 14px; margin-bottom: 5px }
+.event small { display: block; color: var(--muted); font-size: 14px; margin-bottom: 5px; text-wrap: pretty }
 .event svg { margin-left: auto; color: var(--muted); transition: transform .35s var(--ease) }
 .event:is(:hover,:focus-visible) img { transform: scale(1.03) }
 .event:is(:hover,:focus-visible) { color: var(--accent) }
@@ -499,7 +499,6 @@ footer p:first-child { color: var(--white); font-size: 14px }
   margin: 12px 0 18px;
 }
 .period { color: var(--green); font-size: 15px; font-weight: 650 }
-.period span { margin-inline: 6px }
 .prose {
   margin-block: 42px 66px;
   font: 400 clamp(19px,1.5vw,22px)/1.68 'Source Serif 4', Georgia, serif;
@@ -607,6 +606,7 @@ footer p:first-child { color: var(--white); font-size: 14px }
 .match img { object-fit: cover; width: 105px; aspect-ratio: 1.85; border-radius: 6px }
 .match strong, .match small { display: block }
 .match small { color: var(--muted); margin-top: 4px; font-size: 13px }
+.match > small { margin: 0 0 0 auto; white-space: nowrap; color: var(--green) }
 .match:hover { background: #8cf29e12; color: var(--accent) }
 .match[aria-selected=true] { background: #30443a }
 @media (max-width: 680px) {
@@ -621,6 +621,7 @@ footer p:first-child { color: var(--white); font-size: 14px }
   .match { gap: 12px; font-size: 14px; padding: 9px 7px }
   .match img { width: 25%; aspect-ratio: 1.5 }
   .match small { font-size: 12px }
+  .match > small { display: none }
 }
 
 :root { view-transition-name: none }

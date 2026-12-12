@@ -6,7 +6,7 @@ const fixture = (id: string, title: string, text = '', period = '', world = ''):
 
 const index = indexSearch([
   fixture('text', 'Avengers: Endgame', 'WandaVision uzun bir kışın ardından Westview’de geçer. X-Men ve Loki burada anılır.'),
-  fixture('loki-2', 'Loki · Season 2', 'Victor Timely ile zaman yolculuğu.'),
+  fixture('loki-2', 'Loki Season 2', 'Victor Timely ile zaman yolculuğu.'),
   fixture('x-men', 'X-Men'),
   fixture('x2', 'X2: X-Men United', '', '', 'X-Men'),
   fixture('wandavision', 'WandaVision', ''),

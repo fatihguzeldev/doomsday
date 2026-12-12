@@ -62,15 +62,17 @@ export function setupSearch(): void {
       const name = document.createElement('strong');
       name.textContent = title;
       const context = document.createElement('small');
-      context.textContent = [period, world].filter(Boolean).join(' · ');
+      context.textContent = period;
+      const universe = document.createElement('small');
+      universe.textContent = world;
       copy.append(name, context);
-      link.append(photo, copy);
+      link.append(photo, copy, universe);
       return link;
     });
     results.replaceChildren(...options);
     results.parentElement!.scrollTop = 0;
     input.setAttribute('aria-expanded', String(options.length > 0));
-    status.textContent = matches.length ? `${status.dataset.results} · ${matches.length}`
+    status.textContent = matches.length ? `${status.dataset.results} (${matches.length})`
       : input.value.trim() ? status.dataset.none! : '';
   }
 

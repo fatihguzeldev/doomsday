@@ -38,7 +38,7 @@ export function storyPage(model: Catalog, entry: Entry) {
   const {id, world, title, stills} = entry;
   const [x,y] = entry.cover.focal ?? [50,32];
   return page(model, `events/${id}/`, title, entry.summary, `
-    <article lang="${entry.lang}" data-event="${id}">
+    <article lang="${entry.lang}" data-event="${id}" aria-label="${e(title)} (${e(ui.types[entry.type])})">
       <div class="still${entry.cover.fit ? ' poster' : ''}" style="--focal:${x}% ${y}%">
         <img src="/events/${id}/cover.webp" alt="${e(entry.coverAlt)}" fetchpriority="high">
       </div>
@@ -51,7 +51,7 @@ export function storyPage(model: Catalog, entry: Entry) {
             aria-label="${e(ui.copy)}">${icon('share')} <span role="status"></span></button>
         </div>
         <h1>${e(title)}</h1>
-        <div class="period">${e(ui.types[entry.type])} <span>·</span> ${e(entry.period)}</div>
+        <p class="period">${e(entry.period)}</p>
         <div class="prose">
           ${entry.story.map((p,i) => {
             const still = stills.find(image => image.after === i+1);

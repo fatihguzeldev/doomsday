@@ -71,6 +71,7 @@ test('renders local timelines, stories, universe routes, search, and Turkish red
   );
 
   for (const [path, html] of files) {
+    assert.doesNotMatch(html, /[\u00b7\u2022]/, path);
     if (!path.endsWith('.html')) continue;
     if (!path.startsWith('olay/')) {
       assert.ok(html.includes(style), path);
@@ -78,7 +79,7 @@ test('renders local timelines, stories, universe routes, search, and Turkish red
       assert.ok(html.includes(`class="translate" href="${repo}"`), path);
       assert.ok(html.includes(`class="contribute" href="${repo}"`), path);
       assert.doesNotMatch(html, /data-top|Image credits|Görsel kaynakları/);
-      assert.equal(html.includes('class="spoilers"'), /^(tr\/)?index\.html$/.test(path), path);
+      assert.equal(html.includes('class="spoilers"'), html.includes('class="hero"'), path);
     }
     for (const [, href] of html.matchAll(/\bhref="(\/[^"?#]*)/g)) {
       if (href.endsWith('/') && !href.startsWith('//')) {
