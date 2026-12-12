@@ -91,7 +91,9 @@ test('translations keep the same reading anchors, notes and scene breaks', () =>
         if (image) assert.ok(images.includes(image), image);
         return anchor ?? image;
       });
-    const previews = [...prose.matchAll(/data-preview="([^"]+)"/g)].map(m => m[1]).sort();
+    // Switching language restores a paragraph. Its references should travel with it.
+    const previews = [...prose.matchAll(/<p id="p-\d+">(.*?)<\/p>/gs)].map(([, paragraph]) =>
+      [...paragraph.matchAll(/data-preview="([^"]+)"/g)].map(m => m[1]).sort());
     return { breaks, previews };
   }
   for (const id of eventIds) {
