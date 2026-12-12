@@ -1,13 +1,13 @@
 {
   "title": "Guardians of the Galaxy",
   "period": "2014 yazı",
-  "summary": "Peter Quill, Morag’dan gizemli bir küre çalar. Kürenin peşindekilerle aynı hapishaneye düşünce çıkış yolunu onlarla arar.",
+  "summary": "Peter Quill, Morag’dan çaldığı küreyi satmaya çalışırken peşine hem ödül avcıları hem de bir Kree komutanı düşer.",
   "story": [
-    "Bir çocuk hastane yatağında annesinin kendisine uzattığı eli tutamaz. Koridora, oradan dışarı koşar. Gökyüzünden gelen ışık onu alır. Yıllar sonra [[@peter-quill|Peter Quill]], annesinden kalan kaseti dinleyerek Morag’daki harabelerde yürür. Bulduğu metal küreyi çantasına atar ve onu bekleyen silahlı adamlardan kaçar.",
-    "Xandar’da [[@gamora|Gamora]] küreyi Peter’dan almaya çalışır. Rocket ile [[@groot|Groot]] ise Peter’ın başına konan ödülün peşindedir. Dördü de Kyln hapishanesine düşer. Orada Ronan’ın öldürdüğü ailesinin yasını tutan Drax’la karşılaşırlar. Ronan’ın Gamora’nın da peşinde olmasına güvenen Drax, kaçışlarında onlara katılır. Rocket plan yaparken Groot, çıkarılması gereken parçayı çoktan duvardan sökmüştür.",
-    "Knowhere’de Collector küreyi açıp içindeki Power Stone’u gösterir. Taşa çıplak elle dokunan hizmetçisi patlamada ölür. Ronan’ın adamları çıkış yollarını kapatınca Gamora taşı alıp küçük bir araçla kaçar. Nebula aracını vurur. Peter, uzayda nefessiz kalan Gamora’ya kendi maskesini takar. Ronan ise taşı ele geçirip Thanos’un emrinden çıkar ve doğruca Xandar’a yönelir.",
-    "Arkadaşları Ronan’ın gemisine girer. Gemi düşerken Groot dallarını uzatıp etraflarına kapatır. Enkazdan onu çıkaramazlar. Peter, Ronan’ın dikkatini dağıtıp taşa uzandığında gücü tek başına taşıyamaz. Gamora elini uzatır. Bu kez Peter uzatılan eli tutar. Drax ile Rocket da katılınca taşı birlikte kullanıp Ronan’ı durdururlar.",
-    "Taşı Xandar’ın Nova Corps’una bırakırlar. Rocket, enkazdan aldığı küçük bir dal parçasını saksıya diker. Gemi yeniden havalandığında saksının içinden taze dallar çıkar. Drax bıçaklarını temizlerken küçük Groot, Peter’ın çalan müziğine ayak uydurur."
+    "1988’de Ravagers adlı uzay korsanları, annesini yeni kaybeden [[@peter-quill|Peter Quill]]’i Dünya’dan kaçırır. Peter yıllar sonra Morag’da bulduğu bir küreyi satmak için Xandar’a gider.",
+    "Kree komutanı [[@ronan|Ronan]], küreyi [[@thanos|Thanos]]’a götürmesi için [[@gamora|Gamora]]’yı gönderir. Gamora küreyi kendi hesabına satmaya çalışırken ödül avcıları [[@rocket|Rocket]] ve [[@groot|Groot]] da Peter’ı yakalamaya gelir. Dördü de tutuklanır.",
+    "Kyln hapishanesinde [[@drax|Drax]]’la tanışırlar. Drax da ailesini öldüren Ronan’ın peşindedir. Birlikte kaçıp küreyi Knowhere’daki [[@collector|Collector]]’a götürürler. Kürenin içindeki Power Stone tek başına bir gezegeni yok edebilir.",
+    "Ronan taşı ele geçirir. Thanos’a teslim etmek yerine taşı çekicine yerleştirip Xandar’a saldırır. Ekip gemisini düşürürken Groot dallarıyla arkadaşlarını korur ve parçalanır.",
+    "Peter dans ederek Ronan’ın dikkatini dağıtır. Rocket çekici parçalayınca Peter taşı yakalar. Dördü el ele tutuşup taşın gücünü paylaşır ve Ronan’ı yok eder. Guardians of the Galaxy adını alan ekip, taşı Xandar’ı koruyan Nova Corps’a teslim eder. Rocket’ın saksıya diktiği daldan küçük bir Groot büyümeye başlar."
   ],
   "coverAlt": "Peter Quill, Gamora, Drax, Rocket ve Groot, Kyln hapishanesinden birlikte kaçıyor.",
   "sceneAlt": "Gamora, Peter, Rocket, Drax ve Groot yan yana dizilmiş.",
@@ -18,15 +18,35 @@
   "notes": {
     "peter-quill": {
       "name": "Peter Quill",
-      "text": "Dünya’da doğan ama Ravager’ların arasında büyüyen hırsız. Yanında annesinin kaydettiği şarkılar var."
+      "text": "Ravagers’ın yetiştirdiği hırsız. Kendine Star-Lord diyor ve hâlâ annesinin hazırladığı kaseti dinliyor."
+    },
+    "ronan": {
+      "name": "Ronan",
+      "text": "Kree ile Xandar arasındaki barış anlaşmasına karşı çıkan komutan. Thanos, küre karşılığında Xandar’ı yok etmeyi teklif etti."
     },
     "gamora": {
       "name": "Gamora",
-      "text": "Thanos’un yanında yetişen savaşçı. Ronan’ın aradığı küreyi kendi hesabına almak istiyor."
+      "text": "Thanos, ailesini öldürdükten sonra Gamora’yı kızı olarak büyüttü ve suikastçı olarak eğitti."
+    },
+    "rocket": {
+      "name": "Rocket",
+      "text": "Üzerinde yapılan deneylerle konuşma yetisi kazanmış bir rakun. Hurda parçalardan bile işe yarar aletler yapabiliyor."
     },
     "groot": {
       "name": "Groot",
-      "text": "Rocket’la dolaşan, dallarını uzatıp biçimlendirebilen canlı bir ağaç. Konuştuğunda hep aynı üç kelimeyi kullanıyor."
+      "text": "Rocket’ın ağaç görünümündeki ortağı. Dalları hızla uzayabiliyor ve kopan uzuvları yeniden çıkıyor."
+    },
+    "drax": {
+      "name": "Drax",
+      "text": "Karısını ve kızını öldüren Ronan’dan intikam almak isteyen mahkûm."
+    },
+    "collector": {
+      "name": "Collector",
+      "text": "Taneleer Tivan, Knowhere’da nadir canlılar ve eşyalar topluyor. Asgardlılar Aether’ı da ona emanet etti."
+    },
+    "thanos": {
+      "name": "Thanos",
+      "text": "Loki’ye New York’a saldırması için Chitauri ordusunu veren Titan. Şimdi Ronan’la çalışıyor."
     }
   }
 }

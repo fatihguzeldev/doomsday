@@ -1,13 +1,12 @@
 {
   "title": "Thor: The Dark World",
   "period": "2013 sonbaharı",
-  "summary": "Londra’da yerçekiminin tuhaf davrandığı bir binaya giren Jane Foster, Asgard’ın uzun süredir sakladığı bir şeyi bulur.",
+  "summary": "Jane’in bedenine giren Aether, binlerce yıldır saklanan Karanlık Elfleri yeniden harekete geçirir.",
   "story": [
-    "Londra’da boş bir binada çocuklar merdiven boşluğuna eşya bırakır. Aşağı düşen şey, bir an sonra başlarının üstünden geri gelir. Olayı inceleyen [[@jane-foster|Jane Foster]], görünmeyen bir geçitten geçer ve kendini taşların arasında bulur. Kayaların ortasındaki koyu kırmızı madde ona dokununca bedenine girer. Jane döndüğünde dışarıda saatler geçmiştir.",
-    "Thor, Jane’i Asgard’a götürür. Odin maddenin [[@aether|Aether]] olduğunu, çağlar önce Karanlık Elflerin elinden alınıp saklandığını anlatır. Malekith onu yeniden hisseder. Asgard’a saldırdığında Frigga, Jane’i bir yanılsamayla gizler. Malekith’in yanında gelen Kurse, Jane’in yerini söylemeyen Frigga’yı öldürür. O gece Asgard’da nehre bırakılan cenaze kayığı uzaklaşırken Thor annesini seyreder.",
-    "Thor, Jane’i gizlice çıkarmak için [[@loki|Loki]]’nin hücresine gider. Loki, Frigga’yı kaybettiğini görünmez kılmak için odasını büyüyle düzenli gösterir. Thor yanılsamayı görür. Annelerinin ölümünden sonra aynı tarafta durabilmeleri için Odin’in emrine karşı çıkarlar. Loki bildiği bir geçitten onları Karanlık Elflerin eski dünyasına götürür.",
-    "Malekith, Jane’in içinden Aether’i çeker. Thor şimşekle maddeyi dağıtır ama parçaları yeniden bir araya gelir. Loki, Kurse’yi durdururken ağır yaralanır ve Thor’un kollarında kımıldamaz olur. Malekith kaçıp âlemlerin hizalandığı Greenwich’e gider. Jane ve arkadaşları açılıp kapanan geçitlere aygıtlar yerleştirir. Thor’u ve Malekith’i ayrı dünyalara düşüren bu geçitler sonunda Malekith’i kendi gemisinin altında bırakır.",
-    "Thor Asgard’da tahttan vazgeçtiğini söyler. O gittikten sonra tahtta oturan ihtiyarın yüzü değişir. Loki’dir. Sif ile Volstagg, Aether’i Collector’a götürür. [[avengers|New York’tan getirilen Tesseract]] zaten Asgard’dadır. İki Infinity Stone’u aynı kasaya kaldırmak istemezler. Misafirleri çıkınca Collector elindeki kutuya bir kez daha bakar."
+    "Londra’da yerçekimindeki değişiklikleri araştıran [[@jane-foster|Jane Foster]], başka bir dünyaya açılan geçitte [[@aether|Aether]]’la temas eder. Madde Jane’in bedenine girince Thor onu Asgard’a götürür. [[@odin|Odin]], Karanlık Elflerin bir zamanlar Aether’ı kullanarak evreni karanlığa gömmeye çalıştığını anlatır.",
+    "Karanlık Elflerin lideri [[@malekith|Malekith]], Aether’ı geri almak için Asgard’a saldırır. Thor’un annesi [[@frigga|Frigga]], Jane’i saklarken öldürülür. Thor, Asgard’dan gizlice çıkmak için kardeşi [[@loki|Loki]]’yi hapisten çıkarır.",
+    "Malekith, Aether’ı Jane’den alır. Çatışmada Loki’nin öldüğünü sanan Thor, Malekith’i Londra’ya kadar takip eder. Dokuz Âlem aynı hizaya gelince dünyalar arasında geçitler açılır. Jane ve [[@erik-selvig|Erik Selvig]] geçitleri kontrol altına alır. Thor’un bir geçide gönderdiği Malekith, kendi gemisinin altında kalır.",
+    "Thor, Odin’le konuştuğunu sanarak tahtı reddeder. Oysa Loki babasının kılığına girip tahta oturmuştur. [[avengers|Tesseract]] zaten Asgard’dadır. Asgardlılar iki Infinity Stone’u ayrı tutmak için Aether’ı [[@collector|Collector]]’a teslim eder."
   ],
   "coverAlt": "Thor, Dokuz Âlem’den birinde savaşırken Mjölnir’i kaldırıyor.",
   "sceneAlt": "Loki, Asgard’daki hücresinde oturmuş kitap okuyor.",
@@ -18,15 +17,35 @@
   "notes": {
     "jane-foster": {
       "name": "Jane Foster",
-      "text": "Thor Dünya’dan ayrıldığından beri gökyüzündeki geçitleri araştırmayı sürdürüyor. Londra’daki ölçümleri onu boş bir binaya getiriyor."
+      "text": "Thor’la New Mexico’da tanışan astrofizikçi. Dünyalar arasındaki geçitleri araştırır."
     },
     "aether": {
       "name": "Aether",
-      "text": "Katı bir taş biçiminde görünmeyen, kırmızı ve hareketli bir güç. Asgardlılar onu Karanlık Elflerden saklamış."
+      "text": "Canlı bir bedene yerleşebilen ve kendini dışarıdan gelen tehditlere karşı koruyan madde."
+    },
+    "odin": {
+      "name": "Odin",
+      "text": "Asgard’ın kralı. Babası Bor, Karanlık Elflerle savaşıp Aether’ı sakladı."
+    },
+    "malekith": {
+      "name": "Malekith",
+      "text": "Önceki savaşta hayatta kalan Karanlık Elfleri bir gemide uykuya yatıran komutan."
+    },
+    "frigga": {
+      "name": "Frigga",
+      "text": "Asgard kraliçesi. Loki’ye yanılsama yaratmayı öğretti."
     },
     "loki": {
       "name": "Loki",
-      "text": "New York’a yaptığı saldırıdan sonra Asgard’da hapse atılan Thor’un kardeşi. Frigga hücresini ziyaret etmeye devam ediyor."
+      "text": "New York saldırısı yüzünden Asgard’da tutuklu. Krallığın gizli geçitlerini biliyor."
+    },
+    "collector": {
+      "name": "Taneleer Tivan · Collector",
+      "text": "Galaksinin farklı bölgelerinden nadir nesneler ve canlılar toplar."
+    },
+    "erik-selvig": {
+      "name": "Erik Selvig",
+      "text": "Jane’in birlikte çalıştığı astrofizikçi. Loki’nin New York’ta açtığı geçit üzerinde çalışmıştı."
     }
   }
 }

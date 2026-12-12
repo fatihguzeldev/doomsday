@@ -1,13 +1,13 @@
 {
   "title": "Guardians of the Galaxy",
   "period": "Summer 2014",
-  "summary": "Peter Quill steals an Orb on Morag and lands in prison with the people who are trying to take it back.",
+  "summary": "Peter Quill sets out to sell an orb he stole on Morag and finds himself pursued by bounty hunters and a Kree commander.",
   "story": [
-    "A boy can’t bring himself to take his mother’s hand as she reaches out from her hospital bed. He runs down the hall and outside, into a light that lifts him off the ground. Years later, [[@peter-quill|Peter Quill]] walks through the ruins on Morag listening to her tape. He pockets a metal Orb and makes it out past the armed men waiting for him.",
-    "On Xandar, [[@gamora|Gamora]] tries to take the Orb. Rocket and [[@groot|Groot]] are after the bounty on Peter. The fight lands all four in the Kyln. They meet Drax, whose family Ronan killed. He agrees to escape with them because Ronan is also after Gamora. Rocket is still talking through the plan when Groot pulls the part they need straight off the wall.",
-    "On Knowhere, the Collector opens the Orb to show them the Power Stone. His assistant dies when she grabs it with her bare hand. Gamora takes the Stone and flees in a pod. Nebula shoots it down, leaving Gamora drifting in space. Peter puts his own mask on her. Once Ronan has the Stone, he breaks with Thanos and heads for Xandar.",
-    "The others board Ronan’s ship. As it falls, Groot wraps them in his branches. They can’t pull him out of the wreckage. Peter distracts Ronan and grabs the Stone, but he can’t hold it alone. Gamora reaches for him. This time Peter takes the hand held out to him. Drax and Rocket join them, and together they bring Ronan down.",
-    "They leave the Stone with the Nova Corps on Xandar. Rocket plants a twig from the wreckage in a pot. When the ship is in the air again, there’s fresh growth. While Drax cleans his knives, a tiny Groot dances to Peter’s music."
+    "In 1988, a band of space pirates called the Ravagers abduct [[@peter-quill|Peter Quill]] from Earth shortly after his mother dies. Years later, Peter steals an orb on Morag and takes it to Xandar to sell.",
+    "The Kree commander [[@ronan|Ronan]] sends [[@gamora|Gamora]] to get the orb for [[@thanos|Thanos]]. She plans to sell it herself. Bounty hunters [[@rocket|Rocket]] and [[@groot|Groot]] go after Peter at the same time, and all four end up under arrest.",
+    "In the Kyln prison they meet [[@drax|Drax]], whose family Ronan killed. They escape together and take the orb to the [[@collector|Collector]] on Knowhere. He shows them the Power Stone inside, capable of destroying a planet.",
+    "Ronan takes the stone. Instead of handing it over to Thanos, he embeds it in his hammer and attacks Xandar. As the team brings his ship down, Groot shields his friends with his branches and shatters on impact.",
+    "Peter distracts Ronan with a dance while Rocket blasts the stone loose. Peter catches it. Gamora, Drax and Rocket join hands with him to share its power and keep him alive. Calling themselves the Guardians of the Galaxy, they destroy Ronan and leave the stone with Xandar’s defenders, the Nova Corps. Rocket plants a twig in a pot and a tiny Groot starts to grow."
   ],
   "coverAlt": "Peter Quill, Gamora, Drax, Rocket and Groot break out of the Kyln.",
   "sceneAlt": "Gamora, Peter, Rocket, Drax and Groot in a lineup.",
@@ -18,15 +18,35 @@
   "notes": {
     "peter-quill": {
       "name": "Peter Quill",
-      "text": "A thief born on Earth and raised among the Ravagers. He still carries the songs his mother recorded for him."
+      "text": "A thief raised by the Ravagers. He calls himself Star-Lord and still plays the mixtape his mother made him."
+    },
+    "ronan": {
+      "name": "Ronan",
+      "text": "A Kree commander who rejects the peace treaty with Xandar. Thanos offered to destroy Xandar in exchange for the orb."
     },
     "gamora": {
       "name": "Gamora",
-      "text": "A warrior raised by Thanos. She has plans of her own for the Orb Ronan wants."
+      "text": "Thanos killed her family, then raised her as his daughter and trained her as an assassin."
+    },
+    "rocket": {
+      "name": "Rocket",
+      "text": "A raccoon who can speak thanks to experiments performed on him. He can build working gadgets out of scrap."
     },
     "groot": {
       "name": "Groot",
-      "text": "The living tree who travels with Rocket can grow and shape his branches. He speaks the same three words each time."
+      "text": "Rocket’s tree-like partner. He can extend his branches and regrow lost limbs."
+    },
+    "drax": {
+      "name": "Drax",
+      "text": "A prisoner looking for revenge on Ronan for killing his wife and daughter."
+    },
+    "collector": {
+      "name": "Collector",
+      "text": "Taneleer Tivan collects rare specimens and artifacts on Knowhere. The Asgardians entrusted him with the Aether."
+    },
+    "thanos": {
+      "name": "Thanos",
+      "text": "The Titan who gave Loki the Chitauri army for his attack on New York. He now has a deal with Ronan."
     }
   }
 }

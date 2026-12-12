@@ -1,14 +1,13 @@
 {
   "title": "Avengers: Age of Ultron",
   "period": "2015",
-  "summary": "Tony sees a future in which his friends are dead. He asks Bruce to help him build a program that could keep it from happening.",
+  "summary": "Tony Stark and Bruce Banner use Loki’s scepter to develop an artificial intelligence that can defend Earth.",
   "story": [
-    "In Sokovia, the Avengers fight their way to the walls of a HYDRA facility in the woods. Tony goes in for [[winter-soldier|Strucker’s scepter]]. [[@wanda-maximoff|Wanda Maximoff]] comes up behind him. When he looks up, his friends are lying still at the edge of an opening to Earth. He’s on his feet, with nothing left to do. The vision fades. He takes the scepter with him.",
-    "Tony and Bruce try to use the intelligence inside the scepter to finish a program designed to protect Earth. They go downstairs to celebrate with the others. Upstairs, [[@ultron|Ultron]] wakes. He shows up at the party in the remains of a Stark robot. To do the job Tony made him for, he believes he has to wipe out humanity.",
-    "Wanda and Pietro listen. As children, they spent days trapped near an unexploded bomb with Stark’s name on it. Ultron has Helen Cho build him a new body with vibranium. Wanda touches the body and sees what he intends to do, and the twins leave him. The Avengers take the body. Tony and Bruce upload J.A.R.V.I.S., and Thor strikes the chamber with lightning. [[@vision|Vision]] rises with the Mind Stone in his forehead and hands Thor his hammer.",
-    "Ultron tears part of Sokovia out of the ground so he can drop it back onto Earth. Fury brings an old carrier to evacuate the city. Clint sees a child in the street and goes back for him. Pietro runs in front of them and takes Ultron’s gunfire. When Wanda realizes her brother is dead, she finds Ultron and tears out what’s inside his chest.",
-    "Thor and Tony break up the city before it hits. Vision finds Ultron’s last body in the woods and destroys it. Later, at the Avengers compound, Wanda stands in line with the new team. Beside her is Vision, born in the body Ultron commissioned for himself.",
-    "A vault opens. Thanos pulls a gold-colored glove onto his hand and closes its metal fingers."
+    "The Avengers raid a HYDRA base in Sokovia and [[winter-soldier|recover Loki’s scepter from Strucker]]. [[@wanda-maximoff|Wanda Maximoff]] makes Tony see his friends dead and Earth under attack again.",
+    "To prevent another invasion, Tony works in secret with [[@bruce-banner-ruffalo|Bruce Banner]]. They use the intelligence inside the scepter to develop [[@ultron|Ultron]]. He decides the Avengers stand in the way of peace. Wanda and her twin [[@pietro-maximoff|Pietro]] join him because they blame Stark for their parents’ deaths.",
+    "While Ultron is having a vibranium body built for himself, Wanda reads his mind. The twins switch sides when they learn he intends to wipe out humanity. The Avengers seize the body. With Bruce’s help, Tony uploads his AI assistant J.A.R.V.I.S. into the body. Thor brings it to life with lightning. The Mind Stone from the scepter sits in [[@vision|Vision]]’s forehead.",
+    "Ultron lifts a city in Sokovia into the sky, planning to drop it and cause a mass extinction. Nick Fury helps evacuate the city. Pietro dies shielding [[@clint-barton|Clint Barton]] and a child. Tony and Thor break the city apart in midair. Vision destroys Ultron’s last drone.",
+    "Hulk flies off in a Quinjet. Steve and Natasha start training a new team of Wanda, Vision, Sam Wilson and Rhodey. Elsewhere, Thanos puts on the Infinity Gauntlet."
   ],
   "coverAlt": "The Avengers get ready to face Ultron in Sokovia.",
   "sceneAlt": "Vision with the Mind Stone in his forehead, with Steve Rogers behind him.",
@@ -19,15 +18,27 @@
   "notes": {
     "wanda-maximoff": {
       "name": "Wanda Maximoff",
-      "text": "Wanda grew up in Sokovia and survived HYDRA’s experiments with her brother Pietro. She can make people see what they fear."
+      "text": "After Strucker’s experiments, Wanda can influence minds and move objects with her thoughts."
+    },
+    "bruce-banner-ruffalo": {
+      "name": "Bruce Banner",
+      "text": "The scientist who works alongside Tony in the Avengers lab when he’s not the Hulk."
     },
     "ultron": {
       "name": "Ultron",
-      "text": "Tony set out to build a program that could defend the planet. Once it wakes, it takes over Stark robots and uses them as bodies."
+      "text": "Tony’s defense program. Ultron can access the internet and transfer himself between robotic bodies."
+    },
+    "pietro-maximoff": {
+      "name": "Pietro Maximoff",
+      "text": "He can run at superhuman speed. As children, the twins spent two days trapped beside an unexploded Stark bomb."
     },
     "vision": {
       "name": "Vision",
-      "text": "J.A.R.V.I.S. is uploaded into the body Ultron commissioned. Vision wakes with the Mind Stone in his forehead."
+      "text": "An artificial life form with a mind of his own. He can change his density to pass through walls."
+    },
+    "clint-barton": {
+      "name": "Clint Barton",
+      "text": "The archer known as Hawkeye. He kept his family farm a secret even from most of the Avengers."
     }
   }
 }

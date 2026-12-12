@@ -1,13 +1,12 @@
 {
   "title": "Iron Man 3",
   "period": "2013 Noel’i",
-  "summary": "Noel yaklaşırken Tony Stark geceleri uykusuz kalıp yeni zırhlar yapar. Happy yaralandığında saldırganı kendi kapısına çağırır.",
+  "summary": "Happy Hogan bir patlamada yaralanınca Tony Stark, saldırıları üstlenen Mandarin’in peşine düşer.",
   "story": [
-    "Tony, Pepper’ın yanında uyuyakaldığında [[avengers|New York’un üstünde kapanan geçidi]] yeniden görür. Uykusunda atölyesindeki zırhlardan birini çağırır. [[@pepper-potts|Pepper Potts]] onu uyandırmak için uzandığında karşısında Tony’nin zırhını bulur.",
-    "Mandarin adıyla yayın yapan biri saldırıları üstlenir. Happy, bir sinemanın önünde patlama olunca ağır yaralanır. Tony onu hastanede gördükten sonra kameralara evinin adresini söyler. Bir süre sonra helikopterler Malibu’daki evini vurur. Tony Pepper’a zırhını gönderip onu enkazdan çıkarır. Kendini son anda denizden kurtaran zırh, onu Tennessee’de kara indirir ve kapanır.",
-    "Tony, bir garajda Harley adında bir çocuğa rastlar. Bir yandan bozulan zırhı çalıştırmaya uğraşır, bir yandan kasabadaki eski bir patlamayı araştırır. Kurbanların bazılarının bombanın yakınında olmadığını anlar. Patlayan, insan bedenindeki yaraları iyileştirmek için kullanılan Extremis’in kendisidir. Miami’ye kadar takip ettiği Mandarin’in evinde ise Tony’yi [[@trevor-slattery|Trevor Slattery]] karşılar. Televizyondaki adam, başkasının senaryosunu oynar.",
-    "Aldrich Killian, deneylerinde ölenleri örtbas etmek için saldırıları sahnelemiştir. Şimdi başkanı öldürüp yerine kendisini koruyacak başkan yardımcısını geçirmek ister. Tersanede Tony ve Rhodey başkanı kurtarmak için savaşır. Pepper’a verilen Extremis, onun yüksekten düştüğünde hayatta kalmasını sağlar. Killian yeniden Tony’ye saldırdığında onu durduran kişi Pepper olur.",
-    "Tony’nin emriyle tersanenin üzerinde zırhlar birer birer patlar. Tony, Pepper’ı Extremis’in etkisinden kurtarır. Sonra da ameliyat olup göğsündeki şarapneli aldırır. Malibu’daki evinin yıkıntılarına döndüğünde artık ihtiyacı kalmayan reaktörü denize atar."
+    "[[avengers|New York Savaşı’ndan]] sonra panik atak geçirmeye başlayan Tony, geceleri uyuyamadığı için sürekli yeni zırhlar yapar. Bir patlamada [[@happy-hogan|Happy Hogan]] ağır yaralanınca saldırıyı üstlenen Mandarin’e televizyonda meydan okur. Tony yayında adresini açıklayınca Mandarin’in adamları Malibu’daki evine saldırır. Tony, zırhını [[@pepper-potts|Pepper]]’a giydirerek onu kurtarır.",
+    "Tony, Tennessee’deki bir patlamanın izini sürerken Extremis adlı deneysel bir tedaviyi keşfeder. Extremis hasarlı dokuları onarır ama bazı hastaların vücudu aşırı ısınıp patlar. Miami’de Mandarin’i bulan Tony, karşısındakinin [[@trevor-slattery|Trevor Slattery]] adlı bir aktör olduğunu öğrenir.",
+    "Deneyleri yürüten [[@aldrich-killian|Aldrich Killian]], ölümleri gizlemek için Mandarin’i kullanır. ABD başkanını öldürüp yerine kendi adamını geçirmek ister. Tony ve [[@james-rhodes|Rhodey]] başkanı kurtarır. Killian’ın zorla Extremis verdiği Pepper, kazandığı güçle onu öldürür.",
+    "Tony zırhlarını imha eder, Pepper’ı tedavi eder ve ameliyatla göğsündeki şarapnel parçalarını aldırır. Bütün bunları anlattığı [[@bruce-banner-ruffalo|Bruce Banner]] ise konuşmanın başında uyuyakalmıştır."
   ],
   "coverAlt": "Pepper Potts’un karşısında bir Iron Man zırhı.",
   "sceneAlt": "Aldrich Killian, masada oturmuş telefonda konuşuyor.",
@@ -16,13 +15,29 @@
     "D23, Trevor Slattery ve Ten Rings bağlantısı"
   ],
   "notes": {
+    "happy-hogan": {
+      "name": "Happy Hogan",
+      "text": "Tony’nin eski koruması ve şoförü. Artık Stark Industries’in güvenliğinden sorumlu."
+    },
     "pepper-potts": {
       "name": "Pepper Potts",
-      "text": "Şirketin başına geçen Pepper, Tony’yi yıllardır yakından tanıyor. New York’tan döndüğünden beri uyuyamadığını fark ediyor."
+      "text": "Tony’nin sevgilisi ve Stark Industries’in CEO’su. Killian’ın iş birliği teklifini reddetti."
     },
     "trevor-slattery": {
       "name": "Trevor Slattery",
-      "text": "Bir aktör. Ekranda ülkeye meydan okuyan Mandarin olarak görünen adamı kamera karşısında o canlandırıyor."
+      "text": "Mandarin’in tehdit videolarında oynayan İngiliz aktör. Çekimleri Miami’deki bir malikanede yapar."
+    },
+    "aldrich-killian": {
+      "name": "Aldrich Killian",
+      "text": "Advanced Idea Mechanics’in kurucusu. Maya Hansen’ın geliştirdiği Extremis’i yaralı askerler üzerinde deniyor."
+    },
+    "james-rhodes": {
+      "name": "James Rhodes · Rhodey",
+      "text": "Tony’nin Hava Kuvvetleri’nde görev yapan arkadaşı. War Machine zırhını artık Iron Patriot adıyla kullanıyor."
+    },
+    "bruce-banner-ruffalo": {
+      "name": "Bruce Banner",
+      "text": "Tony’nin New York Savaşı’nda birlikte çalıştığı bilim insanı. Avengers onu Hulk olarak da tanıyor."
     }
   }
 }

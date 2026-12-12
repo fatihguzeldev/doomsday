@@ -1,13 +1,13 @@
 {
   "title": "Guardians of the Galaxy Vol. 2",
   "period": "2014 sonbaharı",
-  "summary": "Peter Quill, babası olduğunu söyleyen adamın peşinden giderken onu büyüten kişinin neden geri döndüğünü anlamaya çalışır.",
+  "summary": "Peter, babası Ego’yla tanışınca yıllar önce Dünya’dan neden kaçırıldığını öğrenir.",
   "story": [
-    "Bebek Groot, arkadaşları dev bir yaratıkla boğuşurken küçük hoparlörün önünde dans eder. Ekip, Sovereign’ın pillerini korumak için tutulmuştur. Rocket birkaçını cebine atınca dönüş yolunda üzerlerine bir filo gönderilir. Onları kurtaran adamın adı [[@ego|Ego]]’dur. Peter’a babası olduğunu söyler ve onu kendi gezegenine çağırır. Peter, [[guardians-1|annesinden kalan kaseti]] bütün bu yıllar yanından ayırmaz. Babasını gördüğü ilk andır bu.",
-    "Ego, üzerinde yürüdükleri gezegenin de kendi bedeni olduğunu gösterir. Peter onun çekirdeğindeki ışığı ellerine almayı başarınca Ego, başka gezegenlere bıraktığı tohumları birlikte büyütebileceklerini anlatır. Yanında yaşayan [[@mantis|Mantis]], Gamora ile Nebula’ya mağaralardan birinde bulduklarının ne olduğunu söyler. Ego’nun daha önce yanına aldığı çocuklardan geriye kemikler kalmıştır.",
-    "Ego, Peter’ın annesini sevdiğini ve görevinden vazgeçmemek için onun beyninde bir tümör oluşturduğunu söyler. Peter dinlemeyi bırakıp babasına ateş eder. Aynı anda Gamora ile Nebula eski kavgalarını bırakıp ekiptekileri uyarmaya çalışır. Mantis, gezegeni ayakta tutan zihni uyutur. Rocket, Bebek Groot’a çekirdeğe koyacağı bombayı verir ve hangi düğmeye basacağını tekrar tekrar gösterir.",
-    "Ravager gemisinde [[@yondu|Yondu]] ile Rocket bir süre tutsak kalır. Kaçıp arkadaşlarına yetiştiklerinde Yondu, uzayda hayatta kalmak için gereken donanımı Peter’a takar. Elinde bir tane vardır. Gezegen parçalanınca Peter’ı yukarı taşır. Peter, Yondu’nun yüzünde buz birikirken onu kendine çekmeye çalışır. Sonraki cenazede uzakta beliren Ravager gemileri yıldızların arasına renkli ışıklar bırakır. Peter, Yondu’dan kalan müzikçaları açar. Kulaklıkta yeni bir şarkı başlar.",
-    "Sovereign’ın başındaki Ayesha hazırlattığı bir kozanın önünde durur. İçindekine Adam adını verir."
+    "Sovereign halkı, enerji pillerini koruması için Guardians’ı tutar. [[@rocket|Rocket]] iş bitince birkaç pil çalar. Sovereign filosu peşlerine düşer ama [[@ego|Ego]] gemileri yok eder. Peter’a babası olduğunu söyler.",
+    "Peter, Gamora ve Drax, Ego’nun gezegenine gider. Ego bir Celestial’dır ve Peter da onun gibi maddeye şekil verebilir. Ego’nun yardımcısı [[@mantis|Mantis]], Drax’a gezegende tehlikede olduklarını anlatır. Gamora ve kardeşi [[@nebula|Nebula]] kavga ederken bir mağaraya düşer. Burada Ego’nun diğer çocuklarının kemiklerini bulurlar.",
+    "Sovereign lideri [[@ayesha|Ayesha]], Guardians’ı yakalaması için [[@yondu|Yondu]]’yu tutar. Yondu, tayfası isyan edince Rocket’la birlikte esir düşer. İkisi kaçıp Peter’ın yardımına gider.",
+    "Ego, binlerce gezegeni kendi parçası hâline getirmek için Peter’ın gücüne ihtiyaç duyar. Peter, annesinin beynindeki tümörü de Ego’nun yarattığını öğrenince ona saldırır. Baby Groot, Rocket’ın bombasını gezegenin merkezine yerleştirir. Patlamada Ego ölür.",
+    "Yıllar önce [[guardians-1|Peter’ı Dünya’dan kaçıran]] Yondu, Ego’nun diğer çocuklarını öldürdüğünü öğrenince Peter’ı ona teslim etmemiştir. Şimdi de Peter’ı uzaya çıkarır. Tek koruyucu giysiyi Peter’a verdiği için kendisi ölür. Ayesha ise Guardians’ı yenmek için Adam adını verdiği yeni bir varlık yaratır."
   ],
   "coverAlt": "Rocket ve Bebek Groot, Guardians of the Galaxy Vol. 2’den bir karede.",
   "sceneAlt": "Yondu ile Rocket, uzay gemisinde yüz yüze konuşuyor.",
@@ -16,17 +16,29 @@
     "D23, Ego ve birinci filmle zaman bağı"
   ],
   "notes": {
+    "rocket": {
+      "name": "Rocket",
+      "text": "Guardians’ın pilotu ve tamircisi. Xandar’daki savaştan beri Baby Groot’a da o bakıyor."
+    },
     "ego": {
       "name": "Ego",
-      "text": "Peter’ı Sovereign filosundan kurtaran yabancı. Meredith’i tanıdığını ve Peter’ın babası olduğunu söyler."
+      "text": "Milyarlarca yıl içinde kendi çevresinde bir gezegen oluşturdu. Başka dünyalara insan kılığında yolculuk ediyor."
     },
     "mantis": {
       "name": "Mantis",
-      "text": "Ego’nun yanında yaşayan, dokunduğu kişinin duygularını hisseden genç kadın. Ego’nun uyumasına da yardım ediyor."
+      "text": "Ego’nun yanında büyüdü. Dokunduğu kişinin duygularını hissedebiliyor ve değiştirebiliyor."
+    },
+    "nebula": {
+      "name": "Nebula",
+      "text": "Thanos, birlikte büyüttüğü iki kızı sürekli dövüştürdü. Nebula her yenilgide vücudunun bir parçasını kaybetti."
+    },
+    "ayesha": {
+      "name": "Ayesha",
+      "text": "Çocuklarını laboratuvarda tasarlayan Sovereign halkının başrahibesi."
     },
     "yondu": {
-      "name": "Yondu",
-      "text": "Peter’ı çocukken Dünya’dan alan ve Ravager’ların yanında büyüten kaptan. Peter onunla yıllarca kavga ederek yaşar."
+      "name": "Yondu Udonta",
+      "text": "Peter’ı büyüten Ravagers kaptanı. Bir ıslıkla okunun yönünü değiştirebiliyor."
     }
   }
 }

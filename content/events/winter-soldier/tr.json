@@ -1,14 +1,13 @@
 {
   "title": "Captain America: The Winter Soldier",
   "period": "2014",
-  "summary": "Steve, Nick Fury’nin verdiği USB belleği açınca S.H.I.E.L.D. dosyalarında gizlenmiş bir sırrın izine rastlar.",
+  "summary": "Nick Fury’ye yapılan saldırının izini süren Steve ve Natasha, S.H.I.E.L.D.’ın kimler için çalıştığını öğrenir.",
   "story": [
-    "Washington’da sabah koşusuna çıkan [[@sam-wilson|Sam Wilson]], parkurun aynı yerinde Steve Rogers’ın onu bir kez daha geçtiğini görür. İkisi sonradan konuşacak zamanı bulur. Sam, askerlikten dönenlerin sivil hayata alışmasına yardım eder. Steve ise [[first-avenger|yıllar sonra geri döndüğünde]] onu bekleyen bir hayatın kalmadığını bilmektedir.",
-    "Bir görevde Steve, korsanların ele geçirdiği bir gemiye çıkar. Rehineleri kurtarmaya çalışırken Natasha’yı başka bir odada geminin dosyalarını kopyalarken bulur. Fury’nin ikisine iki ayrı görev verdiğini orada anlar.",
-    "Bir gece Nick Fury, vurulduktan sonra Steve’in evine sığınır. Öldü sanılmadan önce ona küçük bir bellek bırakır. Natasha’yla kaynağını araştırdıklarında izler, Steve’in askere başladığı üssün altındaki eski bir odaya çıkar. Arnim Zola yıllar önce zihnini bilgisayarlara aktarmıştır. Şimdi onlara [[@hydra|HYDRA]]’nın S.H.I.E.L.D. içinde nasıl büyüdüğünü anlatır. Project Insight devreye girince gökteki üç gemi, örgütün ileride karşısına çıkabilecek insanları daha harekete geçmeden vuracaktır.",
-    "Steve ile Natasha, gemileri yönetmek isteyen Alexander Pierce’ın izini sürerken yüzü maskeli suikastçı otoyolda önlerini keser. Kavganın ortasında maske yere düşer. Steve, karşısında trenden düştüğünü gördüğü [[@bucky-barnes-winter|Bucky Barnes]]’ı tanır. Bucky ona yabancı birine bakar gibi bakar. HYDRA aradan geçen yıllarda hafızasını defalarca silmiştir.",
-    "Hayatta olduğunu gizleyen Fury geri döner. Sam, kanatlarını alıp Steve’le birlikte gemilere çıkar. Natasha, S.H.I.E.L.D. ile HYDRA’nın dosyalarını dünyaya açar. Steve vurulacak hedefleri değiştirdikten sonra Bucky’yle dövüşmeyi bırakır. Gemi parçalanırken nehre düşer. Kıyıya ulaştığında onu sudan çıkaranın kim olduğunu göremez.",
-    "Bir HYDRA laboratuvarında [[avengers|Loki’nin asası]] camın ardında durur. Yan yana iki hücrede bir çift kardeş vardır. Genç adam bir duvardan diğerine göz açıp kapayana kadar gider. Kız kardeşi, ellerini sürmeden tahta küpleri havaya kaldırır. Washington’da ise Bucky müzeye girer. Steve’le birlikte savaştığı yıllara ayrılan bölümde bu kez kendi yüzüne ve adına bakar."
+    "Steve Rogers, kaçırılan bir [[@shield|S.H.I.E.L.D.]] gemisindeki rehineleri kurtarırken [[@natasha-romanoff|Natasha]] gizlice geminin dosyalarını kopyalar. İkisine farklı görevler veren [[@nick-fury-patch|Nick Fury]], dosyaları Steve’e teslim ettikten sonra vurulur. Hastanede öldüğü açıklanır.",
+    "Dosyalar Steve’le Natasha’yı [[first-avenger|Steve’in eğitim aldığı kampa]] götürür. Bilincini bir bilgisayara aktaran [[@arnim-zola|Arnim Zola]], [[@hydra|HYDRA]]’nın yıllardır S.H.I.E.L.D. içinde örgütlendiğini anlatır. [[@alexander-pierce|Alexander Pierce]], Project Insight’ın üç uçan gemisiyle HYDRA’ya karşı çıkabilecek milyonlarca kişiyi öldürmeyi planlar.",
+    "Steve, peşlerindeki suikastçı Winter Soldier’ın maskesini çıkarınca eski dostu [[@bucky-barnes-winter|Bucky Barnes]]’ı tanır. HYDRA hafızasını defalarca sildiği için Bucky, Steve’i hatırlamaz.",
+    "Ölümünü sahneleyen Fury, Steve ve [[@sam-wilson|Sam Wilson]]’la birlikte Project Insight’ı durdurmak için bir plan yapar. Steve ve Sam gemilerin birbirini hedef almasını sağlar. Natasha, HYDRA ve S.H.I.E.L.D. dosyalarını yayımlar. Bucky nehre düşen Steve’i kurtarır ve müzede kendi geçmişini araştırmaya başlar.",
+    "HYDRA’nın başka bir tesisinde Baron Strucker, [[avengers|Loki’nin asasıyla]] yaptığı deneylerde hayatta kalan iki kardeşi gözetim altında tutar."
   ],
   "coverAlt": "Winter Soldier, Steve Rogers’tan aldığı Captain America kalkanını tutuyor.",
   "sceneAlt": "Steve Rogers, Captain America üniformasıyla yük konteynerlerinin yanında.",
@@ -17,17 +16,37 @@
     "D23, Strucker ve Maximoff jenerik sahnesi"
   ],
   "notes": {
-    "sam-wilson": {
-      "name": "Sam Wilson",
-      "text": "Hava Kuvvetleri’nden ayrıldıktan sonra Washington’da gazilerle çalışan eski bir asker. Steve’le sabah koşusunda tanışıyor."
+    "natasha-romanoff": {
+      "name": "Natasha Romanoff · Black Widow",
+      "text": "S.H.I.E.L.D. ajanı ve Steve’in Avengers’tan takım arkadaşı. Gemide doğrudan Fury’ye rapor verir."
+    },
+    "nick-fury-patch": {
+      "name": "Nick Fury",
+      "text": "S.H.I.E.L.D. direktörü. Kendi yetkisiyle bile açamadığı dosyalar yüzünden kurumdan şüphelenir."
+    },
+    "arnim-zola": {
+      "name": "Arnim Zola",
+      "text": "Red Skull için çalışan bilim insanı. Savaştan sonra S.H.I.E.L.D. onu işe aldı."
     },
     "hydra": {
       "name": "HYDRA",
-      "text": "Steve’in savaşta karşısına çıkan örgüt. İkinci Dünya Savaşı’ndan sonra S.H.I.E.L.D. içinde varlığını sürdürüyor."
+      "text": "Steve’in II. Dünya Savaşı’nda savaştığı örgüt. İnsanların güvenlik uğruna özgürlüklerinden vazgeçmesi için kriz çıkarıyor."
+    },
+    "alexander-pierce": {
+      "name": "Alexander Pierce",
+      "text": "Fury’nin eski dostu ve Dünya Güvenlik Konseyi üyesi. HYDRA’nın kurum içindeki yöneticilerinden."
     },
     "bucky-barnes-winter": {
-      "name": "Bucky Barnes",
-      "text": "Steve’in Brooklyn’den beri en yakın arkadaşı. Steve, savaş sırasında bir trenden düşüşünü görür."
+      "name": "Bucky Barnes · Winter Soldier",
+      "text": "Steve’in çocukluk arkadaşı. Tren kazasından sağ kurtulduktan sonra HYDRA onu bir suikastçıya dönüştürdü."
+    },
+    "sam-wilson": {
+      "name": "Sam Wilson · Falcon",
+      "text": "Steve’in Washington’da tanıştığı eski asker. Hava Kuvvetleri’nde kanatlı uçuş sistemiyle kurtarma görevlerine katıldı."
+    },
+    "shield": {
+      "name": "S.H.I.E.L.D.",
+      "text": "Dünya’yı olağanüstü tehditlere karşı korumakla görevli istihbarat teşkilatı. Nick Fury, Avengers’ı burada bir araya getirdi."
     }
   }
 }

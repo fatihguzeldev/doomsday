@@ -1,13 +1,12 @@
 {
   "title": "Thor: The Dark World",
   "period": "Fall 2013",
-  "summary": "An empty London building where gravity behaves strangely leads Jane Foster to something Asgard has kept hidden for centuries.",
+  "summary": "When the Aether enters Jane’s body, the Dark Elves emerge from thousands of years in hiding.",
   "story": [
-    "Children in an empty London building drop things into a stairwell. Whatever they let go falls out of sight and comes back down from above their heads. [[@jane-foster|Jane Foster]] goes to investigate and walks through a passage she can’t see. She finds herself among rocks, beside something dark red and moving. It enters her body when they touch. When she comes back, hours have passed outside.",
-    "Thor takes Jane to Asgard. Odin recognizes [[@aether|the Aether]], which was taken from the Dark Elves and hidden long ago. Malekith senses it again. When he attacks Asgard, Frigga uses an illusion to hide Jane. Kurse kills her when she refuses to say where Jane is. That night, Thor watches his mother’s funeral boat drift away.",
-    "To get Jane out of Asgard, Thor goes to [[@loki|Loki]]’s cell. Loki has lost Frigga too. He uses an illusion to make his room look as though nothing has happened, and Thor sees through it. The brothers disobey Odin and leave by a route Loki knows, taking Jane to the old home of the Dark Elves.",
-    "Malekith draws the Aether out of Jane. Thor scatters it with lightning, but the pieces come together again. Kurse stabs Loki in the fight, and Loki goes still in Thor’s arms. Malekith escapes to Greenwich, where the realms are aligning. Jane and her friends put instruments around the portals. The openings drop Thor and Malekith into different worlds as they fight. In the end, Malekith is crushed beneath his own ship.",
-    "Thor returns to Asgard to decline the throne. When he leaves, the old man seated there changes faces. It’s Loki. Sif and Volstagg take the Aether to the Collector. Asgard already has [[avengers|the Tesseract from New York]], and they want to keep the Infinity Stones apart. After they leave, the Collector looks down at his new acquisition."
+    "While investigating changes in gravity in London, [[@jane-foster|Jane Foster]] crosses a portal and comes into contact with the [[@aether|Aether]]. It enters her body, so Thor takes her to Asgard. [[@odin|Odin]] explains that the Dark Elves once tried to use it to plunge the universe into darkness.",
+    "Their leader, [[@malekith|Malekith]], attacks Asgard to reclaim the Aether. Thor’s mother [[@frigga|Frigga]] dies protecting Jane. Thor breaks his brother [[@loki|Loki]] out of prison to help them sneak out of Asgard.",
+    "Malekith extracts the Aether from Jane. Believing Loki died in the fight, Thor follows Malekith to London. The Nine Realms are lining up and portals are opening between them. Jane and [[@erik-selvig|Erik Selvig]] take control of the portals. Thor sends Malekith through one and traps him beneath his own ship.",
+    "Back in Asgard, Thor turns down the throne, unaware he’s speaking to Loki disguised as Odin. Asgard already holds [[avengers|the Tesseract]], so the Asgardians leave the Aether with the [[@collector|Collector]] to keep the two Infinity Stones apart."
   ],
   "coverAlt": "Thor raises Mjölnir in battle in one of the Nine Realms.",
   "sceneAlt": "Loki sits reading in his prison cell in Asgard.",
@@ -18,15 +17,35 @@
   "notes": {
     "jane-foster": {
       "name": "Jane Foster",
-      "text": "She has continued looking for openings in the sky since Thor left Earth. Her readings bring her to an abandoned building in London."
+      "text": "The astrophysicist who met Thor in New Mexico. She studies passages between worlds."
     },
     "aether": {
       "name": "Aether",
-      "text": "A mobile, red force that doesn’t look like a solid stone. The Asgardians hid it from the Dark Elves."
+      "text": "A substance that can inhabit a living host and defend itself against outside threats."
+    },
+    "odin": {
+      "name": "Odin",
+      "text": "King of Asgard. His father Bor defeated the Dark Elves and hid the Aether."
+    },
+    "malekith": {
+      "name": "Malekith",
+      "text": "The commander who kept the surviving Dark Elves in stasis aboard his ship."
+    },
+    "frigga": {
+      "name": "Frigga",
+      "text": "Queen of Asgard. She taught Loki how to cast illusions."
     },
     "loki": {
       "name": "Loki",
-      "text": "Thor’s brother is in an Asgardian cell after his attack on New York. Frigga still comes to see him."
+      "text": "Imprisoned on Asgard for the attack on New York. He knows the realm’s secret passages."
+    },
+    "collector": {
+      "name": "Taneleer Tivan · Collector",
+      "text": "He collects rare objects and living specimens from across the galaxy."
+    },
+    "erik-selvig": {
+      "name": "Erik Selvig",
+      "text": "An astrophysicist who works with Jane. He helped build the portal Loki opened in New York."
     }
   }
 }

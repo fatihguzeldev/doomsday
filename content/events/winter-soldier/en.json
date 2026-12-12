@@ -1,14 +1,13 @@
 {
   "title": "Captain America: The Winter Soldier",
   "period": "2014",
-  "summary": "A drive Nick Fury leaves with Steve leads to a secret buried in S.H.I.E.L.D.’s own files.",
+  "summary": "An attempt on Nick Fury’s life leads Steve and Natasha to the people secretly running S.H.I.E.L.D.",
   "story": [
-    "On a morning run in Washington, [[@sam-wilson|Sam Wilson]] is passed by Steve Rogers at the same spot yet again. They stop to talk. Sam spends his days helping veterans find their feet after service. Steve knows what it’s like to [[first-avenger|come home years late]] and find that the life he left behind is gone.",
-    "On assignment, Steve boards a ship hijacked by pirates. He’s there to get the hostages out. In another room he finds Natasha copying the ship’s files and realizes Fury sent her aboard with a different set of orders.",
-    "One night, a wounded Nick Fury turns up at Steve’s apartment. Before everyone is led to believe he’s dead, Fury leaves Steve a drive. Natasha and Steve follow it to a room below the base where Steve first trained. Arnim Zola transferred his mind to a bank of computers. He tells them how [[@hydra|HYDRA]] grew inside S.H.I.E.L.D. Project Insight will let three warships kill people the organization considers a threat before they can act.",
-    "Steve and Natasha are closing in on Alexander Pierce when a masked assassin stops them on a highway. The mask falls off during the fight. Steve recognizes [[@bucky-barnes-winter|Bucky Barnes]], the friend he watched fall from a train. Bucky looks at him like he’s seeing a stranger. HYDRA has wiped his memory again and again.",
-    "Fury, who’s been keeping himself hidden, comes back. Sam takes to the air while Steve boards the warships. Natasha releases HYDRA’s and S.H.I.E.L.D.’s files to the public. After changing the ships’ targets, Steve stops fighting Bucky. As the ship breaks apart, Steve falls into the river. Someone pulls him out and leaves him on the bank.",
-    "Inside a HYDRA lab, [[avengers|Loki’s scepter]] sits behind glass. In adjoining cells a young man crosses the room in a blur and his sister lifts wooden blocks without touching them. In Washington, Bucky walks into a museum and finds his face and name in an exhibit about the years he spent fighting alongside Steve."
+    "While Steve Rogers rescues hostages aboard a hijacked [[@shield|S.H.I.E.L.D.]] ship, [[@natasha-romanoff|Natasha]] secretly copies its files. [[@nick-fury-patch|Nick Fury]], who gave them separate orders, hands the files to Steve and is shot moments later. The hospital reports him dead.",
+    "The files lead Steve and Natasha to [[first-avenger|Steve’s old training camp]]. [[@arnim-zola|Arnim Zola]], who transferred his mind to a computer, explains how [[@hydra|HYDRA]] grew inside S.H.I.E.L.D. for decades. [[@alexander-pierce|Alexander Pierce]] plans to use Project Insight’s three helicarriers to kill millions of potential opponents.",
+    "When Steve unmasks the assassin hunting them, the Winter Soldier turns out to be his old friend [[@bucky-barnes-winter|Bucky Barnes]]. HYDRA has wiped Bucky’s memory so many times he doesn’t recognize Steve.",
+    "Fury, who faked his death, works with Steve and [[@sam-wilson|Sam Wilson]] to stop Project Insight. Steve and Sam make the carriers target each other. Natasha releases both organizations’ files. Bucky rescues Steve from the river and visits a museum to learn about his past.",
+    "At another HYDRA facility, Baron Strucker monitors two siblings who survived experiments with [[avengers|Loki’s scepter]]."
   ],
   "coverAlt": "The Winter Soldier wields Captain America’s shield after disarming Steve Rogers.",
   "sceneAlt": "Steve Rogers wears his Captain America uniform beside rows of cargo containers.",
@@ -17,17 +16,37 @@
     "D23 · Strucker and the Maximoffs in the credits"
   ],
   "notes": {
-    "sam-wilson": {
-      "name": "Sam Wilson",
-      "text": "A former Air Force serviceman who now works with veterans in Washington. He meets Steve on a morning run."
+    "natasha-romanoff": {
+      "name": "Natasha Romanoff · Black Widow",
+      "text": "A S.H.I.E.L.D. agent and Steve’s teammate on the Avengers. She reports directly to Fury aboard the ship."
+    },
+    "nick-fury-patch": {
+      "name": "Nick Fury",
+      "text": "Director of S.H.I.E.L.D. His suspicions grow when his own clearance can’t get him into the files."
+    },
+    "arnim-zola": {
+      "name": "Arnim Zola",
+      "text": "Red Skull’s scientist, recruited by S.H.I.E.L.D. after the war."
     },
     "hydra": {
       "name": "HYDRA",
-      "text": "The organization Steve fought during the war. It survived by growing inside S.H.I.E.L.D. after World War II."
+      "text": "The organization Steve fought in World War II. It engineers crises to make people trade freedom for security."
+    },
+    "alexander-pierce": {
+      "name": "Alexander Pierce",
+      "text": "Fury’s old friend, a World Security Council member and one of HYDRA’s leaders inside S.H.I.E.L.D."
     },
     "bucky-barnes-winter": {
-      "name": "Bucky Barnes",
-      "text": "Steve’s closest friend since their Brooklyn days. During the war, Steve saw him fall from a train."
+      "name": "Bucky Barnes · Winter Soldier",
+      "text": "Steve’s childhood friend. He survived the fall from the train and HYDRA turned him into an assassin."
+    },
+    "sam-wilson": {
+      "name": "Sam Wilson · Falcon",
+      "text": "An Air Force veteran Steve met in Washington. He flew rescue missions using a winged flight harness."
+    },
+    "shield": {
+      "name": "S.H.I.E.L.D.",
+      "text": "The intelligence agency charged with protecting Earth from extraordinary threats. Nick Fury assembled the Avengers here."
     }
   }
 }

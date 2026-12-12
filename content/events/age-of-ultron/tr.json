@@ -1,17 +1,16 @@
 {
   "title": "Avengers: Age of Ultron",
   "period": "2015",
-  "summary": "Tony, arkadaşlarının ölü yattığını görür. Bu görüntünün gerçeğe dönüşmesini engellemek için Bruce’la gizlice bir savunma sistemi kurmaya çalışır.",
+  "summary": "Tony Stark ve Bruce Banner, Dünya’yı koruyacak bir yapay zekâ geliştirmek için Loki’nin asasını kullanır.",
   "story": [
-    "Sokovia’da Avengers, HYDRA tesisinin ormana bakan duvarına kadar ilerler. Tony, [[winter-soldier|Strucker’ın elindeki asayı]] almaya girdiğinde [[@wanda-maximoff|Wanda Maximoff]] arkasına gelir. Tony başını kaldırdığında arkadaşlarını yerde, Dünya’ya açılan geçidin kıyısında görür. Kendisi ayaktadır ve yapabileceği hiçbir şey kalmamıştır. Görüntü kaybolur. O ise yanına asayı alır.",
-    "Tony ile Bruce, asanın içindeki zekâyı Dünya’yı koruması için geliştirdikleri programa aktarmayı dener. Onlar arkadaşlarıyla kutlamaya indiğinde [[@ultron|Ultron]] uyanır. Sonra kapıda, hasarlı bir Stark robotunun bedeninde belirir. Tony’nin kendisine verdiği görevi yerine getirmek için insanlığı ortadan kaldırması gerektiğini düşünür.",
-    "Wanda ile Pietro onu dinler. Çocukken evlerine düşen ve günlerce patlamasını bekledikleri mühimmatın üzerinde Stark yazıyordur. Ultron, Helen Cho’ya kendisi için vibranyumdan bir beden yaptırır. Wanda bu bedene dokunup Ultron’un ne yapacağını görünce kardeşiyle birlikte ondan ayrılır. Avengers bedeni ele geçirir. Tony ile Bruce, J.A.R.V.I.S.’i bedene yükler. Thor şimşekle düzeneği çalıştırır. Gözlerini açan [[@vision|Vision]], alnında Mind Stone’la kalkar ve Thor’un çekicini ona uzatır.",
-    "Ultron, Sokovia’nın bir bölümünü yerinden söküp havaya kaldırır. Geri düştüğünde çarpmanın bütün Dünya’yı vurmasını ister. Fury halkı çıkarmak için eski gemilerden biriyle gelir. Clint sokakta bir çocuk görünce geri koşar. Pietro, ikisinin önüne atlayıp Ultron’un ateşini üzerine alır. Wanda kardeşinin öldüğünü anladığında, Ultron’un göğsünü yarıp içindeki parçayı sökmeye gider.",
-    "Thor ile Tony şehri düşmeden parçalar. Ormanda son Ultron bedeniyle karşılaşan Vision, gitmesine izin vermez. Bir süre sonra Avengers tesisinde Wanda yeni ekiple aynı çizgide durur. Yanında, Ultron’un kendisi için hazırlattığı bedende doğan Vision vardır.",
-    "Thanos bir kasayı açar ve içinden altın renkli bir eldiven çıkarır. Metal parmaklar avucuna kapanır."
+    "Avengers, Sokovia’daki HYDRA üssüne girip [[winter-soldier|Strucker’ın elindeki Loki’nin asasını]] alır. [[@wanda-maximoff|Wanda Maximoff]], Tony’ye arkadaşlarının öldüğü ve Dünya’nın yeniden işgale uğradığı bir görüntü gösterir.",
+    "Tony, yeni bir saldırıyı önlemek için [[@bruce-banner-ruffalo|Bruce Banner]]’la gizlice çalışır. Asada buldukları yapay zekâyı kullanarak [[@ultron|Ultron]]’u geliştirirler. Ultron barışın önündeki asıl engelin Avengers olduğuna karar verir. Wanda ve ikizi [[@pietro-maximoff|Pietro]], ailelerinin ölümünden Stark’ı sorumlu tuttukları için Ultron’a katılır.",
+    "Ultron kendine vibranyumdan bir beden yaptırırken Wanda zihnini okur. Ultron’un insanlığı yok etmek istediğini anlayan ikizler taraf değiştirir. Avengers bedeni ele geçirir. Tony, Bruce’un yardımıyla kendi yapay zekâsı J.A.R.V.I.S.’i bu bedene yükler. Thor’un yıldırımıyla canlanan [[@vision|Vision]]’ın alnında asadan çıkan Mind Stone vardır.",
+    "Ultron, Sokovia’da bir şehri yerinden koparıp göğe yükseltir. Şehir yere çarparsa etkisi bir göktaşınınki kadar yıkıcı olacaktır. Nick Fury tahliyeye yardım eder. Pietro, [[@clint-barton|Clint Barton]]’la bir çocuğu korurken ölür. Tony ve Thor şehri havada parçalar. Vision, Ultron’un son robotunu yok eder.",
+    "Hulk bir Quinjet’le uzaklaşır. Steve ve Natasha yeni Avengers ekibinin eğitimini üstlenir. Wanda, Vision, Sam Wilson ve Rhodey de ekibe katılır. Thanos ise Infinity Gauntlet’ı takar."
   ],
   "coverAlt": "Avengers, Ultron’a karşı savaşmaya hazırlanıyor.",
-  "sceneAlt": "Vision’ın alnında Zihin Taşı duruyor. Steve Rogers arkasında.",
+  "sceneAlt": "Vision’ın alnında Mind Stone, arkasında ise Steve Rogers görünüyor.",
   "sourceLabels": [
     "D23, Wanda ve Vision’ın kökeni",
     "D23, Sokovia savaşı ve Pietro"
@@ -19,15 +18,27 @@
   "notes": {
     "wanda-maximoff": {
       "name": "Wanda Maximoff",
-      "text": "Sokovia’da büyüyen Wanda, HYDRA tesisindeki deneylerden kardeşi Pietro’yla sağ çıkar. İnsanların zihnine korkularını gösterebilir."
+      "text": "Strucker’ın deneylerinden sonra zihinleri etkileyebiliyor ve nesneleri düşünce gücüyle hareket ettirebiliyor."
+    },
+    "bruce-banner-ruffalo": {
+      "name": "Bruce Banner",
+      "text": "Hulk’a dönüşmediği zamanlarda Avengers’ın laboratuvarında Tony’yle çalışan bilim insanı."
     },
     "ultron": {
       "name": "Ultron",
-      "text": "Tony’nin Dünya’yı savunmak üzere geliştirmeye çalıştığı program. Uyanınca eline geçen Stark robotlarını kendi bedeni olarak kullanıyor."
+      "text": "Tony’nin tasarladığı savunma sistemi. İnternete bağlanıp kendini farklı robotlara aktarabiliyor."
+    },
+    "pietro-maximoff": {
+      "name": "Pietro Maximoff",
+      "text": "İnsanüstü hızda koşabiliyor. İkizler çocukken patlamamış bir Stark bombasının yanında iki gün mahsur kaldı."
     },
     "vision": {
       "name": "Vision",
-      "text": "Ultron’un hazırlattığı sentetik bedene J.A.R.V.I.S. yüklenir. Vision uyandığında alnında Mind Stone vardır."
+      "text": "Ultron’un hazırlattığı bedende kendi bilincini geliştiren yapay yaşam formu. Yoğunluğunu değiştirerek duvarlardan geçebiliyor."
+    },
+    "clint-barton": {
+      "name": "Clint Barton",
+      "text": "Hawkeye adıyla tanınan okçu. Ailesiyle birlikte yaşadığı çiftliği Avengers’tan bile gizli tuttu."
     }
   }
 }

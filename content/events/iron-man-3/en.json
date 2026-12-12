@@ -1,13 +1,12 @@
 {
   "title": "Iron Man 3",
   "period": "Christmas 2013",
-  "summary": "With Christmas approaching, Tony Stark spends his nights building suits. When Happy is injured, Tony tells the man responsible where to find him.",
+  "summary": "When a blast injures Happy Hogan, Tony Stark goes after the man claiming responsibility, the Mandarin.",
   "story": [
-    "Tony falls asleep beside Pepper and sees [[avengers|the portal closing over New York]] again. In his sleep, he summons a suit from the workshop. When [[@pepper-potts|Pepper Potts]] reaches over to wake him, the armor is already at her side.",
-    "Someone calling himself the Mandarin claims responsibility for a series of attacks. Happy is badly injured in an explosion outside a theater. After seeing him in the hospital, Tony gives reporters his home address. Helicopters attack the house in Malibu. Tony sends his suit to get Pepper out. The armor saves him from the ocean and carries him as far as snowy Tennessee before it shuts down.",
-    "Tony meets a boy named Harley and takes the suit to his garage. While he tries to get it working, he investigates an earlier explosion in town. Some of the victims couldn’t have been near a bomb. Extremis, a treatment meant to let the body repair itself, is what’s exploding. Tony tracks the Mandarin to Miami, where he finds [[@trevor-slattery|Trevor Slattery]], an actor who’s been reading someone else’s script.",
-    "Aldrich Killian staged the attacks to cover up deaths from his experiments. He intends to kill the president and put a friendly vice president in his place. Tony and Rhodey fight to get the president out of a shipyard. Pepper, who has been given Extremis, survives a long fall. When Killian comes at Tony again, Pepper is the one who stops him.",
-    "At Tony’s command the suits burst like fireworks above the shipyard. He finds a way to rid Pepper of Extremis, then has the shrapnel removed from his chest. Standing in the ruins of his Malibu home, he throws the reactor he no longer needs into the ocean."
+    "Since the [[avengers|Battle of New York]], Tony has had panic attacks and spent his sleepless nights building suits. When an explosion seriously injures [[@happy-hogan|Happy Hogan]], Tony challenges the Mandarin on TV and gives out his home address. Helicopters attack his Malibu house. Tony sends his armor to protect [[@pepper-potts|Pepper]].",
+    "Investigating a similar blast in Tennessee, Tony traces the explosions to Extremis, a treatment that regrows damaged tissue but can make some patients explode. In Miami, Tony discovers the man playing the Mandarin on TV is an actor named [[@trevor-slattery|Trevor Slattery]].",
+    "[[@aldrich-killian|Aldrich Killian]] runs the experiments and uses the Mandarin to cover up the deaths. He plans to kill the US president and put an ally in office. Tony and [[@james-rhodes|Rhodey]] rescue the president. Pepper uses the strength she gained from a forced dose of Extremis to kill Killian.",
+    "Tony destroys his remaining suits, cures Pepper and has the shrapnel removed from his chest. He tells [[@bruce-banner-ruffalo|Bruce Banner]] the whole story, only to find that Bruce fell asleep near the beginning."
   ],
   "coverAlt": "Pepper Potts stands face to face with an Iron Man suit.",
   "sceneAlt": "Aldrich Killian sits at a table with a phone to his ear.",
@@ -16,13 +15,29 @@
     "D23 · Trevor Slattery and the Ten Rings"
   ],
   "notes": {
+    "happy-hogan": {
+      "name": "Happy Hogan",
+      "text": "Tony’s former bodyguard and driver, now head of security at Stark Industries."
+    },
     "pepper-potts": {
       "name": "Pepper Potts",
-      "text": "Pepper has taken charge of the company and knows Tony well. She can see he hasn’t been sleeping since New York."
+      "text": "Tony’s partner and the CEO of Stark Industries. She turned down Killian’s business proposal."
     },
     "trevor-slattery": {
       "name": "Trevor Slattery",
-      "text": "An actor who plays the Mandarin, the man shown on television threatening the country."
+      "text": "A British actor hired to film the Mandarin’s threats at a Miami mansion."
+    },
+    "aldrich-killian": {
+      "name": "Aldrich Killian",
+      "text": "Founder of Advanced Idea Mechanics. He tests Maya Hansen’s Extremis treatment on injured soldiers."
+    },
+    "james-rhodes": {
+      "name": "James Rhodes · Rhodey",
+      "text": "Tony’s friend in the Air Force. He now wears his War Machine armor under the name Iron Patriot."
+    },
+    "bruce-banner-ruffalo": {
+      "name": "Bruce Banner",
+      "text": "The scientist who worked alongside Tony during the Battle of New York. His fellow Avengers also know him as the Hulk."
     }
   }
 }
