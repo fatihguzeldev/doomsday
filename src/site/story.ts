@@ -15,7 +15,7 @@ function paragraph(model: Catalog, entry: Entry, text: string) {
         data-caption="${e(note.name)}" data-note="${e(note.text)}" aria-label="${e(text)}, ${e(model.ui.preview)}">${e(text)}</a>`;
       }
       const other = model.entries.get(target)!;
-      return `<a class="reference" href="${model.base}events/${target}/" data-preview="/events/${target}/cover.webp"
+      return `<a class="reference" href="${model.base}events/${target}/" data-preview="/events/${target}/thumb.webp"
       data-caption="${e(other.title)}" data-note="${e(other.summary)}" data-alt="${e(other.coverAlt)}">${e(text)}</a>`;
     })
     .join('');
@@ -31,7 +31,7 @@ function turnPage({ ui, base, entries }: Catalog, id: string) {
     ${
       next
         ? `<a class="next" href="${base}events/${next.id}/">
-      <img src="/events/${next.id}/cover.webp" alt="" loading="lazy">
+      <img src="/events/${next.id}/thumb.webp" alt="" loading="lazy">
       <span><small>${e(ui.next)}</small>${e(next.title)}</span> ${icon('next')}</a>`
         : `<a class="next" href="${e(ui.trailerUrl)}" target="_blank" rel="noopener noreferrer">${e(ui.trailer)} ${icon('external')}</a>`
     }

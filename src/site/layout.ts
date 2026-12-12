@@ -17,7 +17,7 @@ function header({ base, code, ui }: Catalog, route: string) {
     .map((key) => {
       const { path, image } = worlds[key];
       return `<a href="${base}universes/${path}/" ${route === 'universes/' + path + '/' ? 'aria-current="page"' : ''}>
-      <img src="/events/${image}/cover.webp" loading="lazy" alt="">${e(ui.worlds[key])} ${icon('arrow')}</a>`;
+      <img src="/events/${image}/thumb.webp" loading="lazy" alt="">${e(ui.worlds[key])} ${icon('arrow')}</a>`;
     })
     .join('');
   return `<header class="mast">

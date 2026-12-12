@@ -1,6 +1,7 @@
 import { cp, mkdir, mkdtemp, rename, rm, writeFile } from 'node:fs/promises';
 import { dirname, join, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
+import sharp from 'sharp';
 import { catalog, locales, type World, worlds } from '../src/site/catalog.js';
 import { storyPage } from '../src/site/story.js';
 import { escape, plainText } from '../src/site/text.js';
@@ -59,7 +60,7 @@ export function renderSite() {
   return { files, images, eventIds: [...turkish.entries.keys()] };
 }
 
-async function publish({ files, images }: ReturnType<typeof renderSite>) {
+async function publish({ files, images, eventIds }: ReturnType<typeof renderSite>) {
   const stage = await mkdtemp('.doomsday-dist-');
   try {
     await cp('public/fonts', join(stage, 'fonts'), { recursive: true });
@@ -70,6 +71,16 @@ async function publish({ files, images }: ReturnType<typeof renderSite>) {
     await cp('content/audio', join(stage, 'audio'), { recursive: true });
 
     for (const asset of images) await cp(`content/${asset}`, join(stage, asset));
+    // Only the story hero needs the full cover. Menus, rows and previews share one smaller copy.
+    await Promise.all(
+      eventIds.map((id) => {
+        const dir = join(stage, 'events', id);
+        return sharp(join(dir, 'cover.webp'))
+          .resize({ width: 720, height: 410, fit: 'outside', withoutEnlargement: true })
+          .webp({ quality: 87 })
+          .toFile(join(dir, 'thumb.webp'));
+      }),
+    );
     for (const [path, html] of files) {
       const file = join(stage, path);
       await mkdir(dirname(file), { recursive: true });

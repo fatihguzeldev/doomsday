@@ -54,7 +54,7 @@ export function setupSearch(): void {
       link.setAttribute('aria-selected', 'false');
 
       const photo = document.createElement('img');
-      photo.src = `/events/${id}/cover.webp`;
+      photo.src = `/events/${id}/thumb.webp`;
       photo.alt = '';
       photo.loading = 'lazy';
 
