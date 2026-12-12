@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
+import { locales } from '../src/content/catalog.js';
 import { renderSite } from '../src/site/render.js';
 import { escape, plainText, segments } from '../src/text.js';
 
@@ -70,7 +71,8 @@ await test('renders local timelines, stories, universe routes, search, and Turki
     /http-equiv="refresh" content="0; url=\/tr\/events\/first-avenger\/"/,
   );
 
-  for (const base of ['', 'tr/']) {
+  for (const locale of locales) {
+    const base = locale.base.slice(1);
     const search: Record<string, string>[] = JSON.parse(file(base + 'search.json'));
     assert.deepEqual(
       search.map((entry) => entry.id),
@@ -87,7 +89,9 @@ await test('renders local timelines, stories, universe routes, search, and Turki
       assert.doesNotMatch(html, /class="sources"|<figcaption>|\[\[|\]\]/);
       assert.match(prose, /data-preview="\/guide\/[a-z0-9-]+\.webp"[^>]+data-note="[^"]+"/);
       assert.match(prose, /<figure><img [^>]*width="[1-9]\d+" height="[1-9]\d+"/);
-      for (const [, target] of prose.matchAll(/href="\/(?:tr\/)?events\/([a-z0-9-]+)\/"/g)) {
+      for (const [, target] of prose.matchAll(
+        /href="\/(?:[a-z0-9-]+\/)?events\/([a-z0-9-]+)\/"/g,
+      )) {
         assert.ok(
           eventIds.slice(0, eventIds.indexOf(entry.id)).includes(target),
           `${entry.id} → ${target}`,
@@ -140,7 +144,12 @@ await test('translations keep the same reading anchors, notes and scene breaks',
   }
   for (const id of eventIds) {
     const path = `events/${id}/index.html`;
-    assert.deepEqual(article('tr/' + path), article(path), id);
+    for (const { base, code } of locales) {
+      if (code === 'en') continue;
+      const translated = base.slice(1) + path;
+      assert.deepEqual(article(translated), article(path), translated);
+      if (code === 'tr') assert.match(files.get(translated)!, /<article lang="tr"/, translated);
+    }
   }
   assert.deepEqual(article('events/encore/index.html').breaks, [
     'p-1',

@@ -11,7 +11,8 @@
     "lint": "eslint . --max-warnings=0",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
-    "test:browser": "npm run build && playwright test"
+    "test:browser": "npm run build && playwright test",
+    "translate": "tsc && node .build/scripts/translate.js"
   },
   "engines": {
     "node": "^22.13.0 || >=24"
