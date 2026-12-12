@@ -1,13 +1,13 @@
 {
   "title": "X2",
   "period": "Original timeline, after X-Men",
-  "summary": "After an attack on the White House, armed men reach Xavier’s school before its students know what’s happened.",
+  "summary": "An attempt on the US president’s life gives Colonel Stryker a pretext to raid Xavier’s school.",
   "story": [
-    "A blue man slips in and out of sight in a White House hallway. By the time the guards catch up, he’s at the president’s desk. A bullet wounds [[@nightcrawler|Nightcrawler]], and he vanishes, leaving a note demanding freedom for mutants.",
-    "Jean and Storm find Nightcrawler in a church. He struggles to remember what took him to the White House. The attack gives [[@william-stryker|Stryker]] permission to go into the school, and his soldiers arrive while Charles is away. Logan runs into the officer while getting children out of the building. Stryker recognizes him at once.",
-    "Stryker runs a facility beneath the dam at Alkali Lake. It’s where he had [[origins-wolverine|adamantium bonded to Logan’s bones]]. Now he puts Charles inside a second Cerebro. His son Jason plants images in Charles’s mind and forces him to search for every mutant on Earth. It was Stryker who sent Nightcrawler after the president. The first attack opened the way for this one.",
-    "With Mystique’s help, Magneto escapes his plastic prison. He enters the facility with the X-Men, then changes the target on Cerebro when they reach Charles. Now it’s the humans whose lives are in danger. Nightcrawler teleports in and carries Charles out. The dam above them is beginning to crack.",
-    "The jet won’t lift. [[@jean-grey|Jean]] steps outside before the others understand what she’s doing. She holds back the water and raises the plane. Then the wall of water comes down over her. After the lake goes still, something like fire passes under its surface."
+    "[[@nightcrawler|Nightcrawler]] attempts to assassinate the US president. [[@jean-grey|Jean Grey]] and [[@storm|Storm]] find him in a church. He tells them someone else was controlling him.",
+    "Colonel [[@william-stryker|William Stryker]] uses the attack to justify a raid on Xavier’s school. [[@logan|Logan]] helps most students escape. Stryker takes [[@charles-xavier|Xavier]] to the Alkali Lake facility where [[origins-wolverine|he bonded adamantium to Logan’s skeleton]].",
+    "Stryker was behind the assassination attempt. Now he uses his son [[@jason-stryker|Jason]] to control Xavier’s mind. He plans to connect Xavier to a replica of [[@cerebro|Cerebro]] and kill every mutant at once.",
+    "[[@mystique|Mystique]] breaks [[@erik-lehnsherr|Magneto]] out of prison. He redirects the attack toward humans. Nightcrawler teleports Storm inside, where she breaks Jason’s concentration and frees Xavier.",
+    "When the dam breaks, Jean holds back the flood and lifts the X-Men’s jet to safety. The water engulfs her. A fiery bird shape appears beneath the lake’s surface."
   ],
   "coverAlt": "Nightcrawler lunges at the president in the opening of X2.",
   "sceneAlt": "William Stryker stands between armed guards in the corridors of his facility.",
@@ -15,17 +15,45 @@
     "Disney+ · Countdown to Doomsday"
   ],
   "notes": {
+    "jean-grey": {
+      "name": "Jean Grey",
+      "text": "A doctor at Xavier’s school who can read minds and move objects with her thoughts."
+    },
     "nightcrawler": {
-      "name": "Nightcrawler",
-      "text": "Kurt Wagner can teleport. After the White House attack, he takes refuge in a church and has trouble remembering how it started."
+      "name": "Kurt Wagner · Nightcrawler",
+      "text": "A German mutant who can teleport. He used to perform as a circus acrobat."
+    },
+    "storm": {
+      "name": "Ororo Munroe · Storm",
+      "text": "A teacher at Xavier’s school who controls the weather. She can summon storms and ride the wind."
     },
     "william-stryker": {
       "name": "William Stryker",
-      "text": "The officer behind the raid knows Logan from years earlier. He runs a facility that targets mutants."
+      "text": "The colonel who ran the Weapon X program that Logan was part of. He considers the mutants at Xavier’s school a threat."
     },
-    "jean-grey": {
-      "name": "Jean Grey",
-      "text": "A telepath and telekinetic member of Xavier’s team. She goes with Storm to find Nightcrawler."
+    "cerebro": {
+      "name": "Cerebro",
+      "text": "A machine that amplifies Xavier’s telepathy so he can locate mutants anywhere in the world."
+    },
+    "jason-stryker": {
+      "name": "Jason Stryker",
+      "text": "William Stryker’s son and a former student of Xavier’s. He can make people perceive illusions as reality."
+    },
+    "erik-lehnsherr": {
+      "name": "Erik Lehnsherr · Magneto",
+      "text": "An old friend of Charles Xavier who controls magnetic fields. He believes humans will turn against mutants."
+    },
+    "mystique": {
+      "name": "Raven Darkhölme · Mystique",
+      "text": "A member of Magneto’s team who can mimic someone else’s appearance and voice to get into secure locations."
+    },
+    "logan": {
+      "name": "Logan",
+      "text": "Also known as Wolverine. He heals rapidly and has claws coated in adamantium."
+    },
+    "charles-xavier": {
+      "name": "Charles Xavier",
+      "text": "A telepath who goes by Professor X. His school teaches young mutants to control their abilities."
     }
   }
 }

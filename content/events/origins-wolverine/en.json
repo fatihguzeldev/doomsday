@@ -1,13 +1,12 @@
 {
   "title": "X-Men Origins: Wolverine",
-  "period": "Original timeline, late 1970s",
-  "summary": "Logan walks away from his old unit. When his brother comes looking for him, Stryker offers a way to fight back.",
+  "period": "Original timeline · 1845–1970s",
+  "summary": "Logan joins Stryker’s Weapon X program to stand a chance against his brother Victor.",
   "story": [
-    "One night, a boy named James sees Thomas Logan shoot the man who raised him. Bone claws spring from James’s hands, and he drives them into Thomas. Before he dies, Thomas tells James he’s his father. James runs from the house with Thomas’s other son, [[@victor-creed|Victor]]. For years they go to war together. They heal so quickly that both are still standing when the fighting ends.",
-    "Years later, they survive a firing squad, and [[@stryker-young|William Stryker]] offers them work. On one mission with the unit, civilians are killed. [[@logan|Logan]] walks away from the men he’s been fighting beside and makes a quieter life with Kayla in Canada.",
-    "Victor starts killing men from the old unit. Logan finds Kayla covered in blood, goes after Victor and loses. Stryker knows a way for Logan to win the next fight. He’ll coat Logan’s bones with adamantium, provided his body can survive the procedure. Logan gets into the tank of his own accord.",
-    "His heart stops in the water, then starts again. As Logan comes to, he hears Stryker order his memory erased. He bursts out of the tank with metal claws. When he returns to Stryker’s facility, he finds Kayla alive. Stryker had been holding her sister to make her cooperate.",
-    "Stryker has also turned Wade Wilson, another man from the unit, into a weapon with powers taken from different mutants. On top of a reactor, Logan and Victor fight together once more. Stryker fires adamantium bullets into Logan’s head. By the time Logan opens his eyes, the wound has healed. He cannot remember the woman lying a few feet away."
+    "In 1845 in Canada, Thomas Logan shoots the man who raised James Howlett. James attacks Thomas with his bone claws. Before he dies, Thomas reveals that he’s James’s father. James runs away with his brother [[@victor-creed|Victor]] and eventually takes the name [[@logan|Logan]].",
+    "The brothers survive several wars and join [[@stryker-young|William Stryker]]’s team. When the unit kills civilians on a mission, Logan quits and settles in Canada with [[@kayla-silverfox|Kayla]].",
+    "Believing Victor killed Kayla, Logan signs up for the Weapon X experiment to get revenge. Stryker’s team coats his bones with a metal called adamantium. Logan escapes when he hears Stryker plans to erase his memory.",
+    "Logan finds Kayla alive at Stryker’s lab on Three Mile Island. Stryker held her sister hostage to force her cooperation. Stryker sends Wade Wilson, now [[@weapon-xi|Weapon XI]], after them. Logan and Victor defeat him together. Kayla dies helping the captives escape. Stryker shoots Logan with adamantium bullets, wiping his memory."
   ],
   "coverAlt": "Logan stands in front of a stack of logs with an axe over his shoulder.",
   "sceneAlt": "Logan rises from the Weapon X tank with his adamantium claws out.",
@@ -15,17 +14,25 @@
     "20th Century Studios · X-Men Origins: Wolverine"
   ],
   "notes": {
-    "victor-creed": {
-      "name": "Victor Creed",
-      "text": "Logan’s brother has claws and heals quickly too. They spend years fighting in the same wars."
-    },
     "logan": {
       "name": "Logan",
-      "text": "His bone claws and healing power first appear in childhood. They help him survive years of fighting beside his brother."
+      "text": "His healing ability slows his aging. He can extend the bone claws he first grew as a child."
+    },
+    "victor-creed": {
+      "name": "Victor Creed",
+      "text": "Logan’s half-brother, also known as Sabretooth. He heals rapidly and can extend his fingernails into claws."
+    },
+    "kayla-silverfox": {
+      "name": "Kayla Silverfox",
+      "text": "A teacher who lives with Logan in Canada. A story she tells him inspires the name Wolverine."
     },
     "stryker-young": {
       "name": "William Stryker",
-      "text": "An officer who recruits mutants for covert work. Logan’s healing makes his adamantium experiment possible."
+      "text": "The officer in charge of a covert military unit whose members each have a different mutant ability."
+    },
+    "weapon-xi": {
+      "name": "Weapon XI",
+      "text": "Stryker’s experiment combining several mutants’ powers in one body. Wade was a mercenary in Logan’s old unit."
     }
   }
 }

@@ -1,13 +1,14 @@
 {
   "title": "X-Men: Days of Future Past",
   "period": "1973 ve 2023",
-  "summary": "Sentineller sığınaklarına yaklaşırken Kitty, Logan’ın bilincini yarım yüzyıl geriye gönderir.",
+  "summary": "X-Men, Sentinel projesini durdurmak için Logan’ın bilincini 2023’ten 1973’e gönderir.",
   "story": [
-    "Sentineller sığınağın duvarlarını yarıp geçer. İçeride [[@kitty-pryde|Kitty Pryde]], bir arkadaşının zihnini birkaç gün geriye gönderir. Adam saldırı gerçekleşmeden uyanıp herkesi uyarır. Grup yer değiştirir. Bu yöntem onları şimdiye dek hayatta tutmuştur.",
-    "2023’te Sentineller mutantları ve onlara yardım eden insanları avlar. Charles ile Erik, Kitty’den bu kez çok daha geriye gitmesini ister. Bu dünyanın geçmişinde Raven, 1973’te [[@bolivar-trask|Bolivar Trask]]’ı öldürünce yakalanır. Vücudunu inceleyenler sonradan karşılaştıkları mutantlara uyum sağlayan Sentineller yapar. Elli yıllık bir sıçramaya ancak Logan’ın sürekli iyileşen zihni dayanabilir.",
-    "Kitty ellerini Logan’ın başına yaklaştırır. Logan 1973’te, bir su yatağında gözlerini açar. [[@charles-xavier-young|Charles]] yürüyebilir. Kullandığı ilaç zihnindeki sesleri susturur. Raven’a ulaşmak için [[@erik-lehnsherr-young|Erik]]’i Pentagon’un altındaki hapishaneden çıkarmaları gerekir. Erik kurtulunca [[first-class|Küba’da yarım kalan kavgaları]] yol boyunca yeniden alevlenir.",
-    "Paris’te Trask’ın arkasına geçen Raven tetiği çekmeye hazırdır. Logan ve diğerleri onu durdurur ama bu kez Erik, Raven’ı öldürmeye çalışır. Raven kaçar. Beyaz Saray’daki yeni bir gösteride Erik, Sentineller’i insanlara çevirince Raven, başkanın hayatını kurtarır. Trask’ı vurabilecek durumdadır. Charles, kararı ona bırakır. Raven silahını indirir.",
-    "Logan gözlerini yeniden açtığında okulun koridorunda öğrenciler vardır. Scott’ı görünce bakakalır. Jean de oradadır. Yıllar boyunca hatırladığı ölümler bu insanların geçmişinde yaşanmamıştır. Charles, neler olduğunu anlatabilmesi için Logan’ı yanına çağırır."
+    "2023’te [[@sentinel|Sentinel]] robotları mutantları ve onlara yardım eden insanları avlar. Hükümet projeyi 1973’te [[@raven-darkholme|Raven]]’ın [[@bolivar-trask|Bolivar Trask]]’ı öldürmesi üzerine onaylar. Araştırmacılar yakalanan Raven’ın DNA’sını kullanarak robotların farklı mutant güçlerine uyum sağlamasını mümkün kılar.",
+    "Suikastı önlemek için [[@kitty-pryde|Kitty Pryde]], [[@logan|Logan]]’ın bilincini 1973’teki bedenine gönderir. Logan’ın iyileşme gücü sayesinde zihni elli yıllık yolculuğa dayanabilir.",
+    "Logan, [[@charles-xavier-young|Charles]] ve [[@quicksilver-fox|Peter Maximoff]]’un yardımıyla [[@erik-lehnsherr-young|Erik]]’i Pentagon’daki hücresinden çıkarır. [[first-class|Küba’da yollarını ayıran]] Charles ve Erik, Paris’te suikastı engeller. Erik, araştırmacıların Raven’ın DNA’sına ulaşmasını engellemek için onu da öldürmeye çalışır.",
+    "Erik, Beyaz Saray’da robotların kontrolünü ele geçirir. Raven başkanı kurtarır ve Trask’ı öldürmekten vazgeçer. Hükümet projeyi iptal eder.",
+    "Logan 2023’e döndüğünde [[last-stand|öldüklerini hatırladığı]] Scott ve Jean’i okulda bulur. Eski zaman çizgisini yalnızca Logan hatırlar.",
+    "Antik Mısır’da bir kalabalık, taşları düşünce gücüyle kaldırıp piramit inşa eden En Sabah Nur’un adını haykırır."
   ],
   "coverAlt": "Charles Xavier ve arkadaşları Pentagon’un aydınlık koridorunda.",
   "sceneAlt": "Logan uzanırken Kitty Pryde ellerini onun şakaklarında tutuyor.",
@@ -16,21 +17,37 @@
     "Simon Kinberg’in söyleşisi"
   ],
   "notes": {
-    "kitty-pryde": {
-      "name": "Kitty Pryde",
-      "text": "Katı cisimlerin içinden geçebilen Kitty, bu kuşatmada bir insanın bilincini geçmişteki bedenine gönderebiliyor."
-    },
     "bolivar-trask": {
       "name": "Bolivar Trask",
-      "text": "1973’te mutantlara karşı kullanılacak Sentinel programını savunan bilim insanı. Raven, deneylerinde öldürülen mutantların izine ulaşır."
+      "text": "Sentinel projesini geliştiren Trask Industries’in kurucusu. Mutantları insanlığın geleceği için tehdit olarak görüyor."
+    },
+    "raven-darkholme": {
+      "name": "Raven Darkhölme",
+      "text": "Mystique adıyla da bilinir. Başka insanların görünüşünü ve sesini taklit edebilir."
+    },
+    "sentinel": {
+      "name": "Sentinel",
+      "text": "Mutantları tespit edip avlamak için tasarlanan robot. 2023’te kullanılan modeller karşılaştıkları güçlere uyum sağlayabiliyor."
+    },
+    "kitty-pryde": {
+      "name": "Kitty Pryde",
+      "text": "Katı cisimlerin içinden geçebilen X-Men üyesi. Başka birinin bilincini kısa süreliğine geçmişteki bedenine gönderebilir."
+    },
+    "logan": {
+      "name": "Logan",
+      "text": "Wolverine adıyla da bilinen mutantın yaraları hızla iyileşir. 1973’te kemik pençeleri henüz adamantiumla kaplanmamıştır."
     },
     "charles-xavier-young": {
       "name": "Charles Xavier",
-      "text": "1973’te okulunu kapatmış, yıllardır duymak zorunda kaldığı zihinlerden uzaklaşmıştır. Logan ondan yeniden yardım ister."
+      "text": "İnsanların düşüncelerini okuyabilen bir genetikçi. Raven’la birlikte büyüdü."
     },
     "erik-lehnsherr-young": {
       "name": "Erik Lehnsherr",
-      "text": "1973’te Pentagon’un altındaki metal içermeyen bir hücrede tutulan Erik’e ihtiyaç vardır. Raven’ı Charles kadar iyi tanır."
+      "text": "Manyetik alanları kontrol eden bir mutant. Nazi toplama kampından sağ kurtuldu."
+    },
+    "quicksilver-fox": {
+      "name": "Peter Maximoff · Quicksilver",
+      "text": "O kadar hızlı hareket eder ki ona göre çevresindeki her şey neredeyse hareketsiz görünür."
     }
   }
 }

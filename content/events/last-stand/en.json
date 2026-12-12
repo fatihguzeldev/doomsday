@@ -1,15 +1,13 @@
 {
   "title": "X-Men: The Last Stand",
   "period": "Original timeline, after X2",
-  "summary": "While a new treatment offers mutants a choice about their powers, Scott returns alone to the lake where he lost Jean.",
+  "summary": "A pharmaceutical company offers a cure for mutation. Magneto suspects the government will use it against mutants by force.",
   "story": [
-    "At [[x2|Alkali Lake]], Scott sees [[@jean-grey|Jean]] again. When she asks him to take off his glasses, she holds back the beam from his eyes. By the time Logan and Storm reach the lake, Scott is gone. Jean is lying on the ground.",
-    "In Washington, the official for mutant affairs, [[@hank-mccoy|Hank McCoy]], is invited to a laboratory. A child comes near, and the blue fur on Hank’s arm recedes. The boy’s ability has been turned into a treatment that can remove mutant powers. When Rogue hears about it, she thinks about what it would be like to touch someone.",
-    "Magneto is sure the people making the treatment will use it by force. At Jean’s old house, he and Charles both try to get through to her. The power Charles has kept shut away in her mind for years comes out. With the house breaking apart around them, Charles vanishes in front of Jean.",
-    "The treatment comes from Alcatraz, so Magneto pulls the Golden Gate Bridge from its foundations to reach the island. The X-Men meet him there. Hank injects Magneto with the cure. Just when they think the fighting is over, Jean begins to tear apart the people and buildings around her.",
-    "[[@logan|Logan]] walks toward her as his skin breaks open and heals. Jean comes back to herself for a moment and asks him to stop her. Logan lets out his claws. She dies in his arms.",
-    "Back at the school, Rogue has taken the cure. She takes Bobby’s hand in her own without a glove. Magneto sits alone at a chessboard in the park. He lifts his hand toward one of the metal pieces. It moves, just a little.",
-    "In a hospital room a patient opens his eyes beside Moira. He speaks and she recognizes Charles’s voice."
+    "[[@hank-mccoy|Hank McCoy]] meets a boy named [[@leech|Jimmy]] at a lab on Alcatraz. Scientists have used his DNA to develop a drug that takes away mutant powers.",
+    "[[@rogue|Rogue]] wants the treatment so she can touch people without hurting them. When [[@erik-lehnsherr|Magneto]] sees troops use the drug against mutants, he decides to attack the lab.",
+    "Meanwhile, [[@cyclops|Scott]] returns to [[x2|Alkali Lake]] and finds [[@jean-grey|Jean]] alive. Phoenix, a second personality Xavier suppressed for years, takes over. Jean kills Scott and later kills [[@charles-xavier|Xavier]] when he comes to bring her home.",
+    "Magneto attacks Alcatraz to kill Jimmy. The X-Men save the boy and Hank injects Magneto with the drug. Jean starts tearing everything around her apart. Only [[@logan|Logan]] heals fast enough to reach her. She asks him to save her, and he kills her.",
+    "After treatment, Rogue can hold her boyfriend Bobby’s hand. Magneto manages to move a metal chess piece slightly. In a hospital, a patient wakes from a coma and speaks to his doctor in Xavier’s voice."
   ],
   "coverAlt": "Xavier and Magneto move side by side outdoors.",
   "sceneAlt": "Hank McCoy, also known as Beast, listens during a government meeting.",
@@ -17,17 +15,37 @@
     "20th Century Studios · X-Men: The Last Stand"
   ],
   "notes": {
+    "hank-mccoy": {
+      "name": "Hank McCoy · Beast",
+      "text": "A scientist and former X-Man who serves as US Secretary of Mutant Affairs."
+    },
+    "leech": {
+      "name": "Jimmy · Leech",
+      "text": "A boy who temporarily cancels the powers of nearby mutants. When Hank gets close to him, the blue fur on his arm disappears."
+    },
+    "erik-lehnsherr": {
+      "name": "Erik Lehnsherr · Magneto",
+      "text": "An old friend of Charles Xavier who controls magnetic fields. He believes humans will turn against mutants."
+    },
+    "rogue": {
+      "name": "Rogue",
+      "text": "She absorbs life energy and mutant abilities through touch. Prolonged contact can be fatal."
+    },
+    "charles-xavier": {
+      "name": "Charles Xavier",
+      "text": "A telepath who goes by Professor X. His school teaches young mutants to control their abilities."
+    },
+    "cyclops": {
+      "name": "Scott Summers · Cyclops",
+      "text": "The field leader of the X-Men. His visor controls the powerful beams that come from his eyes."
+    },
     "jean-grey": {
       "name": "Jean Grey",
-      "text": "Jean disappears saving her friends at Alkali Lake. She appears to Scott when he returns there. A part of her power has been held in check since childhood."
-    },
-    "hank-mccoy": {
-      "name": "Hank McCoy",
-      "text": "Also known as Beast, Hank handles relations between mutants and the government. The job takes him to the laboratory developing the cure."
+      "text": "A doctor at Xavier’s school who can read minds and move objects with her thoughts."
     },
     "logan": {
       "name": "Logan",
-      "text": "Logan heals almost as quickly as he’s injured. He’s one of the few people close to Jean and waits for her in the school infirmary."
+      "text": "Also known as Wolverine. He heals rapidly and has claws coated in adamantium."
     }
   }
 }

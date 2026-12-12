@@ -1,13 +1,13 @@
 {
   "title": "Dark Phoenix",
   "period": "Değişen zaman çizgisi, 1992",
-  "summary": "Bir uzay mekiğiyle bağlantı kesilince Xavier’ın ekibi yörüngeye çıkar. Jean, aracı son astronot çıkana kadar bir arada tutmaya çalışır.",
+  "summary": "Jean’in uzayda karşılaştığı kozmik enerji, Xavier’ın gizlediği çocukluk anılarını geri getirir.",
   "story": [
-    "Küçük bir kız, otomobilin arka koltuğunda radyonun sesini değiştirir. Parmakları düğmeye değmez. Araba yoldan çıktığında kız hayatta kalır. Hastanede onu Charles karşılar. [[@jean-grey-young|Jean]], yıllarca o günden önceki hayatının bittiğini düşünür.",
-    "1992’de başkan, uzayda arızalanan bir mekiğe ulaşmaları için X-Men’i arar. Ekip astronotları taşırken Jean mekiği bir arada tutar. Son astronotu çıkarmaya çalıştıkları sırada parlak bir enerji dalgası mekiğe ulaşır. Jean enerjiyi içine çeker. Arkadaşları onu gemiye geri aldıklarında hayattadır.",
-    "Dünya’ya döndüğünde Jean eskiden duymadığı şeyleri duymaya başlar. Babasının hayatta olduğunu öğrenip çocukluğundaki eve gider. Arkadaşları onu almaya geldiğinde [[@raven-darkholme|Raven]] yaklaşmayı dener. Jean, kontrol edemediği bir darbeyle onu fırlatır. Raven ölür. Jean, Raven’ın yere düştüğü bahçeden uzaklaşır.",
-    "Vuk ona uzaydaki gücün peşinde olduğunu söyler ve enerjinin bir bölümünü almaya çalışır. Jean, kimin yardım ettiğini anlamaya çalışırken iki taraf da onu kendi yanına çekmek ister. Hayatta kalan mutantlar bir yük trenine bindirilir. Vuk’un adamları vagonlara saldırınca Jean diğerlerini korur.",
-    "Jean, Vuk’u yukarı taşır ve gökyüzü aydınlanır. Bir süre sonra Charles Paris’te bir masada otururken [[@erik-lehnsherr-young|Erik]] karşısına geçer. Erik, Charles’a kalacak bir yer teklif eder. Önlerinde bir satranç tahtası vardır."
+    "1992’de [[apocalypse|X-Men]] bir uzay mekiğindeki astronotları kurtarır. [[@jean-grey-young|Jean Grey]] son astronot çıkana kadar mekiği bir arada tutar. Bu sırada mekiğe çarpan kozmik enerjiyi içine çeker.",
+    "Enerji, [[@charles-xavier-young|Xavier]]’ın Jean’in zihninde kurduğu engelleri kaldırır. Jean, annesinin öldüğü kazadan babasının sağ çıktığını ve onu Xavier’a bıraktığını öğrenir.",
+    "Jean babasını görmeye gider. [[@raven-darkholme|Raven]] onu okula dönmeye ikna etmeye çalışırken Jean güçlerinin kontrolünü kaybeder ve yanlışlıkla Raven’ı öldürür.",
+    "D’Bari halkının lideri [[@vuk|Vuk]], Phoenix Force’u Jean’den almayı teklif eder. Xavier, bu işlemin Jean’i öldüreceğini anlayınca [[@cyclops-young|Scott]]’la birlikte aktarımı durdurur. Ordu mutantları tutuklar.",
+    "Vuk, mutantları taşıyan trene saldırınca Jean onu uzaya çıkarır. Patlamanın ardından ikisi de kaybolur. Okula Jean’in adı verilir. Xavier emekli olur ve Paris’te [[@erik-lehnsherr-young|Erik]]’le buluşur."
   ],
   "coverAlt": "Jean Grey’in yüzü, Dark Phoenix’ten bir sahnede Phoenix gücüyle parlıyor.",
   "sceneAlt": "Kurtarma görevi sırasında uzay giysili Nightcrawler ve yanında Jean Grey.",
@@ -17,15 +17,27 @@
   "notes": {
     "jean-grey-young": {
       "name": "Jean Grey",
-      "text": "Çocukluğunda geçirdiği kazadan sonra Xavier onu okuluna alır. 1992’de uzaydaki kurtarma görevine katılacak kadar deneyimlidir."
+      "text": "X-Men’in telepatı. Nesneleri düşünce gücüyle hareket ettirebilir, hatta tonlarca ağırlıktaki araçları havada tutabilir."
+    },
+    "charles-xavier-young": {
+      "name": "Charles Xavier",
+      "text": "İnsanların düşüncelerini okuyabilen bir genetikçi. Raven’la birlikte büyüdü."
     },
     "raven-darkholme": {
       "name": "Raven Darkhölme",
-      "text": "Şekil değiştirebilen Raven, Charles’ı çocukluğundan beri tanır. Jean kendi gücünden korktuğunda ona yaklaşmayı göze alır."
+      "text": "Mystique adıyla da bilinir. Başka insanların görünüşünü ve sesini taklit edebilir."
+    },
+    "cyclops-young": {
+      "name": "Scott Summers · Cyclops",
+      "text": "Alex Summers’ın küçük kardeşi. Gözlerinden çıkan güçlü ışınları kontrol etmek için özel bir gözlük takıyor."
+    },
+    "vuk": {
+      "name": "Vuk",
+      "text": "Şekil değiştirebilen D’Bari halkının lideri. Halkının gezegenini yok eden kozmik enerjinin peşinde."
     },
     "erik-lehnsherr-young": {
       "name": "Erik Lehnsherr",
-      "text": "Metali yöneten Erik, mutantların dışarıdan karışan kimse olmadan yaşayabileceği bir yer kurmuştur."
+      "text": "Manyetik alanları kontrol eden bir mutant. Nazi toplama kampından sağ kurtuldu."
     }
   }
 }

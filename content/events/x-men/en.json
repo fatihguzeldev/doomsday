@@ -1,13 +1,12 @@
 {
   "title": "X-Men",
   "period": "Original timeline, present day",
-  "summary": "In the middle of winter, a runaway named Rogue crosses paths with Logan. The school that takes them in has problems of its own.",
+  "summary": "Magneto wants to turn the world’s leaders into mutants. His plan depends on Rogue’s ability to absorb other mutants’ powers.",
   "story": [
-    "A boy kisses Rogue. A moment later, he’s on the floor. When [[@rogue|Rogue]] runs away, she still doesn’t know what she’s done. In a bar in Canada, she finds [[@logan|Logan]] making money in a cage fight. She hides in his truck and, once he spots her, talks her way into a ride.",
-    "A tree comes down across the snowy road. Sabretooth attacks them, and Cyclops and Storm drive him off. Logan wakes up in a school infirmary. Children are going to class in the halls. [[@charles-xavier|Charles Xavier]] tells him there’s a place here for both him and Rogue. Logan still has his claws, and very little memory of [[origins-wolverine|where they came from]].",
-    "In Washington, Senator Kelly argues that mutants should be registered. [[@erik-lehnsherr|Magneto]] abducts him and tests a machine that turns humans into mutants. Kelly escapes and makes it to the school, but the changes to his body kill him.",
-    "Magneto plans to do the same thing to the world leaders gathering in New York. The machine takes too much out of the person who powers it, so he kidnaps Rogue and makes her take his power. At the top of the Statue of Liberty, Jean and Storm get Logan close enough to reach her. Cyclops shoots Magneto, Logan breaks the machine, and then he takes Rogue’s hand. His healing is enough to keep her alive.",
-    "Rogue goes back to school. Logan leaves to look for something of his past. Charles visits an old friend in a prison made of plastic. Once again, there’s a chessboard between them."
+    "[[@rogue|Rogue]] runs away after a kiss puts a boy in a coma. In Canada she meets [[@logan|Logan]], who [[origins-wolverine|can’t remember his past]]. When Magneto’s henchman Sabretooth attacks them, [[@cyclops|Cyclops]] and [[@storm|Storm]] rescue them and take them to [[@charles-xavier|Charles Xavier]]’s school.",
+    "Senator Kelly wants to make mutants register with the government. [[@erik-lehnsherr|Magneto]] uses Kelly to test a machine that turns humans into mutants. The senator escapes but dies from the transformation.",
+    "Magneto plans to use the machine on the world leaders attending a summit in New York. Powering it could kill him, so he kidnaps Rogue and transfers his ability to her.",
+    "At the Statue of Liberty, [[@jean-grey|Jean Grey]] and Storm help Logan reach Rogue. Logan destroys the machine and saves Rogue by sharing his healing power. Xavier visits Magneto in a plastic prison cell. Logan returns to Canada to trace his past."
   ],
   "coverAlt": "Wolverine, Storm, Magneto and Professor Xavier in promotional artwork for X-Men (2000).",
   "sceneAlt": "Charles Xavier and Magneto face each other across a chessboard in Magneto’s plastic prison.",
@@ -15,21 +14,33 @@
     "Disney+ · Countdown to Doomsday"
   ],
   "notes": {
-    "rogue": {
-      "name": "Rogue",
-      "text": "When Rogue touches someone, she draws on their life force and temporarily takes their power if they are a mutant."
+    "charles-xavier": {
+      "name": "Charles Xavier",
+      "text": "A telepath who goes by Professor X. His school teaches young mutants to control their abilities."
+    },
+    "cyclops": {
+      "name": "Scott Summers · Cyclops",
+      "text": "The field leader of the X-Men. His visor controls the powerful beams that come from his eyes."
     },
     "logan": {
       "name": "Logan",
-      "text": "A fighter with metal claws and the ability to heal. He lives alone in Canada with almost no memory of his past."
+      "text": "Also known as Wolverine. He heals rapidly and has claws coated in adamantium."
     },
-    "charles-xavier": {
-      "name": "Charles Xavier",
-      "text": "A telepath who runs a school where young mutants can learn to live with their abilities."
+    "rogue": {
+      "name": "Rogue",
+      "text": "She absorbs life energy and mutant abilities through touch. Prolonged contact can be fatal."
+    },
+    "storm": {
+      "name": "Ororo Munroe · Storm",
+      "text": "A teacher at Xavier’s school who controls the weather. She can summon storms and ride the wind."
     },
     "erik-lehnsherr": {
-      "name": "Magneto",
-      "text": "Erik can control metal. He has his own response to the pressure building against mutants in Washington."
+      "name": "Erik Lehnsherr · Magneto",
+      "text": "An old friend of Charles Xavier who controls magnetic fields. He believes humans will turn against mutants."
+    },
+    "jean-grey": {
+      "name": "Jean Grey",
+      "text": "A doctor at Xavier’s school who can read minds and move objects with her thoughts."
     }
   }
 }

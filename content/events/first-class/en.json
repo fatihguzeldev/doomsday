@@ -1,13 +1,13 @@
 {
   "title": "X-Men: First Class",
   "period": "1944 and 1962",
-  "summary": "As two fleets close in off Cuba, Charles and Erik try to build a team out of people who have spent years hiding what they can do.",
+  "summary": "Charles and Erik team up to stop Sebastian Shaw from starting a nuclear war between the US and the Soviet Union.",
   "story": [
-    "The boy reaches for his mother as the soldiers take her away. His hands never touch the iron gate, but it buckles. In the Nazi camp, [[@sebastian-shaw|Sebastian Shaw]] takes notice. He sets a coin on his desk and asks [[@erik-lehnsherr-young|Erik]] to move it. When Erik cannot, Shaw shoots his mother. The metal all around the boy begins to move.",
-    "Years later, Erik catches up with Shaw aboard a yacht. Shaw escapes in a submarine. Erik tries to stop it and is pulled down with it. [[@charles-xavier-young|Charles]] jumps in after him and talks him into letting go. On shore, they find out they’re after the same man.",
-    "[[@raven-darkholme|Raven]], who grew up with Charles, joins them. An early version of Cerebro helps them find other young mutants. Alex practices aiming his blasts. To help Erik turn an enormous satellite dish, Charles brings back a memory of a gentler day with his mother.",
-    "Off Cuba, Shaw tries to push the Americans and Soviets into war. Charles freezes him in place. Erik takes out the coin from the camp and sends it through Shaw’s head while Charles is still inside his mind.",
-    "Both fleets fire on the mutants on the beach. Erik catches the missiles and turns them back. Moira shoots to make him stop, and one of the bullets he deflects hits Charles. The missiles fall as Erik takes Charles in his arms. Raven leaves the beach with Erik. Charles cannot move his legs."
+    "In 1944, [[@sebastian-shaw|Sebastian Shaw]] sees [[@erik-lehnsherr-young|Erik]] bend a metal gate from a distance in a Nazi camp. He kills Erik’s mother to trigger his powers again.",
+    "In 1962, CIA agent [[@moira-mactaggert|Moira MacTaggert]] asks [[@charles-xavier-young|Charles Xavier]] to help catch Shaw. Erik is hunting Shaw too. When he almost drowns trying to stop Shaw’s submarine, Charles saves him.",
+    "Using Cerebro, a device built by [[@hank-young|Hank McCoy]], they locate other mutants. Charles’s childhood friend [[@raven-darkholme|Raven]] joins the team. Shaw believes only mutants will survive a nuclear war and brings the American and Soviet fleets to the brink of conflict off Cuba.",
+    "Charles uses telepathy to immobilize Shaw. Erik kills Shaw to avenge his mother. Both fleets then fire on the mutants, and Erik turns the missiles back toward the ships.",
+    "Moira fires at Erik to stop him. A bullet he deflects paralyzes Charles. Erik lets the missiles fall into the sea. Erik takes the name Magneto and forms his own team with Raven. Charles turns his home into a school for mutants."
   ],
   "coverAlt": "Erik Lehnsherr raises his glass in a bar in Argentina.",
   "sceneAlt": "Charles Xavier and Erik Lehnsherr play chess beside a fireplace.",
@@ -15,21 +15,29 @@
     "20th Century Studios · X-Men: First Class"
   ],
   "notes": {
-    "sebastian-shaw": {
-      "name": "Sebastian Shaw",
-      "text": "A mutant who can absorb energy. While working for the Nazis, he wants to use the boy Erik’s abilities in his experiments."
-    },
     "erik-lehnsherr-young": {
       "name": "Erik Lehnsherr",
-      "text": "Erik can move metal from a distance. He survives the camp and goes looking for the man who murdered his mother."
+      "text": "A mutant who controls magnetic fields. He survived a Nazi concentration camp."
+    },
+    "sebastian-shaw": {
+      "name": "Sebastian Shaw",
+      "text": "A mutant who absorbs energy to increase his strength. He experimented on Erik while working for the Nazis."
     },
     "charles-xavier-young": {
       "name": "Charles Xavier",
-      "text": "A young geneticist who can read minds. He meets Raven as a child, and the two grow up in the same house."
+      "text": "A geneticist who can read minds. He and Raven grew up together."
+    },
+    "moira-mactaggert": {
+      "name": "Moira MacTaggert",
+      "text": "The CIA agent investigating Shaw’s connections in the US military."
+    },
+    "hank-young": {
+      "name": "Hank McCoy",
+      "text": "A mutant scientist working for the CIA. He can grip objects with his powerful feet."
     },
     "raven-darkholme": {
       "name": "Raven Darkhölme",
-      "text": "Raven can take on different appearances. Charles has known her since they were children."
+      "text": "Also known as Mystique. She can copy another person’s appearance and voice."
     }
   }
 }

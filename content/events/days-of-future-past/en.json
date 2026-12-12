@@ -1,13 +1,14 @@
 {
   "title": "X-Men: Days of Future Past",
-  "period": "1973 and two versions of 2023",
-  "summary": "As the Sentinels close in on their shelter, Kitty sends Logan’s mind half a century into the past.",
+  "period": "1973 and 2023",
+  "summary": "The X-Men send Logan’s mind back from 2023 to 1973 to stop the Sentinel program.",
   "story": [
-    "Sentinels tear through the walls of a shelter. Inside, [[@kitty-pryde|Kitty Pryde]] sends a friend’s mind back a few days. He wakes up before the attack and warns the others. They move on. This is how they’ve survived so far.",
-    "By 2023, Sentinels hunt mutants and anyone who helps them. Charles and Erik ask Kitty to go back much further this time. In the history they know, Raven kills [[@bolivar-trask|Bolivar Trask]] in 1973 and is captured. The people who study her body build Sentinels that can adapt to any mutant they encounter. Only Logan’s continually healing mind can survive a jump of fifty years.",
-    "Kitty puts her hands to Logan’s head. He opens his eyes on a waterbed in 1973. [[@charles-xavier-young|Charles]] can walk. The drug he takes quiets the voices in his head. To find Raven, they need to get [[@erik-lehnsherr-young|Erik]] out of a prison beneath the Pentagon. Once he’s out, [[first-class|their old quarrel in Cuba]] comes back into the open.",
-    "In Paris, Raven gets behind Trask and prepares to pull the trigger. Logan and the others stop her, but then Erik tries to kill her himself. She gets away. At a new demonstration outside the White House, Erik turns the Sentinels on the people in attendance. Raven saves the president. She still has a shot at Trask. Charles leaves the decision with her, and she lowers the gun.",
-    "When Logan opens his eyes again, there are students in the halls. He stops and stares when he sees Scott. Jean is there too. The deaths Logan remembers never happened in their lives. Charles calls him over so Logan can tell him what happened."
+    "In 2023, [[@sentinel|Sentinel]] robots hunt mutants and anyone who helps them. The government approved the project after [[@raven-darkholme|Raven]] killed [[@bolivar-trask|Bolivar Trask]] in 1973. After her capture, scientists used her DNA to make the robots adapt to other mutants’ powers.",
+    "To prevent the assassination, [[@kitty-pryde|Kitty Pryde]] sends [[@logan|Logan]]’s mind back to his body in 1973. His healing ability lets him survive a jump of fifty years.",
+    "With help from [[@charles-xavier-young|Charles]] and [[@quicksilver-fox|Peter Maximoff]], Logan breaks [[@erik-lehnsherr-young|Erik]] out of the Pentagon. Charles and Erik, [[first-class|estranged since Cuba]], stop the assassination in Paris. Erik then tries to kill Raven to keep her DNA out of the program.",
+    "Erik takes control of the robots at the White House. Raven saves the president and spares Trask. The government cancels the program.",
+    "Back in 2023, Logan finds Scott and Jean alive at the school. He alone remembers [[last-stand|their deaths]] and the rest of the original timeline.",
+    "In ancient Egypt, a crowd chants the name of En Sabah Nur as he lifts stones with his mind to build a pyramid."
   ],
   "coverAlt": "Charles Xavier and company in a brightly lit Pentagon corridor.",
   "sceneAlt": "Kitty Pryde holds her hands to Logan’s temples as he lies down.",
@@ -16,21 +17,37 @@
     "Interview with Simon Kinberg"
   ],
   "notes": {
-    "kitty-pryde": {
-      "name": "Kitty Pryde",
-      "text": "Kitty can walk through solid matter. Under the siege, she can also send someone’s mind back into their own body in the past."
-    },
     "bolivar-trask": {
       "name": "Bolivar Trask",
-      "text": "The scientist behind the Sentinel program in 1973. Raven finds evidence of the mutants killed in his experiments."
+      "text": "The founder of Trask Industries and creator of the Sentinel program. He sees mutants as a threat to humanity’s survival."
+    },
+    "raven-darkholme": {
+      "name": "Raven Darkhölme",
+      "text": "Also known as Mystique. She can copy another person’s appearance and voice."
+    },
+    "sentinel": {
+      "name": "Sentinel",
+      "text": "A robot designed to detect and hunt mutants. The models in use by 2023 can adapt to the powers they encounter."
+    },
+    "kitty-pryde": {
+      "name": "Kitty Pryde",
+      "text": "An X-Man who can pass through solid objects. She can also project someone’s mind back into their younger body."
+    },
+    "logan": {
+      "name": "Logan",
+      "text": "Also known as Wolverine, he heals rapidly. In 1973, his bone claws haven’t yet been coated in adamantium."
     },
     "charles-xavier-young": {
       "name": "Charles Xavier",
-      "text": "In 1973, Charles has closed his school and withdrawn from the minds he used to hear. Logan asks him to help one more time."
+      "text": "A geneticist who can read minds. He and Raven grew up together."
     },
     "erik-lehnsherr-young": {
       "name": "Erik Lehnsherr",
-      "text": "Erik is held in a cell without metal beneath the Pentagon in 1973. He knows Raven as well as Charles does."
+      "text": "A mutant who controls magnetic fields. He survived a Nazi concentration camp."
+    },
+    "quicksilver-fox": {
+      "name": "Peter Maximoff · Quicksilver",
+      "text": "A mutant who moves so fast that the world around him seems almost motionless."
     }
   }
 }

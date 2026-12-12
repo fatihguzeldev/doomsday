@@ -1,13 +1,14 @@
 {
   "title": "X-Men: Apocalypse",
   "period": "Değişen zaman çizgisi, 1983",
-  "summary": "Xavier’ın okuluna yeni öğrenciler gelirken Mısır’da binlerce yıldır toprağın altında kalan bir mutant gözlerini açar.",
+  "summary": "1983’te Kahire’de uyanan Apocalypse, Xavier’ın telepatik gücünü ele geçirmek ister.",
   "story": [
-    "Taş bir odada yaşlı bir hükümdar, yeni bir bedene geçmek için bir sunağa yatırılır. Muhafızlarından bazıları piramidi üstüne yıkar. Hükümdar [[@en-sabah-nur|En Sabah Nur]]’dur ve ölmez. 1983’te Kahire’de üzerindeki taşların arasından gün ışığı girince gözlerini açar.",
-    "Polonya’da Erik, yıllardır iş çıkışı evine dönen bir fabrika işçisidir. Bir arkadaşını kurtarmak için metal üzerindeki gücünü kullandığında saklandığı yer ortaya çıkar. Onu almaya gelenlerle karşı karşıyayken karısı ile kızı bir okla ölür. En Sabah Nur yanına geldiğinde Erik’in koruyabileceği ailesi kalmamıştır.",
-    "Bu sırada Xavier’ın okuluna yeni bir öğrenci, Scott Summers gelir. [[@jean-grey-young|Jean]] onun gibi başkalarını istemeden incitmekten korkar. En Sabah Nur, Xavier’ı kaçırır. Okul yıkılırken Stryker ve adamları Raven, Hank, Peter ve Moira’yı alıp götürür. Jean, Scott ve Kurt helikoptere gizlice biner. Tesiste arkadaşlarını çıkarmak için [[@logan|Logan]]’ı hücresinden salıverirler. Logan kaçmadan önce Jean elini başına koyar ve ona geçmişinden bir şey hatırlatır.",
-    "Kahire’de En Sabah Nur, Xavier’ın bedenine geçerek onun zihinsel gücünü de almak ister. Xavier zihninin içinde karşı koymaya çalışır. Erik, sokağın parçalarını En Sabah Nur’un üzerine yağdırır. Jean de Xavier’ın çağrısını duyunca gücünü serbest bırakır. Etrafında ateşe benzeyen kanatlar açılır.",
-    "Gençler okula geri döndüğünde yıkılan binanın yerine yenisi yapılmaktadır. Bir eğitim odasında yan yana dururlar. Daha sonra, Stryker’ın boşalan tesisinde görevliler etiketinde Weapon X yazan bir kan örneğini alıp Essex Corp yazılı bir çantaya koyar."
+    "[[days-of-future-past|Raven’ın başkanı kurtarmasından]] on yıl sonra [[@en-sabah-nur|En Sabah Nur]], diğer adıyla Apocalypse, Kahire’de uyanır. Dünyayı yeniden yönetmek için dört mutant seçer ve güçlerini artırır.",
+    "Bu dört kişiden biri de [[@erik-lehnsherr-young|Erik]]’tir. Polonya’da bir iş arkadaşını kurtarırken mutant olduğu anlaşılır. Polis onu yakalamaya geldiğinde eşi ve kızı ölür. Erik bunun üzerine Apocalypse’e katılır.",
+    "Apocalypse, [[@charles-xavier-young|Xavier]]’ı kaçırır. Çatışmada okul havaya uçar. [[@quicksilver-fox|Peter Maximoff]] öğrencileri kurtarır. Albay Stryker ise Raven, Hank, Peter ve Moira’yı gözaltına alır.",
+    "[[@jean-grey-young|Jean]], [[@cyclops-young|Scott]] ve [[@nightcrawler-young|Kurt]] onları kurtarmak için Stryker’ın tesisine girip [[@logan|Logan]]’ı serbest bırakır. Jean, Logan’ın anılarının bir kısmını geri getirir.",
+    "Kahire’de Apocalypse, Xavier’ın bedenine geçmeye çalışır. Erik taraf değiştirir. Jean tüm gücünü kullanarak Apocalypse’i öldürür ve yeni X-Men ekibine katılır.",
+    "Stryker’ın tesisinde görevliler, Logan’dan alınan kan örneğini Essex Corp yazılı bir çantaya koyar."
   ],
   "coverAlt": "Apocalypse elinde bir kafatası tutuyor.",
   "sceneAlt": "Apocalypse adıyla da bilinen En Sabah Nur, kayalık bir arazide iki elini kaldırıyor.",
@@ -16,16 +17,36 @@
   ],
   "notes": {
     "en-sabah-nur": {
-      "name": "En Sabah Nur",
-      "text": "Eski Mısır’dan kalma bir mutant. Yeni bedenlere geçerken onların güçlerini de kendinde toplayabilir."
+      "name": "En Sabah Nur · Apocalypse",
+      "text": "Antik Mısır’da tanrı olarak hüküm süren bir mutant. Her beden değiştirdiğinde yeni bedenin güçlerini de kazanır."
+    },
+    "erik-lehnsherr-young": {
+      "name": "Erik Lehnsherr",
+      "text": "Manyetik alanları kontrol eden bir mutant. Nazi toplama kampından sağ kurtuldu."
+    },
+    "charles-xavier-young": {
+      "name": "Charles Xavier",
+      "text": "İnsanların düşüncelerini okuyabilen bir genetikçi. Raven’la birlikte büyüdü."
+    },
+    "quicksilver-fox": {
+      "name": "Peter Maximoff · Quicksilver",
+      "text": "Erik’in oğlu olduğunu öğrenen Peter yıllar sonra babasını aramaya başlar. Patlama sırasında binadakileri dışarı taşıyabilecek kadar hızlıdır."
+    },
+    "cyclops-young": {
+      "name": "Scott Summers · Cyclops",
+      "text": "Alex Summers’ın küçük kardeşi. Gözlerinden çıkan güçlü ışınları kontrol etmek için özel bir gözlük takıyor."
     },
     "jean-grey-young": {
       "name": "Jean Grey",
-      "text": "Xavier’ın okulunda kendi gücünden korkan genç bir telepat. Scott geldiğinde onun kaygısını tanır."
+      "text": "Xavier’ın okulunda telepati ve telekinezi eğitimi alan öğrenci. Zihin okuyabilir ve nesneleri hareket ettirebilir."
     },
     "logan": {
       "name": "Logan",
-      "text": "Stryker’ın üssünde Weapon X olarak tutulan adam. Bu tarihte Jean onunla tesiste karşılaşır."
+      "text": "Wolverine adıyla da bilinen mutantın yaraları hızla iyileşir. Pençeleri adamantium kaplıdır."
+    },
+    "nightcrawler-young": {
+      "name": "Kurt Wagner · Nightcrawler",
+      "text": "Raven’ın Berlin’de kurtardığı genç mutant. Işınlanırken yanında başkalarını da götürebilir."
     }
   }
 }

@@ -1,13 +1,13 @@
 {
   "title": "X2",
   "period": "İlk zaman çizgisi, X-Men sonrası",
-  "summary": "Beyaz Saray saldırısının ardından Logan ve Xavier’ın öğrencileri, okula ulaşmaya çalışan askerlerle karşı karşıya kalır.",
+  "summary": "Albay Stryker, ABD başkanına yönelik suikast girişimini gerekçe gösterip Xavier’ın okuluna baskın düzenler.",
   "story": [
-    "Beyaz Saray’ın koridorunda mavi bir adam bir görünüp bir kaybolur. Güvenlik görevlileri onu durduramadan başkanın masasına ulaşır. Bir kurşun [[@nightcrawler|Nightcrawler]]’ı yaralayınca gözden kaybolur. Arkasında mutant özgürlüğü isteyen bir not bırakır.",
-    "Jean ile Storm, Nightcrawler’ı bir kilisede bulur. Adam, onu Beyaz Saray’a götüren şeyin ne olduğunu hatırlamakta zorlanır. Saldırı sayesinde okula girme izni alan [[@william-stryker|Stryker]], Charles’ın yokluğunda askerleriyle gelir. Logan çocukları binadan çıkarırken subayla karşılaşır. Stryker onu hemen tanır.",
-    "Stryker’ın tesisi Alkali Lake’de, bir barajın altındadır. [[origins-wolverine|Logan’ın kemiklerine adamantium burada işlenir.]] Stryker şimdi Charles’ı ikinci bir Cerebro’nun başına oturtur. Oğlu Jason, Charles’ın zihnine sahte görüntüler yerleştirip onu bütün mutantları aramaya zorlar. Nightcrawler’ı da Beyaz Saray’a Stryker gönderir. İlk saldırı, şimdiki baskını mümkün kılmıştır.",
-    "Magneto, Mystique’in yardımıyla plastik hücresinden çıkar. X-Men’le aynı tesise girer ama Charles’ı bulduğunda Cerebro’nun hedefini değiştirir. Bu kez Charles’ın zihninden geçen tehlike insanlara yönelir. Nightcrawler içeri ışınlanıp Charles’ı çıkarır. Üstlerindeki baraj çatlamaya başlamıştır.",
-    "Jet yerden kalkmaz. [[@jean-grey|Jean]], diğerleri ne yaptığını anlayamadan dışarı çıkar. Bir eliyle gelen suyu tutarken uçağı kaldırır. Sonra su duvarı onun üzerine kapanır. Göl durulduğunda, yüzeyin altında ateşe benzeyen bir şekil geçer."
+    "[[@nightcrawler|Nightcrawler]] ABD başkanına suikast girişiminde bulunur. [[@jean-grey|Jean Grey]] ve [[@storm|Storm]] onu bir kilisede bulur. Nightcrawler saldırıyı kendi isteğiyle yapmadığını söyler.",
+    "Albay [[@william-stryker|William Stryker]] saldırıyı gerekçe gösterip Xavier’ın okulunu basar. [[@logan|Logan]] öğrencilerin çoğunu kurtarır. Stryker ise [[@charles-xavier|Xavier]]’ı [[origins-wolverine|Logan’ın kemiklerini adamantiumla kapladığı]] Alkali Lake tesisine götürür.",
+    "Suikast girişimini Stryker planlamıştır. Şimdi de oğlu [[@jason-stryker|Jason]] aracılığıyla Xavier’ın zihnini kontrol eder. Xavier’ı [[@cerebro|Cerebro]]’nun bir kopyasına bağlayıp bütün mutantları aynı anda öldürmek ister.",
+    "[[@mystique|Mystique]]’in hapisten kaçırdığı [[@erik-lehnsherr|Magneto]], cihazın hedefini insanlara çevirir. Nightcrawler, Storm’u içeri ışınlar. Storm, Jason’ın dikkatini dağıtarak Xavier’ı kurtarır.",
+    "Baraj yıkılınca Jean suyu tutup X-Men’in uçağını havalandırır. Kendisi suyun altında kalır. Gölün yüzeyinde ateşten bir kuşun silueti belirir."
   ],
   "coverAlt": "Nightcrawler, X2’nin açılışında Beyaz Saray’daki Başkan’a doğru uzanıyor.",
   "sceneAlt": "William Stryker, tesisinin koridorunda silahlı görevlilerin önünde duruyor.",
@@ -15,17 +15,45 @@
     "Disney+ • Doomsday seçkisi"
   ],
   "notes": {
+    "jean-grey": {
+      "name": "Jean Grey",
+      "text": "Xavier’ın okulunda çalışan doktor. Zihin okuyabilir ve nesneleri düşünce gücüyle hareket ettirebilir."
+    },
     "nightcrawler": {
-      "name": "Nightcrawler",
-      "text": "Kurt Wagner bir yerden diğerine ışınlanabilir. Beyaz Saray’dan sonra bir kiliseye sığınır ve saldırının nasıl başladığını hatırlamakta zorlanır."
+      "name": "Kurt Wagner · Nightcrawler",
+      "text": "Bir noktadan diğerine anında ışınlanabilen Alman mutant. Daha önce bir sirkte akrobat olarak çalışıyordu."
+    },
+    "storm": {
+      "name": "Ororo Munroe · Storm",
+      "text": "Hava koşullarını değiştirebilir, fırtına çıkarabilir ve rüzgârı kullanarak uçabilir. Xavier’ın okulunda öğretmen."
     },
     "william-stryker": {
       "name": "William Stryker",
-      "text": "Okuldaki baskını yöneten subay. Logan’ı yıllar öncesinden tanır ve mutantları hedef alan bir tesis işletir."
+      "text": "Logan’ın geçmişindeki Weapon X programını yöneten albay. Xavier’ın okulundaki mutantları da tehdit olarak görüyor."
     },
-    "jean-grey": {
-      "name": "Jean Grey",
-      "text": "Xavier’ın ekibinde telepati ve telekinezi yetenekleriyle çalışır. Bu kez Nightcrawler’ı bulmak için Storm’la birlikte gider."
+    "cerebro": {
+      "name": "Cerebro",
+      "text": "Xavier’ın telepatik gücünü artıran cihaz. Dünyanın her yerindeki mutantların yerini tespit etmesini sağlar."
+    },
+    "jason-stryker": {
+      "name": "Jason Stryker",
+      "text": "William Stryker’ın oğlu ve Xavier’ın eski öğrencisi. İnsanların zihinlerinde gerçeğinden ayırt edemedikleri görüntüler oluşturabilir."
+    },
+    "erik-lehnsherr": {
+      "name": "Erik Lehnsherr · Magneto",
+      "text": "Charles Xavier’ın eski dostu. Manyetik alanları kontrol eder. İnsanların mutantlara karşı harekete geçeceğine inanır."
+    },
+    "mystique": {
+      "name": "Raven Darkhölme · Mystique",
+      "text": "Magneto’nun ekibinde yer alan bir mutant. Başka birinin sesini ve görünüşünü taklit ederek korunan yerlere girebilir."
+    },
+    "logan": {
+      "name": "Logan",
+      "text": "Wolverine adıyla da bilinen mutantın yaraları hızla iyileşir. Pençeleri adamantium kaplıdır."
+    },
+    "charles-xavier": {
+      "name": "Charles Xavier",
+      "text": "Professor X olarak da bilinen telepat. Okulunda genç mutantlara güçlerini kontrol etmeyi öğretir."
     }
   }
 }

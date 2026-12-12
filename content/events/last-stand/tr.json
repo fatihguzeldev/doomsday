@@ -1,15 +1,13 @@
 {
   "title": "X-Men: The Last Stand",
   "period": "İlk zaman çizgisi, X2 sonrası",
-  "summary": "Mutantlara güçlerinden vazgeçme seçeneği sunulurken Scott, Jean’i kaybettiği göle yalnız döner.",
+  "summary": "Mutantların güçlerini ortadan kaldıran bir ilaç piyasaya çıkar. Magneto, hükümetin bu ilacı zorla kullanacağından şüphelenir.",
   "story": [
-    "Scott, [[x2|Alkali Lake]] kıyısında [[@jean-grey|Jean]]’i görür. Yüz yüze geldiklerinde kadın ondan gözlüklerini çıkarmasını ister ve gözlerinden çıkan ışını durdurur. Logan ile Storm göle ulaştığında Scott’ı bulamazlar. Jean yerde yatmaktadır.",
-    "Washington’da mutant işlerinden sorumlu [[@hank-mccoy|Hank McCoy]] bir laboratuvara davet edilir. Oradaki çocuk yakınına gelince Hank’in kolundaki mavi tüyler çekilir. Çocuğun yeteneği, mutant güçlerini ortadan kaldıran bir tedaviye çevrilmiştir. Rogue bunu duyunca bir gün birine dokunabilmenin nasıl olacağını düşünür.",
-    "Magneto ise tedaviyi yapanların onu zorla kullanacağından emindir. Jean’in eski evinde Charles’la karşılaştığında ikisi de onu kendi tarafına çekmeye çalışır. Charles’ın yıllarca zihninde kapalı tuttuğu Phoenix ortaya çıkar. Ev parçalanırken Charles, Jean’in gözlerinin önünde yok olur.",
-    "Tedavinin geliştirildiği Alcatraz’a ulaşmak için Magneto, Golden Gate Köprüsü’nü yerinden söker. X-Men adada onu karşılar. Hank, Magneto’ya tedaviyi enjekte eder. Kavgayı durdurduklarını sandıkları anda Jean çevresindeki insanları ve binaları dağıtmaya başlar.",
-    "[[@logan|Logan]] ilerlerken derisi parçalanır ve yeniden kapanır. Jean’e kadar yürür. Jean bir anlığına kendine gelir ve Logan’dan onu durdurmasını ister. Logan pençelerini çıkarır. Jean onun kollarında ölür.",
-    "Okulda tedaviyi alan Rogue, Bobby’nin elini eldivensiz tutar. Magneto ise parkta bir satranç masasının başında tek başına oturur. Elini metal taşlardan birine doğru kaldırır. Taş hafifçe kıpırdar.",
-    "Bir hastane odasında Moira’nın başucunda beklediği adam gözlerini açar. Konuştuğunda Moira, Charles’ın sesini tanır."
+    "[[@hank-mccoy|Hank McCoy]], Alcatraz’daki bir laboratuvarda [[@leech|Jimmy]]’yle tanışır. Araştırmacılar çocuğun DNA’sından mutant güçlerini ortadan kaldıran bir ilaç geliştirmiştir.",
+    "[[@rogue|Rogue]], başkalarına zarar vermeden dokunabilmek için tedavi olmak ister. [[@erik-lehnsherr|Magneto]] ise askerlerin ilacı mutantlara karşı kullandığını görünce laboratuvara saldırmaya karar verir.",
+    "Bu sırada [[@cyclops|Scott]], [[x2|Alkali Lake]]’e döner. [[@jean-grey|Jean]] hayattadır ama Xavier’ın yıllarca bastırdığı ikinci kişiliği Phoenix kontrolü ele alır. Jean önce Scott’ı, sonra onu eve götürmeye gelen [[@charles-xavier|Xavier]]’ı öldürür.",
+    "Magneto, Jimmy’yi öldürmek için Alcatraz’a saldırır. X-Men çocuğu kurtarır ve Hank ilacı Magneto’ya enjekte eder. Jean çevresindeki her şeyi parçalamaya başlar. [[@logan|Logan]] hızla iyileşebildiği için ona yaklaşabilir. Jean kendisini kurtarmasını isteyince Logan onu öldürür.",
+    "Tedaviden sonra Rogue artık sevgilisi Bobby’nin elini tutabilir. Magneto ise metal bir satranç taşını hafifçe oynatır. Bir hastanede komadan çıkan bir adam, doktoruna Xavier’ın sesiyle seslenir."
   ],
   "coverAlt": "Xavier ve Magneto dışarıda yan yana ilerliyor.",
   "sceneAlt": "Beast adıyla da bilinen Hank McCoy, bir hükûmet toplantısında konuşulanları dinliyor.",
@@ -17,17 +15,37 @@
     "20th Century Studios • The Last Stand"
   ],
   "notes": {
+    "hank-mccoy": {
+      "name": "Hank McCoy · Beast",
+      "text": "ABD hükümetinde mutantlarla ilişkilerden sorumlu bilim insanı. X-Men’in eski üyelerinden."
+    },
+    "leech": {
+      "name": "Jimmy · Leech",
+      "text": "Yakınındaki mutantların güçlerini geçici olarak etkisiz hâle getiren çocuk. Hank yanına gelince kolundaki mavi tüyler kaybolur."
+    },
+    "erik-lehnsherr": {
+      "name": "Erik Lehnsherr · Magneto",
+      "text": "Charles Xavier’ın eski dostu. Manyetik alanları kontrol eder. İnsanların mutantlara karşı harekete geçeceğine inanır."
+    },
+    "rogue": {
+      "name": "Rogue",
+      "text": "Dokunduğu kişinin yaşam enerjisini ve varsa mutant güçlerini geçici olarak alır. Uzun süreli temas karşısındakini öldürebilir."
+    },
+    "charles-xavier": {
+      "name": "Charles Xavier",
+      "text": "Professor X olarak da bilinen telepat. Okulunda genç mutantlara güçlerini kontrol etmeyi öğretir."
+    },
+    "cyclops": {
+      "name": "Scott Summers · Cyclops",
+      "text": "Gözlerinden çıkan enerji ışınlarını özel bir vizörle kontrol eder. X-Men’in saha lideri."
+    },
     "jean-grey": {
       "name": "Jean Grey",
-      "text": "Alkali Lake’te arkadaşlarını kurtarırken kaybolan Jean, göle dönen Scott’ın karşısına çıkar. Zihninde çocukluğundan beri dizginlenen bir gücü vardır."
-    },
-    "hank-mccoy": {
-      "name": "Hank McCoy",
-      "text": "Beast olarak da bilinen Hank, devletle mutantlar arasındaki ilişkilerden sorumludur. Tedaviyi geliştiren laboratuvara bu görevle gider."
+      "text": "Xavier’ın okulunda çalışan doktor. Zihin okuyabilir ve nesneleri düşünce gücüyle hareket ettirebilir."
     },
     "logan": {
       "name": "Logan",
-      "text": "Yaraları hızla kapanan Logan, Jean’e yakınlaşmış az sayıda insandan biridir. Gölden getirilen Jean’i okulun revirinde bekler."
+      "text": "Wolverine adıyla da bilinen mutantın yaraları hızla iyileşir. Pençeleri adamantium kaplıdır."
     }
   }
 }

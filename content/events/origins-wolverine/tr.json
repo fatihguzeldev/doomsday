@@ -1,13 +1,12 @@
 {
   "title": "X-Men Origins: Wolverine",
-  "period": "İlk zaman çizgisi, 1970’lerin sonu",
-  "summary": "Birlikten ayrılan Logan, kardeşi yeniden karşısına çıkınca Stryker’ın teklifini dinlemek zorunda kalır.",
+  "period": "İlk zaman çizgisi · 1845–1970’ler",
+  "summary": "Logan, kardeşi Victor’u yenebilmek için Stryker’ın Weapon X deneyine katılır.",
   "story": [
-    "James, çocukluğunda bir gece kendisini büyüten adamın vurulduğunu görür. Tetiği çeken Thomas Logan’dır. James’in ellerinden kemik pençeler çıkar ve çocuk bunları Thomas’a saplar. Thomas ölmeden önce James’e öz babasının kendisi olduğunu söyler. James evden kaçarken Thomas’ın öteki oğlu [[@victor-creed|Victor]] da onunla gider. Yıllar boyunca aynı savaşlara girerler. Yaraları öyle hızlı kapanır ki savaşlar sona erdiğinde ikisi de hâlâ ayaktadır.",
-    "Yıllar sonra bir idam mangasının karşısından da sağ çıkınca [[@stryker-young|William Stryker]] onlara iş verir. Birlikte gittikleri bir görevde siviller öldürülür. [[@logan|Logan]] silah arkadaşlarını orada bırakır ve Kanada’da Kayla’yla daha sakin bir hayat kurar.",
-    "Victor eski ekibin üyelerini öldürmeye başlar. Logan, Kayla’yı kanlar içinde bulunca Victor’un peşine düşer ve ona yenilir. Stryker, yeniden karşılaştıklarında kazanabilmesi için Logan’a bir yol gösterir. Vücudu işlemi kaldırırsa kemiklerini adamantiumla kaplayacaktır. Logan su dolu tanka kendi isteğiyle girer.",
-    "Tankta kalbi durur. Sonra yeniden atar. Logan kendine gelirken Stryker’ın hafızasını sildirmek istediğini duyar. Sudan sıçradığında pençeleri artık metaldir. Kaçtığı adamın tesisine döndüğünde Kayla’yı sağ bulur. Stryker, kız kardeşini elinde tutarak onu Logan üzerinde kullanmıştır.",
-    "Stryker, eski ekibinden Wade Wilson’ın bedenini farklı mutant güçlerini bir araya getirdiği bir silaha dönüştürür. Logan ile Victor, reaktörün üstünde ona karşı bir kez daha birlikte savaşır. Stryker bu kez adamantium mermiler kullanır. Logan gözlerini açtığında yarası kapanır. Biraz ötede yatan Kayla’nın kim olduğunu hatırlamaz."
+    "1845’te Kanada’da Thomas Logan, James Howlett’i büyüten adamı vurur. James kemik pençeleriyle Thomas’ı öldürür. Thomas ölmeden önce James’e onun öz babası olduğunu söyler. James, kardeşi [[@victor-creed|Victor]]’la kaçar ve zamanla [[@logan|Logan]] adını alır.",
+    "İki kardeş birçok savaştan sağ çıkar ve [[@stryker-young|William Stryker]]’ın ekibine katılır. Ekip bir görevde sivilleri öldürünce Logan ayrılıp Kanada’da [[@kayla-silverfox|Kayla]]’yla yaşamaya başlar.",
+    "Logan, Victor’un Kayla’yı öldürdüğünü sanır. İntikam almak için Weapon X deneyine katılır. Stryker’ın ekibi Logan’ın kemiklerini adamantium denen bir metalle kaplar. Logan, Stryker’ın hafızasını silmeyi planladığını öğrenince tesisten kaçar.",
+    "Logan, Stryker’ın Three Mile Island’daki laboratuvarında Kayla’yı sağ bulur. Stryker, Kayla’nın kız kardeşini rehin alıp onu iş birliğine zorlamıştır. Stryker, Wade Wilson’ı [[@weapon-xi|Weapon XI]] adıyla iki kardeşin üzerine salar. Logan ve Victor onu birlikte yener. Kayla tutsakları kurtarırken ölür. Stryker’ın adamantium mermileri yüzünden Logan hafızasını kaybeder."
   ],
   "coverAlt": "Logan tomrukların önünde, omzunda baltasıyla duruyor.",
   "sceneAlt": "Logan, adamantium pençelerini çıkararak Weapon X tankından doğruluyor.",
@@ -15,17 +14,25 @@
     "20th Century Studios • Origins"
   ],
   "notes": {
-    "victor-creed": {
-      "name": "Victor Creed",
-      "text": "Logan’ın kardeşi. Onun gibi iyileşir, pençeleri vardır ve yıllarca onunla birlikte savaşır."
-    },
     "logan": {
       "name": "Logan",
-      "text": "Küçük yaşta ortaya çıkan kemik pençeleri ve iyileşme gücüyle kardeşinin yanında uzun yıllar hayatta kalır."
+      "text": "Yaraları hızla iyileştiği için çok yavaş yaşlanır. Çocukken ortaya çıkan kemik pençelerini istediğinde çıkarabilir."
+    },
+    "victor-creed": {
+      "name": "Victor Creed",
+      "text": "Logan’ın baba bir kardeşi. Sabretooth olarak da bilinir. Yaraları hızla iyileşir ve tırnaklarını pençe gibi uzatabilir."
+    },
+    "kayla-silverfox": {
+      "name": "Kayla Silverfox",
+      "text": "Logan’ın Kanada’da birlikte yaşadığı öğretmen. Ona anlattığı bir hikâye Wolverine adının kaynağı."
     },
     "stryker-young": {
       "name": "William Stryker",
-      "text": "Mutantları gizli görevlerde kullanan subay. Logan’ın iyileşme gücü, adamantium deneyini yapılabilir kılar."
+      "text": "Mutantlardan oluşan gizli bir askerî ekibin komutanı. Ekibindeki her mutantın farklı bir yeteneği var."
+    },
+    "weapon-xi": {
+      "name": "Weapon XI",
+      "text": "Stryker’ın farklı mutantların güçlerini tek bedende topladığı deney. Wade, Logan’ın eski ekibinde paralı askerdi."
     }
   }
 }
