@@ -3,7 +3,7 @@
   "period": "In theaters December 18, 2026",
   "summary": "The released clips bring old friends back together and put teams from different worlds face-to-face for the first time.",
   "story": [
-    "Aboard the [[first-steps|Fantastic Four]]’s ship, [[@steve-rogers|Steve]] offers [[@thor-avenger|Thor]] his hand. Thor hesitates. He wants to be sure this is the friend he remembers. Steve lifts his hand, and Mjolnir flies into his palm. Then Thor hugs him.",
+    "Aboard the [[first-steps|Fantastic Four]]’s ship, [[@steve-rogers|Steve]] offers [[@thor-avenger|Thor]] his hand. Thor hesitates. He wants to be sure this is the friend he remembers. Steve lifts his hand, and Mjölnir flies into his palm. Then Thor hugs him.",
     "Two groups size each other up outside Xavier’s mansion. Cyclops isn’t ready to leave their fate in the hands of strangers. Hank McCoy steps forward to make the case for working together. Meanwhile, Gambit and [[thunderbolts|Yelena]] get to talking about where they might find a drink.",
     "In another clip, Thor brings Stormbreaker down on the ground. Lightning heads for [[@doctor-doom|Doctor Doom]]. Green light rises in front of him, and Thor is thrown into the air. Reed stretches an arm across the ruins and gets hold of Doom. He asks if Doom is responsible for what they’re seeing. Doom’s eyes are elsewhere."
   ],
@@ -26,7 +26,7 @@
     },
     "thor-avenger": {
       "name": "Thor",
-      "text": "Asgard’s god of thunder. He carries Stormbreaker. Mjolnir is the weapon he wields when we first meet him."
+      "text": "Asgard’s god of thunder. He carries Stormbreaker. Mjölnir is the weapon he wields when we first meet him."
     }
   }
 }

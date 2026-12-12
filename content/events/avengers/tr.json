@@ -3,11 +3,11 @@
   "period": "2012",
   "summary": "Nick Fury, bir S.H.I.E.L.D. tesisinden çalınan Tesseract’ı geri almak için kendi başına hareket etmeye alışmış kahramanları bir araya getirir.",
   "story": [
-    "S.H.I.E.L.D.’ın yeraltındaki tesisinde [[@tesseract|Tesseract]] beklenmedik biçimde ışıldar. Açılan kapıdan [[@loki|Loki]] çıkar. Asasının ucunu yakındakilerin göğsüne değdirip Clint Barton ve Erik Selvig’i denetimine alır. Fury adamlarını dışarı çıkarmaya çalışırken Loki, küpü alıp kaçar ve tesis çöker.",
+    "S.H.I.E.L.D.’ın yeraltındaki tesisinde [[@tesseract|Tesseract]] beklenmedik biçimde ışıldar. Açılan kapıdan [[@loki|Loki]] çıkar. Asasının ucunu yakındakilerin göğsüne değdirip Clint Barton ve Erik Selvig’i denetimine alır. Fury adamlarını dışarı çıkarmaya çalışırken Loki, Tesseract’la birlikte kaçar ve tesis çöker.",
     "Fury, Steve Rogers’ı tek başına kum torbalarıyla çalışırken bulur. Tony Stark’a tesisteki araştırmaları gönderir. [[@natasha-romanoff|Natasha Romanoff]], Bruce Banner’ı bulmak için Kalküta’ya gider. Bu insanlar Loki’yi yakaladıklarında bile nasıl birlikte hareket edeceklerini bilmez. Thor kardeşini almak için gelince Tony’yle ormanda kavgaya tutuşur. S.H.I.E.L.D.’ın uçan gemisinde Loki, aralarındaki güvensizliği kaşır.",
     "Barton’un saldırısı sırasında Hulk geminin içine salınır. Loki, onu hücresinde durdurmaya çalışan Phil Coulson’ı öldürür. Fury, Coulson’ın koleksiyonundaki lekeli Captain America kartlarını Steve’in önüne bırakır. Adamın neden orada olduğunu herkes kendi başına anlamaya çalışırken Tony, Loki’nin gösterisini şehrin tam ortasındaki kendi kulesine taşıyacağını anlar.",
-    "Stark Tower’ın tepesinde Selvig küpü çalıştırır. Chitauri New York’un göğüne açılan delikten inerken Steve sokakta polisleri yönlendirir, Thor gelenleri yıldırımla karşılar. Konsey şehre nükleer füze gönderince Tony füzeyi havada yakalayıp geçidin ötesindeki gemiye götürür. Selvig, düzeneği kapatmanın yolunu Natasha’ya söyler. Natasha asayı yerleştirip geçidi kapatır. Tony öte taraftan süzülüp düşer ve onu Hulk yakalar.",
-    "Thor, Loki’yi ve küpü Asgard’a götürür. Asa Dünya’da kalır. Jenerikte uzakta bir adam, Dünya’ya yapılan saldırının başarısızlığını dinleyip gülümser. New York’ta ise altı Avenger, hasar görmüş bir lokantada aynı masanın çevresinde sessizce yemek yer."
+    "Stark Tower’ın tepesinde Selvig Tesseract’ı çalıştırır. Chitauri New York’un göğüne açılan delikten inerken Steve sokakta polisleri yönlendirir, Thor gelenleri yıldırımla karşılar. Konsey şehre nükleer füze gönderince Tony füzeyi havada yakalayıp geçidin ötesindeki gemiye götürür. Selvig, düzeneği kapatmanın yolunu Natasha’ya söyler. Natasha asayı yerleştirip geçidi kapatır. Tony öte taraftan süzülüp düşer ve onu Hulk yakalar.",
+    "Thor, Loki’yi ve Tesseract’ı Asgard’a götürür. Asa Dünya’da kalır. Dünya’dan çok uzakta, saldırının başarısız olduğunu haber alan adam gülümser. New York’ta ise altı Avenger, hasar görmüş bir lokantada aynı masanın çevresinde sessizce yemek yer."
   ],
   "coverAlt": "Altı Avenger, Chitauri saldırısı sırasında New York’ta yan yana duruyor.",
   "sceneAlt": "Loki, ucu mavi ışık saçan asasıyla karanlıkta duruyor.",
@@ -18,7 +18,7 @@
   "notes": {
     "tesseract": {
       "name": "Tesseract",
-      "text": "Howard Stark’ın okyanustan çıkardığı güç kaynağı. S.H.I.E.L.D. yıllar sonra onun yaydığı enerjiyi bir yeraltı tesisinde inceliyor."
+      "text": "Howard Stark’ın okyanustan çıkardığı güç kaynağı. S.H.I.E.L.D. yıllardır ondan nasıl enerji elde edebileceğini araştırır."
     },
     "loki": {
       "name": "Loki",

@@ -3,7 +3,7 @@
   "period": "Türkiye vizyonu · 18 Aralık 2026",
   "summary": "Yayımlanan sahnelerde eski dostlar yeniden buluşur, ayrı dünyalardan gelen ekipler ilk kez karşı karşıya gelir.",
   "story": [
-    "[[first-steps|Fantastic Four]]’un gemisinde [[@steve-rogers|Steve]] elini [[@thor-avenger|Thor]]’a uzatır. Thor ona bakıp duraksar. Karşısındakinin tanıdığı dostu olduğundan emin olmak ister. Steve elini havaya kaldırır. Mjolnir uçarak avucuna oturur. Thor o zaman ona sarılır.",
+    "[[first-steps|Fantastic Four]]’un gemisinde [[@steve-rogers|Steve]] elini [[@thor-avenger|Thor]]’a uzatır. Thor ona bakıp duraksar. Karşısındakinin tanıdığı dostu olduğundan emin olmak ister. Steve elini havaya kaldırır. Mjölnir uçarak avucuna oturur. Thor o zaman ona sarılır.",
     "Xavier’ın malikanesinin önünde iki grup birbirini süzer. Cyclops, kaderlerini karşısındaki yabancılara bırakmaya hazır değildir. Hank McCoy öne çıkıp birlikte hareket etmeleri gerektiğini söyler. Gambit ile [[thunderbolts|Yelena]]’nın konuşması ise bir içkiyi nereden bulabileceklerine döner.",
     "Başka bir klipte Thor, Stormbreaker’ı yere vurur. Şimşek [[@doctor-doom|Doctor Doom]]’a doğru ilerlerken Doom’un önünde yeşil ışık yükselir ve Thor havaya savrulur. Reed kolunu yıkıntıların üzerinden uzatıp Doom’u yakalar. Gördüklerinden onun sorumlu olup olmadığını sorduğunda Doom’un gözleri başka yerdedir."
   ],
@@ -26,7 +26,7 @@
     },
     "thor-avenger": {
       "name": "Thor",
-      "text": "Asgardlı gök gürültüsü tanrısı. Stormbreaker’ı yanında taşır. Kendisini ilk tanıdığımızda elindeki silah Mjolnir’dir."
+      "text": "Asgardlı gök gürültüsü tanrısı. Stormbreaker’ı yanında taşır. Kendisini ilk tanıdığımızda elindeki silah Mjölnir’dir."
     }
   }
 }

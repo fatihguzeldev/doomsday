@@ -1,13 +1,13 @@
 {
   "title": "The Avengers",
   "period": "2012",
-  "summary": "When a cube is stolen from a S.H.I.E.L.D. facility, Nick Fury turns to people who have never worked together.",
+  "summary": "When the Tesseract is stolen from a S.H.I.E.L.D. facility, Nick Fury turns to people who have never worked together.",
   "story": [
-    "Deep inside a S.H.I.E.L.D. facility, [[@tesseract|the Tesseract]] begins to glow. [[@loki|Loki]] steps through the opening. He touches the tip of his scepter to the people nearest him, taking control of Clint Barton and Erik Selvig. Fury tries to get his people out as Loki escapes with the cube and the facility collapses.",
+    "Deep inside a S.H.I.E.L.D. facility, [[@tesseract|the Tesseract]] begins to glow. [[@loki|Loki]] steps through the opening. He touches the tip of his scepter to the people nearest him, taking control of Clint Barton and Erik Selvig. Fury tries to get his people out as Loki escapes with the Tesseract and the facility collapses.",
     "Fury finds Steve Rogers working a punching bag alone. He sends Tony Stark the research from the facility. [[@natasha-romanoff|Natasha Romanoff]] goes to Kolkata for Bruce Banner. Even after they catch Loki, this group barely knows how to work together. Thor arrives for his brother and gets into a fight with Tony in the woods. Aboard S.H.I.E.L.D.’s flying carrier, Loki gives them every reason to distrust one another.",
     "An attack by Barton lets the Hulk loose inside the carrier. Loki kills Phil Coulson when he tries to stop him at his cell. Fury puts Coulson’s bloodstained Captain America trading cards in front of Steve. The team is still reckoning with what Coulson was doing there when Tony realizes Loki means to stage his invasion on top of Stark Tower.",
-    "Selvig activates the cube on the roof. As the Chitauri descend through an opening above New York, Steve directs police in the street and Thor meets the attackers with lightning. The Council fires a nuclear missile at the city. Tony catches it and carries it through the portal to the Chitauri ship. Selvig tells Natasha how to shut the portal. She uses the scepter and closes it. Tony tumbles back through, and the Hulk catches him.",
-    "Thor takes Loki and the cube back to Asgard. The scepter stays on Earth. During the credits, a man somewhere far away smiles when he hears the attack on Earth has failed. In New York, six Avengers sit around the same table in a damaged restaurant and eat without a word."
+    "Selvig activates the Tesseract on the roof. As the Chitauri descend through an opening above New York, Steve directs police in the street and Thor meets the attackers with lightning. The Council fires a nuclear missile at the city. Tony catches it and carries it through the portal to the Chitauri ship. Selvig tells Natasha how to shut the portal. She uses the scepter and closes it. Tony tumbles back through, and the Hulk catches him.",
+    "Thor takes Loki and the Tesseract back to Asgard. The scepter stays on Earth. A man somewhere far away smiles when he hears the attack on Earth has failed. In New York, six Avengers sit around the same table in a damaged restaurant and eat without a word."
   ],
   "coverAlt": "The six Avengers assemble in New York during the Chitauri attack.",
   "sceneAlt": "Loki stands in the dark with his glowing blue scepter.",
@@ -18,7 +18,7 @@
   "notes": {
     "tesseract": {
       "name": "Tesseract",
-      "text": "The blue cube Howard Stark recovered from the ocean. Years later, S.H.I.E.L.D. is studying the energy it gives off at an underground facility."
+      "text": "A power source Howard Stark retrieved from the ocean. S.H.I.E.L.D. has spent years trying to harness its energy."
     },
     "loki": {
       "name": "Loki",

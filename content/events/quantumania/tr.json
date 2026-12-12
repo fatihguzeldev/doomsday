@@ -3,13 +3,13 @@
   "period": "Blip sonrası · Quantum Realm",
   "summary": "Cassie’nin evde kurduğu düzenek, Quantum Realm’e sinyal yollar. Janet cihazı kapatmaya koşar.",
   "story": [
-    "[[@cassie-lang|Cassie]], çalışma masasında Kuantum Âlemi’ne sinyal gönderebilen bir düzenek çalıştırır. [[@janet-van-dyne|Janet]] ne yaptığını anlayınca cihazı kapatmaya koşar. Masadaki eşyalar havalanır. Ardından Scott, Cassie, Janet, Hank ve Hope da düzeneğin açtığı geçide çekilir.",
+    "[[@cassie-lang|Cassie]], çalışma masasında Quantum Realm’e sinyal gönderebilen bir düzenek çalıştırır. [[@janet-van-dyne|Janet]] ne yaptığını anlayınca cihazı kapatmaya koşar. Masadaki eşyalar havalanır. Ardından Scott, Cassie, Janet, Hank ve Hope da düzeneğin açtığı geçide çekilir.",
     "Scott ile Cassie orada evlerini kaybeden insanlarla karşılaşır. Janet’in [[ant-man-wasp|otuz yıl boyunca çıkamadığı yerde]] başka biri daha vardır. Başlangıçta Janet’e yardım eden [[@kang|Kang]], başka zamanlara ve dünyalara ulaşabilen aracının çekirdeğini tamir ettirmeye çalışır. Janet kiminle çalıştığını anlayınca çekirdeği büyütür ve Kang’ı burada tutar.",
     "Kang bu kez Scott’a, [[endgame|Cassie küçükken yanında olamadığı]] yılları geri vermeyi teklif eder. Sonra Cassie’yi öldürmekle tehdit eder. Scott çekirdeği küçültürken etrafında verebileceği her kararın ayrı bir karşılığı belirir. Hepsi Cassie’nin sesini duyduklarında aynı yere tırmanır.",
     "Cassie ve yerel direniş Kang’a karşı ayaklanır. Hank’in karıncaları da saldırıya katılır. Eve açılan geçitten diğerleri çıkarken Kang, Scott’ı durdurur. Hope onun yanına döner. Birlikte Kang’ı arızalanan çekirdeğe iterler. Cassie evden geçidi yeniden açınca ikisi de çıkar. Scott sonradan, Kang’ın sözünü ettiği tehlikeyi gerçekten atlattıklarından emin olamaz.",
-    "Jenerik arasında Kang’ın başka evrenlerdeki karşılıkları bir araya gelir. Jenerik sonunda [[loki-2|Loki ile Mobius]], geçmişte Victor Timely adında bir adamın gösterisini izler. Loki, Timely’nin yüzünü tanıyınca koltuğunda doğrulur."
+    "Bir arenanın tribünleri başka evrenlerden gelen Kang varyantlarıyla dolar. 1893 Chicago’sunda ise [[loki-2|Loki ile Mobius]], Victor Timely’nin gösterisini izler. Loki, Timely’nin yüzünü tanıyınca koltuğunda doğrulur."
   ],
-  "coverAlt": "Scott Lang, Cassie Lang ve Hope van Dyne, Kuantum Âlemi’nde.",
+  "coverAlt": "Scott Lang, Cassie Lang ve Hope van Dyne, Quantum Realm’de.",
   "sceneAlt": "Mavi zırhlı Kang karanlığın içinden bakıyor.",
   "sourceLabels": [
     "Disney · Film ve karakterler",
@@ -18,15 +18,15 @@
   "notes": {
     "cassie-lang": {
       "name": "Cassie Lang",
-      "text": "Scott Kuantum Âlemi’nde kalınca babasını yıllarca görmez. Şimdi o âleme kendi kurduğu cihazla ulaşmaya çalışır."
+      "text": "Scott Quantum Realm’de kalınca babasını yıllarca görmez. Şimdi o âleme kendi kurduğu cihazla ulaşmaya çalışır."
     },
     "janet-van-dyne": {
       "name": "Janet van Dyne",
-      "text": "Kuantum Âlemi’nde otuz yıl yaşar. Dışarı çıktığında orada tanıdığı herkesin hikâyesini ailesine anlatmaz."
+      "text": "Quantum Realm’de otuz yıl yaşar. Dışarı çıktığında orada tanıdığı herkesin hikâyesini ailesine anlatmaz."
     },
     "kang": {
       "name": "Kang",
-      "text": "Zaman ve evrenler arasında gidebilen bir aracı olan sürgün. Kuantum Âlemi’nde bozulan bir çekirdekle kalır."
+      "text": "Zaman ve evrenler arasında gidebilen bir aracı olan sürgün. Quantum Realm’de bozulan bir çekirdekle kalır."
     }
   }
 }
