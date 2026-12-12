@@ -49,11 +49,6 @@
     }
   },
   "connections": {
-    "falcon-winter-soldier": {
-      "topic": "John Walker",
-      "then": "Valentina recruits John Walker as U.S. Agent.",
-      "now": "Valentina lures Walker, Yelena and Ghost into a trap."
-    },
     "brave-new-world": {
       "topic": "The Avengers name",
       "then": "President Ross asks Sam Wilson to rebuild the Avengers.",

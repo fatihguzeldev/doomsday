@@ -41,22 +41,5 @@
       "name": "Victor Timely",
       "text": "An inventor at the Chicago World’s Fair demonstrating a device he claims can turn time into energy."
     }
-  },
-  "connections": {
-    "endgame": {
-      "topic": "Cassie Lang",
-      "then": "Scott comes home after five hours in the Quantum Realm to find Cassie five years older.",
-      "now": "Kang threatens to kill Cassie unless Scott brings him the core of his time machine."
-    },
-    "ant-man-wasp": {
-      "topic": "Janet’s secret",
-      "then": "Hank finds Janet alive after thirty years in the Quantum Realm.",
-      "now": "Janet reveals that she spent part of that time helping Kang repair his time machine."
-    },
-    "loki-2": {
-      "topic": "Victor Timely",
-      "then": "Loki and Mobius go to the Chicago World’s Fair to find a variant of He Who Remains.",
-      "now": "The credits revisit the moment in 1893 when they see Victor Timely demonstrate his invention."
-    }
   }
 }

@@ -40,17 +40,5 @@
       "name": "Carol Danvers (Captain Marvel)",
       "text": "An Avenger familiar with Kree technology. She has never seen anything like the Ten Rings in her travels through space."
     }
-  },
-  "connections": {
-    "iron-man": {
-      "topic": "Ten Rings",
-      "then": "The Ten Rings ambush Tony Stark’s convoy and take him prisoner in Afghanistan.",
-      "now": "The man who runs the organization is Shang-Chi’s father, Xu Wenwu."
-    },
-    "iron-man-3": {
-      "topic": "The Mandarin",
-      "then": "Tony discovers that the Mandarin on TV is an actor named Trevor Slattery.",
-      "now": "Shang-Chi finds Trevor in his father’s compound, and Trevor guides him to Ta Lo."
-    }
   }
 }

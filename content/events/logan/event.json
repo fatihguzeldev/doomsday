@@ -9,27 +9,5 @@
     {
       "url": "https://www.20thcenturystudios.com/movies/logan"
     }
-  ],
-  "connections": {
-    "deadpool-wolverine": {
-      "then": {
-        "paragraph": 2,
-        "image": "guide/paradox"
-      },
-      "now": {
-        "paragraph": 4,
-        "image": "guide/logan-laura"
-      }
-    },
-    "origins-wolverine": {
-      "then": {
-        "paragraph": 3,
-        "image": "events/origins-wolverine/scene"
-      },
-      "now": {
-        "paragraph": 1,
-        "image": "guide/logan-old"
-      }
-    }
-  }
+  ]
 }

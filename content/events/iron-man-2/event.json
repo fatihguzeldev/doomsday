@@ -12,17 +12,5 @@
     {
       "url": "https://d23.com/lokis-mcu-origins-explained/"
     }
-  ],
-  "connections": {
-    "iron-man": {
-      "then": {
-        "paragraph": 2,
-        "image": "events/iron-man/scene"
-      },
-      "now": {
-        "paragraph": 1,
-        "image": "events/iron-man-2/cover"
-      }
-    }
-  }
+  ]
 }

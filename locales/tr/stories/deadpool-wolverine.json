@@ -50,17 +50,5 @@
       "name": "Logan (Wolverine)",
       "text": "Earth-10005’teki X-Men üyesi. İyileşme gücü yaşlanmasını yavaşlatıyor."
     }
-  },
-  "connections": {
-    "deadpool-2": {
-      "topic": "Cable’ın cihazı",
-      "then": "Negasonic ve Yukio, Cable’ın zaman cihazını onarınca Wade geçmişe dönüp Vanessa’yı kurtarır.",
-      "now": "Wade aynı cihazla Earth-616’ya geçip Avengers’a katılmak için Happy Hogan’la görüşür."
-    },
-    "loki-1": {
-      "topic": "Void",
-      "then": "TVA, Loki’yi Void’e gönderir ve Loki burada Sylvie’yle birlikte Alioth’la karşılaşır.",
-      "now": "Wade ve Logan da Void’e düşer ve burayı yöneten Cassandra Nova’yla tanışır."
-    }
   }
 }

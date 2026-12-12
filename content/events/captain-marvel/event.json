@@ -24,16 +24,6 @@
         "paragraph": 3,
         "image": "guide/mar-vell"
       }
-    },
-    "agent-carter": {
-      "then": {
-        "paragraph": 3,
-        "image": "guide/howard-stark"
-      },
-      "now": {
-        "paragraph": 1,
-        "image": "events/captain-marvel/scene"
-      }
     }
   }
 }

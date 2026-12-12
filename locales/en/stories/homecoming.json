@@ -51,11 +51,6 @@
       "topic": "Alien salvage",
       "then": "The Chitauri pour through a portal over Manhattan, leaving alien technology scattered across the city.",
       "now": "Adrian Toomes and his crew turn the wreckage into weapons for sale."
-    },
-    "civil-war": {
-      "topic": "Peter’s next mission",
-      "then": "Tony recruits Peter Parker to fight alongside him at Leipzig airport.",
-      "now": "Back in Queens, Peter waits for Happy Hogan to call with another mission."
     }
   }
 }

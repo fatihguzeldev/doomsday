@@ -33,22 +33,5 @@
       "name": "Hank McCoy (Beast)",
       "text": "Monica’yı muayene eden mutant bilim insanı. Onun paralel bir evrenden geldiğini düşünüyor ve bulgularını Charles’la paylaşmak istiyor."
     }
-  },
-  "connections": {
-    "ms-marvel": {
-      "topic": "Kamala’nın bileziği",
-      "then": "Kamala, büyükannesinin bileziğini takınca ışıktan dev bir el oluşturup düşen bir kızı kurtarır.",
-      "now": "Dar-Benn bileziğin eşini bulur ve onunla uzayda bir geçit açar."
-    },
-    "wandavision": {
-      "topic": "Monica’nın güçleri",
-      "then": "Westview’in etrafındaki bariyerden geçen Monica, ışığı kontrol etme yeteneği kazanır.",
-      "now": "Monica, Carol ve Kamala’dan aldığı enerjiyle iki evren arasındaki yarığı kapatır."
-    },
-    "hawkeye": {
-      "topic": "Kate Bishop",
-      "then": "Kate, Clint Barton’ın New York’u savunduğunu gördükten sonra okçuluğa başlar.",
-      "now": "Bir ekip kurmak isteyen Kamala, Kate’in kapısını çalar."
-    }
   }
 }

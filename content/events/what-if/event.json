@@ -19,16 +19,6 @@
         "paragraph": 1,
         "image": "guide/infinity-ultron"
       }
-    },
-    "loki-2": {
-      "then": {
-        "paragraph": 6,
-        "image": "events/loki-2/extra"
-      },
-      "now": {
-        "paragraph": 4,
-        "image": "guide/the-watcher"
-      }
     }
   }
 }

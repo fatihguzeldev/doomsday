@@ -37,12 +37,5 @@
       "name": "Quantum Realm",
       "text": "Atom altı ölçeğe kadar küçülerek girilebilen, zaman ve mekânın farklı işlediği bir boyut."
     }
-  },
-  "connections": {
-    "age-of-ultron": {
-      "topic": "Falcon",
-      "then": "Steve ve Natasha, aralarında Sam Wilson’ın da olduğu yeni Avengers ekibini eğitmeye başlar.",
-      "now": "Bir cihaz çalmak için Avengers tesisine giren Scott’ın karşısına Sam çıkar."
-    }
   }
 }

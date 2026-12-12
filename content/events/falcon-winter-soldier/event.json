@@ -13,27 +13,5 @@
     {
       "url": "https://thewaltdisneycompany.com/news/captain-america-brave-new-world-cast/"
     }
-  ],
-  "connections": {
-    "endgame": {
-      "then": {
-        "paragraph": 10,
-        "image": "events/endgame/cover"
-      },
-      "now": {
-        "paragraph": 1,
-        "image": "guide/john-walker"
-      }
-    },
-    "civil-war": {
-      "then": {
-        "paragraph": 3,
-        "image": "guide/helmut-zemo"
-      },
-      "now": {
-        "paragraph": 3,
-        "image": "events/falcon-winter-soldier/scene"
-      }
-    }
-  }
+  ]
 }

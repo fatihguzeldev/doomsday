@@ -12,17 +12,5 @@
     {
       "url": "https://www.youtube.com/watch?v=8bhA4SeNt4I"
     }
-  ],
-  "connections": {
-    "captain-marvel": {
-      "then": {
-        "paragraph": 3,
-        "image": "guide/carol-danvers"
-      },
-      "now": {
-        "paragraph": 5,
-        "image": "events/ms-marvel/cover"
-      }
-    }
-  }
+  ]
 }

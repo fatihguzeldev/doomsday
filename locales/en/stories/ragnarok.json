@@ -45,22 +45,5 @@
       "name": "Doctor Strange",
       "text": "The sorcerer protecting the New York Sanctum keeps Loki on his list of threats to Earth."
     }
-  },
-  "connections": {
-    "age-of-ultron": {
-      "topic": "Missing Hulk",
-      "then": "After the battle in Sokovia, Hulk flies away in a Quinjet.",
-      "now": "Two years later, Thor faces Hulk in Sakaar’s gladiator arena."
-    },
-    "thor": {
-      "topic": "Mjölnir",
-      "then": "When Thor offers his life to protect the townspeople, Mjölnir returns to him.",
-      "now": "In Norway, Hela catches the hammer in midair and crushes it with one hand."
-    },
-    "doctor-strange": {
-      "topic": "The search",
-      "then": "Doctor Strange agrees to help Thor find his missing father.",
-      "now": "Strange sends Thor and Loki to Norway, where Odin is waiting for them."
-    }
   }
 }

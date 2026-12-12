@@ -41,17 +41,5 @@
       "name": "Valentina Allegra de Fontaine",
       "text": "Walker, Captain America unvanını kaybedince ona yeni bir iş teklif eden kontes."
     }
-  },
-  "connections": {
-    "endgame": {
-      "topic": "Kalkan",
-      "then": "Geçmişte bir ömür geçiren Steve geri döndüğünde kalkanını Sam Wilson’a verir.",
-      "now": "Sam kalkanı Smithsonian’a bağışlar ama hükümet onu yeni Captain America John Walker’a teslim eder."
-    },
-    "civil-war": {
-      "topic": "Zemo",
-      "then": "Zemo, Berlin’de HYDRA’nın komutlarını okuyarak Bucky’nin kontrolünü ele geçirir.",
-      "now": "Bu kez Bucky’nin yeni süper asker serumunu üreten kişiyi bulmak için Zemo’ya ihtiyacı vardır."
-    }
   }
 }

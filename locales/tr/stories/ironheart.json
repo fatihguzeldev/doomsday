@@ -29,12 +29,5 @@
       "name": "Mephisto",
       "text": "İnsanlarla anlaşmalar yaparak dileklerini gerçekleştiren, başka bir boyuttan gelen iblis. Parker’a babasından intikam alması için güç verdi."
     }
-  },
-  "connections": {
-    "wakanda-forever": {
-      "topic": "Riri’nin icatları",
-      "then": "Riri henüz MIT’de öğrenciyken okyanus tabanında vibranyum bulabilen bir cihaz tasarlar.",
-      "now": "MIT’den atılınca yeni zırhının masraflarını karşılamak için Parker Robbins’in teklifini kabul eder."
-    }
   }
 }

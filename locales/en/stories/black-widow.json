@@ -44,12 +44,5 @@
       "name": "Dreykov",
       "text": "The director of the Red Room. Natasha tried to assassinate him in Budapest to earn her place in S.H.I.E.L.D."
     }
-  },
-  "connections": {
-    "civil-war": {
-      "topic": "On the run",
-      "then": "At Leipzig airport, Natasha lets Steve and Bucky escape.",
-      "now": "Wanted for helping them, Natasha goes into hiding in Norway."
-    }
   }
 }

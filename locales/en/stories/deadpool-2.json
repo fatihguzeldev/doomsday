@@ -47,11 +47,6 @@
     }
   },
   "connections": {
-    "deadpool": {
-      "topic": "X-Men",
-      "then": "Wade teams up with two X-Men, Colossus and Negasonic, to rescue Vanessa from Ajax.",
-      "now": "Wade’s first mission as an X-Men trainee ends with him and Russell under arrest."
-    },
     "origins-wolverine": {
       "topic": "Weapon XI",
       "then": "Stryker sends Weapon XI, a version of Wade Wilson, after Logan on Three Mile Island.",

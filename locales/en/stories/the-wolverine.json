@@ -37,12 +37,5 @@
       "name": "Erik Lehnsherr (Magneto)",
       "text": "An old friend of Charles Xavier who controls magnetic fields. He believes humans will turn against mutants."
     }
-  },
-  "connections": {
-    "last-stand": {
-      "topic": "After Jean",
-      "then": "Jean asks Logan to save her, and he kills her to stop Phoenix.",
-      "now": "Yukio finds Logan living alone in Canada after Jean’s death and invites him to Tokyo."
-    }
   }
 }

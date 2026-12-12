@@ -48,17 +48,5 @@
       "name": "Thanos",
       "text": "The Titan who gave Loki the Chitauri army for his attack on New York. He now has a deal with Ronan."
     }
-  },
-  "connections": {
-    "dark-world": {
-      "topic": "The Collector",
-      "then": "Asgard entrusts the Collector with the Aether to keep two Infinity Stones apart.",
-      "now": "On Knowhere, the Collector opens Peter’s orb and reveals another Infinity Stone inside."
-    },
-    "captain-marvel": {
-      "topic": "Ronan",
-      "then": "Carol stops Ronan’s fleet from bombing Earth in 1995.",
-      "now": "Years later, Ronan turns the Power Stone against another planet, Xandar."
-    }
   }
 }

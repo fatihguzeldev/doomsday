@@ -13,17 +13,5 @@
     {
       "url": "https://d23.com/road-avengers-infinity-war-told-end-credits/"
     }
-  ],
-  "connections": {
-    "iron-man-2": {
-      "then": {
-        "paragraph": 5,
-        "image": "guide/phil-coulson"
-      },
-      "now": {
-        "paragraph": 2,
-        "image": "guide/mjolnir"
-      }
-    }
-  }
+  ]
 }

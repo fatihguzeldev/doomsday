@@ -37,17 +37,5 @@
       "name": "Erik Lehnsherr",
       "text": "A mutant who controls magnetic fields. He survived a Nazi concentration camp."
     }
-  },
-  "connections": {
-    "apocalypse": {
-      "topic": "Jean’s powers",
-      "then": "Jean unleashes her full power in Cairo to defeat Apocalypse and joins the X-Men.",
-      "now": "On a rescue mission in space, she absorbs a wave of cosmic energy."
-    },
-    "last-stand": {
-      "topic": "Xavier’s secret",
-      "then": "In the original timeline, Xavier suppresses a second personality in Jean’s mind for years.",
-      "now": "In this timeline, the barriers he puts in Jean’s mind hide the truth about her father."
-    }
   }
 }

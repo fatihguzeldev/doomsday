@@ -37,17 +37,5 @@
       "name": "Erik Lehnsherr",
       "text": "Manyetik alanları kontrol eden bir mutant. Nazi toplama kampından sağ kurtuldu."
     }
-  },
-  "connections": {
-    "apocalypse": {
-      "topic": "Jean’in gücü",
-      "then": "Jean, Kahire’de tüm gücünü kullanarak Apocalypse’i yener ve X-Men’e katılır.",
-      "now": "Uzaydaki bir kurtarma görevinde Jean, mekiğe çarpan kozmik enerjiyi içine çeker."
-    },
-    "last-stand": {
-      "topic": "Xavier’ın sırrı",
-      "then": "İlk zaman çizgisinde Xavier, Jean’in zihnindeki ikinci kişiliği yıllarca bastırır.",
-      "now": "Bu zaman çizgisinde Xavier’ın Jean’in zihnine koyduğu engeller, babasıyla ilgili gerçeği gizler."
-    }
   }
 }

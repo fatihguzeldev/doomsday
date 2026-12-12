@@ -9,27 +9,5 @@
     {
       "url": "https://family.20thcenturystudios.com/movies/x-men-apocalypse"
     }
-  ],
-  "connections": {
-    "days-of-future-past": {
-      "then": {
-        "paragraph": 6,
-        "image": "guide/en-sabah-nur"
-      },
-      "now": {
-        "paragraph": 1,
-        "image": "events/apocalypse/scene"
-      }
-    },
-    "origins-wolverine": {
-      "then": {
-        "paragraph": 4,
-        "image": "guide/stryker-young"
-      },
-      "now": {
-        "paragraph": 4,
-        "image": "guide/jean-grey-young"
-      }
-    }
-  }
+  ]
 }

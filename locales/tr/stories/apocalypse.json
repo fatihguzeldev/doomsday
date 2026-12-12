@@ -46,17 +46,5 @@
       "name": "Kurt Wagner (Nightcrawler)",
       "text": "Raven’ın Berlin’de kurtardığı genç mutant. Işınlanırken yanında başkalarını da götürebilir."
     }
-  },
-  "connections": {
-    "days-of-future-past": {
-      "topic": "En Sabah Nur",
-      "then": "Antik Mısır’da kalabalık, zihniyle bir piramit inşa eden En Sabah Nur’un adını haykırır.",
-      "now": "Aynı mutant 1983’te Kahire’de uyanır ve kendisine yardım edecek dört mutant aramaya başlar."
-    },
-    "origins-wolverine": {
-      "topic": "Weapon X",
-      "then": "İlk zaman çizgisinde Stryker, adamantium mermilerle Logan’ın hafızasını siler.",
-      "now": "Yeni zaman çizgisinde Jean, Logan’ı Stryker’ın tesisinden kurtarır ve bazı anılarını geri getirir."
-    }
   }
 }

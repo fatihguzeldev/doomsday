@@ -13,17 +13,5 @@
     {
       "url": "https://d23.com/road-avengers-infinity-war-told-end-credits/"
     }
-  ],
-  "connections": {
-    "avengers": {
-      "then": {
-        "paragraph": 6,
-        "image": "events/avengers/scene"
-      },
-      "now": {
-        "paragraph": 2,
-        "image": "events/dark-world/scene"
-      }
-    }
-  }
+  ]
 }

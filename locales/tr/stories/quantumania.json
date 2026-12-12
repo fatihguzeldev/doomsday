@@ -41,22 +41,5 @@
       "name": "Victor Timely",
       "text": "Chicago Dünya Fuarı’nda zamanı enerjiye dönüştürebildiğini söylediği cihazı tanıtan mucit."
     }
-  },
-  "connections": {
-    "endgame": {
-      "topic": "Cassie Lang",
-      "then": "Scott, Quantum Realm’de beş saat geçirip eve döndüğünde Cassie beş yaş büyümüştür.",
-      "now": "Kang, zaman makinesinin çekirdeğini geri almak için Scott’ı Cassie’nin hayatıyla tehdit eder."
-    },
-    "ant-man-wasp": {
-      "topic": "Janet’in sırrı",
-      "then": "Hank, otuz yıldır Quantum Realm’de mahsur kalan Janet’i sağ bulur.",
-      "now": "Janet oradayken Kang’in zaman makinesini onarmasına yardım ettiğini açıklar."
-    },
-    "loki-2": {
-      "topic": "Victor Timely",
-      "then": "Loki ve Mobius, He Who Remains’in bir varyantını bulmak için Chicago’daki Dünya Fuarı’na gider.",
-      "now": "Jenerik sonrası sahnede Loki ve Mobius’u 1893’te Victor Timely’nin sunumunu izlerken görürüz."
-    }
   }
 }

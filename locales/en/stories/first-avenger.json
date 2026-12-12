@@ -7,7 +7,7 @@
     "In Brooklyn, [[@steve-rogers-1943|Steve Rogers]] keeps trying to enlist despite repeated rejections for asthma. [[@abraham-erskine|Dr. Abraham Erskine]] recruits him for the super soldier program. During training, [[@colonel-phillips|Colonel Phillips]] tosses a dummy grenade among the recruits. Steve dives on it to protect the others.",
     "Erskine’s serum and [[@howard-stark|Howard Stark]]’s technology give Steve extraordinary strength. A HYDRA agent kills Erskine immediately after the experiment. Senator Brandt sends Steve on tour to sell war bonds as Captain America.",
     "In Italy, Steve learns that HYDRA has captured men from his friend [[@bucky-barnes|Bucky Barnes]]’ unit. With help from [[@peggy-carter|Peggy Carter]] and Howard, Steve frees hundreds of prisoners. Schmidt takes off his mask, revealing how he got the name Red Skull. An early version of Erskine’s serum disfigured his face.",
-    "Armed with a [[eyes-of-wakanda|vibranium]] shield from Howard, Steve leads the rescued soldiers on raids against HYDRA bases. Bucky falls from a train during the mission to capture Zola.",
+    "Armed with a vibranium shield from Howard, Steve leads the rescued soldiers on raids against HYDRA bases. Bucky falls from a train during the mission to capture Zola.",
     "Steve boards Red Skull’s plane as it takes off to attack New York. Red Skull touches the Tesseract and disappears through a portal. Steve steers the plane into the Arctic ice to save the city. Before the radio cuts out, he and Peggy agree to go dancing at the Stork Club on Saturday.",
     "Howard recovers the Tesseract from the ocean while searching for Steve. Nearly seventy years later, a crew finds Steve in the ice. He wakes up in New York, where [[@nick-fury-patch|Nick Fury]] tells him how long he’s been asleep."
   ],
@@ -63,12 +63,5 @@
       "text": "The director of S.H.I.E.L.D. His agents recreate a 1940s hospital room to ease Steve into the present."
     }
   },
-  "extraAlt": "Peggy at the radio in the command room.",
-  "connections": {
-    "eyes-of-wakanda": {
-      "topic": "Vibranium",
-      "then": "Wakanda sends agents across the world to recover vibranium that leaves its borders.",
-      "now": "Howard Stark makes Steve’s shield from the same metal."
-    }
-  }
+  "extraAlt": "Peggy at the radio in the command room."
 }

@@ -23,26 +23,6 @@
         "paragraph": 3,
         "image": "events/age-of-ultron/scene"
       }
-    },
-    "iron-man-3": {
-      "then": {
-        "paragraph": 1,
-        "image": "events/iron-man-3/cover"
-      },
-      "now": {
-        "paragraph": 2,
-        "image": "guide/ultron"
-      }
-    },
-    "winter-soldier": {
-      "then": {
-        "paragraph": 5,
-        "image": "guide/hydra"
-      },
-      "now": {
-        "paragraph": 1,
-        "image": "guide/wanda-maximoff"
-      }
     }
   }
 }

@@ -25,16 +25,6 @@
         "image": "guide/helmut-zemo"
       }
     },
-    "winter-soldier": {
-      "then": {
-        "paragraph": 3,
-        "image": "events/winter-soldier/cover"
-      },
-      "now": {
-        "paragraph": 3,
-        "image": "guide/bucky-barnes-winter"
-      }
-    },
     "ant-man": {
       "then": {
         "paragraph": 3,

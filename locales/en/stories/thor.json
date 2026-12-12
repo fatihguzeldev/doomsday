@@ -41,12 +41,5 @@
       "name": "Bifröst",
       "text": "The bridge between Asgard and the other realms. Heimdall controls passage across it."
     }
-  },
-  "connections": {
-    "iron-man-2": {
-      "topic": "Mjölnir",
-      "then": "Coulson finds a hammer at the bottom of a crater in New Mexico.",
-      "now": "Thor reaches the crater, but even he can’t lift Mjölnir."
-    }
   }
 }

@@ -44,12 +44,5 @@
       "name": "Erik Selvig",
       "text": "Jane’in birlikte çalıştığı astrofizikçi. Loki’nin New York’ta açtığı geçit üzerinde çalışmıştı."
     }
-  },
-  "connections": {
-    "avengers": {
-      "topic": "Loki’nin cezası",
-      "then": "Thor, New York saldırısının hesabını vermesi için Loki’yi Asgard’a götürür.",
-      "now": "Frigga’nın ölümünden sonra Thor, Asgard’dan gizlice çıkabilmek için Loki’yi hücresinden kaçırır."
-    }
   }
 }

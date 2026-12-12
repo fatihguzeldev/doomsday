@@ -20,16 +20,6 @@
     }
   ],
   "connections": {
-    "brand-new-day": {
-      "then": {
-        "paragraph": 1,
-        "image": "guide/hulk-inhibitor"
-      },
-      "now": {
-        "paragraph": 2,
-        "image": "events/brand-new-day-extended/extra"
-      }
-    },
     "encore": {
       "then": {
         "paragraph": 2,

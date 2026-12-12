@@ -12,17 +12,5 @@
     {
       "url": "https://www.thewrap.com/russo-brothers-agent-carter-edwin-jarvis-avengers-endgame-james-darcy/"
     }
-  ],
-  "connections": {
-    "first-avenger": {
-      "then": {
-        "paragraph": 4,
-        "image": "events/first-avenger/scene"
-      },
-      "now": {
-        "paragraph": 2,
-        "image": "events/agent-carter/cover"
-      }
-    }
-  }
+  ]
 }

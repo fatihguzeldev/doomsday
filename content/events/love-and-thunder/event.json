@@ -23,16 +23,6 @@
         "paragraph": 2,
         "image": "events/love-and-thunder/cover"
       }
-    },
-    "infinity-war": {
-      "then": {
-        "paragraph": 2,
-        "image": "guide/stormbreaker"
-      },
-      "now": {
-        "paragraph": 3,
-        "image": "events/love-and-thunder/scene"
-      }
     }
   }
 }

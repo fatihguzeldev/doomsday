@@ -29,16 +29,6 @@
         "paragraph": 1,
         "image": "events/doomsday/scene"
       }
-    },
-    "first-steps": {
-      "then": {
-        "paragraph": 6,
-        "image": "events/first-steps/extra"
-      },
-      "now": {
-        "paragraph": 3,
-        "image": "events/doomsday/closing"
-      }
     }
   }
 }

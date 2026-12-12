@@ -53,11 +53,6 @@
     }
   },
   "connections": {
-    "brand-new-day": {
-      "topic": "Banner’ın çipi",
-      "then": "Bruce Banner’ın bileğindeki çip Hulk’a dönüşmesini engeller.",
-      "now": "Peter da kendi güçlerini baskılamak için benzer bir çip tasarlar."
-    },
     "encore": {
       "topic": "Doom’un hedefleri",
       "then": "Banner kayıt yaparken araya giren Doom, onu almaya geldiğini söyler.",

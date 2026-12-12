@@ -13,17 +13,5 @@
     {
       "url": "https://d23.com/the-falcon-and-the-winter-soldiers-mcu-origins-explained/"
     }
-  ],
-  "connections": {
-    "eyes-of-wakanda": {
-      "then": {
-        "paragraph": 2,
-        "image": "guide/vibranium"
-      },
-      "now": {
-        "paragraph": 5,
-        "image": "events/first-avenger/cover"
-      }
-    }
-  }
+  ]
 }

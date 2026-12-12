@@ -22,16 +22,6 @@
         "paragraph": 1,
         "image": "events/avengers/scene"
       }
-    },
-    "captain-marvel": {
-      "then": {
-        "paragraph": 5,
-        "image": "events/captain-marvel/scene"
-      },
-      "now": {
-        "paragraph": 4,
-        "image": "events/avengers/cover"
-      }
     }
   }
 }

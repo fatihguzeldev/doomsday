@@ -20,16 +20,6 @@
         "paragraph": 3,
         "image": "guide/cerebro"
       }
-    },
-    "origins-wolverine": {
-      "then": {
-        "paragraph": 3,
-        "image": "events/origins-wolverine/scene"
-      },
-      "now": {
-        "paragraph": 2,
-        "image": "guide/william-stryker"
-      }
     }
   }
 }

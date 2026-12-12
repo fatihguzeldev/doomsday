@@ -59,11 +59,6 @@
       "topic": "Selvig",
       "then": "Fury asks Erik Selvig to study the Tesseract as Loki appears in the reflection.",
       "now": "Loki steps through the portal and takes control of Selvig’s mind with his scepter."
-    },
-    "captain-marvel": {
-      "topic": "The team",
-      "then": "Fury names his proposed team after Carol Danvers’ call sign, Avenger.",
-      "now": "When the Chitauri reach Manhattan, the six Avengers fight side by side for the first time."
     }
   }
 }

@@ -41,12 +41,5 @@
       "name": "Bifröst",
       "text": "Asgard’ı diğer âlemlere bağlayan köprü. Geçişleri Heimdall yönetir."
     }
-  },
-  "connections": {
-    "iron-man-2": {
-      "topic": "Mjölnir",
-      "then": "Coulson, New Mexico’daki bir kraterin dibinde bir çekiç bulur.",
-      "now": "Thor kratere ulaşır ama kendi çekici Mjölnir’i yerinden oynatamaz."
-    }
   }
 }

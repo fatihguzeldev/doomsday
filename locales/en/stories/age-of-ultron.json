@@ -51,16 +51,6 @@
       "topic": "Loki’s scepter",
       "then": "Loki uses his scepter to take control of Clint Barton and Erik Selvig.",
       "now": "The Mind Stone from that scepter now sits in Vision’s forehead."
-    },
-    "iron-man-3": {
-      "topic": "Tony’s fear",
-      "then": "After the invasion of New York, Tony spends his nights building more armor.",
-      "now": "To protect the whole planet from another invasion, Tony and Bruce create Ultron."
-    },
-    "winter-soldier": {
-      "topic": "The twins",
-      "then": "Two siblings survive Strucker’s experiments with Loki’s scepter at a HYDRA facility.",
-      "now": "When the Avengers raid the base, one of those twins, Wanda, gets inside Tony’s head."
     }
   }
 }

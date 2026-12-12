@@ -41,17 +41,5 @@
       "name": "Valentina Allegra de Fontaine",
       "text": "The countess who offered Walker a job after the government stripped him of the Captain America title."
     }
-  },
-  "connections": {
-    "endgame": {
-      "topic": "The shield",
-      "then": "An elderly Steve Rogers hands his shield to Sam Wilson.",
-      "now": "Sam donates it to the Smithsonian, only to see the government give it to John Walker."
-    },
-    "civil-war": {
-      "topic": "Zemo",
-      "then": "Zemo uses HYDRA’s trigger words to take control of Bucky in Berlin.",
-      "now": "Now Bucky needs Zemo’s help to track down whoever’s making more super soldier serum."
-    }
   }
 }

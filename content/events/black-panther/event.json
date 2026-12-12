@@ -24,16 +24,6 @@
         "paragraph": 3,
         "image": "guide/museum-axe"
       }
-    },
-    "civil-war": {
-      "then": {
-        "paragraph": 2,
-        "image": "guide/tchaka"
-      },
-      "now": {
-        "paragraph": 2,
-        "image": "events/black-panther/scene"
-      }
     }
   }
 }

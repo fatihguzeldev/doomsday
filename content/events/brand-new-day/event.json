@@ -14,16 +14,6 @@
     }
   ],
   "connections": {
-    "no-way-home": {
-      "then": {
-        "paragraph": 5,
-        "image": "events/no-way-home/cover"
-      },
-      "now": {
-        "paragraph": 1,
-        "image": "guide/mj-ned"
-      }
-    },
     "homecoming": {
       "then": {
         "paragraph": 1,

@@ -12,37 +12,5 @@
     {
       "url": "https://www.gamesradar.com/the-marvels-ms-marvel-young-avengers-kate-bishop/"
     }
-  ],
-  "connections": {
-    "ms-marvel": {
-      "then": {
-        "paragraph": 1,
-        "image": "events/ms-marvel/scene"
-      },
-      "now": {
-        "paragraph": 1,
-        "image": "guide/dar-benn"
-      }
-    },
-    "wandavision": {
-      "then": {
-        "paragraph": 2,
-        "image": "guide/monica-rambeau"
-      },
-      "now": {
-        "paragraph": 4,
-        "image": "events/the-marvels/cover"
-      }
-    },
-    "hawkeye": {
-      "then": {
-        "paragraph": 1,
-        "image": "events/hawkeye/scene"
-      },
-      "now": {
-        "paragraph": 5,
-        "image": "guide/kamala-khan"
-      }
-    }
-  }
+  ]
 }

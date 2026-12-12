@@ -33,16 +33,6 @@
         "paragraph": 1,
         "image": "guide/sentinel"
       }
-    },
-    "first-class": {
-      "then": {
-        "paragraph": 5,
-        "image": "events/first-class/scene"
-      },
-      "now": {
-        "paragraph": 3,
-        "image": "events/days-of-future-past/cover"
-      }
     }
   }
 }

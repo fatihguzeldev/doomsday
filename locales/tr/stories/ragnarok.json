@@ -45,22 +45,5 @@
       "name": "Doctor Strange",
       "text": "New York’taki Sanctum’u koruyan büyücü. Loki’yi Dünya için tehdit olarak görüyor."
     }
-  },
-  "connections": {
-    "age-of-ultron": {
-      "topic": "Kayıp Hulk",
-      "then": "Hulk, Sokovia’daki savaştan sonra bir Quinjet’le uzaklaşır.",
-      "now": "İki yıl sonra Thor, Sakaar’daki arenada Hulk’la karşı karşıya gelir."
-    },
-    "thor": {
-      "topic": "Mjölnir",
-      "then": "Thor kasaba halkını korumak için canını ortaya koyunca Mjölnir ona geri döner.",
-      "now": "Hela, Norveç’te çekici havada yakalayıp tek eliyle parçalar."
-    },
-    "doctor-strange": {
-      "topic": "Odin’in yeri",
-      "then": "Doctor Strange, kayıp babasını bulması için Thor’a yardım etmeyi kabul eder.",
-      "now": "Strange, Thor ve Loki’yi babalarının bulunduğu Norveç’e gönderir."
-    }
   }
 }

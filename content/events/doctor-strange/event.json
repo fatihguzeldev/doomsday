@@ -10,17 +10,5 @@
     {
       "url": "https://d23.com/doctor-stranges-maddening-journey-through-the-mcu/"
     }
-  ],
-  "connections": {
-    "dark-world": {
-      "then": {
-        "paragraph": 4,
-        "image": "guide/loki"
-      },
-      "now": {
-        "paragraph": 5,
-        "image": "guide/stephen-strange"
-      }
-    }
-  }
+  ]
 }

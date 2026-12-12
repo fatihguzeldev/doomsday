@@ -12,17 +12,5 @@
     {
       "url": "https://thewaltdisneycompany.com/news/marvel-television-visionquest-disney-plus/"
     }
-  ],
-  "connections": {
-    "endgame": {
-      "then": {
-        "paragraph": 8,
-        "image": "guide/tony-stark"
-      },
-      "now": {
-        "paragraph": 1,
-        "image": "guide/peter-parker"
-      }
-    }
-  }
+  ]
 }

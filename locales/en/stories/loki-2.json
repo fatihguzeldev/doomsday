@@ -43,12 +43,5 @@
       "text": "A 19th-century variant of He Who Remains. He bases his inventions on a TVA handbook he received as a child."
     }
   },
-  "extraAlt": "Loki sits alone in the green glow of the timelines.",
-  "connections": {
-    "loki-1": {
-      "topic": "The Temporal Loom",
-      "then": "Sylvie kills He Who Remains as new timelines branch off around the Citadel.",
-      "now": "The branches multiply faster than the Temporal Loom can process them."
-    }
-  }
+  "extraAlt": "Loki sits alone in the green glow of the timelines."
 }

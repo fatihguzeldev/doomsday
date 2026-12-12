@@ -40,12 +40,5 @@
       "name": "Nick Fury",
       "text": "The former S.H.I.E.L.D. director who assembled the Avengers. Peter has been avoiding his calls."
     }
-  },
-  "connections": {
-    "endgame": {
-      "topic": "The next Iron Man",
-      "then": "Tony dies using the Infinity Stones to stop Thanos and his army.",
-      "now": "Peter is still grieving when people start asking if he’ll be the next Iron Man."
-    }
   }
 }

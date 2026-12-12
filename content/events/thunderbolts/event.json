@@ -15,16 +15,6 @@
     }
   ],
   "connections": {
-    "falcon-winter-soldier": {
-      "then": {
-        "paragraph": 5,
-        "image": "guide/valentina-allegra-de-fontaine"
-      },
-      "now": {
-        "paragraph": 1,
-        "image": "events/thunderbolts/scene"
-      }
-    },
     "brave-new-world": {
       "then": {
         "paragraph": 1,

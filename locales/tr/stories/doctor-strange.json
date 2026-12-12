@@ -41,12 +41,5 @@
       "name": "Wong",
       "text": "Kamar-Taj’ın kütüphanesinden ve içindeki yasak kitaplardan sorumlu büyücü."
     }
-  },
-  "connections": {
-    "dark-world": {
-      "topic": "Odin’i ararken",
-      "then": "Loki, babası Odin’in kılığına girip Asgard tahtına oturur.",
-      "now": "New York’ta Stephen Strange, Thor’a gerçek Odin’i bulması için yardım etmeyi kabul eder."
-    }
   }
 }

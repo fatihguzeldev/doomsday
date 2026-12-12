@@ -54,11 +54,6 @@
     }
   },
   "connections": {
-    "no-way-home": {
-      "topic": "Strange’s spell",
-      "then": "Peter asks Strange to make everyone forget who Peter Parker is.",
-      "now": "Four years later, MJ and Ned are back in New York, and neither recognizes Peter."
-    },
     "homecoming": {
       "topic": "Best friends",
       "then": "Ned catches his best friend Peter in costume and learns he’s Spider-Man.",

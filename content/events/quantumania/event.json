@@ -12,37 +12,5 @@
     {
       "url": "https://www.disneyplus.com/en-gb/explore/articles/avengers-doomsday-cast-characters"
     }
-  ],
-  "connections": {
-    "endgame": {
-      "then": {
-        "paragraph": 2,
-        "image": "events/endgame/scene"
-      },
-      "now": {
-        "paragraph": 3,
-        "image": "events/quantumania/cover"
-      }
-    },
-    "ant-man-wasp": {
-      "then": {
-        "paragraph": 4,
-        "image": "guide/janet-van-dyne"
-      },
-      "now": {
-        "paragraph": 2,
-        "image": "events/quantumania/scene"
-      }
-    },
-    "loki-2": {
-      "then": {
-        "paragraph": 3,
-        "image": "events/loki-2/scene"
-      },
-      "now": {
-        "paragraph": 5,
-        "image": "guide/victor-timely"
-      }
-    }
-  }
+  ]
 }

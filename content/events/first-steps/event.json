@@ -12,17 +12,5 @@
     {
       "url": "https://www.youtube.com/watch?v=zgfeAFGjPLI"
     }
-  ],
-  "connections": {
-    "thunderbolts": {
-      "then": {
-        "paragraph": 4,
-        "image": "guide/fantastic-four-ship"
-      },
-      "now": {
-        "paragraph": 1,
-        "image": "guide/reed-richards"
-      }
-    }
-  }
+  ]
 }

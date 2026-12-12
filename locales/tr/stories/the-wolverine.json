@@ -37,12 +37,5 @@
       "name": "Erik Lehnsherr (Magneto)",
       "text": "Charles Xavier’ın eski dostu. Manyetik alanları kontrol eder. İnsanların mutantlara karşı harekete geçeceğine inanır."
     }
-  },
-  "connections": {
-    "last-stand": {
-      "topic": "Jean’den sonra",
-      "then": "Jean’in yardım istediği Logan, Phoenix’i durdurmak için onu öldürür.",
-      "now": "Yukio, Jean’in ölümünden sonra Kanada’da yalnız yaşayan Logan’ı Tokyo’ya davet eder."
-    }
   }
 }

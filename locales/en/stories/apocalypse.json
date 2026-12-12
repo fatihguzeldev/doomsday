@@ -46,17 +46,5 @@
       "name": "Kurt Wagner (Nightcrawler)",
       "text": "A young mutant Raven rescued in Berlin. He can teleport and bring other people along."
     }
-  },
-  "connections": {
-    "days-of-future-past": {
-      "topic": "En Sabah Nur",
-      "then": "In ancient Egypt, a crowd chants En Sabah Nur’s name as he builds a pyramid.",
-      "now": "In 1983, that same mutant awakens beneath Cairo and starts recruiting his four Horsemen."
-    },
-    "origins-wolverine": {
-      "topic": "Weapon X",
-      "then": "In the original timeline, Stryker erases Logan’s memories with adamantium bullets.",
-      "now": "In the new timeline, Jean frees Logan from Stryker’s facility and restores some of his memories."
-    }
   }
 }

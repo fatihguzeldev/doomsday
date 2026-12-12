@@ -41,12 +41,5 @@
       "name": "Wong",
       "text": "The sorcerer in charge of the Kamar-Taj library and its collection of forbidden books."
     }
-  },
-  "connections": {
-    "dark-world": {
-      "topic": "Finding Odin",
-      "then": "Loki takes his father’s place on the throne of Asgard disguised as Odin.",
-      "now": "In New York, Stephen Strange agrees to help Thor find the real Odin."
-    }
   }
 }

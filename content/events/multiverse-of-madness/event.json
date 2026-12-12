@@ -23,16 +23,6 @@
         "paragraph": 2,
         "image": "events/multiverse-of-madness/scene"
       }
-    },
-    "doctor-strange": {
-      "then": {
-        "paragraph": 4,
-        "image": "guide/dormammu"
-      },
-      "now": {
-        "paragraph": 6,
-        "image": "guide/clea"
-      }
     }
   }
 }

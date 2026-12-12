@@ -24,16 +24,6 @@
         "paragraph": 3,
         "image": "guide/bucky-barnes-winter"
       }
-    },
-    "agent-carter": {
-      "then": {
-        "paragraph": 3,
-        "image": "guide/shield"
-      },
-      "now": {
-        "paragraph": 2,
-        "image": "guide/hydra"
-      }
     }
   }
 }

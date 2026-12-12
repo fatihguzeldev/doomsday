@@ -11,16 +11,6 @@
     }
   ],
   "connections": {
-    "deadpool": {
-      "then": {
-        "paragraph": 4,
-        "image": "guide/colossus"
-      },
-      "now": {
-        "paragraph": 2,
-        "image": "guide/russell-collins"
-      }
-    },
     "origins-wolverine": {
       "then": {
         "paragraph": 4,

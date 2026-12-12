@@ -46,11 +46,6 @@
     }
   },
   "connections": {
-    "falcon-winter-soldier": {
-      "topic": "John Walker",
-      "then": "Valentina, John Walker’ı U.S. Agent adıyla ekibine katar.",
-      "now": "Walker, Yelena ve Ghost’la birlikte Valentina’nın kurduğu tuzağa düşer."
-    },
     "brave-new-world": {
       "topic": "Avengers adı",
       "then": "Başkan Ross, Sam Wilson’dan Avengers’ı yeniden toplamasını ister.",

@@ -44,12 +44,5 @@
       "name": "Nick Fury",
       "text": "S.H.I.E.L.D. direktörü. Carol Danvers’la tanıştıktan sonra olağanüstü yetenekleri olan kişilerden bir ekip kurmaya karar verdi."
     }
-  },
-  "connections": {
-    "captain-marvel": {
-      "topic": "Avengers Initiative",
-      "then": "Fury, kurmak istediği ekibe Carol’ın pilotken kullandığı Avenger adını verir.",
-      "now": "Tony’nin Iron Man olduğunu açıkladığı gece Fury, Avengers Initiative’i konuşmak için evine gelir."
-    }
   }
 }

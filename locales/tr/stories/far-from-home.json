@@ -40,12 +40,5 @@
       "name": "Nick Fury",
       "text": "Avengers’ı bir araya getiren eski S.H.I.E.L.D. direktörü. Peter, Avrupa tatili boyunca onun aramalarını yanıtsız bırakıyor."
     }
-  },
-  "connections": {
-    "endgame": {
-      "topic": "Tony’nin ardından",
-      "then": "Tony, Thanos ve ordusunu durdurmak için taşları kullanınca hayatını kaybeder.",
-      "now": "Peter hâlâ Tony’nin yasını tutarken herkes ona yeni Iron Man olup olmayacağını sormaya başlar."
-    }
   }
 }

@@ -43,22 +43,5 @@
       "name": "Miss Minutes",
       "text": "An artificial intelligence created by He Who Remains with access to the TVA’s systems."
     }
-  },
-  "connections": {
-    "endgame": {
-      "topic": "The dance",
-      "then": "Steve stays in the past and finally gets his dance with Peggy.",
-      "now": "The extended scene continues with a knock at the door, and Peggy opens it to Loki."
-    },
-    "deadpool-wolverine": {
-      "topic": "Earth-10005",
-      "then": "Wade and Logan destroy the Time Ripper and save Earth-10005 from collapse.",
-      "now": "The TVA watches Earth-10005 and Earth-1127 fire missiles at each other."
-    },
-    "iron-man": {
-      "topic": "The hammer",
-      "then": "In a cave in Afghanistan, Tony hammers his first suit of armor into shape.",
-      "now": "As Doom’s mask appears on screen, we hear Tony’s hammer again."
-    }
   }
 }

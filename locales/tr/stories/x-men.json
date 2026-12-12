@@ -42,11 +42,6 @@
     }
   },
   "connections": {
-    "origins-wolverine": {
-      "topic": "Logan’ın hafızası",
-      "then": "Stryker’ın ateşlediği adamantium mermileri Logan’ın hafızasını siler.",
-      "now": "Logan, Rogue’u kurtardıktan sonra geçmişinin izini sürmek için Kanada’ya döner."
-    },
     "first-class": {
       "topic": "Satranç",
       "then": "Küba’daki çatışmanın ardından Charles ile Erik’in yolları ayrılır.",

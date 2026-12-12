@@ -7,7 +7,7 @@
     "Brooklyn’de [[@steve-rogers-1943|Steve Rogers]], astımı yüzünden defalarca reddedilse de askere başvurmaya devam eder. [[@abraham-erskine|Dr. Abraham Erskine]] onu süper asker programına alır. Eğitimde [[@colonel-phillips|Albay Phillips]] ortaya sahte bir el bombası atar. Steve diğer askerleri korumak için bombanın üzerine kapanır.",
     "Erskine’in serumu ve [[@howard-stark|Howard Stark]]’ın geliştirdiği teknoloji Steve’e olağanüstü güç kazandırır. Deneyin hemen ardından bir HYDRA ajanı Erskine’i öldürür. Senatör Brandt, Steve’i Captain America adıyla savaş tahvili satmaya gönderir.",
     "İtalya’da Steve, arkadaşı [[@bucky-barnes|Bucky Barnes]]’ın birliğinin esir düştüğünü öğrenir. [[@peggy-carter|Peggy Carter]] ve Howard’ın yardımıyla HYDRA üssüne girip yüzlerce askeri kurtarır. Üste Red Skull olarak bilinen Schmidt’le karşılaşır. Erskine’in ilk serumu Schmidt’in yüzünü kırmızı bir kafatasına çevirmiştir.",
-    "Steve, Howard’ın [[eyes-of-wakanda|vibranyumdan]] yaptığı kalkanı alır ve kurtardığı askerlerle HYDRA üslerine baskınlar düzenler. Ekip Zola’yı yakalarken Bucky trenden düşer.",
+    "Steve, Howard’ın vibranyumdan yaptığı kalkanı alır ve kurtardığı askerlerle HYDRA üslerine baskınlar düzenler. Ekip Zola’yı yakalarken Bucky trenden düşer.",
     "Steve, New York’a saldırmak üzere havalanan Red Skull’ın uçağına biner. Red Skull, Tesseract’a dokununca bir geçitte kaybolur. Steve şehri kurtarmak için uçağı Kuzey Kutbu’ndaki buzlara çarptırır. Telsiz bağlantısı kesilmeden önce Peggy’yle cumartesi akşamı Stork Club’da dans etmek için sözleşirler.",
     "Howard, Steve’i ararken okyanusta Tesseract’ı bulur. Steve’i ise yaklaşık yetmiş yıl sonra buzun içinden çıkarırlar. Uyandığında New York’tadır. Aradan kaç yıl geçtiğini [[@nick-fury-patch|Nick Fury]]’den öğrenir."
   ],
@@ -60,12 +60,5 @@
       "text": "Steve’in yeni döneme alışması için 1940’lardan bir hastane odası hazırlatan S.H.I.E.L.D. direktörü."
     }
   },
-  "extraAlt": "Peggy, karargâhta telsizin başında.",
-  "connections": {
-    "eyes-of-wakanda": {
-      "topic": "Vibranyum",
-      "then": "Wakanda, ülke dışına çıkan vibranyumu geri almak için dünyanın dört bir yanına ajan gönderir.",
-      "now": "Howard Stark, Steve’in kalkanını bu metalden yapar."
-    }
-  }
+  "extraAlt": "Peggy, karargâhta telsizin başında."
 }

@@ -34,16 +34,6 @@
         "paragraph": 1,
         "image": "guide/thaddeus-ross"
       }
-    },
-    "falcon-winter-soldier": {
-      "then": {
-        "paragraph": 4,
-        "image": "events/falcon-winter-soldier/cover"
-      },
-      "now": {
-        "paragraph": 2,
-        "image": "guide/falcon-torres"
-      }
     }
   }
 }

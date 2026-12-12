@@ -13,27 +13,5 @@
     {
       "url": "https://d23.com/everything-you-need-to-know-before-seeing-marvel-studios-avengers-endgame/"
     }
-  ],
-  "connections": {
-    "ant-man": {
-      "then": {
-        "paragraph": 5,
-        "image": "guide/quantum-realm"
-      },
-      "now": {
-        "paragraph": 4,
-        "image": "guide/janet-van-dyne"
-      }
-    },
-    "civil-war": {
-      "then": {
-        "paragraph": 4,
-        "image": "events/civil-war/cover"
-      },
-      "now": {
-        "paragraph": 1,
-        "image": "guide/scott-lang"
-      }
-    }
-  }
+  ]
 }

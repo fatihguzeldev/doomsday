@@ -12,17 +12,5 @@
     {
       "url": "https://thewaltdisneycompany.com/news/ryan-coogler-ironheart/"
     }
-  ],
-  "connections": {
-    "wakanda-forever": {
-      "then": {
-        "paragraph": 1,
-        "image": "guide/riri-williams"
-      },
-      "now": {
-        "paragraph": 1,
-        "image": "events/ironheart/cover"
-      }
-    }
-  }
+  ]
 }

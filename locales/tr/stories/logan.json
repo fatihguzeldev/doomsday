@@ -29,17 +29,5 @@
       "name": "X-24",
       "text": "Transigen’in Logan’ın gençliğini örnek alarak geliştirdiği klon. Logan’la aynı güçlere sahip."
     }
-  },
-  "connections": {
-    "deadpool-wolverine": {
-      "topic": "Logan’ın ölümü",
-      "then": "Paradox, Wade’e Earth-10005’teki Wolverine’in 2029’da nasıl öleceğini gösterir.",
-      "now": "Logan, Laura’yı ve diğer çocukları korumak için Transigen’in adamlarıyla savaşırken ölür."
-    },
-    "origins-wolverine": {
-      "topic": "Adamantium",
-      "then": "İlk zaman çizgisinde Stryker, Weapon X deneyi sırasında Logan’ın kemiklerini adamantiumla kaplar.",
-      "now": "2029’da Logan’ın yaraları daha yavaş iyileşir çünkü kemiklerindeki adamantium onu zehirler."
-    }
   }
 }

@@ -33,22 +33,5 @@
       "name": "Hank McCoy (Beast)",
       "text": "The mutant scientist treating Monica. He believes she crossed over from a parallel universe and wants to tell Charles what he’s found."
     }
-  },
-  "connections": {
-    "ms-marvel": {
-      "topic": "Kamala’s bangle",
-      "then": "Wearing her grandmother’s bangle, Kamala catches a falling girl with a giant hand of light.",
-      "now": "Dar-Benn finds the matching bangle and uses it to open a jump point in space."
-    },
-    "wandavision": {
-      "topic": "Monica’s powers",
-      "then": "Crossing the barrier around Westview gives Monica the power to manipulate light.",
-      "now": "Monica draws on Carol and Kamala’s energy to seal a tear between universes."
-    },
-    "hawkeye": {
-      "topic": "Kate Bishop",
-      "then": "Kate takes up archery after watching Clint Barton defend New York.",
-      "now": "When Kamala decides to put a team together, she pays Kate a visit."
-    }
   }
 }

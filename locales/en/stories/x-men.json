@@ -42,11 +42,6 @@
     }
   },
   "connections": {
-    "origins-wolverine": {
-      "topic": "Logan’s memories",
-      "then": "Stryker shoots Logan with adamantium bullets and wipes out his memories.",
-      "now": "After saving Rogue, Logan heads back to Canada to piece together his past."
-    },
     "first-class": {
       "topic": "Chess",
       "then": "Charles and Erik part ways after their confrontation in Cuba.",

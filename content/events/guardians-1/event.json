@@ -11,27 +11,5 @@
     {
       "url": "https://d23.com/what-you-need-to-know-before-you-see-guardians-of-the-galaxy-vol-2/"
     }
-  ],
-  "connections": {
-    "dark-world": {
-      "then": {
-        "paragraph": 4,
-        "image": "guide/aether"
-      },
-      "now": {
-        "paragraph": 3,
-        "image": "guide/collector"
-      }
-    },
-    "captain-marvel": {
-      "then": {
-        "paragraph": 4,
-        "image": "guide/carol-danvers"
-      },
-      "now": {
-        "paragraph": 4,
-        "image": "guide/ronan"
-      }
-    }
-  }
+  ]
 }

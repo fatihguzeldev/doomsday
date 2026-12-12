@@ -45,12 +45,5 @@
       "name": "Nick Fury",
       "text": "The director of S.H.I.E.L.D. approached Tony about the Avengers the night he went public as Iron Man."
     }
-  },
-  "connections": {
-    "iron-man": {
-      "topic": "Arc reactor",
-      "then": "Tony and Yinsen build a miniature reactor in captivity to keep Tony alive.",
-      "now": "The palladium in the reactor is slowly poisoning him."
-    }
   }
 }

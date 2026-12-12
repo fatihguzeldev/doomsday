@@ -47,11 +47,6 @@
     }
   },
   "connections": {
-    "deadpool": {
-      "topic": "X-Men",
-      "then": "Wade, X-Men’den Colossus ve Negasonic’in yardımıyla Vanessa’yı Ajax’ın elinden kurtarır.",
-      "now": "Wade, X-Men’e stajyer olarak katılır ve daha ilk görevinde Russell’la birlikte tutuklanır."
-    },
     "origins-wolverine": {
       "topic": "Weapon XI",
       "then": "Stryker, Three Mile Island’da Weapon XI adını verdiği Wade Wilson’ı Logan’ın peşine salar.",

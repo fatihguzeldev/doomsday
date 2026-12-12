@@ -50,17 +50,5 @@
       "name": "Logan (Wolverine)",
       "text": "A member of the X-Men on Earth-10005. His healing ability slows his aging."
     }
-  },
-  "connections": {
-    "deadpool-2": {
-      "topic": "Cable’s device",
-      "then": "Wade saves Vanessa after Negasonic and Yukio repair Cable’s time device.",
-      "now": "Wade uses the same device to reach Earth-616 for an Avengers interview with Happy Hogan."
-    },
-    "loki-1": {
-      "topic": "The Void",
-      "then": "The TVA sends Loki to the Void, where he and Sylvie face Alioth.",
-      "now": "Wade and Logan land in the same wasteland and meet its ruler, Cassandra Nova."
-    }
   }
 }

@@ -36,17 +36,5 @@
       "name": "Scott Lang (Ant-Man)",
       "text": "Hank Pym’in tasarladığı kostümle boyutunu değiştirebiliyor. Ev hapsini ihlal ederse yıllarca hapse girebilir."
     }
-  },
-  "connections": {
-    "ant-man": {
-      "topic": "Janet’in dönüşü",
-      "then": "Scott, Hank’in yıllar önce Janet’i kaybettiği Quantum Realm’den çıkmayı başarır.",
-      "now": "Janet’in Scott aracılığıyla gönderdiği koordinatlar sayesinde Hank otuz yıl sonra eşini bulur."
-    },
-    "civil-war": {
-      "topic": "Ev hapsi",
-      "then": "Scott, Sam’in önerisiyle Leipzig Havalimanı’nda Steve’in ekibine katılır.",
-      "now": "Bu çatışmaya katıldığı için Scott ev hapsine mahkûm edilir."
-    }
   }
 }
