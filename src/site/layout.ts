@@ -1,0 +1,92 @@
+import { type Catalog, type World, chapterCredits, locales, worlds } from './catalog.js';
+import { escape as e } from './text.js';
+import { icon } from './icons.js';
+
+function header({ base, code, ui }: Catalog, route: string) {
+  const sections = (Object.keys(worlds) as World[]).map(key => {
+    const { path, image } = worlds[key];
+    return `<a href="${base}universes/${path}/" ${route === 'universes/'+path+'/' ? 'aria-current="page"' : ''}>
+      <img src="/events/${image}/cover.webp" loading="lazy" alt="">${e(ui.worlds[key])} ${icon('arrow')}</a>`;
+  }).join('');
+  return `<header class="mast">
+    <div class="shell topbar">
+      <a class="brand" href="${base}" aria-label="${e(ui.home)}"><img src="/art/avengers.webp" alt="Avengers: Doomsday"></a>
+      <nav class="main-nav">
+        <a href="${base}#timeline">${e(ui.timeline)}</a>
+        <details class="world-picker">
+          <summary><span>${e(ui.universes)}</span>${icon('down')}</summary>
+          <div class="dropdown world-list">
+            <a class="compact" href="${base}#timeline">${e(ui.timeline)} ${icon('arrow')}</a>
+            ${sections}
+          </div>
+        </details>
+      </nav>
+      <div class="tools">
+        <button data-music data-play="${e(ui.soundOn)}" data-pause="${e(ui.soundOff)}" data-error="${e(ui.audioError)}" class="music js-only" aria-label="${e(ui.soundOn)}" aria-pressed="false">
+          <i></i><i></i><i></i><i></i><i></i>
+        </button>
+        <details class="languages">
+          <summary aria-label="${e(ui.language)} (${e(ui.name)})">${icon('globe')}${code.toUpperCase()}${icon('down')}</summary>
+          <div class="dropdown">${locales.map(lang => `<a href="${lang.base}${route}" lang="${lang.code}" hreflang="${lang.code}" ${lang.code === code ? 'aria-current="true"' : ''}>${e(lang.ui.name)} ${lang.code === code ? icon('check') : ''}</a>`).join('')}</div>
+        </details>
+        <button class="js-only find" aria-label="${e(ui.search)}" aria-haspopup="dialog" data-search>${icon('search')}</button>
+      </div>
+    </div>
+  </header>`;
+}
+
+function search({ ui, base }: Catalog) {
+  return `<dialog id="search" aria-label="${e(ui.search)}" data-index="${base}search.json">
+    <div class="query">
+      ${icon('search')}
+      <input type="search" role="combobox" aria-label="${e(ui.search)}" aria-controls="matches" aria-expanded="true"
+        aria-autocomplete="list" autocomplete="off" spellcheck="false" placeholder="${e(ui.searchHint)}">
+      <button aria-label="${e(ui.close)}" data-close>${icon('close')}</button>
+    </div>
+    <div class="found">
+      <p role="status" data-loading="${e(ui.loading)}" data-none="${e(ui.noResults)}" data-error="${e(ui.error)}" data-results="${e(ui.results)}"></p>
+      <button data-retry hidden>${e(ui.retry)}</button>
+      <div id="matches" role="listbox" aria-label="${e(ui.results)}"></div>
+    </div>
+  </dialog>`;
+}
+
+export function page(model: Catalog, route: string, title: string, description: string, content: string) {
+  const { code, ui, base } = model;
+  const headTitle = route ? e(title) + ' | ' + e(ui.title) : e(ui.title);
+  return `<!doctype html>
+<html lang="${code}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>${headTitle}</title>
+  <meta name="description" content="${e(description)}">
+  <meta name="theme-color" content="#080b0b">
+  ${locales.map(l => `<link rel="alternate" hreflang="${l.code}" href="${l.base}${route}">`).join('\n  ')}
+  <link rel="alternate" hreflang="x-default" href="/${route}">
+  <link rel="icon" href="/art/avengers.webp">
+  <link rel="preload" href="/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/fonts/fonts.css">
+  <link rel="stylesheet" href="/site.css">
+  <script type="module" src="/client/main.js"></script>
+</head>
+<body>
+  <audio id="score" src="/audio/score.m4a" loop preload="none"></audio>
+  <div id="page">
+    <a class="skip" href="#main">${e(ui.skip)}</a>
+    ${header(model, route)}
+    <main id="main" tabindex="-1">${content}</main>
+    <footer class="shell">
+      <span>${e(ui.fan)}</span>
+      <details>
+        <summary>${e(ui.credits)}</summary>
+        <div>${chapterCredits.map(c => `<a href="${e(c.source)}">${e(c.name)} ${icon('external')}</a>`).join('')}</div>
+      </details>
+      <a href="${base}" data-top aria-label="${e(ui.home)}">${icon('top')}</a>
+    </footer>
+    ${search(model)}
+    <div id="preview" hidden></div>
+  </div>
+</body>
+</html>`;
+}

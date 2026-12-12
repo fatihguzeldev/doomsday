@@ -1,0 +1,75 @@
+import { chapters, type Catalog, type World, type Entry, worlds } from './catalog.js';
+import { page } from './layout.js';
+import { icon } from './icons.js';
+import { escape as e } from './text.js';
+
+const number = (value: number) => String(value + 1).padStart(2, '0');
+
+export function cover({ui, base, entries}: Catalog) {
+  const lead = `<span class="lead">${e(ui.lead)}</span>`;
+  const name = `<span class="headline">${e(ui.headline)}</span>`;
+  return `<section class="hero">
+    <div class="sky">
+      <img src="/art/doom.webp" srcset="/art/doom-small.webp 1500w, /art/doom.webp 2560w"
+        sizes="(max-width: 900px) 1450px, 115vw" alt="${e(ui.heroAlt)}" fetchpriority="high">
+    </div>
+    <div class="intro">
+      <h1 aria-label="${e(ui.title)}">${ui.leadPosition === 'before' ? lead+name : name+lead}</h1>
+      <a class="begin" href="${base}events/${entries.keys().next().value}/">${e(ui.start)} ${icon('next')}</a>
+    </div>
+    <nav class="reel" aria-label="${e(ui.chapters)}">
+      <div class="shell slides">
+        ${chapters.map((c, i) => `<a href="#${c.id}">
+          <img src="/art/chapters/${i+1}.webp" alt="">
+          <span class="chapter-number">${number(i)}</span>
+          <span class="chapter-name">${e(ui.chapterTitles[c.id])}</span>
+        </a>`).join('')}
+      </div>
+    </nav>
+  </section>`;
+}
+
+function row(model: Catalog, entry: Entry) {
+  return `<li id="event-${entry.id}">
+    <a href="${model.base}events/${entry.id}/" class="event" lang="${entry.lang}">
+      <img loading="lazy" decoding="async" src="/events/${entry.id}/cover.webp" alt="">
+      <span><small>${e(entry.period)}</small><strong>${e(entry.title)}</strong></span>
+      ${icon('arrow')}
+    </a>
+  </li>`;
+}
+
+export function timeline(model: Catalog, filter?: World) {
+  const {ui, base, entries} = model;
+  const title = filter ? ui.worlds[filter] : ui.timeline;
+  const route = filter ? 'universes/' + worlds[filter].path + '/' : '';
+  const sections = chapters.flatMap((chapter, i) => {
+    const tracks = (Object.keys(chapter.tracks) as World[]).filter(key => !filter || key === filter);
+    if (!tracks.length) return [];
+    const label = ui.chapterTitles[chapter.id];
+    return [{
+      id: chapter.id, label, index: number(i),
+      html: `<section class="era" id="${chapter.id}" aria-labelledby="heading-${chapter.id}">
+        <h2 id="heading-${chapter.id}"><span>${number(i)}</span>${e(label)}</h2>
+        ${tracks.map(key => `<div class="lane ${key}">
+          <h3><a href="${base}universes/${worlds[key].path}/">${e(ui.worlds[key])}</a></h3>
+          <ol>${chapter.tracks[key]!.map(id => row(model, entries.get(id)!)).join('')}</ol>
+        </div>`).join('')}
+      </section>`,
+    }];
+  });
+  const heading = filter ? 'h1' : 'h2';
+  return page(model, route, title, ui.description, `
+    ${filter ? '' : cover(model)}
+    <div class="shell timeline" id="timeline">
+      <aside>
+        <${heading}>${e(title)}</${heading}>
+        <nav aria-label="${e(ui.chapters)}">
+          ${sections.map(c => `<a href="#${c.id}"><span>${c.index}</span>${e(c.label)}</a>`).join('')}
+        </nav>
+        ${filter ? `<a href="${base}#timeline" class="all">${icon('back')} ${e(ui.all)}</a>` : ''}
+        <small>${e(ui.spoilers)}</small>
+      </aside>
+      <div class="flow">${sections.map(c => c.html).join('')}</div>
+    </div>`);
+}
