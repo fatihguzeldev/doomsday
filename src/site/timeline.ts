@@ -10,13 +10,18 @@ const number = (value: number) => String(value + 1).padStart(2, '0');
 export function cover({ ui, base, entries }: Catalog) {
   return `<section class="hero">
     <div class="sky">
-      <img src="/art/doom.webp" srcset="/art/doom-small.webp 1500w, /art/doom.webp 2560w"
-        sizes="(max-width: 900px) 1450px, 115vw" alt="${e(ui.heroAlt)}" fetchpriority="high">
+      <picture>
+        <source media="(max-width: 460px)" srcset="/art/doom-phone.webp">
+        <img src="/art/doom.webp" srcset="/art/doom-small.webp 1500w, /art/doom.webp 2560w"
+          sizes="(max-width: 900px) 1450px, max(107vw, min(160svh, 1910px))" alt="${e(ui.heroAlt)}" fetchpriority="high">
+      </picture>
     </div>
     <div class="intro">
       <h1 lang="en" translate="no">
         <span class="lead">${brand.lead}</span>
-        <img class="headline" src="/art/doomsday.webp" width="2198" height="170" alt="${brand.name}" fetchpriority="high">
+        <img class="headline" src="/art/doomsday.webp" width="2198" height="170" alt="${brand.name}"
+          srcset="/art/doomsday-small.webp 1200w, /art/doomsday.webp 2198w"
+          sizes="(max-width: 900px) 90vw, min(72vw, 108svh, 1200px)" fetchpriority="high">
       </h1>
       <a class="begin" href="${base}events/${entries.keys().next().value}/">${e(ui.start)} ${icon('next')}</a>
       <a class="resume" hidden>${e(ui.resume)} ${icon('next')} <strong></strong></a>
@@ -26,7 +31,9 @@ export function cover({ ui, base, entries }: Catalog) {
         ${chapters
           .map(
             (c, i) => `<a href="#${c.id}">
-          <img src="/art/chapters/${i + 1}.webp" alt="">
+          <img src="/art/chapters/${i + 1}.webp" alt="" loading="lazy" decoding="async"
+            srcset="/art/chapters/${i + 1}-small.webp 260w, /art/chapters/${i + 1}.webp 480w"
+            sizes="auto, (max-width: 900px) 200px, min(14vw, 250px)">
           <span class="chapter-number">${number(i)}</span>
           <span class="chapter-name">${e(ui.chapterTitles[c.id])}</span>
         </a>`,

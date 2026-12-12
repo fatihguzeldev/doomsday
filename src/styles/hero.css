@@ -14,7 +14,7 @@
   inset: 0;
   z-index: -1;
 }
-.sky img {
+.sky picture {
   position: absolute;
   width: max(107%, min(160svh, 1910px));
   left: 50%;
@@ -242,7 +242,7 @@
   .hero {
     height: clamp(700px, 100svh, 1000px);
   }
-  .sky img {
+  .sky picture {
     width: max(110%, min(145svh, 1320px));
     top: 0;
     min-width: 920px;
@@ -300,7 +300,7 @@
   .hero {
     height: clamp(638px, 98svh, 920px);
   }
-  .sky img {
+  .sky picture {
     top: 20px;
     width: max(160%, min(150svh, 1390px));
   }
@@ -333,8 +333,16 @@
   .intro {
     padding-bottom: 48px;
   }
-  .sky img {
+  .sky picture {
     top: 0;
     width: max(110%, 135svh);
+  }
+}
+
+@media (max-width: 460px) {
+  /* Put the phone crop exactly where it sits in the full backdrop. */
+  .sky img {
+    width: 50%;
+    margin-left: 28%;
   }
 }

@@ -5,6 +5,26 @@ import sharp from 'sharp';
 import { eventImages } from '../src/site/images.js';
 import { renderSite } from '../src/site/render.js';
 import { locales } from '../src/content/catalog.js';
+import { chapters } from '../src/content/events.js';
+
+async function coverArt(dir: string) {
+  // Phones only show the middle half of the backdrop, centered at 53%.
+  await sharp(join(dir, 'doom.webp'))
+    .extract({ left: 717, top: 0, width: 1280, height: 1074 })
+    .webp({ quality: 87 })
+    .toFile(join(dir, 'doom-phone.webp'));
+  await sharp(join(dir, 'doomsday.webp'))
+    .resize(1200)
+    .webp({ quality: 90 })
+    .toFile(join(dir, 'doomsday-small.webp'));
+  for (const [index] of chapters.entries()) {
+    const name = join(dir, 'chapters', String(index + 1));
+    await sharp(name + '.webp')
+      .resize(260)
+      .webp({ quality: 86 })
+      .toFile(name + '-small.webp');
+  }
+}
 
 async function publish({ files, images }: ReturnType<typeof renderSite>) {
   const stage = await mkdtemp('.doomsday-dist-');
@@ -13,6 +33,7 @@ async function publish({ files, images }: ReturnType<typeof renderSite>) {
     await writeFile(join(stage, 'site.css'), styles);
     await cp('.build/src/client', join(stage, 'client'), { recursive: true });
     await cp('content/art', join(stage, 'art'), { recursive: true });
+    await coverArt(join(stage, 'art'));
     await cp('content/guide', join(stage, 'guide'), { recursive: true });
     await cp('content/audio', join(stage, 'audio'), { recursive: true });
 
