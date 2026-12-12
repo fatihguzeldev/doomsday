@@ -4,8 +4,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "node scripts/build.mjs",
-    "check": "node scripts/build.mjs --check",
+    "build": "tsc && node .build/scripts/build.js",
+    "check": "tsc && node .build/scripts/build.js --check && node --test .build/tests/*.js",
     "preview": "python3 -m http.server 4173 --bind 127.0.0.1 --directory dist"
   },
   "engines": {
