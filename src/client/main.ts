@@ -55,11 +55,12 @@ function setup() {
   const copy = document.querySelector<HTMLButtonElement>('[data-copy]');
   if (copy) copyLink(copy);
   const mast = document.querySelector('.mast')!;
+  const hasCover = Boolean(document.querySelector('.hero,.still'));
   const sections = [...document.querySelectorAll('.era')];
   const links = document.querySelectorAll('.timeline aside nav a');
   let selected = -1;
   update = () => {
-    mast.classList.toggle('solid', scrollY > 28 || !document.querySelector('.hero,.still'));
+    mast.classList.toggle('solid', scrollY > 28 || !hasCover);
     if (!sections.length) return;
     let index = 0;
     for (let i=1; i<sections.length; i++) {

@@ -27,16 +27,24 @@ document.addEventListener('click', event => {
   else score.pause();
 });
 
-window.addEventListener('pagehide', () => {
+function remember() {
   try {
     sessionStorage.setItem(storageKey, JSON.stringify({ time: score.currentTime, playing: !score.paused }));
   } catch { /* Storage may be unavailable. */ }
-});
+}
 
-try {
-  const saved = JSON.parse(sessionStorage.getItem(storageKey) || 'null');
-  if (saved) {
+function restore() {
+  try {
+    const saved = JSON.parse(sessionStorage.getItem(storageKey) || 'null');
+    if (!saved) return;
     if (Number.isFinite(saved.time)) score.currentTime = saved.time;
     if (saved.playing) void play();
-  }
-} catch { /* Start with audio off. */ }
+    else score.pause();
+  } catch { /* Start with audio off. */ }
+}
+
+window.addEventListener('pagehide', remember);
+window.addEventListener('pageshow', event => {
+  if (event.persisted) restore();
+});
+restore();

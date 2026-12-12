@@ -22,6 +22,17 @@ function place(url: URL, restore: Position, smooth: boolean) {
   }
 }
 
+// A translation can change line lengths. Align the same paragraph or timeline row.
+function readingPosition() {
+  const items = document.querySelectorAll('.prose > *, .lane li');
+  for (const [index, item] of items.entries()) {
+    const { top, bottom } = item.getBoundingClientRect();
+    if (bottom > 100 && top < innerHeight) {
+      return { selector: item.id ? '#' + item.id : '.prose > :nth-child(' + (index + 1) + ')', top };
+    }
+  }
+}
+
 // Keep real links for external navigation, opening new tabs, and browsers without JS.
 export function navigate(setup: () => void) {
   history.scrollRestoration = 'manual';
@@ -32,7 +43,7 @@ export function navigate(setup: () => void) {
   history.replaceState({ entry }, '');
   window.addEventListener('scroll', () => positions.set(entry, scrollY), { passive: true });
 
-  async function visit(url: URL, restore?: Position) {
+  async function visit(url: URL, restore?: Position, language = false) {
     pending?.abort();
     const request = new AbortController();
     pending = request;
@@ -52,6 +63,7 @@ export function navigate(setup: () => void) {
           entry = ++latest;
           history.pushState({ entry }, '', url);
         }
+        const translated = language && scrollY > 0 ? readingPosition() : undefined;
         if (incoming) {
           document.documentElement.lang = incoming.documentElement.lang;
           document.title = incoming.title;
@@ -61,7 +73,9 @@ export function navigate(setup: () => void) {
           rendered = url.pathname;
           setup();
         }
-        place(url, restore ?? {}, current && !restore);
+        const anchor = translated && document.querySelector(translated.selector);
+        const destination = anchor ? { y: scrollY + anchor.getBoundingClientRect().top - translated.top } : restore;
+        place(url, destination ?? {}, current && !restore);
       };
       if (!current && document.startViewTransition && !reduced.matches) {
         await document.startViewTransition(swap).updateCallbackDone;
@@ -82,7 +96,7 @@ export function navigate(setup: () => void) {
     const query = link.matches('.match') ? document.querySelector<HTMLInputElement>('#search input')!.value : undefined;
     const focus = link.closest('li')?.id;
     history.replaceState({ entry, y: scrollY, query, focus }, '');
-    void visit(url);
+    void visit(url, undefined, language);
   });
 
   window.addEventListener('popstate', event => {
