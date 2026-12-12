@@ -1,13 +1,13 @@
 {
   "title": "Secret Invasion",
   "period": "After the Blip · Fury returns to Earth",
-  "summary": "Fury returns to Earth in secret. A familiar face is no guarantee that the person wearing it is a friend.",
+  "summary": "A group of Skrulls infiltrate governments to provoke a war between the US and Russia. Maria Hill calls Nick Fury back to Earth.",
   "story": [
-    "In Moscow, [[@nick-fury-patch|Nick Fury]] tries to stop an attack with Talos and Maria Hill. Talos has called him back to Earth because some Skrulls are passing as people in government. A bomb goes off in a square. Maria Hill runs toward a man she knows. It’s [[@gravik|Gravik]] wearing Fury’s face, and he shoots her.",
-    "Gravik grew up hearing [[captain-marvel|a promise]]. Fury and Carol were going to find his people a home. Years have gone by and they’re still in hiding. Gravik wants to drive humanity into war and take control in the aftermath. Talos is tired of waiting, too, but he keeps helping Fury. When the U.S. president’s convoy is hit, Talos dies trying to save him.",
-    "Talos’s daughter [[@giah|G’iah]] takes Fury’s face to get close to Gravik. She brings him the Harvest, the vial of DNA Fury had collected [[endgame|after the Avengers fought Thanos]]. Gravik takes it and switches on the machine before he realizes who’s standing beside him. The powers in the samples pass into both of them.",
-    "G’iah kills Gravik and helps free the prisoners the Skrulls replaced. Rhodey is among them. The president they rescued declares every extraterrestrial a threat. The opening Talos had tried to negotiate closes in public. G’iah strikes a deal with British intelligence officer Sonya Falsworth and insists on a say in how they’ll work together.",
-    "Fury’s wife Varra has lived on Earth for years with a human face. He asks her to come to the space station and help negotiate peace between the Kree and the Skrulls. At the doorway, Varra changes back into herself. They step through together."
+    "[[@nick-fury-patch|Nick Fury]] and Carol Danvers still haven’t found [[captain-marvel|the new home they promised the Skrulls]]. [[@gravik|Gravik]] plans to start a war that will wipe out humanity and leave Earth to the Skrulls.",
+    "Fury, [[@talos|Talos]] and [[@maria-hill|Maria Hill]] fail to prevent an attack in Moscow. Disguised as Fury, Gravik kills Hill. His forces then ambush the US president’s convoy. Talos dies saving the president.",
+    "Posing as Fury, Talos’s daughter [[@giah|G’iah]] brings Gravik a vial of DNA collected after [[endgame|the final battle with Thanos]]. Gravik runs the samples through his machine, giving both of them the powers of those who fought there.",
+    "G’iah kills Gravik and frees the people the Skrulls replaced, including [[@james-rhodes|James Rhodes]]. The president declares all extraterrestrials enemies. G’iah agrees to work with British intelligence officer [[@sonya-falsworth|Sonya Falsworth]].",
+    "Fury and his Skrull wife Varra head to the space station for peace talks between the Kree and the Skrulls."
   ],
   "coverAlt": "Nick Fury and Talos appear together in Secret Invasion.",
   "sceneAlt": "G’iah and Talos face each other in a dark room.",
@@ -18,15 +18,31 @@
   "notes": {
     "nick-fury-patch": {
       "name": "Nick Fury",
-      "text": "The former head of S.H.I.E.L.D. relied on Skrull allies to run missions that other people never knew about."
+      "text": "The former director of S.H.I.E.L.D. He relied on shape-shifting Skrull agents for intelligence for years."
     },
     "gravik": {
       "name": "Gravik",
-      "text": "A Skrull taken to Fury as a child. He’s finished waiting for someone else to keep their promise."
+      "text": "A Skrull who arrived on Earth as a child and once worked for Fury. He now leads the rebel faction."
+    },
+    "talos": {
+      "name": "Talos",
+      "text": "A Skrull leader and longtime ally of Fury. He believes his people can live alongside humans."
+    },
+    "maria-hill": {
+      "name": "Maria Hill",
+      "text": "Fury’s former deputy at S.H.I.E.L.D. She kept track of threats on Earth while he was in space."
     },
     "giah": {
       "name": "G’iah",
-      "text": "Talos’s daughter grew up on Earth. She’s seen the distance between the faith her father puts in people and what happens to her own."
+      "text": "A Skrull who joined Gravik’s group and began passing information to her father Talos."
+    },
+    "james-rhodes": {
+      "name": "James Rhodes",
+      "text": "The Air Force colonel who wears the War Machine armor. The Skrull impersonating him advised the US president."
+    },
+    "sonya-falsworth": {
+      "name": "Sonya Falsworth",
+      "text": "An MI6 officer investigating Skrull infiltration of the British government. She and Fury go back years."
     }
   }
 }

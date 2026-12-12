@@ -1,13 +1,13 @@
 {
   "title": "The Marvels",
   "period": "After the Blip · Earth and space",
-  "summary": "Kamala wants to meet Captain Marvel. The first time it happens, one of them can’t even stay on Earth.",
+  "summary": "Carol Danvers, Monica Rambeau and Kamala Khan swap places whenever they use their powers at the same time. The trail leads to a Kree commander.",
   "story": [
-    "[[@kamala-khan|Kamala]] is in her bedroom in Jersey City. Her bangle lights up, and suddenly [[@carol-danvers|Carol Danvers]] is in the room instead. Kamala has landed in front of Kree soldiers in space. Meanwhile, [[@monica-rambeau|Monica]] is studying a jump point in Earth orbit.",
-    "Monica has known Carol since she was a girl. When Carol went away, Monica believed she’d come back. Now they can barely stay in the same room. The power Monica [[wandavision|gained in Westview]] is tangled up with Carol’s energy and the bangle [[ms-marvel|Kamala inherited]]. Whenever two of them use their powers at once, they swap places. They start learning how to control it in Kamala’s living room.",
-    "Dar-Benn, a Kree commander, wants to make Hala habitable again. The planet fell into civil war and famine after Carol overthrew the Supreme Intelligence. Dar-Benn uses a Quantum Band to draw air, water and sunlight from other worlds. Kamala has the second band. Using both bands kills Dar-Benn. A breach opens where she was, with another universe on the far side.",
-    "Monica works out that she can seal the breach from the far side. Carol and Kamala give her the energy to do it. Monica crosses over, and the gap closes before Carol can follow. Monica can’t get back. Carol later goes to Hala and reignites its sun.",
-    "One evening, [[hawkeye|Kate Bishop]] comes home to find a teenager waiting to ask her about starting a team. Monica wakes in a hospital bed in another world. The woman beside her looks like her mother but introduces herself as Binary. The scientist nearby goes by Beast. The woman doesn’t know why Monica calls her Mom."
+    "Kree commander [[@dar-benn|Dar-Benn]] finds a Quantum Band. Its twin is [[ms-marvel|the bangle]] [[@kamala-khan|Kamala]] inherited from her grandmother. Dar-Benn uses hers to open a jump point in space.",
+    "[[@carol-danvers|Carol Danvers]] and [[@monica-rambeau|Monica Rambeau]] investigate opposite ends of the jump point. Their powers become entangled with Kamala’s. Whenever two of them use their abilities at once, they swap places. Monica [[wandavision|gained the power to manipulate light in Westview]]. Carol absorbs light and Kamala gives it a solid form.",
+    "The civil war that followed Carol’s destruction of the Supreme Intelligence devastated the Kree homeworld, Hala. Dar-Benn steals air and water from other planets to restore it. She takes Kamala’s bangle as she targets Earth’s Sun.",
+    "Using both bands kills Dar-Benn and tears open a passage to another universe. With energy from Carol and Kamala, Monica seals it from the far side and gets stranded there. Carol reignites Hala’s dying sun.",
+    "Kamala approaches [[hawkeye|Kate Bishop]] about starting a team. Monica wakes in a hospital with [[@hank-mccoy|Beast]] and Binary, this universe’s version of her mother Maria. Binary doesn’t recognize her."
   ],
   "coverAlt": "Kamala, Carol and Monica stand side by side, looking up.",
   "sceneAlt": "Binary and Beast stand side by side in the mid-credits scene.",
@@ -16,17 +16,25 @@
     "GamesRadar+ · Kamala’s offer to Kate"
   ],
   "notes": {
+    "dar-benn": {
+      "name": "Dar-Benn",
+      "text": "Leader of the Kree Empire. She blames Carol for Hala’s devastation and calls her the Annihilator."
+    },
     "kamala-khan": {
       "name": "Kamala Khan",
-      "text": "A Captain Marvel fan from Jersey City. Her family’s bangle lets her make solid shapes out of light."
+      "text": "Ms. Marvel lives with her family in Jersey City. The bangle unlocked her ability to make shields and stepping stones out of light."
     },
     "carol-danvers": {
       "name": "Carol Danvers",
-      "text": "Captain Marvel has spent years away from Earth. She was around when Monica was growing up."
+      "text": "Captain Marvel. She flew with Monica’s mother Maria in the Air Force."
     },
     "monica-rambeau": {
       "name": "Monica Rambeau",
-      "text": "An astronaut who can sense and move through light. Carol is an old friend of her family."
+      "text": "An astronaut working on Nick Fury’s space station, S.A.B.E.R. She’s known Carol since childhood."
+    },
+    "hank-mccoy": {
+      "name": "Hank McCoy · Beast",
+      "text": "The mutant scientist treating Monica. He believes she crossed over from a parallel universe and wants to tell Charles what he’s found."
     }
   }
 }

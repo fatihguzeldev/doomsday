@@ -1,13 +1,13 @@
 {
   "title": "Secret Invasion",
   "period": "Blip sonrası · Fury’nin Dünya’ya dönüşü",
-  "summary": "Talos’un çağrısıyla Dünya’ya dönen Fury, Moskova’da tanıdığı insanların yüzlerini taşıyan Skrull’ların peşine düşer.",
+  "summary": "Bir grup Skrull, ABD ile Rusya arasında savaş çıkarmak için hükümetlere sızar. Maria Hill, Nick Fury’yi Dünya’ya çağırır.",
   "story": [
-    "[[@nick-fury-patch|Nick Fury]] Moskova’da Talos ve Maria Hill’le bir saldırıyı önlemeye çalışır. Talos onu Dünya’ya çağırmıştır. Skrull’lardan bazıları insan kılığına girip hükümetlere sızar. Bir meydanda patlama olur. Maria Hill, tanıdığı adama doğru koşar. Karşısındaki [[@gravik|Gravik]], Fury’nin yüzünü takarak onu vurur.",
-    "Gravik’in öfkesi, çocukken duyduğu [[captain-marvel|bir vaade]] dayanır. Fury ve Carol halkına bir ev bulacaklarını söylemişlerdir. Yıllar geçer, hâlâ saklanırlar. Gravik devleti ele geçirmek için dünyayı savaşa itmek ister. Talos ise insanların yana çekilmesini beklemekten yorulsa da Fury’ye yardım eder. ABD başkanının konvoyu vurulduğunda onu kurtarmaya çalışırken ölür.",
-    "Talos’un kızı [[@giah|G’iah]], Gravik’i durdurmak için Fury’nin yüzüne bürünür. Yanında Harvest vardır. Fury’nin [[endgame|Avengers’ın Thanos’la savaştığı alandan]] toplattığı DNA örnekleri o küçük şişededir. Gravik, G’iah’nın kim olduğunu anlamadan şişeyi alıp makineyi çalıştırır. Örneklerden gelen güç ikisine birden geçer.",
-    "G’iah, Gravik’i öldürür ve yerine Skrull geçirilen tutsakların çıkmasına yardım eder. Aralarında Rhodey de vardır. Kurtarılan başkan, Dünya dışından gelen herkesi tehdit ilan eder. Talos’un pazarlık ederek açmaya çalıştığı kapı kapanır. G’iah, İngiliz istihbaratından Sonya Falsworth’la, şartları bu kez birlikte belirleyecekleri bir anlaşma yapar.",
-    "Fury’nin karısı Varra, Dünya’da yıllarca bir insanın yüzüyle yaşamıştır. Fury ona uzay istasyonundaki görüşmede, Skrull’larla Kree arasında barış sağlamak için yardım etmesini teklif eder. Işıklı geçidin önünde Varra kendi yüzüne döner. Fury’yle birlikte adım atar."
+    "[[@nick-fury-patch|Nick Fury]] ve Carol Danvers, [[captain-marvel|Skrull’lara söz verdikleri]] yeni yuvayı yıllardır bulamamıştır. [[@gravik|Gravik]], insanların birbirini yok edeceği bir savaş çıkarıp Dünya’yı Skrull’lara bırakmayı planlar.",
+    "Fury, [[@talos|Talos]] ve [[@maria-hill|Maria Hill]] Moskova’daki saldırıyı önleyemez. Gravik, Fury’nin kılığına girerek Hill’i öldürür. Ardından ABD başkanının konvoyuna saldırır. Talos, başkanı kurtarırken ölür.",
+    "Talos’un kızı [[@giah|G’iah]], Fury kılığında Gravik’e bir şişe götürür. Şişede [[endgame|Thanos’la son savaşın ardından]] toplanan DNA örnekleri vardır. Gravik bu örnekleri makinesine yükleyince ikisi de savaşa katılanların güçlerini kazanır.",
+    "G’iah, Gravik’i öldürüp Skrull’ların kimliklerini çaldığı insanları kurtarır. Aralarında [[@james-rhodes|James Rhodes]] da vardır. Başkan, Dünya dışından gelen herkesi düşman ilan eder. G’iah, İngiliz istihbaratından [[@sonya-falsworth|Sonya Falsworth]]’la çalışmayı kabul eder.",
+    "Fury ve Skrull eşi Varra, Kree ile Skrull’lar arasındaki barış görüşmeleri için uzay istasyonuna gider."
   ],
   "coverAlt": "Nick Fury ve Talos, Secret Invasion dizisinden bir karede.",
   "sceneAlt": "G’iah ve Talos, karanlık bir odada karşı karşıya duruyor.",
@@ -18,15 +18,31 @@
   "notes": {
     "nick-fury-patch": {
       "name": "Nick Fury",
-      "text": "Daha önce S.H.I.E.L.D.’ı yönetmiştir. Skrull işbirlikçileri bazı görevlerini yıllarca başkaları bilmeden yürütür."
+      "text": "Eski S.H.I.E.L.D. direktörü. Şekil değiştirebilen Skrull’larla yıllarca istihbarat topladı."
     },
     "gravik": {
       "name": "Gravik",
-      "text": "Küçük yaşta Fury’nin yanına getirilen bir Skrull. Halkına verilmiş bir sözün tutulmasını beklemekten vazgeçer."
+      "text": "Dünya’ya çocukken gelen ve bir süre Fury için çalışan Skrull. Şimdi Fury’ye karşı ayaklanan grubu yönetiyor."
+    },
+    "talos": {
+      "name": "Talos",
+      "text": "Fury’nin uzun zamandır birlikte çalıştığı Skrull lideri. Halkının insanlarla bir arada yaşayabileceğine inanıyor."
+    },
+    "maria-hill": {
+      "name": "Maria Hill",
+      "text": "Fury’nin S.H.I.E.L.D.’daki eski yardımcısı. Fury uzaydayken Dünya’daki tehditleri takip etti."
     },
     "giah": {
       "name": "G’iah",
-      "text": "Talos’un kızı. Dünya’da büyürken babasının insanlara güvenmesiyle yaşadıklarının arasındaki mesafeyi görür."
+      "text": "Gravik’in ekibine katıldıktan sonra babası Talos’a içeriden bilgi veren Skrull."
+    },
+    "james-rhodes": {
+      "name": "James Rhodes",
+      "text": "War Machine zırhını kullanan Hava Kuvvetleri albayı. Yerine geçen Skrull, ABD başkanına danışmanlık yapıyordu."
+    },
+    "sonya-falsworth": {
+      "name": "Sonya Falsworth",
+      "text": "Skrull’ların İngiliz hükümetine nasıl sızdığını araştıran MI6 yetkilisi. Fury’yle eskiden tanışıyor."
     }
   }
 }

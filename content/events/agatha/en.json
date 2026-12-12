@@ -1,13 +1,13 @@
 {
   "title": "Agatha All Along",
   "period": "Years after Westview",
-  "summary": "Agatha is investigating a death in Westview. A teenager from out of town makes her wonder whether she should be looking at herself.",
+  "summary": "Free of the spell in Westview, Agatha leads a coven down the Witches’ Road to regain her powers.",
   "story": [
-    "[[@agatha-harkness|Agatha]] is a Westview detective investigating a body in the woods. She meets a teenager in a back room and the set around her changes. The detective’s house gives way to the one [[wandavision|Wanda left her in]]. Agatha wakes from the spell without her powers. The boy thinks he can help her find the Witches’ Road.",
-    "Agatha recruits Lilia, Jennifer, Alice and Sharon. When they sing the witches’ ballad in the basement, a door opens in the floor. Each stop on the Road forces one of them to face something she fears. Sharon dies along the way. When [[@rio-vidal|Rio]] joins them, Agatha already knows her.",
-    "The teenager is [[@billy-maximoff|Billy]]. When the spell over Westview came down, William Kaplan died in a car accident. Billy’s mind entered his body. The posters and pictures in his room look just like things they found on the Road. He realizes he made the place real from a story Agatha used to lure other witches.",
-    "Rio has another name. She’s Death, and she knows Billy escaped her. Agatha helps Billy move Tommy into the body of a boy who’s drowning. Then, when Rio comes for Billy, Agatha puts herself in his place. She dies as she kisses Rio. The next time Billy sees her, she’s a ghost.",
-    "Billy marks the door he made with the names of the witches who died inside it. Then he turns to Agatha. They leave to find Tommy."
+    "A teenager helps [[@agatha-harkness|Agatha]] break free of [[wandavision|Wanda’s spell]]. Her powers are still gone. The teenager suggests the Witches’ Road, which promises witches what they want most if they reach the end.",
+    "Agatha recruits [[@lilia-calderu|Lilia]], [[@jennifer-kale|Jennifer]], protection witch Alice and her neighbor Sharon. When they sing a ballad together, a door to the Road opens in the basement. Sharon dies during the first trial. Agatha’s former lover [[@rio-vidal|Rio]] takes her place.",
+    "The teenager is Wanda’s son [[@billy-maximoff|Billy]]. When the spell over Westview broke, his consciousness entered the body of William Kaplan, a teenager who died in a car crash. Billy is looking for his twin, Tommy.",
+    "Alice and Lilia also die on the Road. Agatha helps Billy give Tommy a new life in the body of a drowning boy. Rio is Death herself, and she knows Billy cheated death. Agatha chooses to die in his place.",
+    "Back home, Billy realizes he created the Road without knowing it. For years, Agatha used the story to lure witches into a trap and steal their powers. She returns as a ghost and joins Billy in the search for Tommy."
   ],
   "coverAlt": "Agatha and her coven make their way through the woods.",
   "sceneAlt": "Agatha and Rio face each other in the woods.",
@@ -18,15 +18,23 @@
   "notes": {
     "agatha-harkness": {
       "name": "Agatha Harkness",
-      "text": "The witch Wanda knew as her next-door neighbor. She has lost her own power and wants out of Westview."
+      "text": "The witch who posed as Wanda’s neighbor Agnes in Westview. Wanda’s spell left her believing she was Agnes for three years."
+    },
+    "lilia-calderu": {
+      "name": "Lilia Calderu",
+      "text": "A witch who specializes in divination. She experiences parts of her life out of order."
+    },
+    "jennifer-kale": {
+      "name": "Jennifer Kale",
+      "text": "A witch who specializes in potions. A binding spell has kept her from using her powers for nearly a century."
     },
     "rio-vidal": {
       "name": "Rio Vidal",
-      "text": "She and Agatha knew each other before she reappeared among the witches. With Rio nearby, Agatha is reluctant to talk about their shared past."
+      "text": "A Green Witch who works with nature. Her history with Agatha goes back centuries before Westview."
     },
     "billy-maximoff": {
       "name": "Billy Maximoff",
-      "text": "One of the twins Wanda and Vision raised in Westview. His life there, like Tommy’s, was bound to the spell around town."
+      "text": "One of the twins Wanda and Vision raised in Westview. He can read other people’s thoughts."
     }
   }
 }

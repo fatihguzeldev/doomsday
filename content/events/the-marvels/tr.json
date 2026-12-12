@@ -1,13 +1,13 @@
 {
   "title": "The Marvels",
   "period": "Blip sonrası · Dünya ve uzay",
-  "summary": "Kamala’nın odasında birden Captain Marvel belirir. Kamala ise kendini bir grup Kree askerinin ortasında bulur.",
+  "summary": "Carol Danvers, Monica Rambeau ve Kamala Khan güçlerini aynı anda kullandıklarında yer değiştirir. Bunun nedenini araştırırken bir Kree komutanının izini bulurlar.",
   "story": [
-    "Jersey City’de [[@kamala-khan|Kamala]] odasının içindedir. Bileziği ışıldar ve bir anda onun yerinde [[@carol-danvers|Carol Danvers]] belirir. Kamala ise uzayda Kree askerlerinin karşısına çıkar. O sırada [[@monica-rambeau|Monica]], Dünya yörüngesinde bir geçidi inceler.",
-    "Monica, Carol’ı çocukluğundan beri tanır. Carol gittiğinde geri döneceğine inanmıştır. Şimdi onun yanında durabildikleri anlar bile kısa sürer. Monica’nın [[wandavision|Westview’de kazandığı]] güç, Carol’ın enerjisi ve Kamala’nın [[ms-marvel|büyükannesinden kalma bileziğiyle]] birbirine dolanmıştır. İkisi aynı anda güçlerini kullanınca yer değiştirirler. Bunu denetlemeyi Kamala’nın evinde öğrenmeye başlarlar.",
-    "Kree komutanı Dar-Benn, Hala’yı yeniden yaşanabilir hale getirmek ister. Carol, Kree’lerin Supreme Intelligence’ını devirdikten sonra Hala iç savaşa ve kıtlığa düşmüştür. Dar-Benn bir Quantum Band’le hava, su ve güneş enerjisini başka dünyalardan çeker. İkinci bilezik Kamala’dadır. Dar-Benn ikisini birden kullanınca ölür. Ardında, bir ucundan başka bir evrenin göründüğü bir yarık açılır.",
-    "Monica yarığı öbür taraftan kapatabileceğini hesaplar. Carol ile Kamala ihtiyacı olan enerjiyi ona verir. Monica öbür tarafa geçer. Carol ona yetişmeye çalışsa da yarık kapanır. Monica dönemez. Carol daha sonra Hala’ya gider ve gezegenin sönmekte olan güneşini yeniden yakar.",
-    "Bir akşam [[hawkeye|Kate Bishop]] eve geldiğinde içeride kendisine ekip kurmayı öneren bir lise öğrencisi bulur. Monica ise başka bir dünyada, hastane yatağında gözünü açar. Yanındaki kadın annesine benzer ama kendisini Binary olarak tanıtır. Yakındaki bilim insanına Beast derler. Kadın, Monica’nın ona neden anne dediğini anlamaz."
+    "Kree komutanı [[@dar-benn|Dar-Benn]], Quantum Band adı verilen iki bilezikten birini bulur. Diğeri [[@kamala-khan|Kamala]]’ya [[ms-marvel|büyükannesinden kalmıştır]]. Dar-Benn kendi bileziğiyle uzayda bir geçit açar.",
+    "[[@carol-danvers|Carol Danvers]] ve [[@monica-rambeau|Monica Rambeau]] geçidin iki ucunu incelerken güçleri Kamala’nınkiyle bağlantılı hale gelir. Artık üçünden ikisi aynı anda güçlerini kullanırsa yer değiştirirler. Monica [[wandavision|Westview’de kazandığı güçlerle]] ışığı yönlendirebilir, Carol ışığı emer, Kamala da ona şekil verir.",
+    "Carol, Kree’leri yöneten Supreme Intelligence’ı yok ettikten sonra çıkan iç savaş Hala’yı yaşanmaz hale getirmiştir. Dar-Benn, Hala’ya başka gezegenlerden hava ve su taşır. Sıra Güneş’e geldiğinde Kamala’nın bileziğini de alır.",
+    "Dar-Benn iki bileziği birlikte kullanınca ölür ve başka bir evrene açılan bir yarık oluşur. Monica, Carol ve Kamala’dan aldığı enerjiyle yarığı diğer taraftan kapatır. Orada mahsur kalır. Carol, Hala’nın sönmekte olan yıldızını yeniden yakar.",
+    "Kamala yeni bir ekip kurmak için [[hawkeye|Kate Bishop]]’a gider. Monica ise bir hastanede uyanır. Yanında [[@hank-mccoy|Beast]] ve annesi Maria’nın bu evrendeki versiyonu Binary vardır. Binary, Monica’yı tanımaz."
   ],
   "coverAlt": "Kamala, Carol ve Monica yan yana durmuş, yukarı bakıyor.",
   "sceneAlt": "Binary ve Beast, The Marvels’ın jenerik arası sahnesinde yan yana duruyor.",
@@ -16,17 +16,25 @@
     "GamesRadar+ · Kamala’nın Kate’e teklifi"
   ],
   "notes": {
+    "dar-benn": {
+      "name": "Dar-Benn",
+      "text": "Kree İmparatorluğu’nun lideri. Hala’daki yıkımdan sorumlu tuttuğu Carol’a Annihilator diyor."
+    },
     "kamala-khan": {
       "name": "Kamala Khan",
-      "text": "Captain Marvel’a hayran olan Jersey City’li öğrenci. Ailesinin bileziğiyle ışığa katı biçimler verebilir."
+      "text": "Jersey City’de ailesiyle yaşayan Ms. Marvel. Bileziğin açığa çıkardığı güç sayesinde ışıktan kalkanlar ve basamaklar yapabiliyor."
     },
     "carol-danvers": {
       "name": "Carol Danvers",
-      "text": "Captain Marvel. Yıllarını Dünya dışında geçirir ve Monica’nın çocukken tanıdığı kadındır."
+      "text": "Captain Marvel. Monica’nın annesi Maria’yla birlikte Hava Kuvvetleri’nde pilotluk yaptı."
     },
     "monica-rambeau": {
       "name": "Monica Rambeau",
-      "text": "Işığı algılayıp içinden geçebilen bir uzay görevlisi. Carol eski bir aile dostudur."
+      "text": "Nick Fury’nin uzay istasyonu S.A.B.E.R.’da görev yapan astronot. Carol’ı çocukluğundan beri tanıyor."
+    },
+    "hank-mccoy": {
+      "name": "Hank McCoy · Beast",
+      "text": "Monica’yı muayene eden mutant bilim insanı. Onun paralel bir evrenden geldiğini düşünüyor ve bulgularını Charles’la paylaşmak istiyor."
     }
   }
 }

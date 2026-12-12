@@ -1,13 +1,13 @@
 {
   "title": "Agatha All Along",
   "period": "Westview’den yıllar sonra",
-  "summary": "Agatha, Westview’deki bir cinayeti araştırdığını sanır. Evine giren bir genç, kasabada unuttuğu şeyleri hatırlamasına yardım eder.",
+  "summary": "Westview’deki büyüden kurtulan Agatha, güçlerini geri kazanmak için bir grup cadıyla Witches’ Road’a girer.",
   "story": [
-    "[[@agatha-harkness|Agatha]], Westview’de ormanda bulunan bir cesedi araştıran dedektiftir. Evinin arka odasında bir gençle karşılaşınca çevresindeki dekor değişir. Dedektifin evi, [[wandavision|Wanda’nın onu bıraktığı]] eve dönüşür. Agatha büyüden uyanır ama kendi gücü geri gelmez. İçeri giren genç, Witches’ Road’u bulmasına yardım edebileceğine inanır.",
-    "Agatha, Lilia’yı, Jennifer’ı, Alice’i ve Sharon’ı yanına alır. Bodrumda cadıların şarkısını söylediklerinde zeminde bir kapı açılır. Witches’ Road’da her durak, bir başkasının korkularını önlerine çıkarır. Sharon yolda ölür. Cadıların yanına gelen [[@rio-vidal|Rio]]’yu Agatha çok eskiden tanır.",
-    "Genç, [[@billy-maximoff|Billy]]’dir. Westview’in büyüsü çözülürken William Kaplan bir trafik kazasında ölür. Billy’nin bilinci onun bedenine geçer. Kendi odasında eski afişlere ve duvarlara astığı resimlere bakınca yolda karşılaştıkları şeyleri tanır. Agatha’nın cadıları tuzağa çekmek için anlattığı yolu gerçeğe dönüştürenin kendisi olduğunu anlar.",
-    "Rio’nun bir adı daha vardır. O, Death’tir ve Billy’nin ölümden kaçtığını bilir. Agatha, Billy’nin kardeşi Tommy’yi boğulmakta olan bir çocuğun bedenine geçirmesine yardım eder. Sonra Billy’yi vermek yerine Rio’nun karşısına kendisi çıkar. Rio’yu öptüğü anda ölür. Billy onu yeniden gördüğünde Agatha bir hayalettir.",
-    "Billy, açtığı yolun kapısına orada ölenlerin adlarını yazar. Sonra arkasını dönüp Agatha’ya bakar. Birlikte Tommy’yi aramaya çıkarlar."
+    "Bir genç, [[@agatha-harkness|Agatha]]’yı [[wandavision|Wanda’nın büyüsünden]] kurtarır. Agatha’nın güçleri geri gelmez. Genç ona Witches’ Road’u önerir. Söylentiye göre yolu tamamlayan her cadı en çok istediği şeye kavuşur.",
+    "Agatha, [[@lilia-calderu|Lilia]], [[@jennifer-kale|Jennifer]], koruma büyülerinde uzman Alice ve komşusu Sharon’ı bir araya getirir. Birlikte bir şarkı söyleyince bodrumda yola açılan bir kapı belirir. Sharon ilk sınavda ölür. Yerine Agatha’nın eski sevgilisi [[@rio-vidal|Rio]] gelir.",
+    "Genç aslında Wanda’nın oğlu [[@billy-maximoff|Billy]]’dir. Westview’deki büyü bozulurken bilinci, trafik kazasında ölen William Kaplan’ın bedenine geçmiştir. Billy şimdi ikiz kardeşi Tommy’yi arar.",
+    "Alice ve Lilia da yolda ölür. Agatha, Billy’nin Tommy’ye boğulmakta olan bir çocuğun bedeninde yeni bir hayat vermesine yardım eder. Rio aslında Death’tir ve Billy’nin ölümden kaçtığını bilir. Agatha, Billy’nin yerine ölmeyi seçer.",
+    "Billy eve dönünce yolu farkında olmadan kendisinin yarattığını anlar. Agatha yıllarca bu hikâyeyle cadıları kandırıp güçlerini çalmıştır. Hayalet olarak geri dönen Agatha, Tommy’yi aramak için Billy’ye katılır."
   ],
   "coverAlt": "Agatha ve beraberindeki cadılar ormanda ilerliyor.",
   "sceneAlt": "Agatha ve Rio ormanda karşı karşıya duruyor.",
@@ -18,15 +18,23 @@
   "notes": {
     "agatha-harkness": {
       "name": "Agatha Harkness",
-      "text": "Wanda’nın Westview’de komşusu olarak tanıdığı cadı. Agatha’nın kendi gücü yoktur ve kasabanın dışına çıkmak ister."
+      "text": "Westview’de Wanda’nın komşusu Agnes kılığına giren cadı. Wanda onu büyüleyince üç yıl boyunca kendini Agnes sandı."
+    },
+    "lilia-calderu": {
+      "name": "Lilia Calderu",
+      "text": "Kehanet konusunda uzman bir cadı. Hayatındaki bazı olayları kronolojik sıranın dışında yaşıyor."
+    },
+    "jennifer-kale": {
+      "name": "Jennifer Kale",
+      "text": "İksir hazırlayan bir cadı. Bir büyü yüzünden yaklaşık bir asırdır güçlerini kullanamıyor."
     },
     "rio-vidal": {
       "name": "Rio Vidal",
-      "text": "Agatha’nın daha önce tanıdığı, cadılar arasında yeniden beliren bir kadın. Agatha onun yanındayken eskiden yaşadığı şeylerden söz etmekten kaçınır."
+      "text": "Doğa büyüsüyle çalışan bir Green Witch. Agatha’yla ilişkileri Westview’den yüzyıllar öncesine dayanıyor."
     },
     "billy-maximoff": {
       "name": "Billy Maximoff",
-      "text": "Westview’de Wanda ile Vision’ın büyüttüğü ikizlerden biri. Tommy’yle birlikte kasabanın çevresindeki büyüye bağlıdır."
+      "text": "Wanda ile Vision’ın Westview’de büyüttüğü ikizlerden biri. Başkalarının düşüncelerini okuyabiliyor."
     }
   }
 }
