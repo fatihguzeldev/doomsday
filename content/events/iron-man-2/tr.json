@@ -5,9 +5,9 @@
   "story": [
     "Tony Stark, [[iron-man|göğsündeki reaktörde]] kullandığı paladyumun kendisini zehirlediğini öğrenir. Bunu yakınlarından saklar ve Stark Industries’in yönetimini [[@pepper-potts|Pepper Potts]]’a devreder.",
     "Monaco Grand Prix’sinde [[@ivan-vanko|Ivan Vanko]] Tony’ye saldırır. Pepper ve Tony’nin şoförü [[@happy-hogan|Happy Hogan]] yedek zırhı piste yetiştirir. Vanko yakalanır ama Tony’nin rakibi [[@justin-hammer|Justin Hammer]] onu hapisten kaçırıp kendi şirketinde çalıştırır.",
-    "Tony, doğum günü partisinde sarhoşken zırhıyla konukları tehlikeye atar. Arkadaşı [[@james-rhodes|James Rhodes]] başka bir zırhla Tony’yi durdurur ve zırhı üsse götürür. Nick Fury de Tony’nin yeni asistanı Natalie’nin aslında S.H.I.E.L.D. ajanı [[@natasha-romanoff|Natasha Romanoff]] olduğunu açıklar.",
+    "Tony, doğum günü partisinde sarhoşken zırhıyla konukları tehlikeye atar. Arkadaşı [[@james-rhodes|James Rhodes]] başka bir zırhla Tony’yi durdurur ve zırhı üsse götürür. [[@nick-fury-patch|Nick Fury]] de Tony’nin yeni asistanı Natalie’nin aslında S.H.I.E.L.D. ajanı [[@natasha-romanoff|Natasha Romanoff]] olduğunu açıklar.",
     "Fury’nin getirdiği eski kayıtlardan yola çıkan Tony, babasının Stark Expo maketine gizlediği element modelini bulur. Bu elementi üretip reaktördeki paladyumun yerine kullanır.",
-    "Fuarda Vanko, Hammer’ın dronlarını ve Rhodes’un War Machine zırhını ele geçirir. Natasha kontrolü Rhodes’a geri verir. Tony ve Rhodes birlikte Vanko’yu yener. Natasha’nın raporunu okuyan Fury, Tony’ye Avengers’a danışmanlık yapmasını teklif eder. Bu sırada [[@phil-coulson|Phil Coulson]], New Mexico’da bir kraterin ortasında çekiç bulur."
+    "Fuarda Vanko, Hammer’ın dronlarını ve Rhodes’un War Machine zırhını ele geçirir. Natasha kontrolü Rhodes’a geri verir. Tony ve Rhodes birlikte Vanko’yu yener. Natasha’nın raporunu okuyan Fury, Tony’ye Avengers’a danışmanlık yapmasını teklif eder. Bu sırada [[@phil-coulson|Phil Coulson]], New Mexico’da bir kraterde çekiç bulur."
   ],
   "coverAlt": "Zırhlı Tony Stark’ın karşısında gümüş renkli zırhıyla James Rhodes.",
   "sceneAlt": "Natasha Romanoff siyah kıyafetiyle yere çömelmiş, karşısına bakıyor.",
@@ -22,7 +22,7 @@
     },
     "ivan-vanko": {
       "name": "Ivan Vanko",
-      "text": "Rus fizikçi. Babası Anton, ark reaktörü üzerinde Howard Stark’la birlikte çalıştı. Ivan, Stark ailesinin babasının emeğine el koyduğuna inanıyor."
+      "text": "Rus fizikçi. Babası Anton Vanko, ark reaktörünü Howard Stark’la birlikte geliştirdi. Ivan, Stark ailesinin babasının emeğine el koyduğuna inanıyor."
     },
     "happy-hogan": {
       "name": "Harold “Happy” Hogan",
@@ -43,6 +43,10 @@
     "phil-coulson": {
       "name": "Phil Coulson",
       "text": "Tony’nin Afganistan’dan dönüşünü araştıran ajan. Fury onu yeni bir görev için New Mexico’ya gönderir."
+    },
+    "nick-fury-patch": {
+      "name": "Nick Fury",
+      "text": "S.H.I.E.L.D. direktörü. Tony dünyaya Iron Man olduğunu açıkladığı gece onunla Avengers hakkında konuştu."
     }
   }
 }

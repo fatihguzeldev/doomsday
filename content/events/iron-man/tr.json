@@ -6,7 +6,7 @@
     "Afganistan’da [[@ten-rings|Ten Rings]] örgütü, [[@tony-stark|Tony Stark]]’ı kaçırır. Tony’yi yaralayan füzenin üzerinde kendi şirketinin adı yazılıdır. Örgütün elinde başka Stark Industries silahları da vardır.",
     "Tony’yle birlikte esir tutulan [[@ho-yinsen|Dr. Ho Yinsen]] onu ameliyat eder. İkisi, Tony’yi hayatta tutacak küçük bir ark reaktörü ve kaçmak için bir zırh yapar. Yinsen, Tony’ye zaman kazandırmaya çalışırken ölür.",
     "Tony ABD’ye döner dönmez silah üretimini durduracağını açıklar. Zırhını geliştirip Afganistan’a geri döner ve Yinsen’in köyünü Ten Rings’in elinden kurtarır.",
-    "Asistanı [[@pepper-potts|Pepper Potts]], şirketin ortağı [[@obadiah-stane|Obadiah Stane]]’in Ten Rings’e silah sattığını ve Tony’yi öldürmeleri için onlarla anlaştığını ortaya çıkarır. Stane, kendi zırhını çalıştırmak için Tony’nin göğsündeki reaktörü çalar. Pepper’ın hatıra olarak sakladığı ilk reaktör sayesinde Tony hayatta kalır. İkisi birlikte Stane’i durdurur.",
+    "Asistanı [[@pepper-potts|Pepper Potts]], şirketin ortağı [[@obadiah-stane|Obadiah Stane]]’in Ten Rings’e silah sattığını ve Tony’yi öldürmeleri için onlarla anlaştığını ortaya çıkarır. Stane, kendi zırhını çalıştırmak için Tony’nin göğsündeki reaktörü çalar. Tony, Pepper’ın hatıra olarak sakladığı ilk reaktörü takıp Stane’in peşine düşer. Pepper fabrikadaki büyük reaktörü aşırı yükleyerek Stane’i durdurur.",
     "S.H.I.E.L.D. ajanı [[@phil-coulson|Phil Coulson]], Tony’nin kimliğini gizlemek için bir basın açıklaması hazırlar. Tony ise kameraların önünde Iron Man olduğunu söyler. O akşam [[@nick-fury-patch|Nick Fury]], [[captain-marvel|Avengers Initiative]] hakkında konuşmak için Tony’yi evinde ziyaret eder."
   ],
   "coverAlt": "Tony Stark atölyesinde avucuna taktığı itici sistemi deniyor.",
@@ -30,11 +30,11 @@
     },
     "pepper-potts": {
       "name": "Pepper Potts",
-      "text": "Tony’nin iş takvimini ve özel işlerini yönetir. Atölyesine girip çıkabilen birkaç kişiden biri."
+      "text": "Tony’nin işlerini ve günlük programını düzenler. Atölyesine girip çıkabilen birkaç kişiden biri."
     },
     "obadiah-stane": {
       "name": "Obadiah Stane",
-      "text": "Howard Stark’ın eski iş ortağı. Howard öldüğünde Tony şirketi devralacak yaşa gelene kadar Stark Industries’i yönetti."
+      "text": "Tony’nin babası Howard Stark’ın iş ortağıydı. Howard ölünce şirketin başına geçti. Tony yönetimi devraldıktan sonra da şirkette kaldı."
     },
     "phil-coulson": {
       "name": "Phil Coulson",

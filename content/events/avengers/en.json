@@ -4,7 +4,7 @@
   "summary": "When Loki steals the Tesseract, Nick Fury brings the Avengers together for the first time.",
   "story": [
     "At a S.H.I.E.L.D. facility, the [[@tesseract|Tesseract]] opens a portal. [[@loki|Loki]] steps through and uses his scepter to take control of agent [[@clint-barton|Clint Barton]] and physicist [[@erik-selvig|Erik Selvig]]. He escapes with both men and the Tesseract.",
-    "Nick Fury calls in [[first-avenger|Steve Rogers]] and [[iron-man|Tony Stark]]. [[@natasha-romanoff|Natasha Romanoff]] recruits [[incredible-hulk|Bruce Banner]] to trace the gamma radiation from the Tesseract. Steve and Tony capture Loki in Germany, where [[thor|Thor]] comes looking for his brother.",
+    "[[@nick-fury-patch|Nick Fury]] calls in [[first-avenger|Steve Rogers]] and [[iron-man|Tony Stark]]. [[@natasha-romanoff|Natasha Romanoff]] recruits [[incredible-hulk|Bruce Banner]] to trace the gamma radiation from the Tesseract. Steve and Tony capture Loki in Germany, where [[thor|Thor]] comes looking for his brother.",
     "Barton attacks S.H.I.E.L.D.’s Helicarrier. Natasha breaks Loki’s hold over him, but Loki kills [[@phil-coulson|Phil Coulson]] during his escape. Tony works out that Loki is heading for Stark Tower in New York.",
     "Selvig uses the Tesseract to open a portal above the tower. The six Avengers fight together for the first time as the [[@chitauri|Chitauri]] invade Manhattan. Steve coordinates the defense and the Hulk takes down Loki.",
     "The World Security Council launches a nuclear missile at New York. Tony redirects it through the portal into the Chitauri mothership. Natasha closes the portal with Loki’s scepter. Tony falls back through just in time for the Hulk to catch him.",
@@ -48,6 +48,10 @@
     "thanos": {
       "name": "Thanos",
       "text": "The Titan who supplied Loki with an army and a scepter in return for the Tesseract."
+    },
+    "nick-fury-patch": {
+      "name": "Nick Fury",
+      "text": "The S.H.I.E.L.D. director launched the Avengers Initiative after meeting Carol Danvers to protect Earth from threats beyond it."
     }
   }
 }

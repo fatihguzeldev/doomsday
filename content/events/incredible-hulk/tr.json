@@ -3,7 +3,7 @@
   "period": "2010",
   "summary": "Bruce Banner, Hulk’a dönüşmesini engelleyecek bir tedavi ararken General Ross Brezilya’da izini bulur.",
   "story": [
-    "Bir gama ışını deneyinden beri [[@bruce-banner|Bruce Banner]] öfkelendiğinde Hulk’a dönüşür. Brezilya’da saklanırken çalıştığı fabrikada bir şişeye kanı damlar. ABD’de içeceği tüketen adam hastalanınca [[@ross-2008|General Ross]] şişenin izini sürerek Bruce’u bulur.",
+    "[[@bruce-banner|Bruce Banner]], bir gama ışını deneyinden sonra öfkelendiğinde Hulk’a dönüşmeye başlar. Brezilya’da bir içecek fabrikasında çalışırken elini keser. Kanının damladığı şişe ABD’ye gider. Gazozu içen adam hastalanınca [[@ross-2008|General Ross]] şişenin izini sürerek Bruce’u bulur.",
     "Ross’un gönderdiği [[@emil-blonsky|Emil Blonsky]], Hulk’u durduramaz. Bruce ABD’ye kaçarken Blonsky, bir sonraki karşılaşmada ona yetişebilmek için deneysel bir serum almayı kabul eder.",
     "Bruce, eski sevgilisi [[@betty-ross|Betty Ross]]’la birlikte tedavi için [[@samuel-sterns|Dr. Samuel Sterns]]’e gider. Sterns, Bruce’un gönderdiği kan örneğini çoğaltmıştır. Askerler Bruce’u yakalayınca Blonsky, Sterns’i kendisine bu kandan vermeye zorlar.",
     "Blonsky, Abomination’a dönüşüp Harlem’e saldırır. Laboratuvarda Bruce’un kanı Sterns’in alnındaki yaraya bulaşır. Bruce, Blonsky’yi durdurmak için tekrar Hulk’a dönüşür. Betty’nin müdahalesiyle onu öldürmekten vazgeçer.",
@@ -30,7 +30,7 @@
     },
     "betty-ross": {
       "name": "Betty Ross",
-      "text": "General Ross’un kızı ve Bruce’un deneyde birlikte çalıştığı bilim insanı. Deneye ait verilerin bir kopyasını sakladı."
+      "text": "General Ross’un kızı. Bruce’la birlikte gama ışınları üzerine çalıştı ve deney verilerinin bir kopyasını sakladı."
     },
     "samuel-sterns": {
       "name": "Samuel Sterns",

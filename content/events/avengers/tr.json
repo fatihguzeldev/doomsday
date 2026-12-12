@@ -4,7 +4,7 @@
   "summary": "Loki, Tesseract’ı çalınca Nick Fury, Avengers’ı ilk kez bir araya getirir.",
   "story": [
     "S.H.I.E.L.D.’ın araştırma tesisinde [[@tesseract|Tesseract]] bir geçit açar. Geçitten gelen [[@loki|Loki]], asasıyla ajan [[@clint-barton|Clint Barton]] ve fizikçi [[@erik-selvig|Erik Selvig]]’in zihinlerini kontrol altına alır. İkisini de yanına alıp Tesseract’la kaçar.",
-    "Nick Fury, [[first-avenger|Steve Rogers]] ve [[iron-man|Tony Stark]]’ı göreve çağırır. [[@natasha-romanoff|Natasha Romanoff]], Tesseract’ın yaydığı gama ışınlarını takip edebilmesi için [[incredible-hulk|Bruce Banner]]’ı ekibe katar. Steve ve Tony Almanya’da Loki’yi yakalayınca [[thor|Thor]] da kardeşinin peşinden gelir.",
+    "[[@nick-fury-patch|Nick Fury]], [[first-avenger|Steve Rogers]] ve [[iron-man|Tony Stark]]’ı göreve çağırır. [[@natasha-romanoff|Natasha Romanoff]], Tesseract’ın yaydığı gama ışınlarını takip edebilmesi için [[incredible-hulk|Bruce Banner]]’ı ekibe katar. Steve ve Tony Almanya’da Loki’yi yakalayınca [[thor|Thor]] da kardeşinin peşinden gelir.",
     "Barton, S.H.I.E.L.D.’ın uçan karargâhına saldırır. Natasha onu asanın etkisinden kurtarır ama Loki kaçarken [[@phil-coulson|Phil Coulson]]’ı öldürür. Tony, Loki’nin hedefinin New York’taki Stark Tower olduğunu anlar.",
     "Selvig, kulenin tepesinde Tesseract’la bir geçit açar. [[@chitauri|Chitauri]] ordusu şehre girince altı Avenger ilk kez birlikte savaşır. Steve ekibi yönetirken Hulk, Loki’yi etkisiz hâle getirir.",
     "Dünya Güvenlik Konseyi New York’a nükleer füze gönderir. Tony füzeyi geçitten geçirip Chitauri’nin ana gemisine yönlendirir. Natasha, Loki’nin asasıyla geçidi kapatır. Tony son anda Dünya’ya döner ve Hulk onu havada yakalar.",
@@ -48,6 +48,10 @@
     "thanos": {
       "name": "Thanos",
       "text": "Loki’ye asayı ve Chitauri ordusunu sağlayan Titan. Karşılığında Tesseract’ı istiyor."
+    },
+    "nick-fury-patch": {
+      "name": "Nick Fury",
+      "text": "S.H.I.E.L.D. direktörü. Carol Danvers’la tanıştıktan sonra Dünya’yı uzaydan gelecek saldırılara karşı korumak için Avengers projesini başlattı."
     }
   }
 }
