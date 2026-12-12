@@ -1,5 +1,5 @@
 import { languageKey, openPreferredPage } from '../client/language.js';
-import { styleVersion } from './styles.js';
+import { clientPath, styleVersion } from './assets.js';
 import { type Catalog, locales } from '../content/catalog.js';
 import { type World, worlds } from '../content/events.js';
 import { escape as e } from '../text.js';
@@ -102,7 +102,8 @@ export function page(model: Catalog, route: string, info: PageInfo, content: str
   ${route.startsWith('events/') ? '<link rel="preload" href="/fonts/sourceserif4-latin.woff2" as="font" type="font/woff2" crossorigin>' : ''}
   <link rel="stylesheet" href="/fonts/fonts.css">
   <link rel="stylesheet" data-site href="/site.css?v=${styleVersion}">
-  <script type="module" src="/client/main.js"></script>
+  <link rel="modulepreload" href="/${clientPath}/audio.js">
+  <script type="module" src="/${clientPath}/main.js"></script>
 </head>
 <body>
   <audio id="score" src="/audio/borrowed-time.mp4" loop preload="none"></audio>

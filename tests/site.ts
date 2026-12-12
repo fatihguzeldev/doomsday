@@ -70,6 +70,8 @@ await test('renders local timelines, stories, universe routes, search, and Turki
 
   const style = file('index.html').match(/href="(\/site\.css\?v=[a-f0-9]+)"/)?.[1];
   assert.ok(style);
+  const client = file('index.html').match(/src="(\/client\/[a-f0-9]{12})\/main\.js"/)?.[1];
+  assert.ok(client);
   for (const home of ['index.html', 'tr/index.html']) {
     assert.match(file(home), /<title>The Road to Doomsday \| MCU [^<]+<\/title>/);
     assert.match(
@@ -148,6 +150,8 @@ await test('renders local timelines, stories, universe routes, search, and Turki
     }
     if (!path.startsWith('olay/')) {
       assert.ok(html.includes(style), path);
+      assert.ok(html.includes(`src="${client}/main.js"`), path);
+      assert.ok(html.includes(`href="${client}/audio.js"`), path);
       const guide = 'https://github.com/fatihguzeldev/doomsday/blob/main/CONTRIBUTING.md';
       assert.ok(html.includes(`class="translate" href="${guide}#translation"`), path);
       assert.ok(html.includes(`class="contribute" href="${guide}"`), path);

@@ -1,6 +1,6 @@
-import { cp, mkdir, mkdtemp, rename, rm, writeFile } from 'node:fs/promises';
+import { appendFile, cp, mkdir, mkdtemp, rename, rm, writeFile } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
-import { styles } from '../src/site/styles.js';
+import { clientPath, clientSource, styles } from '../src/site/assets.js';
 import sharp from 'sharp';
 import { eventImages } from '../src/site/images.js';
 import { renderSite } from '../src/site/render.js';
@@ -31,7 +31,8 @@ async function publish({ files, images }: ReturnType<typeof renderSite>) {
   try {
     await cp('public', stage, { recursive: true });
     await writeFile(join(stage, 'site.css'), styles);
-    await cp('.build/src/client', join(stage, 'client'), { recursive: true });
+    await cp(clientSource, join(stage, clientPath), { recursive: true });
+    await appendFile(join(stage, '_redirects'), `\n/client/:file /${clientPath}/:file 302\n`);
     await cp('content/art', join(stage, 'art'), { recursive: true });
     await coverArt(join(stage, 'art'));
     await cp('content/guide', join(stage, 'guide'), { recursive: true });
