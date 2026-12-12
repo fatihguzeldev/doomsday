@@ -3,15 +3,37 @@
   "period": "4 Aralık 2026 yeniden gösterimi",
   "summary": "Ek sahneler, Damage Control’ün deneylerinin açığa çıkmasını ve Strange’in Wong’a getirdiği uyarıyı gösterir.",
   "story": [
-    "[[@bill-metzger|Bill Metzger]], Damage Control’ün genetik deneylerine ait kayıtların sızdığını radyodan öğrenir. Elinde [[brand-new-day|Peter’ın güçlerini baskılamak için tasarladığı çip]] vardır.",
-    "New York’taki Sanctum’da [[@wong|Wong]], yaralı [[@stephen-strange|Stephen Strange]]’in bir aynadan çıktığını görür. Strange, evrenlerin çarpışmasını önleyebilecek kişilerin hedef alındığını söyler. [[@bruce-banner-ruffalo|Bruce Banner]] ve [[@carol-danvers|Carol Danvers]]’ın adlarını verip Wong’dan herkesi toplamasını ister. Konuşurlarken yeşil bir geçit açılır ve ikisini de içine çeker."
+    "Peter, [[@scorpion|Scorpion]]’la dövüşürken güçlerinin kontrolünü kaybeder. Hastaneye gidip hemşire [[@claire-temple|Claire Temple]]’a artık kendi vücudunun ağ ürettiğini anlatır. Claire bir bilim insanına danışmasını önerir.",
+    "Peter, [[@bruce-banner-ruffalo|Bruce Banner]]’ı üniversitede bulur. Banner’ın [[@hulk-inhibitor|bileğine taktığı cihaz]] Hulk’a dönüşmesini engeller. Peter da kendi güçlerini baskılamak için benzer bir çip tasarlar.",
+    "İlk jenerik sahnesinde [[@bill-metzger|Bill Metzger]] arabayla New York’tan ayrılır. Radyodan [[brand-new-day|Damage Control’ün genetik deneylerine]] ait kayıtların sızdığını öğrenir. Elinde Peter’ın tasarladığı çip vardır.",
+    "İkinci sahnede [[@wong|Wong]], New York’taki Sanctum’da yaralı [[@stephen-strange|Stephen Strange]]’in bir aynadan çıktığını görür. Strange’e göre birileri onun, Banner’ın ve [[@carol-danvers|Carol Danvers]]’ın peşindedir. Üçü de evrenlerin çarpışmasını önleyebilecek güce sahiptir. Strange, Wong’dan çıraklar dahil bütün büyücüleri çağırmasını ister. Yeşil bir geçit açılır ve ikisini de içine çeker."
   ],
-  "coverAlt": "Spider-Man: [Brand New] Brand New Day’in Sony Pictures yeniden gösterim tanıtım görseli.",
-  "sceneAlt": "İlk kurguda Spider-Man, Damage Control’den Bill Metzger’la tokalaşıyor.",
+  "coverAlt": "Peter Parker, evinde etrafını saran ağlara bakıyor.",
+  "sceneAlt": "Peter, hastane önlüğü ve Spider-Man maskesiyle hemşire Claire Temple’ın yanında duruyor.",
+  "extraAlt": "Bruce Banner, Peter’la konuşurken Hulk’a dönüşme taklidi yapıyor.",
   "sourceLabels": [
-    "Variety • 4 Aralık kurgusundaki iki jenerik sahnesi"
+    "The Direct • Claire Temple’ın hastane sahnesi",
+    "Nerdist • Banner’ın bilekliği ve Peter’ın çipi",
+    "Variety • 4 Aralık kurgusundaki iki jenerik sahnesi",
+    "Nerdist • Strange ve Wong’un Sanctum’daki karşılaşması"
   ],
   "notes": {
+    "scorpion": {
+      "name": "Mac Gargan / Scorpion",
+      "text": "Spider-Man’in Staten Island feribotunda karşılaştığı suçlu. Bu kez mekanik bir kuyruğu olan zırhla Peter’ın karşısına çıkar."
+    },
+    "claire-temple": {
+      "name": "Claire Temple",
+      "text": "Metro General’da çalışan hemşire. New York’ta Matt Murdock ve Luke Cage’i de tedavi etti."
+    },
+    "bruce-banner-ruffalo": {
+      "name": "Bruce Banner",
+      "text": "Gama ışınları üzerine çalışan bilim insanı. Peter, kendi vücudundaki değişimi anlamak için Banner’ın dersine gider."
+    },
+    "hulk-inhibitor": {
+      "name": "Banner’ın bilekliği",
+      "text": "Bileklik, Banner’ın vücudundaki gama ışınımını baskılar. Peter’ın kendisi için geliştirdiği çip de benzer şekilde çalışır."
+    },
     "bill-metzger": {
       "name": "Bill Metzger",
       "text": "Jean Grey’i deneyler için alıkoyan Damage Control yöneticisi."
@@ -23,10 +45,6 @@
     "stephen-strange": {
       "name": "Stephen Strange / Doctor Strange",
       "text": "Başka bir evrenin kendi evreniyle çarpışma tehlikesini Earth-838’de öğrendi. Clea’yla birlikte bir çarpışmayı önlemek için yola çıktı."
-    },
-    "bruce-banner-ruffalo": {
-      "name": "Bruce Banner",
-      "text": "Hulk’a dönüşen bilim insanı. Peter, kendi çipini tasarlarken Banner’ın çalışmasından yararlandı."
     },
     "carol-danvers": {
       "name": "Carol Danvers / Captain Marvel",

@@ -6,13 +6,25 @@
     "encore"
   ],
   "cover": {
-    "credit": "Sony Pictures / Marvel Studios",
-    "url": "https://spidermanbrandnewday.movie/gallery/",
-    "fit": "contain"
+    "credit": "Sony Pictures / Marvel Studios via GamesRadar+",
+    "url": "https://www.gamesradar.com/entertainment/marvel-movies/spider-man-brand-new-day-theatrical-re-release-shares-first-look-at-rosario-dawsons-previous-deleted-netflix-daredevil-character-cameo/",
+    "focal": [
+      50,
+      32
+    ]
   },
   "sources": [
     {
+      "url": "https://thedirect.com/article/spider-man-brand-new-day-extended-cut-avengers-endgame-encore"
+    },
+    {
+      "url": "https://nerdist.com/article/what-happens-with-bruce-banner-hulk-in-spider-man-brand-new-day/"
+    },
+    {
       "url": "https://au.variety.com/2026/film/global/spider-man-brand-new-day-doctor-strange-doom-x-men-43252/"
+    },
+    {
+      "url": "https://nerdist.com/article/spider-man-brand-new-day-rerelease-post-credits-scene-explained/"
     }
   ]
 }

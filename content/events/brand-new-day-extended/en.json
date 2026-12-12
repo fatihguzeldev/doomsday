@@ -3,15 +3,37 @@
   "period": "December 4, 2026 re-release",
   "summary": "The extended cut reveals the fallout from the Damage Control experiments and brings Strange back to the Sanctum.",
   "story": [
-    "[[@bill-metzger|Bill Metzger]] hears on the radio that records of Damage Control’s genetic experiments have leaked. He’s holding the [[brand-new-day|chip Peter designed to suppress his powers]].",
-    "At the New York Sanctum, [[@wong|Wong]] sees a wounded [[@stephen-strange|Stephen Strange]] emerge from a mirror. Strange says someone is targeting the people who could stop universes from colliding. He names [[@bruce-banner-ruffalo|Bruce Banner]] and [[@carol-danvers|Carol Danvers]] and asks Wong to assemble the team. A green portal opens and pulls them both in."
+    "After losing control of his powers during a fight with [[@scorpion|Scorpion]], Peter goes to the hospital. In a scene restored for the extended cut, nurse [[@claire-temple|Claire Temple]] suggests he ask a scientist why his body has started producing its own webbing.",
+    "That’s why Peter seeks out [[@bruce-banner-ruffalo|Bruce Banner]]. The [[@hulk-inhibitor|device on Banner’s wrist]] keeps him from turning into the Hulk. Peter designs a similar chip to suppress his own powers.",
+    "In the first credits scene, [[@bill-metzger|Bill Metzger]] is leaving New York by car when he hears on the radio that records of [[brand-new-day|Damage Control’s genetic experiments]] have leaked. He’s holding Peter’s chip.",
+    "In the second scene, [[@wong|Wong]] sees an injured [[@stephen-strange|Stephen Strange]] step out of a mirror at the New York Sanctum. Strange says someone is targeting the people who could stop universes from colliding. The targets include Banner, [[@carol-danvers|Carol Danvers]] and Strange himself. He asks Wong to gather every sorcerer, even the novices. A green portal opens and pulls them both in."
   ],
-  "coverAlt": "Sony Pictures’ promotional artwork for the Spider-Man: [Brand New] Brand New Day re-release.",
-  "sceneAlt": "Spider-Man shakes hands with Bill Metzger of Damage Control in the original cut.",
+  "coverAlt": "Peter Parker surrounded by webs in his apartment.",
+  "sceneAlt": "Peter wears a hospital gown and his Spider-Man mask as he stands beside nurse Claire Temple.",
+  "extraAlt": "Bruce Banner jokingly pretends to turn into the Hulk as Peter watches in the lecture hall.",
   "sourceLabels": [
-    "Variety · Two credits scenes in the December 4 cut"
+    "The Direct · Claire Temple’s hospital scene",
+    "Nerdist · Banner’s inhibitor and Peter’s chip",
+    "Variety · Two credits scenes in the December 4 cut",
+    "Nerdist · Strange and Wong at the Sanctum"
   ],
   "notes": {
+    "scorpion": {
+      "name": "Mac Gargan / Scorpion",
+      "text": "Spider-Man first ran into Gargan on the Staten Island Ferry. This time he wears an armored suit with a mechanical tail."
+    },
+    "claire-temple": {
+      "name": "Claire Temple",
+      "text": "A nurse at Metro General Hospital in New York. She’s also treated Matt Murdock and Luke Cage."
+    },
+    "bruce-banner-ruffalo": {
+      "name": "Bruce Banner",
+      "text": "A scientist who studies gamma radiation. Peter sits in on his class as he tries to understand the changes in his own body."
+    },
+    "hulk-inhibitor": {
+      "name": "Banner’s inhibitor",
+      "text": "The device suppresses Banner’s gamma radiation. Peter adapts the idea to control his own mutation."
+    },
     "bill-metzger": {
       "name": "Bill Metzger",
       "text": "The Damage Control director who held Jean Grey for experimentation."
@@ -23,10 +45,6 @@
     "stephen-strange": {
       "name": "Stephen Strange / Doctor Strange",
       "text": "Strange learned about incursions on Earth-838. He left with Clea to deal with one."
-    },
-    "bruce-banner-ruffalo": {
-      "name": "Bruce Banner",
-      "text": "The scientist behind the Hulk inhibitor that inspired Peter’s chip."
     },
     "carol-danvers": {
       "name": "Carol Danvers / Captain Marvel",
