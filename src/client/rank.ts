@@ -13,10 +13,12 @@ const normalize = (text: string) => text.toLowerCase().normalize('NFD').replace(
 export function indexSearch(records: SearchRecord[]) {
   return records.map(record => {
     const title = normalize(record.title);
+    const details = [record.title, record.period, record.world, record.summary, record.text].join(' ');
+    const joined = details.replace(/(?<=[\p{L}\p{N}])['’.\p{Pd}](?=[\p{L}\p{N}])/gu, '');
     return {
       record, title, compact: title.replaceAll(' ', ''),
       names: title.split(' '),
-      words: [...new Set(normalize([record.title, record.period, record.world, record.summary, record.text].join(' ')).split(' '))],
+      words: [...new Set(normalize(details + ' ' + joined).split(' '))],
     };
   });
 }
@@ -38,7 +40,7 @@ export function rankSearch(index: ReturnType<typeof indexSearch>, rawQuery: stri
   const compact = query.replaceAll(' ', '');
   const terms = query.split(' ');
   const matches = (words: string[], fuzzy = false) => terms.every(term => words.some(word =>
-    word.startsWith(term) || (fuzzy && term.length >= 4 && oneEdit(term, word))));
+    word.startsWith(term) || (fuzzy && Math.min(term.length, word.length) >= 4 && oneEdit(term, word))));
   const ranked = index.flatMap(entry => {
     let score: number;
     if (entry.title === query || entry.compact === compact) score = 0;
