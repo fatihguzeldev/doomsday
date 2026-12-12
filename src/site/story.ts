@@ -1,7 +1,8 @@
-import { type Catalog, type Entry, worlds } from './catalog.js';
+import type { Catalog, Entry } from '../content/catalog.js';
+import { worlds } from '../content/events.js';
 import { page } from './layout.js';
 import { icon } from './icons.js';
-import { escape as e, segments } from './text.js';
+import { escape as e, segments } from '../text.js';
 
 function paragraph(model: Catalog, entry: Entry, text: string) {
   return segments(text)

@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { renderSite } from '../scripts/build.js';
-import { escape, plainText, segments } from '../src/site/text.js';
+import { renderSite } from '../src/site/render.js';
+import { escape, plainText, segments } from '../src/text.js';
 
 await test('inline links preserve the reading text, punctuation, and suffixes', () => {
   const paragraph =

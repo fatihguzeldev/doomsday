@@ -1,7 +1,8 @@
-import { chapters, type Catalog, type World, type Entry, worlds } from './catalog.js';
+import type { Catalog, Entry } from '../content/catalog.js';
+import { chapters, type World, worlds } from '../content/events.js';
 import { brand, page } from './layout.js';
 import { icon } from './icons.js';
-import { escape as e } from './text.js';
+import { escape as e } from '../text.js';
 
 const number = (value: number) => String(value + 1).padStart(2, '0');
 

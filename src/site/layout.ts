@@ -1,7 +1,8 @@
 import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
-import { type Catalog, type World, locales, worlds } from './catalog.js';
-import { escape as e } from './text.js';
+import { type Catalog, locales } from '../content/catalog.js';
+import { type World, worlds } from '../content/events.js';
+import { escape as e } from '../text.js';
 import { icon } from './icons.js';
 
 export const brand = { lead: 'The Road to', name: 'Doomsday' };
