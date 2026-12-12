@@ -1,13 +1,12 @@
 {
   "title": "The Guardians of the Galaxy Holiday Special",
   "period": "Before Guardians of the Galaxy Vol. 3 · Knowhere",
-  "summary": "Mantis wants to surprise Peter with Christmas on Knowhere. She and Drax head to Earth to look for a present.",
+  "summary": "Mantis and Drax fly to Earth to bring Peter his favorite actor for Christmas.",
   "story": [
-    "As a kid, [[@peter-quill|Peter Quill]] decorates a Christmas tree with Kraglin. Yondu takes one look at the celebration and knocks down the tree. Years later, Kraglin tells the story on Knowhere. Peter is already hurting [[infinity-war|over losing Gamora]]. [[@mantis|Mantis]] wants him to have one good Christmas away from Earth.",
-    "Peter’s stories always seem to come back to a hero named Kevin Bacon. Mantis and [[@drax|Drax]] fly to Earth and find his house. Bacon tries to run. Mantis touches him, and now he’s willing to follow. On the way home, they find out that the feats Peter grew up admiring were scenes from movies.",
-    "On Knowhere, Peter is horrified to discover the real Kevin Bacon under the decorations. When Mantis lets go of his mind, Bacon wants to get home. Hearing why he was brought there, he agrees to stay for a song. Music starts in the square, and presents they’ve made from whatever they could find start coming out. Cosmo, the space dog, is there with the team.",
-    "It takes Mantis longer to say what she really came to give him. [[guardians-2|Ego]] was her father, too. She has no idea how Peter will react. He’s overjoyed to learn that he has a sister.",
-    "That night Peter tells the part Kraglin left out. Yondu did open his present. He kept the little figure Peter gave him and gave the boy a pair of blasters of his own. The lights in the square are still on when Peter hugs Mantis."
+    "The Guardians buy Knowhere from the [[@collector|Collector]] and settle in. As Christmas approaches, [[@kraglin|Kraglin]] tells the others how [[@yondu|Yondu]] knocked down the tree he and [[@peter-quill|Peter]] decorated when Peter was a kid.",
+    "[[@mantis|Mantis]] and [[@drax|Drax]] want to cheer Peter up after [[infinity-war|Gamora’s death]]. They kidnap [[@kevin-bacon|Kevin Bacon]], the hero Peter keeps talking about. On the way back, they find out that Peter was describing a movie.",
+    "When Peter learns they kidnapped Bacon, he insists they take him home. Kraglin tells Bacon how much he inspired Peter, and Bacon decides to stay for the party and sing a song.",
+    "Peter explains that Yondu did give him a Christmas present after all. Mantis tells Peter that [[guardians-2|Ego]] was her father too. It’s the first time Peter learns he has a sister."
   ],
   "coverAlt": "Nebula and Mantis in a scene from The Guardians of the Galaxy Holiday Special.",
   "sceneAlt": "Drax, Kevin Bacon and Mantis amid Christmas decorations.",
@@ -16,17 +15,33 @@
     "Disney · The conclusion of the Guardians trilogy"
   ],
   "notes": {
+    "kraglin": {
+      "name": "Kraglin",
+      "text": "Yondu’s former first mate. He now lives with the Guardians and is learning to use Yondu’s arrow."
+    },
     "peter-quill": {
       "name": "Peter Quill",
-      "text": "Star-Lord left Earth as a child. The music he brought with him and the Kevin Bacon movies he remembers still mean home to him."
+      "text": "The Guardians’ leader, also known as Star-Lord. He left Earth as a child and remembers much of America through ’80s movies."
+    },
+    "yondu": {
+      "name": "Yondu Udonta",
+      "text": "The Ravager captain who raised Peter aboard his ship. He died saving Peter during their escape from Ego’s planet."
     },
     "mantis": {
       "name": "Mantis",
-      "text": "She can read and change feelings by touching someone. She hardly needs that ability to see what losing Gamora has done to Peter."
+      "text": "She joined the team on Ego’s planet. Touch lets her sense and influence other people’s feelings."
     },
     "drax": {
       "name": "Drax",
-      "text": "A fighter on the Guardians. When Mantis considers giving up on an idea, he’s often the person who keeps it going."
+      "text": "A Guardian who met Peter in prison. He takes Peter’s stories about movie scenes literally."
+    },
+    "kevin-bacon": {
+      "name": "Kevin Bacon",
+      "text": "The star of Footloose. Peter grew up idolizing his character for taking on a town’s ban on dancing."
+    },
+    "collector": {
+      "name": "Taneleer Tivan / Collector",
+      "text": "A collector of rare objects from across the galaxy. He explained the Power Stone to the Guardians on Knowhere."
     }
   }
 }

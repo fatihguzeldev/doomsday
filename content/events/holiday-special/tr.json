@@ -1,13 +1,12 @@
 {
   "title": "The Guardians of the Galaxy Holiday Special",
   "period": "Guardians of the Galaxy Vol. 3 öncesi · Knowhere",
-  "summary": "Mantis, Peter’a Knowhere’de bir Noel sürprizi hazırlamak ister. Drax’la birlikte hediye aramak için Dünya’ya gider.",
+  "summary": "Mantis ve Drax, Peter’a Noel hediyesi olarak en sevdiği oyuncuyu getirmek için Dünya’ya gider.",
   "story": [
-    "[[@peter-quill|Peter Quill]] daha çocukken Kraglin’le birlikte bir Noel ağacı süsler. Yondu kutlamayı görünce ağacı devirir. Yıllar sonra Kraglin bu hikâyeyi Knowhere’de anlatır. Peter, [[infinity-war|Gamora’yı kaybettiğinden beri]] zaten üzgündür. [[@mantis|Mantis]], Dünya’dan uzakta ona güzel bir Noel yaşatmak ister.",
-    "Peter’ın yıllardır anlattığı hikâyelerde Kevin Bacon diye bir kahraman vardır. Mantis ve [[@drax|Drax]], Dünya’ya uçup onun evini bulur. Bacon onları görünce kaçmaya çalışır. Mantis ona dokununca Bacon peşlerinden gitmeye razı olur. Yolda, çocukken Peter’ı etkileyen kahramanlıkların birer film sahnesi olduğunu öğrenirler.",
-    "Knowhere’de Peter, süslerin altında gerçekten Kevin Bacon’ı görünce dehşete kapılır. Mantis’in etkisi kalktığında Bacon eve dönmek ister. Yolculuğun nedenini duyunca gitmeden önce bir şarkı söylemeyi kabul eder. Meydanda müzik başlar, bulabildikleri şeylerden yaptıkları hediyeler birer birer ortaya çıkar. Kozmonot köpek Cosmo da ekiple kutlamaya katılır.",
-    "Mantis’in asıl getirmek istediği şeyi söylemesi daha uzun sürer. [[guardians-2|Ego]] onun da babasıdır. Bunu açıkladığında Peter’ın ne diyeceğini kestiremez. Peter ise hiç bilmediği bir kardeşi olduğunu yeni öğrenen biri gibi sevinir.",
-    "O gece Peter, Kraglin’in atladığı kısmı da anlatır. Yondu daha sonra hediyesini açmış, Peter’ın bıraktığı küçük figürü saklamış ve ona bir çift silah vermiştir. Meydandaki ışıklar hâlâ yanarken Peter, Mantis’e sarılır."
+    "Guardians, Knowhere’i [[@collector|Collector]]’dan satın alıp buraya yerleşir. Noel yaklaşırken [[@kraglin|Kraglin]], çocukken [[@peter-quill|Peter]]’la süsledikleri ağacı [[@yondu|Yondu]]’nun nasıl devirdiğini anlatır.",
+    "[[@mantis|Mantis]] ve [[@drax|Drax]], [[infinity-war|Gamora’yı kaybeden]] Peter’a sürpriz yapmak ister. Peter’ın sık sık bahsettiği [[@kevin-bacon|Kevin Bacon]]’ı evinden kaçırırlar. Peter’ın anlattıklarının bir filmde geçtiğini yolda öğrenirler.",
+    "Peter, Bacon’ın kaçırıldığını öğrenince hemen geri götürülmesini ister. Kraglin, Bacon’a Peter’ın ondan nasıl ilham aldığını anlatır. Bacon da kutlamaya katılıp ekiple bir şarkı söyler.",
+    "Peter, Yondu’nun sonradan ona bir Noel hediyesi verdiğini anlatır. Mantis de kendi babasının [[guardians-2|Ego]] olduğunu açıklar. Peter böylece bir kız kardeşi olduğunu öğrenir."
   ],
   "coverAlt": "Nebula ve Mantis, Guardians of the Galaxy Holiday Special’dan bir karede.",
   "sceneAlt": "Drax, Kevin Bacon ve Mantis, Noel süslerinin arasında.",
@@ -16,17 +15,33 @@
     "Disney · Guardians üçlemesinin finali"
   ],
   "notes": {
+    "kraglin": {
+      "name": "Kraglin",
+      "text": "Yondu’nun gemisinde ikinci kaptandı. Artık Guardians’la yaşıyor ve Yondu’nun okunu kullanmayı öğreniyor."
+    },
     "peter-quill": {
       "name": "Peter Quill",
-      "text": "Star-Lord. Çocukken Dünya’dan ayrılır, ama müziği ve Kevin Bacon filmleri onun için evden kalan şeyler arasındadır."
+      "text": "Star-Lord adıyla tanınan Guardians lideri. Çocukken Dünya’dan ayrıldığı için Amerika’yı büyük ölçüde 80’lerde izlediği filmlerden hatırlıyor."
+    },
+    "yondu": {
+      "name": "Yondu Udonta",
+      "text": "Peter’ı kendi gemisinde büyüten Ravagers kaptanı. Ego’nun gezegeninden kaçarken Peter’ı kurtarmak için öldü."
     },
     "mantis": {
       "name": "Mantis",
-      "text": "Dokunarak başkalarının hislerini okuyabilir ve değiştirebilir. Peter’ın Gamora’dan sonra ne halde olduğunu uzaktan da görür."
+      "text": "Ego’nun gezegeninde ekibe katıldı. Dokunduğu kişilerin duygularını algılayıp değiştirebiliyor."
     },
     "drax": {
       "name": "Drax",
-      "text": "Guardians’ın dövüşçülerinden. Mantis bir fikrini yarıda bırakmak istediğinde genellikle hevesini canlı tutan kişi olur."
+      "text": "Peter’la hapishanede tanışan Guardians üyesi. Peter’ın anlattığı film sahnelerini gerçek sanıyor."
+    },
+    "kevin-bacon": {
+      "name": "Kevin Bacon",
+      "text": "Footloose’un başrol oyuncusu. Peter, filmde dans yasağına karşı çıkan karakteri kahramanı olarak görüyor."
+    },
+    "collector": {
+      "name": "Taneleer Tivan / Collector",
+      "text": "Knowhere’de farklı gezegenlerden topladığı nadir nesneleri sergileyen koleksiyoncu. Guardians, Power Stone’un ne olduğunu ondan öğrendi."
     }
   }
 }

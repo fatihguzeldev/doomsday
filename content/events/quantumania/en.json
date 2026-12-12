@@ -1,13 +1,13 @@
 {
   "title": "Ant-Man and the Wasp: Quantumania",
   "period": "After the Blip · The Quantum Realm",
-  "summary": "Cassie’s homemade device sends a signal into the Quantum Realm. By the time Janet tells her to switch it off, it’s too late.",
+  "summary": "A signal Cassie sends into the Quantum Realm pulls her family into the world where Janet spent thirty years.",
   "story": [
-    "[[@cassie-lang|Cassie]] switches on a device she built to send a signal into the Quantum Realm. [[@janet-van-dyne|Janet]] sees what it’s doing and rushes to turn it off. Things lift off the worktable. Then the device pulls Scott, Cassie, Janet, Hank and Hope through the opening it’s made.",
-    "Scott and Cassie meet people who’ve lost their homes there. Janet knows someone else in the place where [[ant-man-wasp|she spent thirty years]]. [[@kang|Kang]] once helped her, hoping she could repair the power core of a vehicle that travels across time and worlds. When Janet found out what kind of man he was, she enlarged the core so he couldn’t use it.",
-    "Now Kang offers Scott the years [[endgame|he missed with Cassie]]. Then he threatens to kill her. As Scott tries to shrink the core, he’s surrounded by every version of himself that might have taken a different step. All of them start climbing together when they hear Cassie’s voice.",
-    "Cassie and the local resistance rise against Kang. Hank’s ants join in. The others get through the portal home, but Kang stops Scott. Hope comes back for him, and together they push Kang into his malfunctioning core. Cassie reopens the portal from home, and they get out. Later, Scott wonders if they’ve really escaped the danger Kang warned him about.",
-    "Kang’s counterparts from other universes gather. Later, [[loki-2|Loki and Mobius]] sit in the audience at a show in the past. A man named Victor Timely steps out. Loki sits up as soon as he recognizes his face."
+    "[[@cassie-lang|Cassie Lang]] sends a signal to map the [[@quantum-realm|Quantum Realm]]. [[@darren-cross|Darren Cross]], now known as M.O.D.O.K., picks it up and draws Cassie, [[@scott-lang|Scott]], Hope, Hank and Janet through a portal.",
+    "During [[ant-man-wasp|her thirty years here]], [[@janet-van-dyne|Janet]] met an exile named [[@kang|Kang]]. They repaired his time machine together. When Janet discovered he’d destroyed entire worlds, she enlarged its power core to trap him there.",
+    "Kang offers Scott [[endgame|the years he missed with Cassie]] in exchange for shrinking the core. When Scott refuses, Kang threatens Cassie’s life. Scott and Hope retrieve the core.",
+    "Cassie rallies the local resistance and convinces Cross to switch sides. Cross dies fighting Kang. Scott and Hope push Kang into the malfunctioning core. Cassie reopens the portal to bring them home.",
+    "Kang’s variants gather after hearing that the Kang they exiled is dead. In Chicago in 1893, [[loki-2|Loki and Mobius]] watch another variant, [[@victor-timely|Victor Timely]], demonstrate his invention."
   ],
   "coverAlt": "Scott Lang, Cassie Lang and Hope van Dyne in the Quantum Realm.",
   "sceneAlt": "Kang, in blue armor, looks out from the shadows.",
@@ -18,15 +18,31 @@
   "notes": {
     "cassie-lang": {
       "name": "Cassie Lang",
-      "text": "After spending years without her father when he was trapped, she builds a device to reach the Quantum Realm herself."
+      "text": "Scott’s daughter. She studies quantum physics with Hank and Hope and has a size-changing suit like her father’s."
+    },
+    "quantum-realm": {
+      "name": "Quantum Realm",
+      "text": "A world accessible by shrinking below the size of an atom. Time passes differently here than on Earth."
+    },
+    "darren-cross": {
+      "name": "Darren Cross",
+      "text": "Hank Pym’s former protégé. He shrank into the Quantum Realm while fighting Scott as Yellowjacket."
     },
     "janet-van-dyne": {
       "name": "Janet van Dyne",
-      "text": "She spent thirty years in the Quantum Realm. Her family has never heard all the stories she brought out with her."
+      "text": "Hope’s mother and the original Wasp. She survived in the Quantum Realm until Hank brought her home."
     },
     "kang": {
-      "name": "Kang",
-      "text": "An exile with a vehicle that can travel between times and worlds. He’s stranded in the Quantum Realm with a damaged power core."
+      "name": "Kang the Conqueror",
+      "text": "A conqueror who can travel through time and between universes. Versions of him from other universes exiled him here."
+    },
+    "scott-lang": {
+      "name": "Scott Lang",
+      "text": "Ant-Man. During the Blip, a few hours in the Quantum Realm cost him five years on Earth."
+    },
+    "victor-timely": {
+      "name": "Victor Timely",
+      "text": "An inventor at the Chicago World’s Fair demonstrating a device he claims can turn time into energy."
     }
   }
 }

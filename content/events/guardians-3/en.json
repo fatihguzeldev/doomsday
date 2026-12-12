@@ -1,13 +1,13 @@
 {
   "title": "Guardians of the Galaxy Vol. 3",
   "period": "After Christmas on Knowhere",
-  "summary": "An attack on Knowhere leaves Rocket badly hurt. To save him, his friends have to go back to a place he’s spent years refusing to talk about.",
+  "summary": "Adam Warlock badly injures Rocket. Before the Guardians can treat him, they need a code to disable a device in his body.",
   "story": [
-    "[[@rocket|Rocket]] walks down a street on Knowhere with a song in his headphones. Suddenly Adam Warlock is tearing his way through the station. Rocket is badly hurt. The others try to close the wound and discover a safeguard someone put inside him. Treat him without disabling it and it’ll kill him.",
-    "The man who put it there is the [[@high-evolutionary|High Evolutionary]]. The Guardians follow people he once worked with in search of the code. Their help comes from [[@gamora|Gamora]], who looks exactly like the woman Peter loved. [[endgame|This Gamora came from 2014]]. She tells Peter he can’t expect her to share a life she never lived.",
-    "While Rocket lies unconscious, we see the cage he grew up in, with three friends who call themselves Lylla, Teefs and Floor. They all want to see the sky someday. Rocket works out how to open the door. The High Evolutionary shoots Lylla. By the time the gunfire stops, Teefs and Floor are dead too. Rocket escapes alone.",
-    "After saving Rocket’s life, the Guardians go back for the captives aboard the High Evolutionary’s ship. A label on a cage tells Rocket the name of his own species for the first time. The babies inside are raccoons, just like him. The High Evolutionary catches up with him there. The Guardians bring the man down together. Rocket spares him, and Drax carries him out.",
-    "Peter goes back to Earth and his grandfather answers the door. Drax and Nebula stay on Knowhere with the children, Mantis goes her own way, and Gamora returns to the Ravagers. On another day, Rocket is on a mission with Groot, Cosmo, Kraglin, Adam Warlock, Phyla and Blurp. He gets to pick the song and tell the others when to move."
+    "[[@adam-warlock|Adam Warlock]] attacks Knowhere to capture [[@rocket|Rocket]] and badly wounds him. An implant in Rocket’s body will kill him if his friends try to treat him.",
+    "The [[@high-evolutionary|High Evolutionary]], who installed the device, wants Rocket back. To find the override code, the Guardians get help from the [[@gamora|Gamora]] who [[endgame|came from 2014]] and retrieve the records of his experiments.",
+    "The High Evolutionary enhanced Rocket’s intelligence. When Rocket solved a problem he couldn’t, he decided to dissect Rocket’s brain. Rocket escaped the lab, but his friends Lylla, Teefs and Floor died in the attempt.",
+    "The team retrieves the code and saves Rocket. Together they defeat the High Evolutionary and evacuate the children and animals on his ship to Knowhere. A label on a cage of baby raccoons tells Rocket what species he belongs to.",
+    "[[@peter-quill|Peter]] returns to his grandfather, Gamora rejoins the Ravagers and [[@mantis|Mantis]] heads out on her own. [[@nebula|Nebula]] and Drax stay on Knowhere with the children. Rocket leads a new team with Groot, Cosmo, [[@kraglin|Kraglin]], Adam Warlock, Phyla and Blurp."
   ],
   "coverAlt": "The Guardians walk toward the camera with flames behind them.",
   "sceneAlt": "A young Rocket peers out from the dark.",
@@ -15,17 +15,37 @@
     "Disney · James Gunn on the Guardians’ finale"
   ],
   "notes": {
+    "adam-warlock": {
+      "name": "Adam Warlock",
+      "text": "A warrior created by Ayesha, leader of the Sovereign, to defeat the Guardians. He emerged from his cocoon early and is still learning to use his powers."
+    },
     "rocket": {
       "name": "Rocket",
-      "text": "The pilot and mechanic objects whenever anyone calls him a raccoon. He’s told the team little about what was done to him."
+      "text": "The Guardians’ pilot and mechanic. The people who experimented on him know him as 89P13."
     },
     "high-evolutionary": {
       "name": "High Evolutionary",
-      "text": "An experimenter convinced he can build better species. Rocket was one of the creatures he worked on."
+      "text": "A scientist who alters living creatures to build his idea of a perfect society. He created the planet Counter-Earth for that purpose."
     },
     "gamora": {
       "name": "Gamora",
-      "text": "She came forward from 2014 and lives with the Ravagers. The relationship Peter describes isn’t part of the life she’s lived."
+      "text": "She came from a time before she met Peter and never lived through the relationship he remembers. She now works with the Ravagers."
+    },
+    "peter-quill": {
+      "name": "Peter Quill",
+      "text": "Star-Lord. He hasn’t seen his grandfather since he was taken from Earth the night his mother died."
+    },
+    "nebula": {
+      "name": "Nebula",
+      "text": "Raised alongside Gamora by Thanos, she worked with Rocket to help the Avengers during the Blip."
+    },
+    "kraglin": {
+      "name": "Kraglin",
+      "text": "Yondu’s former first mate. He learned to guide Yondu’s arrow by whistling while defending Knowhere."
+    },
+    "mantis": {
+      "name": "Mantis",
+      "text": "Peter’s half-sister on Ego’s side. She can sense and change other people’s emotions through touch."
     }
   }
 }

@@ -1,13 +1,13 @@
 {
   "title": "Ant-Man and the Wasp: Quantumania",
   "period": "Blip sonrası · Quantum Realm",
-  "summary": "Cassie’nin evde kurduğu düzenek, Quantum Realm’e sinyal yollar. Janet cihazı kapatmaya koşar.",
+  "summary": "Cassie’nin Quantum Realm’e gönderdiği sinyal, bütün aileyi Janet’ın yıllarca mahsur kaldığı dünyaya çeker.",
   "story": [
-    "[[@cassie-lang|Cassie]], çalışma masasında Quantum Realm’e sinyal gönderebilen bir düzenek çalıştırır. [[@janet-van-dyne|Janet]] ne yaptığını anlayınca cihazı kapatmaya koşar. Masadaki eşyalar havalanır. Ardından Scott, Cassie, Janet, Hank ve Hope da düzeneğin açtığı geçide çekilir.",
-    "Scott ile Cassie orada evlerini kaybeden insanlarla karşılaşır. Janet’in [[ant-man-wasp|otuz yıl boyunca çıkamadığı yerde]] başka biri daha vardır. Başlangıçta Janet’e yardım eden [[@kang|Kang]], başka zamanlara ve dünyalara ulaşabilen aracının çekirdeğini tamir ettirmeye çalışır. Janet kiminle çalıştığını anlayınca çekirdeği büyütür ve Kang’ı burada tutar.",
-    "Kang bu kez Scott’a, [[endgame|Cassie küçükken yanında olamadığı]] yılları geri vermeyi teklif eder. Sonra Cassie’yi öldürmekle tehdit eder. Scott çekirdeği küçültürken etrafında verebileceği her kararın ayrı bir karşılığı belirir. Hepsi Cassie’nin sesini duyduklarında aynı yere tırmanır.",
-    "Cassie ve yerel direniş Kang’a karşı ayaklanır. Hank’in karıncaları da saldırıya katılır. Eve açılan geçitten diğerleri çıkarken Kang, Scott’ı durdurur. Hope onun yanına döner. Birlikte Kang’ı arızalanan çekirdeğe iterler. Cassie evden geçidi yeniden açınca ikisi de çıkar. Scott sonradan, Kang’ın sözünü ettiği tehlikeyi gerçekten atlattıklarından emin olamaz.",
-    "Bir arenanın tribünleri başka evrenlerden gelen Kang varyantlarıyla dolar. 1893 Chicago’sunda ise [[loki-2|Loki ile Mobius]], Victor Timely’nin gösterisini izler. Loki, Timely’nin yüzünü tanıyınca koltuğunda doğrulur."
+    "[[@cassie-lang|Cassie Lang]]’in [[@quantum-realm|Quantum Realm]]’i haritalamak için gönderdiği sinyali [[@darren-cross|Darren Cross]] alır. Artık M.O.D.O.K. adını kullanan Cross, açtığı geçitten Cassie, [[@scott-lang|Scott]], Hope, Hank ve Janet’ı içeri çeker.",
+    "[[@janet-van-dyne|Janet]], [[ant-man-wasp|burada geçirdiği otuz yıl]] içinde sürgündeki [[@kang|Kang]]’le tanışmıştır. Birlikte Kang’in zaman makinesini onarırlar. Janet, Kang’in başka dünyaları yok ettiğini öğrenince makinenin çekirdeğini dev boyutlara getirerek kaçmasını engeller.",
+    "Kang, Scott’tan çekirdeği küçültmesini ister. Karşılığında [[endgame|Cassie’yle kaybettiği yılları]] geri vermeyi teklif eder. Scott kabul etmeyince Kang, Cassie’yi öldürmekle tehdit eder. Scott ve Hope çekirdeği geri getirir.",
+    "Cassie yerel direnişi harekete geçirir ve Cross’u taraf değiştirmeye ikna eder. Cross, Kang’e karşı savaşırken ölür. Scott ve Hope, Kang’i bozulan çekirdeğe iter. Cassie geçidi yeniden açarak ikisini eve getirir.",
+    "Diğer Kang varyantları, sürgündeki Kang’in öldüğü haberi üzerine toplanır. 1893’te Chicago’da ise [[loki-2|Loki ve Mobius]], başka bir varyant olan [[@victor-timely|Victor Timely]]’nin sunumunu izler."
   ],
   "coverAlt": "Scott Lang, Cassie Lang ve Hope van Dyne, Quantum Realm’de.",
   "sceneAlt": "Mavi zırhlı Kang karanlığın içinden bakıyor.",
@@ -18,15 +18,31 @@
   "notes": {
     "cassie-lang": {
       "name": "Cassie Lang",
-      "text": "Scott Quantum Realm’de kalınca babasını yıllarca görmez. Şimdi o âleme kendi kurduğu cihazla ulaşmaya çalışır."
+      "text": "Scott’ın kızı. Hank ve Hope’la birlikte kuantum fiziği çalışıyor. Babası gibi boyut değiştirebilen bir kıyafeti var."
+    },
+    "quantum-realm": {
+      "name": "Quantum Realm",
+      "text": "Atomdan daha küçük boyutlara inerek ulaşılabilen bir dünya. Zaman burada Dünya’dakinden farklı akıyor."
+    },
+    "darren-cross": {
+      "name": "Darren Cross",
+      "text": "Hank Pym’in eski öğrencisi. Yellowjacket olarak Scott’la dövüşürken küçülüp Quantum Realm’e düştü."
     },
     "janet-van-dyne": {
       "name": "Janet van Dyne",
-      "text": "Quantum Realm’de otuz yıl yaşar. Dışarı çıktığında orada tanıdığı herkesin hikâyesini ailesine anlatmaz."
+      "text": "Hope’un annesi ve ilk Wasp. Hank onu kurtarana kadar Quantum Realm’de hayatta kalmayı başardı."
     },
     "kang": {
-      "name": "Kang",
-      "text": "Zaman ve evrenler arasında gidebilen bir aracı olan sürgün. Quantum Realm’de bozulan bir çekirdekle kalır."
+      "name": "Kang the Conqueror",
+      "text": "Zamanda ve evrenler arasında yolculuk edebilen bir fatih. Onu buraya başka evrenlerdeki versiyonları sürgün etti."
+    },
+    "scott-lang": {
+      "name": "Scott Lang",
+      "text": "Ant-Man. Blip sırasında Quantum Realm’de geçirdiği birkaç saatte Dünya’da beş yıl geçti."
+    },
+    "victor-timely": {
+      "name": "Victor Timely",
+      "text": "Chicago Dünya Fuarı’nda zamanı enerjiye dönüştürebildiğini söylediği cihazı tanıtan mucit."
     }
   }
 }

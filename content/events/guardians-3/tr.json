@@ -1,13 +1,13 @@
 {
   "title": "Guardians of the Galaxy Vol. 3",
   "period": "Knowhere’deki Noel’den sonra",
-  "summary": "Knowhere’de ağır yaralanan Rocket’ı kurtarmaya çalışan arkadaşları, bedenindeki bir kilitle karşılaşır.",
+  "summary": "Adam Warlock, Rocket’ı ağır yaralar. Guardians’ın onu tedavi edebilmesi için önce vücuduna yerleştirilen bir düzeneği devre dışı bırakması gerekir.",
   "story": [
-    "Knowhere’de [[@rocket|Rocket]], kulaklığında bir şarkıyla sokaktan geçer. Adam Warlock bir anda istasyonda yoluna çıkan her şeyi parçalamaya başlar. Rocket ağır yaralanır. Arkadaşları yarasını kapatmak ister ama bedenine daha önce yerleştirilen bir düzenek, herhangi bir müdahalede onu öldürecektir.",
-    "Bu düzeneği kuran [[@high-evolutionary|High Evolutionary]]’dir. Kodunu bulmak için Guardians bir zamanlar ona çalışmış kişilerin peşine düşer. Yanlarına aldıkları [[@gamora|Gamora]], Peter’ın sevdiği kadınla aynı yüzü taşır. [[endgame|2014’ten gelen bu Gamora]], Peter’a, anlattığı o güzel günlerin hiçbirini onunla geçirmediğini hatırlatır.",
-    "Rocket’ın gözlerinin önüne çocukluğunu geçirdiği kafes gelir. Yanında kendilerine Lylla, Teefs ve Floor adını veren üç arkadaş vardır. Hepsi bir gün gökyüzünü görmek ister. Rocket kapıyı açmanın bir yolunu bulur. High Evolutionary, Lylla’yı vurur. Ardından gelen silah sesleri kesildiğinde Teefs ile Floor da ölmüştür. Rocket tek başına kaçar.",
-    "Arkadaşları Rocket’ın hayatını kurtardıktan sonra High Evolutionary’nin gemisindeki tutsakları çıkarmaya gider. Rocket bir kafesin etiketinde ilk kez kendi türünün adını okur. İçeride onun gibi yavru rakunlar vardır. High Evolutionary onu orada yakalar. Guardians birlikte adamı yere serer. Rocket onu öldürmeden çekilir. Drax, gemiden çıkarken adamı sırtında taşır.",
-    "Peter Dünya’ya döner, dedesi kapıyı açar. Drax ve Nebula çocuklarla Knowhere’de kalır, Mantis kendi yolunu bulmak için gider, Gamora Ravagers’a döner. Rocket ise bir gün, Groot, Cosmo, Kraglin, Adam Warlock, Phyla ve Blurp’la birlikte yeni bir görevdedir. Bu kez şarkıyı seçen ve ekibi kaldıran odur."
+    "[[@adam-warlock|Adam Warlock]], [[@rocket|Rocket]]’ı kaçırmak için Knowhere’e saldırır. Rocket ağır yaralanır. Vücudundaki bir düzenek, arkadaşları tedaviye başlarsa onu öldürecektir.",
+    "Düzeneği yerleştiren [[@high-evolutionary|High Evolutionary]], Rocket’ı geri almak ister. Guardians, düzeneği kapatacak kodu bulmak için [[endgame|2014’ten gelen]] [[@gamora|Gamora]]’nın yardımıyla deneylerin kayıtlarına ulaşır.",
+    "Rocket’ın zekâsı bu deneyler sayesinde gelişmiştir. Rocket, High Evolutionary’nin çözemediği bir sorunu çözünce bilim insanı onun beynini çıkarmaya karar vermiştir. Rocket laboratuvardan kaçarken arkadaşları Lylla, Teefs ve Floor ölmüştür.",
+    "Ekip kodu bulup Rocket’ı kurtarır. Birlikte High Evolutionary’yi yenip gemisindeki çocukları ve hayvanları Knowhere’e götürürler. Rocket, yavru rakunların kafesindeki etiketten kendi türünü öğrenir.",
+    "[[@peter-quill|Peter]] dedesinin yanına, Gamora da Ravagers’a döner. [[@mantis|Mantis]] tek başına yola çıkar. [[@nebula|Nebula]] ve Drax çocuklarla Knowhere’de kalır. Yeni ekibi Rocket yönetir. Groot, Cosmo, [[@kraglin|Kraglin]], Adam Warlock, Phyla ve Blurp da bu ekibe katılır."
   ],
   "coverAlt": "Guardians of the Galaxy ekibi, arkalarında alevler yükselirken birlikte yürüyor.",
   "sceneAlt": "Yavru Rocket karanlıktan dışarı bakıyor.",
@@ -15,17 +15,37 @@
     "Disney · James Gunn ve filmin finali"
   ],
   "notes": {
+    "adam-warlock": {
+      "name": "Adam Warlock",
+      "text": "Sovereign lideri Ayesha’nın Guardians’ı yenmek için yarattığı savaşçı. Kozasından erken çıktığı için güçlerini henüz öğreniyor."
+    },
     "rocket": {
       "name": "Rocket",
-      "text": "Kendisine “rakun” dendiğinde hemen itiraz eden pilot ve tamirci. Kendi üzerinde yapılan deneylerden ekibine pek söz etmez."
+      "text": "Guardians’ın pilotu ve tamircisi. Bir zamanlar üzerinde deney yapanlar onu 89P13 numarasıyla tanıyor."
     },
     "high-evolutionary": {
       "name": "High Evolutionary",
-      "text": "Daha iyi bir tür yaratabileceğine inanan bir deneyci. Rocket, onun üzerinde çalıştığı canlılardan biri."
+      "text": "Canlıların genlerini değiştirerek kendi ideal toplumunu kurmaya çalışan bilim insanı. Counter-Earth gezegenini bu amaçla yarattı."
     },
     "gamora": {
       "name": "Gamora",
-      "text": "2014’ten şimdiye gelmiş olan Gamora, Ravagers’la birlikte yaşar. Peter’ın anlattığı ilişki onun geçmişinde yoktur."
+      "text": "Peter’la tanışmadan önceki bir zamandan geldiği için onunla ilişki yaşamadı. Şimdi Ravagers’la çalışıyor."
+    },
+    "peter-quill": {
+      "name": "Peter Quill",
+      "text": "Star-Lord. Annesinin öldüğü gece Dünya’dan kaçırıldığından beri dedesini görmemişti."
+    },
+    "nebula": {
+      "name": "Nebula",
+      "text": "Gamora’yla birlikte Thanos’un büyüttüğü savaşçı. Blip sırasında Rocket’la birlikte Avengers’a yardım etti."
+    },
+    "kraglin": {
+      "name": "Kraglin",
+      "text": "Yondu’nun eski yardımcısı. Knowhere’i savunurken Yondu’nun okunu ıslıkla yönlendirmeyi başardı."
+    },
+    "mantis": {
+      "name": "Mantis",
+      "text": "Peter’ın babası Ego’nun diğer çocuğu. Dokunduğu insanların duygularını hissedip değiştirebiliyor."
     }
   }
 }
