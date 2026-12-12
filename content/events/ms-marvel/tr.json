@@ -1,13 +1,13 @@
 {
   "title": "Ms. Marvel",
   "period": "Blip sonrası · Jersey City ve Karaçi",
-  "summary": "Kamala, AvengerCon’da Captain Marvel kostümünü tamamlamak için büyükannesinin gönderdiği bileziği takar. Bir anda herkes ona döner.",
+  "summary": "Kamala Khan, AvengerCon’da büyükannesinin gönderdiği bileziği takınca ışığa şekil verebildiğini keşfeder.",
   "story": [
-    "[[@kamala-khan|Kamala Khan]], AvengerCon’da Captain Marvel kostümünü tamamlamak için büyükannesinin gönderdiği bileziği takar. Bir anda kolundan yayılan ışık sertleşir, dev bir süs devrilir. Kamala düşen bir kızı aynı güçle yakalar. Jersey City’de o gece herkes yeni kahramanın görüntülerini paylaşır. Damage Control yüzünü arar.",
-    "Najma, bileziği gördüğünde onu tanır. Noor boyutundan gelmiştir ve Kamala’nın yardımıyla dönmek ister. Kamala ise bileziğin önce ailesine nasıl geldiğini anlamak için Karaçi’ye gider. Büyükannesi Sana, 1947’de Hindistan bölünürken bir tren istasyonunda babasını kaybettiğini hatırlar. Çocukken gördüğü bir ışık izi onu babasına götürür.",
-    "Bilezik Kamala’yı o istasyona getirir. Büyük büyükannesi Aisha yaralıdır, küçük Sana ise kalabalığın içinde bir başına kalır. Kamala trenin yanına bir sıra ışık dizer. Sana adımını nereye atacağını bulur. Büyükannesinin yıllardır anlattığı hikâyede ona yolu gösteren kişi Kamala’nın kendisidir.",
-    "Najma, Noor’a açılan geçidin içinden geçmeye çalışanı öldürdüğünü görünce onu kapatmak için kendini feda eder. Gücü oğlu Kamran’a geçer. Jersey City’de Kamala, Bruno ve arkadaşları okulda Damage Control’ü oyalayıp Kamran’a kaçacak vakit kazandırır. Daha sonra babası Kamala’ya kendi adının Urduca “marvel” anlamına geldiğini söyler. Carol’a yıllardır hayranlık duyan Kamala, kendine Ms. Marvel adını seçer.",
-    "Bruno, Kamala’nın genlerinde bir mutasyon bulur. Kamala evde odasına döndüğünde bileziği yeniden parlar. Bir anda onun yerinde [[captain-marvel|yıllardır hayran olduğu]] [[@carol-danvers|Carol Danvers]] belirir. Carol, duvarları kaplayan kendi resimlerine bakar."
+    "[[@kamala-khan|Kamala Khan]] bileziği ilk kez Captain Marvel kostümüyle takar. AvengerCon’da düşen bir kızı ışıktan bir el oluşturarak kurtarır. Olayın görüntüleri yayılınca [[@damage-control|Damage Control]] onu aramaya başlar.",
+    "[[@najma|Najma]], bileziği kullanarak Noor boyutuna dönmek ister. Ancak geçidi açmak Dünya’yı da tehlikeye atacaktır. Kamala bileziğin geçmişini araştırmak için Karaçi’ye gider. Najma’yla kavga ederken bilezik onu 1947’ye, Hindistan’ın bölündüğü günlere götürür.",
+    "Kamala, tren istasyonunda henüz küçük bir çocuk olan büyükannesi Sana’yla karşılaşır. Sana’nın kalabalıkta babasını bulabilmesi için ışıklarıyla yol gösterir. Yıllardır büyükannesinden dinlediği hikâyedeki ışıklar kendisine aittir.",
+    "Günümüzde Najma geçidi kapatmak için kendini feda eder. Gücü oğlu [[@kamran|Kamran]]’a geçer. Kamala ve arkadaşları, Kamran’ın Damage Control’den kaçmasına yardım eder. Babası, Kamala adının İngilizcede “marvel” anlamına geldiğini söyleyince Kamala kendine Ms. Marvel adını seçer.",
+    "Arkadaşı [[@bruno-carrelli|Bruno]], Kamala’nın genlerinde bir mutasyon tespit eder. Daha sonra bilezik yeniden çalışır ve Kamala [[captain-marvel|hayranı olduğu]] [[@carol-danvers|Carol Danvers]]’la yer değiştirir."
   ],
   "coverAlt": "Kamala Khan, Ms. Marvel dizisinden bir karede.",
   "sceneAlt": "Kamala, etrafında ışık izleri beliren kolunu uzatıyor.",
@@ -18,11 +18,27 @@
   "notes": {
     "kamala-khan": {
       "name": "Kamala Khan",
-      "text": "Jersey City’de yaşayan bir lise öğrencisi. Avengers hikâyeleri çizer ve AvengerCon’da Captain Marvel’a benzemek ister."
+      "text": "Jersey City’de ailesiyle yaşayan Pakistan kökenli bir lise öğrencisi. Boş zamanlarında Avengers hakkında videolar hazırlıyor."
+    },
+    "damage-control": {
+      "name": "Damage Control",
+      "text": "Süper kahramanların karıştığı olayları araştıran federal kurum. Ajanları Peter Parker’ı da sorgulamıştı."
+    },
+    "najma": {
+      "name": "Najma",
+      "text": "Noor boyutundan sürülen Clandestines’ın lideri. Kamala’nın büyük büyükannesi Aisha da bu gruptaydı."
+    },
+    "kamran": {
+      "name": "Kamran",
+      "text": "Kamala’nın okuluna yeni gelen öğrenci. Annesinin planını öğrenince Kamala’yı uyardı."
+    },
+    "bruno-carrelli": {
+      "name": "Bruno Carrelli",
+      "text": "Kamala’nın en yakın arkadaşlarından biri. Birlikte yaptıkları deneylerle bileziğin Kamala’da zaten var olan bir gücü açığa çıkardığını anladı."
     },
     "carol-danvers": {
       "name": "Carol Danvers",
-      "text": "Captain Marvel olarak tanınır. Işık enerjisini kullanabilir ve Kamala’nın en sevdiği kahramandır."
+      "text": "Captain Marvel olarak tanınan eski Hava Kuvvetleri pilotu. Enerjiyi emip ışık patlamaları halinde geri verebiliyor."
     }
   }
 }

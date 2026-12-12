@@ -1,13 +1,12 @@
 {
   "title": "Black Panther: Wakanda Forever",
   "period": "T’Challa’nın ölümünden bir yıl sonra",
-  "summary": "Wakanda yas tutarken bir MIT öğrencisinin icadı okyanusun dibinde vibranyum bulur. Orada yaşayanlar, yüzeydekilerin madene yaklaşmasını istemez.",
+  "summary": "ABD’nin okyanusta vibranyum bulması, Wakanda’yı su altında yaşayan Talokan halkıyla karşı karşıya getirir.",
   "story": [
-    "Laboratuvarda [[@shuri|Shuri]], ağabeyi T’Challa’yı yaşatacak kalp biçimli otu yeniden üretmeye çalışır. Annesi Ramonda içeri girdiğinde artık çok geçtir. Bir yıl sonra, Wakanda’dan vibranyum isteyen ülkeler sabrını kaybeder. Ramonda bir toplantıda ülkesinin adına konuşurken okyanusta bir dedektör daha önce bilinmeyen bir yatağı bulur.",
-    "Dedektörü yapan MIT öğrencisi Riri Williams’tır. Bulduğu vibranyum, [[@namor|Namor]]’un sualtı ülkesi Talokan’a aittir. Namor halkının yaşadığı yerin öğrenilmesinden korkar. Shuri’ye, Riri’yi teslim etmelerini söyler. Shuri onunla suyun altına iner ve yukarıdakilerden saklı tutmak istediği şehri görür.",
-    "Namor, Wakanda’ya saldırır. Saraya dolan suyun altında Riri kalınca Ramonda peşinden atlar. Riri’yi yukarı çıkarır ama kendisi boğulur. Shuri, Namor’un annesinden kalan bileklikte Talokanlıların kullandığı bitkinin izini bulur. Bu sayede kalp biçimli otu yeniden üretir. Atalarının arasına gittiğinde karşısına [[black-panther|Killmonger]] çıkar. Shuri’nin duyduğu öfkeyi o da tanır.",
-    "Shuri, Namor’u denizden uzaklaştırıp gücünü kaybedene kadar dövüşür. Sonunda mızrak Namor’un boğazının dibindedir. Shuri annesini ve yetiştiği toprağı hatırlar. Namor’u öldürmeden mızrağını çeker. Namor Wakanda’yla ateşkesi kabul eder.",
-    "M’Baku taht için meydana çıkarken Shuri Haiti’ye, Nakia’nın yanına gider. Denizin kenarında ağabeyinin cenazesinde giydiği giysiyi yakar. Nakia, elinden tuttuğu Toussaint’le gelir. Oğlan Shuri’ye babasının adını taşıdığını söyler. Wakanda’daki adı T’Challa’dır."
+    "[[@tchalla|T’Challa]] hastalıktan ölünce annesi [[@ramonda|Ramonda]] yeniden tahta çıkar. Bir yıl sonra ABD, MIT öğrencisi [[@riri-williams|Riri Williams]]’ın tasarladığı dedektörle Atlantik’in dibinde [[@vibranium|vibranyum]] bulur.",
+    "Maden, [[@namor|Namor]]’un yönettiği Talokan’dadır. Namor, ülkesinin yeri ortaya çıkmasın diye Wakanda’dan Riri’yi kendisine teslim etmesini ister. [[@shuri|Shuri]], Riri’yi korumaya karar verir. Namor’un adamları ikisini de Talokan’a götürür. [[@nakia|Nakia]] onları kurtarırken bir muhafız ölür. Namor misilleme olarak Wakanda’ya saldırır. Ramonda, Riri’yi kurtarırken boğulur.",
+    "Shuri, Namor’un verdiği bileklikteki bitki liflerinden yararlanarak kalp biçimli otu yeniden üretir. Özü içince atalarının dünyasında [[black-panther|Killmonger]]’la karşılaşır. Yeni Black Panther olarak Namor’u sudan uzaklaştırıp yener ve onunla ateşkes yapar.",
+    "[[@mbaku|M’Baku]] tahta talip olur. Shuri ise Haiti’de Nakia’yı ziyaret eder. Nakia, Shuri’yi T’Challa’dan olan oğlu Toussaint’la tanıştırır. Çocuğun Wakanda’daki adı da T’Challa’dır."
   ],
   "coverAlt": "Kraliçe Ramonda ile Namor karşı karşıya.",
   "sceneAlt": "Namor’un boynunda altın bir kolye, yanında dik duran bir mızrak var.",
@@ -16,13 +15,37 @@
     "Disney+ · Shuri, M’Baku, Namor ve Namora"
   ],
   "notes": {
-    "shuri": {
-      "name": "Shuri",
-      "text": "T’Challa’nın kız kardeşi. Wakanda’nın teknolojisini geliştirir ve kalp biçimli otu laboratuvarda yeniden elde etmeye çalışır."
+    "ramonda": {
+      "name": "Ramonda",
+      "text": "T’Challa ve Shuri’nin annesi. Blip sırasında da Wakanda’yı o yönetti."
+    },
+    "riri-williams": {
+      "name": "Riri Williams",
+      "text": "Chicago’da büyüyen genç mühendis. Dedektörü bir ders için tasarladı. ABD’nin onu kullandığından haberi yok."
+    },
+    "vibranium": {
+      "name": "Vibranium",
+      "text": "Wakanda teknolojisinin temelini oluşturan, enerjiyi emebilen metal. Wakanda dışında bu kadar büyük bir kaynak bilinmiyordu."
     },
     "namor": {
       "name": "Namor",
-      "text": "Sualtındaki Talokan’ı yönetir. Halkı güvende kalmak için yerini yüzeyde yaşayanlardan gizler."
+      "text": "Talokan’ın kurucusu ve kralı. Hem suda hem karada nefes alabilen, ayak bileklerindeki kanatlarla uçabilen bir mutant."
+    },
+    "shuri": {
+      "name": "Shuri",
+      "text": "T’Challa’nın kız kardeşi. Wakanda’daki araştırma ekibini yönetiyor. Ağabeyinin hastalığına çare bulmak için de kalp biçimli ot üzerinde çalışmıştı."
+    },
+    "mbaku": {
+      "name": "M’Baku",
+      "text": "Jabari kabilesinin lideri. Daha önce tahta çıkmak için T’Challa’yla düello yaptı."
+    },
+    "nakia": {
+      "name": "Nakia",
+      "text": "T’Challa’nın birlikte olduğu Wakandalı ajan. Artık Haiti’de bir okulu yönetiyor."
+    },
+    "tchalla": {
+      "name": "T’Challa / Black Panther",
+      "text": "Shuri’nin ağabeyi. Wakanda’nın kapılarını dünyaya açan kral."
     }
   }
 }

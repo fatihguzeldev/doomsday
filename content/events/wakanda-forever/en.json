@@ -1,13 +1,12 @@
 {
   "title": "Black Panther: Wakanda Forever",
   "period": "One year after T’Challa’s death",
-  "summary": "While Wakanda is in mourning, an MIT student’s invention finds something hidden beneath the ocean.",
+  "summary": "An American search for vibranium at sea brings Wakanda into conflict with the underwater nation of Talokan.",
   "story": [
-    "In the lab, [[@shuri|Shuri]] is trying to recreate the heart-shaped herb that could save her brother T’Challa. When her mother Ramonda comes in, it’s too late. A year on, countries that want Wakanda’s vibranium are getting impatient. As Ramonda speaks for Wakanda at a summit, a detector finds a new deposit out in the ocean.",
-    "An MIT student, Riri Williams, built the detector. The vibranium belongs to Talokan, the underwater nation ruled by [[@namor|Namor]]. He’s afraid the people on the surface will find his home. He asks Shuri to hand Riri over. Underwater, he shows her the city he’s trying to keep out of their reach.",
-    "When Namor attacks Wakanda, water pours into the palace. Ramonda dives after Riri and gets her to the surface, then drowns. In the bracelet handed down from Namor’s mother, Shuri finds traces of the plant the Talokanil used. It gives her what she needs to recreate the heart-shaped herb. On the ancestral plane, [[black-panther|Killmonger]] knows her anger when he sees it.",
-    "Shuri gets Namor away from the sea and fights him until he weakens. When her spear is at his throat, Shuri remembers her mother and the land she grew up on. Shuri pulls the spear away. Namor agrees to a truce.",
-    "M’Baku appears to challenge for the throne while Shuri goes to see Nakia in Haiti. At the shore, she burns the clothes she wore to her brother’s funeral. Nakia comes down holding Toussaint’s hand. When he tells Shuri his Wakandan name, it’s the one he shares with his father. T’Challa."
+    "After [[@tchalla|T’Challa]] dies of an illness, his mother [[@ramonda|Ramonda]] returns to the throne. A year later, the US finds [[@vibranium|vibranium]] on the Atlantic seabed using a detector designed by MIT student [[@riri-williams|Riri Williams]].",
+    "The deposit belongs to the kingdom of Talokan. To keep its location secret, [[@namor|Namor]] demands that Wakanda hand over Riri. [[@shuri|Shuri]] decides to protect her. Namor’s forces take them both to Talokan. A guard dies when [[@nakia|Nakia]] rescues them. Namor retaliates by attacking Wakanda. Ramonda drowns saving Riri.",
+    "Shuri uses plant fibers from a bracelet Namor gave her to recreate the heart-shaped herb. After drinking its extract, she meets [[black-panther|Killmonger]] on the Ancestral Plane. As the new Black Panther, she draws Namor away from the water, defeats him and negotiates a truce.",
+    "[[@mbaku|M’Baku]] challenges for the throne. In Haiti, Nakia introduces Shuri to Toussaint, her son with T’Challa. His Wakandan name is T’Challa, like his father’s."
   ],
   "coverAlt": "Queen Ramonda comes face to face with Namor.",
   "sceneAlt": "Namor wears a gold collar, with his spear upright beside him.",
@@ -16,13 +15,37 @@
     "Disney+ · Shuri, M’Baku, Namor and Namora"
   ],
   "notes": {
-    "shuri": {
-      "name": "Shuri",
-      "text": "T’Challa’s sister develops Wakanda’s technology. In the lab, she’s trying to grow a new heart-shaped herb."
+    "ramonda": {
+      "name": "Ramonda",
+      "text": "Mother of T’Challa and Shuri. She also ruled Wakanda during the Blip."
+    },
+    "riri-williams": {
+      "name": "Riri Williams",
+      "text": "A young engineer from Chicago. She designed the detector for a class and had no idea the US was using it."
+    },
+    "vibranium": {
+      "name": "Vibranium",
+      "text": "An energy-absorbing metal at the heart of Wakandan technology. This is the first major deposit found outside Wakanda."
     },
     "namor": {
       "name": "Namor",
-      "text": "The ruler of Talokan, a nation beneath the sea. Secrecy has kept his people safe."
+      "text": "The founding king of Talokan. A mutant, he can breathe underwater and on land and fly using the wings on his ankles."
+    },
+    "shuri": {
+      "name": "Shuri",
+      "text": "T’Challa’s younger sister and head of Wakanda’s research team. She first tried to recreate the herb to treat her brother."
+    },
+    "mbaku": {
+      "name": "M’Baku",
+      "text": "Leader of the Jabari tribe. He once challenged T’Challa for the throne in ritual combat."
+    },
+    "nakia": {
+      "name": "Nakia",
+      "text": "A former Wakandan spy and T’Challa’s partner. She now runs a school in Haiti."
+    },
+    "tchalla": {
+      "name": "T’Challa / Black Panther",
+      "text": "Shuri’s older brother and the king who opened Wakanda to the world."
     }
   }
 }

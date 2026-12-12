@@ -1,13 +1,13 @@
 {
   "title": "Ms. Marvel",
   "period": "After the Blip · Jersey City and Karachi",
-  "summary": "Kamala takes the Captain Marvel costume she’s been hiding to AvengerCon. She has no idea what the bangle on her wrist can do.",
+  "summary": "At AvengerCon, Kamala Khan puts on a bangle from her grandmother and discovers she can give light a solid form.",
   "story": [
-    "[[@kamala-khan|Kamala Khan]] puts on a bangle her grandmother sent to finish her Captain Marvel costume at AvengerCon. Light shoots out of her arm and hardens. A huge decoration topples, and Kamala catches a falling girl with the same power. That night, clips of the new hero go all over Jersey City. Damage Control looks for her face in the footage.",
-    "Najma recognizes the bangle. She’s from the Noor Dimension and wants Kamala to help her get back. Kamala goes to Karachi to find out how her family came to have it. Her grandmother Sana remembers losing her father in a railway station during Partition in 1947. A trail of lights led her back to him.",
-    "The bangle takes Kamala to that station. Her great-grandmother Aisha is hurt, and little Sana is alone in the crowd. Kamala lays a trail of lights by a train so Sana can find where to step. Kamala herself is the person in the story her grandmother has told for years.",
-    "Najma sees the Noor portal kill someone who tries to cross it. She gives her life to close it, passing her power on to her son Kamran. Back in Jersey City, Kamala, Bruno and their friends hold off Damage Control at the school long enough for him to get away. Later, Kamala’s father tells her what her name means in Urdu. She’s admired Carol for years, and now she has a name of her own, Ms. Marvel.",
-    "Bruno finds a mutation in Kamala’s genes. Back in her bedroom, the bangle lights up without warning. In her place stands [[@carol-danvers|Carol Danvers]], the hero in [[captain-marvel|the pictures on her walls]]. Carol looks around at her own face."
+    "[[@kamala-khan|Kamala Khan]] first wears the bangle with her Captain Marvel costume. At AvengerCon, she catches a falling girl with a giant hand made of light. Footage of the rescue spreads, putting [[@damage-control|Damage Control]] on her trail.",
+    "[[@najma|Najma]] wants to use the bangle to get home to the Noor Dimension, but opening a portal could endanger Earth. Kamala goes to Karachi to trace the bangle’s origins. During a fight with Najma, it sends her back to the Partition of India in 1947.",
+    "At a train station, Kamala meets her grandmother Sana as a child. She makes a trail of lights to help Sana find her father in the crowd. They’re the very lights Sana remembers in her stories.",
+    "Back in the present, Najma sacrifices herself to close the portal and passes her power to her son [[@kamran|Kamran]]. Kamala and her friends help him escape Damage Control. When her father tells her that her name means “marvel,” Kamala decides to go by Ms. Marvel.",
+    "Her friend [[@bruno-carrelli|Bruno]] detects a mutation in Kamala’s genes. Later, the bangle activates again and Kamala swaps places with [[captain-marvel|her favorite hero]], [[@carol-danvers|Carol Danvers]]."
   ],
   "coverAlt": "Kamala Khan in a scene from Ms. Marvel.",
   "sceneAlt": "Kamala extends her arm, streaked with light.",
@@ -18,11 +18,27 @@
   "notes": {
     "kamala-khan": {
       "name": "Kamala Khan",
-      "text": "A high school student in Jersey City. She draws Avengers stories and wants to look like Captain Marvel at AvengerCon."
+      "text": "A Pakistani American high school student living with her family in Jersey City. She makes videos about the Avengers in her spare time."
+    },
+    "damage-control": {
+      "name": "Damage Control",
+      "text": "The federal agency investigating incidents involving superhumans. Its agents also questioned Peter Parker."
+    },
+    "najma": {
+      "name": "Najma",
+      "text": "Leader of the Clandestines, a group exiled from the Noor Dimension. Kamala’s great-grandmother Aisha was one of them."
+    },
+    "kamran": {
+      "name": "Kamran",
+      "text": "A new student at Kamala’s school. He warned Kamala when he learned what his mother planned to do."
+    },
+    "bruno-carrelli": {
+      "name": "Bruno Carrelli",
+      "text": "One of Kamala’s closest friends. His experiments showed the bangle unlocked a power Kamala already had."
     },
     "carol-danvers": {
       "name": "Carol Danvers",
-      "text": "Captain Marvel, who can fly and release light energy. She’s Kamala’s favorite hero."
+      "text": "A former Air Force pilot known as Captain Marvel. She can absorb energy and release it in bursts of light."
     }
   }
 }

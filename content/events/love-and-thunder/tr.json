@@ -1,13 +1,13 @@
 {
   "title": "Thor: Love and Thunder",
   "period": "Blip sonrası · New Asgard",
-  "summary": "New Asgard’ın çocukları kaybolur. Thor yardıma geldiğinde kendi çekicini başka birinin elinde görür.",
+  "summary": "Gorr, New Asgard’ın çocuklarını kaçırır. Thor onları kurtarmak için artık Mjölnir’i kullanabilen Jane Foster’la birlikte yola çıkar.",
   "story": [
-    "Çölde [[@gorr|Gorr]] kızını taşır. Suları tükenmiştir. Kız ölünce Gorr, kendisine taptığı tanrının yeşil bir bahçede yemek yediğini görür. Ondan merhamet diler, karşılığında aşağılanır. Yerdeki Necrosword’u alır ve öldürdüğü ilk tanrı o olur.",
-    "[[@thor-avenger|Thor]], [[endgame|Dünya’dan birlikte ayrıldığı]] Guardians’a veda edip Gorr’un peşine düşer. New Asgard’da saldırıya uğrayan sokaklardan geçerken dağılmış olması gereken Mjölnir karşısına çıkar. Çekici taşıyan kişi [[@jane-foster|Jane Foster]]’dır. Kanser tedavisi gören Jane, Mjölnir’i eline her aldığında ayağa kalkar. Çekici bıraktığındaysa bedeni iyileşmeye biraz daha uzak kalır.",
-    "Gorr çocukları Shadow Realm’e götürür. Thor peşlerinden gelince Gorr, Stormbreaker’ı ele geçirir. Balta, Eternity’ye giden kapıyı açabilir. Oraya ulaşan ilk kişinin bir dileği gerçekleşecektir. Thor çocukların kendilerini savunabilmeleri için gücünü kısa süreliğine onlarla paylaşır. Jane hastane yatağından bir kez daha kalkıp Mjölnir’le yetişir. Çekicin parçaları Necrosword’u yok eder.",
-    "Eternity’nin önünde Thor, dileğe ulaşmak yerine Jane’in yanına çömelir. Gorr onlara bakar. Tanrıların yok olmasını dilemeye hazırlanırken kızının yaşamasını ister. Jane son nefesini Thor’un kollarında verir. Gorr ölürken yanına dönen çocuğunu Thor’a emanet eder.",
-    "Thor ile Love daha sonra birlikte savaşa gider. Başka bir salonda Zeus, oğlu Hercules’ü Thor’un peşine yollar. Jane’in yoluysa Valhalla’ya çıkar. Kapıda [[infinity-war|Thanos’un öldürdüğü]] Heimdall onu karşılar."
+    "[[@gorr|Gorr]] kızını kaybedince yıllardır dua ettiği tanrıdan yardım ister. Tanrı onunla alay edince Gorr onu Necrosword’la öldürür. Ardından diğer tanrıların peşine düşer.",
+    "[[@thor-avenger|Thor]], [[endgame|Dünya’dan birlikte ayrıldığı]] Guardians’a veda edip New Asgard’a döner. Kanser tedavisi gören [[@jane-foster|Jane Foster]], [[@mjolnir|Mjölnir]]’in parçalarını yeniden bir araya getirir. Çekiç Jane’e Thor’un güçlerini verir ama her kullanımda kanser tedavisinin etkisini azaltır.",
+    "Gorr, Thor’u tuzağa düşürmek için New Asgard’ın çocuklarını kaçırır ve [[@stormbreaker|Stormbreaker]]’ı ele geçirir. Baltayla Eternity’ye giden kapıyı açar. Oraya ilk ulaşan kişinin bir dileği gerçekleşecektir.",
+    "Thor çocukları kurtarır. Jane, Necrosword’u yok eder ama hayatta kalamaz. Gorr, bütün tanrıları öldürmek yerine Eternity’den kızını hayata döndürmesini ister. Ölmeden önce de [[@love-thor|Love]]’ı Thor’a emanet eder.",
+    "Thor, Zeus’u kendi yıldırımıyla yaralamıştır. Zeus intikam almak için oğlu Hercules’ü Thor’un peşine gönderir. Valhalla’da Jane’i [[infinity-war|Thanos’un öldürdüğü]] [[@heimdall|Heimdall]] karşılar."
   ],
   "coverAlt": "Mjölnir’i taşıyan Jane Foster ve Thor yan yana.",
   "sceneAlt": "Gorr kapüşonunu kaldırıp yüzünü açıyor.",
@@ -18,15 +18,31 @@
   "notes": {
     "gorr": {
       "name": "Gorr",
-      "text": "Kızını kaybeden bir baba. Necrosword tanrıları öldürebilir ve Gorr onu yanında taşır."
-    },
-    "jane-foster": {
-      "name": "Jane Foster",
-      "text": "Thor’un eski sevgilisi ve bir astrofizikçi. Kanser tedavisi görürken New Asgard’daki Mjölnir parçalarını ziyaret eder."
+      "text": "Kuraklık yüzünden ailesini kaybetti. Kullandığı Necrosword tanrıları öldürebiliyor ama Gorr’un da ömrünü kısaltıyor."
     },
     "thor-avenger": {
       "name": "Thor",
-      "text": "Asgard’ın eski kralı ve Avengers’ın kurucularından. Mjölnir’i kaybettiğinden beri Stormbreaker’ı kullanır."
+      "text": "New Asgard’ın yönetimini Valkyrie’ye bıraktıktan sonra Guardians’la birlikte yardıma ihtiyacı olan gezegenlere gidiyor."
+    },
+    "jane-foster": {
+      "name": "Jane Foster",
+      "text": "Thor’un eski sevgilisi ve bir astrofizikçi. Mjölnir’in iyileştirici bir etkisi olabileceğini okuyunca New Asgard’a geldi."
+    },
+    "mjolnir": {
+      "name": "Mjölnir",
+      "text": "Hela’nın parçaladığı çekiç. Thor, Jane’le birlikteyken Mjölnir’den onu hep korumasını istemişti."
+    },
+    "stormbreaker": {
+      "name": "Stormbreaker",
+      "text": "Thor’un Nidavellir’de yaptırdığı balta. Bifröst’ü çağırabildiği için Gorr’un kapıyı açmasını sağlıyor."
+    },
+    "love-thor": {
+      "name": "Love",
+      "text": "Gorr’un kızı. Thor’la birlikte yaşayan Love da artık Stormbreaker’ı kullanıyor."
+    },
+    "heimdall": {
+      "name": "Heimdall",
+      "text": "Asgard’ın eski kapı muhafızı. Thanos onu öldürmeden hemen önce Hulk’u Dünya’ya gönderdi."
     }
   }
 }

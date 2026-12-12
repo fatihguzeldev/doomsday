@@ -1,13 +1,13 @@
 {
   "title": "Ironheart",
   "period": "After Wakanda Forever · Chicago",
-  "summary": "The suit speaks in a voice Riri hasn’t heard in years. The computer learned it from her.",
+  "summary": "Riri Williams joins a crew of thieves in Chicago to pay for her next suit of armor.",
   "story": [
-    "[[@riri-williams|Riri]] is expelled from MIT for using school resources to build her suit. The armor she has gets her home to Chicago. The resources she [[wakanda-forever|had in Wakanda]] aren’t available here. When she runs out of money for parts, [[@parker-robbins|Parker Robbins]] offers her a place on his crew.",
-    "One night at her workbench, Natalie’s voice comes out of the armor. The computer has made an assistant from Riri’s memories. The real Natalie was shot and killed alongside Riri’s stepfather. The new Natalie has the same jokes and the same way of saying them. Riri wants her there and struggles to sit with what the computer remembers.",
-    "Parker calls himself the Hood and disappears under a cloak. In trying to understand it, Riri comes up against things engineering can’t account for. Zelma Stanton brings magic to her workbench, and Riri puts it into the next suit. Fighting Parker brings her to the source of his cloak and the price he paid Mephisto for it.",
-    "Riri stops Parker, but the Natalie inside her armor is gone. Then Mephisto appears and offers to bring her childhood friend back to life. Riri takes the deal.",
-    "Riri goes quiet when Natalie appears. She puts her arms around her friend. As they hug, marks like the ones on Parker’s body appear on Riri’s arm."
+    "MIT expels [[@riri-williams|Riri Williams]] for selling assignments to other students. Back in Chicago, she no longer has access to [[wakanda-forever|Wakanda’s labs]]. She takes a job with [[@parker-robbins|Parker Robbins]] to pay for parts.",
+    "Riri trains the suit’s AI on her own memories. The result, [[@natalie|N.A.T.A.L.I.E.]], talks and acts like her childhood friend Natalie, who died in the same shooting as Riri’s stepfather.",
+    "On a heist, Riri sets off an alarm while cutting a sample from Parker’s enchanted cloak. Parker blames her for his cousin’s death during the robbery. When the sorceress Zelma Stanton powers Riri’s new suit with magic, the process erases N.A.T.A.L.I.E.",
+    "Riri uses a hologram to trick Parker and takes the cloak. [[@mephisto|Mephisto]], who gave Parker the cloak, offers Riri a deal of her own. She accepts. Natalie comes back to life and the same marks that appeared on Parker’s body spread across Riri’s arm.",
+    "Parker visits Zelma to ask for more powerful magic."
   ],
   "coverAlt": "Riri Williams reaches across a workbench in the first episode of Ironheart.",
   "sceneAlt": "Riri Williams looks up from inside her red and black armor.",
@@ -18,11 +18,19 @@
   "notes": {
     "riri-williams": {
       "name": "Riri Williams",
-      "text": "The young engineer built her own armor at MIT. Her vibranium detector brought her into the conflict between Wakanda and Talokan."
+      "text": "The young engineer who fought Talokan alongside Shuri. She had to leave the armor she built in Wakanda behind."
     },
     "parker-robbins": {
       "name": "Parker Robbins",
-      "text": "He runs a crew of thieves with unusual powers in Chicago. Riri doesn’t know where he got the cloak that gave him the name the Hood."
+      "text": "The crew’s leader, known as the Hood. His cloak lets him turn invisible."
+    },
+    "natalie": {
+      "name": "N.A.T.A.L.I.E.",
+      "text": "An AI built from Riri’s memories. She can pilot the suit independently and challenge Riri’s decisions."
+    },
+    "mephisto": {
+      "name": "Mephisto",
+      "text": "A demon from another dimension who grants wishes through bargains. He gave Parker power to seek revenge on his father."
     }
   }
 }

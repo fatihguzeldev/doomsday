@@ -1,13 +1,13 @@
 {
   "title": "Thor: Love and Thunder",
   "period": "After the Blip · New Asgard",
-  "summary": "The children of New Asgard disappear. When Thor comes to help, he finds his hammer in someone else’s hands.",
+  "summary": "Gorr abducts the children of New Asgard. To rescue them, Thor teams up with Jane Foster, who now wields Mjölnir.",
   "story": [
-    "[[@gorr|Gorr]] carries his daughter across a desert. They’ve run out of water. After she dies, he finds the god he worships feasting in a green garden. Gorr asks for mercy and is mocked. He takes the Necrosword from the ground and makes that god his first victim.",
-    "[[@thor-avenger|Thor]] says goodbye to the Guardians [[endgame|he left Earth with]] and goes after Gorr. On a street under attack in New Asgard, he sees Mjölnir where there should only be pieces. [[@jane-foster|Jane Foster]] is holding it. During her cancer treatment, every time Jane takes up the hammer she can stand on her feet again. Every time she puts it down, her body is further from healing.",
-    "Gorr takes the children to the Shadow Realm and seizes Stormbreaker when Thor follows them. The axe can open the way to Eternity, where the first person to arrive gets a wish. Thor shares his power with the children long enough for them to defend themselves. Jane gets up from her hospital bed and comes back with Mjölnir. Its fragments destroy the Necrosword.",
-    "At Eternity, Thor leaves the wish to Gorr and kneels beside Jane. Gorr watches them. He was ready to wish away all the gods, but he asks for his daughter to live. Jane dies in Thor’s arms. When the child comes back, Gorr leaves her in Thor’s care with his last breath.",
-    "Thor and Love go into battle together. Elsewhere, Zeus sends his son Hercules after Thor. Jane reaches the gates of Valhalla, where [[infinity-war|Heimdall, killed by Thanos]], is there to greet her."
+    "After his daughter dies, [[@gorr|Gorr]] asks the god he’s worshipped for years for help. When the god mocks him, Gorr kills him with the Necrosword and starts hunting other gods.",
+    "[[@thor-avenger|Thor]] parts ways with the Guardians [[endgame|he left Earth with]] and returns to New Asgard. [[@jane-foster|Jane Foster]], who’s undergoing cancer treatment, has called the pieces of [[@mjolnir|Mjölnir]] back together. The hammer grants Jane the powers of Thor, but each use interferes with her treatment.",
+    "Gorr kidnaps the children of New Asgard to lure Thor into a trap. He takes [[@stormbreaker|Stormbreaker]] and uses it to open a path to Eternity, who grants a single wish to the first person to arrive.",
+    "Thor rescues the children. Jane destroys the Necrosword but dies soon after. Gorr gives up his plan to kill all the gods and wishes his daughter back to life. Before he dies, he asks Thor to raise [[@love-thor|Love]].",
+    "Zeus sends his son Hercules after Thor for wounding him with his own thunderbolt. In Valhalla, Jane is welcomed by [[@heimdall|Heimdall]], [[infinity-war|whom Thanos killed]]."
   ],
   "coverAlt": "Jane Foster holds Mjölnir beside Thor.",
   "sceneAlt": "Gorr lifts his hood to reveal his face.",
@@ -18,15 +18,31 @@
   "notes": {
     "gorr": {
       "name": "Gorr",
-      "text": "A father who’s lost his daughter. He carries the Necrosword, a blade capable of killing a god."
-    },
-    "jane-foster": {
-      "name": "Jane Foster",
-      "text": "An astrophysicist and Thor’s former partner. During cancer treatment, she visits the broken pieces of Mjölnir in New Asgard."
+      "text": "He lost his family to a drought. The Necrosword gives him the power to kill gods at the cost of his own life."
     },
     "thor-avenger": {
       "name": "Thor",
-      "text": "Former king of Asgard and a founding Avenger. He has wielded Stormbreaker since losing Mjölnir."
+      "text": "After leaving Valkyrie in charge of New Asgard, he joined the Guardians in answering distress calls across the galaxy."
+    },
+    "jane-foster": {
+      "name": "Jane Foster",
+      "text": "An astrophysicist and Thor’s former girlfriend. She came to New Asgard after reading that Mjölnir might have healing powers."
+    },
+    "mjolnir": {
+      "name": "Mjölnir",
+      "text": "The hammer Hela shattered. When Thor and Jane were together, Thor asked Mjölnir to always protect her."
+    },
+    "stormbreaker": {
+      "name": "Stormbreaker",
+      "text": "Thor’s axe, forged on Nidavellir. Its ability to summon the Bifröst gives Gorr a way to open the gate."
+    },
+    "love-thor": {
+      "name": "Love",
+      "text": "Gorr’s daughter. She lives with Thor and now wields Stormbreaker herself."
+    },
+    "heimdall": {
+      "name": "Heimdall",
+      "text": "Former guardian of the Bifröst. He sent Hulk to Earth moments before Thanos killed him."
     }
   }
 }

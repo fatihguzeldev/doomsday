@@ -1,13 +1,13 @@
 {
   "title": "Ironheart",
   "period": "Wakanda Forever’dan sonra · Chicago",
-  "summary": "Riri yeni zırhını çalıştırdığında içeriden yıllardır duymadığı bir ses gelir.",
+  "summary": "Riri Williams yeni zırhının masraflarını karşılamak için Chicago’da bir soygun ekibine katılır.",
   "story": [
-    "[[@riri-williams|Riri]], MIT’nin kaynaklarını kendi zırhını geliştirmek için kullanınca okuldan atılır. Elindeki zırhla Chicago’ya döner. [[wakanda-forever|Wakanda’da elinin altında olan]] kaynakları burada bulamaz. Yeni parçalar alacak parası kalmadığında [[@parker-robbins|Parker Robbins]] onu ekibine çağırır.",
-    "Riri bir gece çalışma tezgâhına eğilirken zırhtan Natalie’nin sesi gelir. Bilgisayar, Riri’nin anılarından bir yardımcı yaratmıştır. Gerçek Natalie, Riri’nin üvey babasıyla birlikte bir silahlı saldırıda ölmüştür. Yapay Natalie, onun şakalarını ve ses tonunu taşır. Riri hem yanında olmasını ister hem de bilgisayarın hatırladığı şeylerden kaçar.",
-    "Parker bir pelerinle gözden kaybolur ve kendine Hood der. Riri, pelerinin gücünü anlamaya çalıştıkça bu işin mühendislikle açıklanamayacağını görür. Zelma Stanton onun tezgâhına büyüyü getirir. Riri yeni zırhını bu bilgiyle kurar. Parker’la kapıştığında pelerini ona verenin Mephisto olduğunu ve Parker’ın bunun için bir bedel ödediğini öğrenir.",
-    "Riri, Parker’ı durdurur. Bu sırada zırhındaki Natalie’yi kaybeder. Sonra Mephisto karşısına çıkıp çocukluk arkadaşını gerçekten hayata döndürebileceğini söyler. Riri teklifi kabul eder.",
-    "Natalie karşısına çıkınca Riri’nin bir an sesi çıkmaz. Arkadaşını kollarına alır. Sarıldıkları sırada Parker’ın bedeninde gördüğümüz izler, Riri’nin kolunda da belirir."
+    "[[@riri-williams|Riri Williams]], başka öğrencilerin ödevlerini para karşılığı yaptığı için MIT’den atılır ve Chicago’ya döner. Burada [[wakanda-forever|Wakanda’daki]] imkânlara sahip değildir. Zırhına parça alabilmek için [[@parker-robbins|Parker Robbins]]’in ekibine katılır.",
+    "Riri, zırh için geliştirdiği yapay zekâyı kendi anılarıyla eğitir. Ortaya çıkan [[@natalie|N.A.T.A.L.I.E.]], üvey babasıyla birlikte bir saldırıda ölen çocukluk arkadaşı Natalie gibi konuşur ve davranır.",
+    "Bir soygunda Riri, Parker’ın büyülü pelerininden bir parça keserken alarmı tetikler. Parker kuzeninin ölümünden Riri’yi sorumlu tutar. Büyücü Zelma Stanton, Riri’nin yeni zırhına büyüyle güç verirken N.A.T.A.L.I.E. silinir.",
+    "Riri bir hologramla Parker’ı kandırıp pelerini alır. Pelerini Parker’a veren [[@mephisto|Mephisto]], bu kez Riri’ye bir anlaşma teklif eder. Riri kabul eder. Natalie hayata döner ve Parker’ın vücudundaki izlerin aynısı Riri’nin kolunda belirir.",
+    "Parker da daha güçlü bir büyü için Zelma’dan yardım ister."
   ],
   "coverAlt": "Riri Williams, Ironheart’ın ilk bölümünde çalışma tezgâhına doğru kolunu uzatıyor.",
   "sceneAlt": "Riri Williams kırmızı ve siyah zırhının içinden yukarı bakıyor.",
@@ -18,11 +18,19 @@
   "notes": {
     "riri-williams": {
       "name": "Riri Williams",
-      "text": "MIT’de kendi zırhını yapan ve vibranyum dedektörü yüzünden Talokan’la Wakanda arasındaki çatışmaya çekilen genç mühendis."
+      "text": "Wakanda’da Shuri’yle birlikte Talokan’a karşı savaşan genç mühendis. Orada yaptığı zırhı Wakanda’da bıraktı."
     },
     "parker-robbins": {
       "name": "Parker Robbins",
-      "text": "Chicago’da süper güçleri olan bir hırsız ekibini yönetir. Kendisine Hood adını veren pelerini nereden bulduğunu Riri’ye söylemez."
+      "text": "Hood adıyla tanınan soygun ekibi lideri. Pelerini sayesinde görünmez olabiliyor."
+    },
+    "natalie": {
+      "name": "N.A.T.A.L.I.E.",
+      "text": "Riri’nin anılarından oluşan yapay zekâ. Zırhı kendi başına kullanabiliyor ve Riri’nin kararlarına itiraz edebiliyor."
+    },
+    "mephisto": {
+      "name": "Mephisto",
+      "text": "İnsanlarla anlaşmalar yaparak dileklerini gerçekleştiren, başka bir boyuttan gelen iblis. Parker’a babasından intikam alması için güç verdi."
     }
   }
 }
