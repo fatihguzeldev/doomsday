@@ -40,5 +40,22 @@
       "name": "Betty Ross",
       "text": "A scientist who worked with Bruce Banner. Her father’s treatment of Bruce has kept her estranged from him for years."
     }
+  },
+  "connections": {
+    "incredible-hulk": {
+      "topic": "Samuel Sterns",
+      "then": "Bruce Banner’s blood drips into a cut on Samuel Sterns’ forehead.",
+      "now": "Years later, Sterns secretly doses Ross with gamma radiation through his heart medication."
+    },
+    "eternals": {
+      "topic": "Tiamut",
+      "then": "Sersi turns Tiamut to stone before the Celestial can destroy Earth.",
+      "now": "President Ross proposes a treaty to share the adamantium found in Tiamut’s body."
+    },
+    "falcon-winter-soldier": {
+      "topic": "The new Falcon",
+      "then": "Sam leaves his damaged wings with Joaquin Torres.",
+      "now": "Joaquin joins Sam as the new Falcon to investigate the attack on President Ross."
+    }
   }
 }

@@ -1,6 +1,5 @@
 {
   "type": "film",
-  "related": ["logan", "loki-2", "encore"],
   "cover": {
     "credit": "Marvel Studios / Disney",
     "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
@@ -10,5 +9,27 @@
     {
       "url": "https://assets.debut.disney.com/documents/Deadpool_Book_Single_Pages.pdf"
     }
-  ]
+  ],
+  "connections": {
+    "deadpool-2": {
+      "then": {
+        "paragraph": 5,
+        "image": "guide/cable"
+      },
+      "now": {
+        "paragraph": 1,
+        "image": "guide/happy-interview"
+      }
+    },
+    "loki-1": {
+      "then": {
+        "paragraph": 6,
+        "image": "guide/alioth"
+      },
+      "now": {
+        "paragraph": 4,
+        "image": "events/deadpool-wolverine/scene"
+      }
+    }
+  }
 }

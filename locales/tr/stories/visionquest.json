@@ -40,5 +40,17 @@
       "name": "Jocasta",
       "text": "Virgil’in yarattığı yapay varlık. Ultron ve Jocasta birbirlerine âşık olur."
     }
+  },
+  "connections": {
+    "agatha": {
+      "topic": "Tommy",
+      "then": "Agatha’nın yardımıyla Billy, ikizi Tommy’yi başka bir çocuğun bedeninde hayata döndürür.",
+      "now": "Vision, Westview’de Tommy olarak geçirdiği günleri hatırlayan Thomas’la tanışır."
+    },
+    "age-of-ultron": {
+      "topic": "Ultron",
+      "then": "Vision, Sokovia’da Ultron’un son robotunu yok eder.",
+      "now": "Vision’ın zihninde Tony Stark’ın diğer yapay zekâlarıyla birlikte Ultron’un bir kopyası da vardır."
+    }
   }
 }

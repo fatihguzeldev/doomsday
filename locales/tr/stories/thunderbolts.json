@@ -44,5 +44,17 @@
       "name": "Bucky Barnes",
       "text": "Eski Winter Soldier artık Kongre üyesi. Valentina hakkındaki soruşturmaya kanıt arıyor."
     }
+  },
+  "connections": {
+    "falcon-winter-soldier": {
+      "topic": "John Walker",
+      "then": "Valentina, John Walker’ı U.S. Agent adıyla ekibine katar.",
+      "now": "Walker, Yelena ve Ghost’la birlikte Valentina’nın kurduğu tuzağa düşer."
+    },
+    "brave-new-world": {
+      "topic": "Avengers adı",
+      "then": "Başkan Ross, Sam Wilson’dan Avengers’ı yeniden toplamasını ister.",
+      "now": "Valentina kendi ekibini basına New Avengers adıyla tanıtınca Sam bu isme itiraz eder."
+    }
   }
 }

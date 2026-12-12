@@ -51,5 +51,17 @@
       "name": "Carol Danvers (Captain Marvel)",
       "text": "Tesseract’ın enerjisiyle güç kazanan eski pilot. Monica Rambeau ve Kamala Khan’la birlikte uzayda açılan geçitleri araştırdı."
     }
+  },
+  "connections": {
+    "brand-new-day": {
+      "topic": "Neden Banner?",
+      "then": "Vücudu ağ üretmeye başlayınca Peter, Bruce Banner’a danışır.",
+      "now": "Ek sahnede hemşire Claire Temple, Peter’a bir bilim insanıyla konuşmasını önerir."
+    },
+    "encore": {
+      "topic": "Doom’un hedefleri",
+      "then": "Banner kayıt yaparken araya giren Doom, onu almaya geldiğini söyler.",
+      "now": "Strange, Wong’a Banner’ın, Carol Danvers’ın ve kendisinin hedefte olduğunu anlatır."
+    }
   }
 }

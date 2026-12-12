@@ -47,5 +47,12 @@
       "name": "Doctor Doom",
       "text": "Yeşil pelerini ve metal maskesiyle tanınan Victor von Doom. Franklin’in yanına neden geldiği henüz bilinmiyor."
     }
+  },
+  "connections": {
+    "thunderbolts": {
+      "topic": "4 işareti",
+      "then": "New Avengers, Dünya’ya yaklaşan ve üzerinde 4 yazan bir gemiden sinyal alır.",
+      "now": "Earth-828’de bu amblem Fantastic Four’a aittir."
+    }
   }
 }

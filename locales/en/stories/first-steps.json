@@ -47,5 +47,12 @@
       "name": "Doctor Doom",
       "text": "Victor von Doom, recognizable by his green cloak and metal mask. His reason for visiting Franklin is still unknown."
     }
+  },
+  "connections": {
+    "thunderbolts": {
+      "topic": "The number 4",
+      "then": "The New Avengers pick up a signal from an approaching ship marked with a 4.",
+      "now": "On Earth-828, that emblem belongs to the Fantastic Four."
+    }
   }
 }

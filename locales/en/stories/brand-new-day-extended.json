@@ -51,5 +51,17 @@
       "name": "Carol Danvers (Captain Marvel)",
       "text": "A former pilot who gained her powers from the Tesseract. She investigated unstable jump points with Monica Rambeau and Kamala Khan."
     }
+  },
+  "connections": {
+    "brand-new-day": {
+      "topic": "Why Banner?",
+      "then": "When Peter starts producing his own webbing, he goes to Bruce Banner for answers.",
+      "now": "The extended cut shows nurse Claire Temple giving Peter the idea to ask a scientist."
+    },
+    "encore": {
+      "topic": "Doom’s targets",
+      "then": "In the middle of Banner’s video log, Doom announces he’s come for the scientist.",
+      "now": "Strange tells Wong that Banner, Carol Danvers and Strange himself are all targets."
+    }
   }
 }

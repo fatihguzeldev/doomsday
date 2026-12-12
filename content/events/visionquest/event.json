@@ -1,6 +1,5 @@
 {
   "type": "series",
-  "related": ["wandavision", "agatha", "visionquest-stinger"],
   "cover": {
     "credit": "Marvel Television / Disney+ via TMDB",
     "url": "https://image.tmdb.org/t/p/original/wdUGiP58U6kf7jdQWNhpd0GcqLi.jpg",
@@ -13,5 +12,27 @@
     {
       "url": "https://www.abs-cbn.com/entertainment/showbiz/movies-series/2026/12/9/marvel-studios-kevin-feige-on-wanda-s-end-tag-return-there-was-on-opportunity-due-to-doomsday-2002"
     }
-  ]
+  ],
+  "connections": {
+    "agatha": {
+      "then": {
+        "paragraph": 4,
+        "image": "guide/billy-maximoff"
+      },
+      "now": {
+        "paragraph": 1,
+        "image": "guide/tommy-maximoff"
+      }
+    },
+    "age-of-ultron": {
+      "then": {
+        "paragraph": 4,
+        "image": "events/age-of-ultron/cover"
+      },
+      "now": {
+        "paragraph": 2,
+        "image": "events/visionquest/scene"
+      }
+    }
+  }
 }

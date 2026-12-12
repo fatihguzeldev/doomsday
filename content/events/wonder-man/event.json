@@ -1,6 +1,5 @@
 {
   "type": "series",
-  "related": ["iron-man-3", "shang-chi", "brand-new-day"],
   "cover": {
     "credit": "Marvel / Disney+",
     "url": "https://www.disneyplus.com/explore/articles/marvels-wonder-man",
@@ -13,5 +12,17 @@
     {
       "url": "https://www.techradar.com/streaming/disney-plus/wonder-man-ending-explained"
     }
-  ]
+  ],
+  "connections": {
+    "iron-man-3": {
+      "then": {
+        "paragraph": 2,
+        "image": "guide/trevor-slattery"
+      },
+      "now": {
+        "paragraph": 1,
+        "image": "events/wonder-man/cover"
+      }
+    }
+  }
 }

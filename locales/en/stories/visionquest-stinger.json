@@ -22,5 +22,12 @@
       "name": "Victor von Doom",
       "text": "The man in the green cloak who visited Franklin Richards. Bruce Banner heard his voice in the lab."
     }
+  },
+  "connections": {
+    "multiverse-of-madness": {
+      "topic": "Wundagore",
+      "then": "Wanda brings down the temple on Mount Wundagore and destroys every copy of the Darkhold.",
+      "now": "Moments after the collapse, Doctor Doom lifts the rubble off Wanda."
+    }
   }
 }

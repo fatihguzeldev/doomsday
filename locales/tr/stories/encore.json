@@ -43,5 +43,22 @@
       "name": "Miss Minutes",
       "text": "He Who Remains’in yarattığı, TVA’nın sistemlerine erişebilen yapay zekâ."
     }
+  },
+  "connections": {
+    "endgame": {
+      "topic": "Dans",
+      "then": "Steve geçmişte kalır ve sonunda Peggy’yle dans eder.",
+      "now": "Sahnenin devamında kapı çalar ve Peggy karşısında Loki’yi bulur."
+    },
+    "deadpool-wolverine": {
+      "topic": "Earth-10005",
+      "then": "Wade ve Logan, Time Ripper’ı yok ederek Earth-10005’i kurtarır.",
+      "now": "TVA ekibi, Earth-10005 ile Earth-1127’nin birbirine füze fırlattığını ekranlardan izler."
+    },
+    "iron-man": {
+      "topic": "Çekiç sesi",
+      "then": "Tony, Afganistan’daki mağarada ilk zırhına çekiçle şekil verir.",
+      "now": "Doom’un maskesi ekrana geldiğinde Tony’nin çekiç darbelerini yeniden duyarız."
+    }
   }
 }

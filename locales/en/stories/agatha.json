@@ -33,5 +33,12 @@
       "name": "Billy Maximoff",
       "text": "One of the twins Wanda and Vision raised in Westview. He can read other people’s thoughts."
     }
+  },
+  "connections": {
+    "wandavision": {
+      "topic": "Billy",
+      "then": "Wanda loses her twins when she lifts the spell over Westview.",
+      "now": "Billy survives in William Kaplan’s body and sets out to find his brother Tommy."
+    }
   }
 }

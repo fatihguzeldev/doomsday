@@ -46,5 +46,17 @@
       "name": "Reed Richards (Mister Fantastic)",
       "text": "The scientist who leads the Fantastic Four on Earth-828. He and Sue Storm are Franklin’s parents."
     }
+  },
+  "connections": {
+    "endgame": {
+      "topic": "Mjölnir",
+      "then": "Steve wields Thor’s hammer against Thanos in the battle at the Avengers compound.",
+      "now": "Aboard the Fantastic Four’s ship, Thor recognizes Steve when he summons Mjölnir again."
+    },
+    "first-steps": {
+      "topic": "Doctor Doom",
+      "then": "Sue finds a man in a green cloak holding a metal mask beside Franklin.",
+      "now": "In the clip, Reed confronts Doom and asks if he caused the destruction around them."
+    }
   }
 }

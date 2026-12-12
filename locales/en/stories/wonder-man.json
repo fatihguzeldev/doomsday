@@ -27,5 +27,12 @@
       "name": "Department of Damage Control",
       "text": "The agency that handled cleanup after the Battle of New York now investigates people with enhanced abilities."
     }
+  },
+  "connections": {
+    "iron-man-3": {
+      "topic": "Trevor Slattery",
+      "then": "Tony discovers that the Mandarin on TV is a British actor named Trevor Slattery.",
+      "now": "Back in Hollywood, Trevor helps Simon rehearse for the Wonder Man auditions."
+    }
   }
 }

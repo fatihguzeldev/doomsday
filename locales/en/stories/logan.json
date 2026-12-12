@@ -29,5 +29,17 @@
       "name": "X-24",
       "text": "A clone engineered by Transigen to have the strength and abilities of a younger Logan."
     }
+  },
+  "connections": {
+    "deadpool-wolverine": {
+      "topic": "Logan’s death",
+      "then": "Paradox shows Wade the death of his world’s Wolverine in 2029.",
+      "now": "Logan dies defending Laura and the other children from Transigen."
+    },
+    "origins-wolverine": {
+      "topic": "Adamantium",
+      "then": "In the original timeline, Stryker coats Logan’s bones with adamantium during the Weapon X experiment.",
+      "now": "In 2029, the adamantium in Logan’s bones is poisoning him and slowing his healing."
+    }
   }
 }

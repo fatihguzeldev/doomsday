@@ -1,6 +1,5 @@
 {
   "type": "film",
-  "related": ["deadpool-wolverine"],
   "cover": {
     "credit": "20th Century Fox via TMDB",
     "url": "https://image.tmdb.org/t/p/original/yEv8c6i79vk06sZDC3Z9D8HQLVV.jpg",
@@ -10,5 +9,27 @@
     {
       "url": "https://www.20thcenturystudios.com/movies/logan"
     }
-  ]
+  ],
+  "connections": {
+    "deadpool-wolverine": {
+      "then": {
+        "paragraph": 2,
+        "image": "guide/paradox"
+      },
+      "now": {
+        "paragraph": 4,
+        "image": "guide/logan-laura"
+      }
+    },
+    "origins-wolverine": {
+      "then": {
+        "paragraph": 3,
+        "image": "events/origins-wolverine/scene"
+      },
+      "now": {
+        "paragraph": 1,
+        "image": "guide/logan-old"
+      }
+    }
+  }
 }

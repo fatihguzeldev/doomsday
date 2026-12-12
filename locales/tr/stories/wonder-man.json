@@ -30,5 +30,12 @@
       "name": "P. Cleary",
       "text": "Daha önce Mysterio’nun ölümüyle ilgili olarak Peter Parker’ı sorgulayan federal ajan."
     }
+  },
+  "connections": {
+    "iron-man-3": {
+      "topic": "Trevor Slattery",
+      "then": "Tony, televizyondaki Mandarin’i İngiliz oyuncu Trevor Slattery’nin canlandırdığını öğrenir.",
+      "now": "Hollywood’a dönen Trevor, Wonder Man seçmelerine hazırlanan Simon’la prova yapar."
+    }
   }
 }

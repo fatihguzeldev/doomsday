@@ -52,5 +52,17 @@
       "name": "Frank Castle (Punisher)",
       "text": "Suçluların peşine düşen eski deniz piyadesi. Jean’in kontrolündeki insanları kurtarmak için onu öldürmeyi göze alıyor."
     }
+  },
+  "connections": {
+    "no-way-home": {
+      "topic": "Strange’in büyüsü",
+      "then": "Peter, Strange’den herkese Peter Parker’ı unutturmasını ister.",
+      "now": "Dört yıl sonra MJ ve Ned New York’a döndüklerinde ikisi de Peter’ı tanımaz."
+    },
+    "homecoming": {
+      "topic": "İki dost",
+      "then": "Ned, en yakın arkadaşı Peter’ı kostümüyle görünce onun Spider-Man olduğunu öğrenir.",
+      "now": "Peter kendini Ned’e yeniden tanıtırken iki arkadaş farkında olmadan eskisi gibi selamlaşır."
+    }
   }
 }

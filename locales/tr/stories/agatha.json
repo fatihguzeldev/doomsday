@@ -33,5 +33,12 @@
       "name": "Billy Maximoff",
       "text": "Wanda ile Vision’ın Westview’de büyüttüğü ikizlerden biri. Başkalarının düşüncelerini okuyabiliyor."
     }
+  },
+  "connections": {
+    "wandavision": {
+      "topic": "Billy",
+      "then": "Wanda, Westview üzerindeki büyüyü kaldırınca ikizlerini kaybeder.",
+      "now": "William Kaplan’ın bedeninde yaşamaya devam eden Billy, ikizi Tommy’yi aramaya çıkar."
+    }
   }
 }

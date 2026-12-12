@@ -45,5 +45,17 @@
       "name": "Yukio",
       "text": "Negasonic’in takım arkadaşı. Elektriği kontrol edebilen bir mutant."
     }
+  },
+  "connections": {
+    "deadpool": {
+      "topic": "Colossus",
+      "then": "Wade, Vanessa’yı Ajax’ın elinden kurtarırken Colossus’tan yardım alır.",
+      "now": "Vanessa ölünce Colossus, Wade’i yanına alır ve X-Men’e katılmaya ikna eder."
+    },
+    "origins-wolverine": {
+      "topic": "Weapon XI",
+      "then": "Stryker, Three Mile Island’da Weapon XI adını verdiği Wade Wilson’ı Logan’ın peşine salar.",
+      "now": "Wade, Cable’ın cihazıyla geçmişe gidip Weapon XI’e dönüşen diğer Wade’i vurur."
+    }
   }
 }

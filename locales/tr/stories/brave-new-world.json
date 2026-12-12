@@ -40,5 +40,22 @@
       "name": "Betty Ross",
       "text": "Bruce Banner’la çalışan bilim insanı. Babasının Bruce’a yaptıkları yüzünden yıllardır Ross’la görüşmüyor."
     }
+  },
+  "connections": {
+    "incredible-hulk": {
+      "topic": "Samuel Sterns",
+      "then": "Bruce Banner’ın kanı, Samuel Sterns’ün alnındaki yaraya damlar.",
+      "now": "Yıllar sonra Sterns, Ross’u kalp ilacıyla gizlice gama radyasyonuna maruz bırakır."
+    },
+    "eternals": {
+      "topic": "Tiamut",
+      "then": "Sersi, Tiamut’u taşa çevirerek Dünya’nın yok olmasını önler.",
+      "now": "Başkan Ross, Tiamut’un bedeninden çıkarılan adamantiumun paylaşımı için uluslararası bir anlaşma önerir."
+    },
+    "falcon-winter-soldier": {
+      "topic": "Yeni Falcon",
+      "then": "Sam, hasar gören kanatlarını Joaquin Torres’e bırakır.",
+      "now": "Joaquin artık Falcon olarak Sam’le birlikte Başkan Ross’a düzenlenen saldırıyı araştırır."
+    }
   }
 }

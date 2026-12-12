@@ -1,6 +1,5 @@
 {
   "type": "credits",
-  "related": ["brand-new-day", "multiverse-of-madness", "encore"],
   "cover": {
     "credit": "Sony Pictures / Marvel Studios via TMDB",
     "url": "https://image.tmdb.org/t/p/original/w9zQKE8gksbgcO1T3kmHF8zF5v0.jpg",
@@ -19,5 +18,27 @@
     {
       "url": "https://nerdist.com/article/spider-man-brand-new-day-rerelease-post-credits-scene-explained/"
     }
-  ]
+  ],
+  "connections": {
+    "brand-new-day": {
+      "then": {
+        "paragraph": 1,
+        "image": "guide/peter-parker"
+      },
+      "now": {
+        "paragraph": 1,
+        "image": "events/brand-new-day-extended/scene"
+      }
+    },
+    "encore": {
+      "then": {
+        "paragraph": 2,
+        "image": "events/encore/extra"
+      },
+      "now": {
+        "paragraph": 4,
+        "image": "guide/stephen-strange"
+      }
+    }
+  }
 }

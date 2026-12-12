@@ -1,6 +1,5 @@
 {
   "type": "film",
-  "related": ["no-way-home", "wonder-man", "brand-new-day-extended"],
   "cover": {
     "credit": "Sony Pictures / Marvel Studios via TMDB",
     "url": "https://image.tmdb.org/t/p/original/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
@@ -13,5 +12,27 @@
     {
       "url": "https://au.variety.com/2026/film/global/spider-man-brand-new-day-doctor-strange-doom-x-men-43252/"
     }
-  ]
+  ],
+  "connections": {
+    "no-way-home": {
+      "then": {
+        "paragraph": 5,
+        "image": "events/no-way-home/cover"
+      },
+      "now": {
+        "paragraph": 1,
+        "image": "events/brand-new-day/scene"
+      }
+    },
+    "homecoming": {
+      "then": {
+        "paragraph": 1,
+        "image": "guide/ned-leeds"
+      },
+      "now": {
+        "paragraph": 4,
+        "image": "guide/peter-parker"
+      }
+    }
+  }
 }

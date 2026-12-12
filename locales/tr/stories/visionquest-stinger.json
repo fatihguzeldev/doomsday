@@ -19,5 +19,12 @@
       "name": "Victor von Doom",
       "text": "Franklin Richards’ın yanında gördüğümüz yeşil pelerinli adam. Bruce Banner laboratuvarda onun sesini duydu."
     }
+  },
+  "connections": {
+    "multiverse-of-madness": {
+      "topic": "Wundagore",
+      "then": "Wanda, Wundagore’daki tapınağı yıkar ve Darkhold’un bütün kopyalarını yok eder.",
+      "now": "Tapınak çöktükten hemen sonra Doctor Doom, Wanda’nın üzerindeki taşları kaldırır."
+    }
   }
 }

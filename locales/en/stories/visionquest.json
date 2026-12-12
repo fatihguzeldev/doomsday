@@ -37,5 +37,17 @@
       "name": "Jocasta",
       "text": "A synthetic being built by Virgil. She and Ultron fall in love."
     }
+  },
+  "connections": {
+    "agatha": {
+      "topic": "Tommy",
+      "then": "With Agatha’s help, Billy gives his twin Tommy a new life in another boy’s body.",
+      "now": "Vision meets Thomas, a teenager who remembers growing up as Tommy in Westview."
+    },
+    "age-of-ultron": {
+      "topic": "Ultron",
+      "then": "In Sokovia, Vision destroys the last drone under Ultron’s control.",
+      "now": "A copy of Ultron lives inside Vision’s mind alongside Tony Stark’s other AI programs."
+    }
   }
 }
