@@ -1,7 +1,12 @@
 import { readingLine } from './reading.js';
 
 export function snapshot() {
-  return { y: scrollY, expanded: Boolean(document.querySelector('main details[open]')) };
+  return {
+    y: scrollY,
+    expanded: Boolean(document.querySelector('main details[open]')),
+    connection: document.querySelector<HTMLElement>('[data-connection][aria-selected="true"]')
+      ?.dataset.connection,
+  };
 }
 
 export type Position = Partial<ReturnType<typeof snapshot>> & { query?: string; focus?: string };
@@ -60,7 +65,7 @@ export function place(url: URL, restore: Position, smooth: boolean, offset?: num
 
 // A translation can change line lengths. Align the same paragraph or timeline row.
 export function readingPosition() {
-  const items = document.querySelectorAll('.prose > *, .lane li');
+  const items = document.querySelectorAll('.prose > *, #connections, .lane li');
   const bottom = document.documentElement.scrollHeight - innerHeight - scrollY;
   const prose = document.querySelector('.prose');
   if (bottom <= 1) return { bottom };

@@ -1,3 +1,4 @@
+import { restoreConnection } from './connections.js';
 import { rememberLanguage } from './language.js';
 import {
   type Position,
@@ -53,7 +54,8 @@ export function navigate(setup: () => void) {
   let pending: AbortController | undefined;
   history.replaceState(active, '');
 
-  async function visit(url: URL, restore?: Visit, language = false) {
+  async function visit(url: URL, restore?: Visit, link?: HTMLAnchorElement) {
+    const language = link?.hasAttribute('hreflang');
     pending?.abort();
     const request = new AbortController();
     pending = request;
@@ -82,6 +84,7 @@ export function navigate(setup: () => void) {
         const details = (page ?? document).querySelector<HTMLDetailsElement>('main details');
         if (details) details.open = expanded;
       }
+      const connection = language ? active.connection : restore?.connection;
       if (restore) active = restore;
       else if (url.href !== location.href) {
         active = { entry: ++latest, origin: active.origin };
@@ -91,8 +94,10 @@ export function navigate(setup: () => void) {
         replacePage(incoming, page);
         rendered = url.pathname;
       }
+      if (connection) restoreConnection(connection);
       const destination = language ? translatedPosition(translated) : (restore ?? origin ?? {});
-      place(url, destination, !incoming && !restore && !language, origin?.offset);
+      const smooth = !incoming && !restore && !language && !link?.matches('.moment');
+      place(url, destination, smooth, origin?.offset);
       if (incoming) setup();
       if (restore?.query !== undefined) {
         const input = document.querySelector<HTMLInputElement>('#search input')!;
@@ -126,8 +131,7 @@ export function navigate(setup: () => void) {
       return;
     event.preventDefault();
     const url = new URL(link.href);
-    const language = link.hasAttribute('hreflang');
-    if (language) {
+    if (link.hasAttribute('hreflang')) {
       url.hash = location.hash;
       url.search = location.search;
       rememberLanguage(link.hreflang);
@@ -139,7 +143,7 @@ export function navigate(setup: () => void) {
         url.href !== location.href && link.matches('.match')
           ? document.querySelector<HTMLInputElement>('#search input')!.value
           : undefined;
-      const focus = link.closest('li')?.id;
+      const focus = link.closest('li, .moment')?.id;
       const origin = document.getElementById('timeline') ? timelineOrigin(link) : active.origin;
       active = { entry: active.entry, ...snapshot(), query, focus, origin };
       positions.delete(active.entry);
@@ -148,7 +152,7 @@ export function navigate(setup: () => void) {
       void visit(url, { ...current, ...positions.get(current.entry) });
       return;
     }
-    void visit(url, undefined, language);
+    void visit(url, undefined, link);
   });
 
   window.addEventListener('popstate', (event) => {
