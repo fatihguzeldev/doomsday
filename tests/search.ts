@@ -31,3 +31,6 @@ assert.deepEqual(ids('Vicotr Timely'), ['loki-2']);
 assert.deepEqual(ids('Earth 828'), ['first-steps']);
 assert.deepEqual(ids('something unrelated'), []);
 assert.deepEqual(ids(' … '), []);
+
+const japanese = indexSearch([fixture('loki', 'ロキ', 'ロキが多元宇宙を救う。')]);
+assert.equal(rankSearch(japanese, '多元宇宙')[0]?.id, 'loki');

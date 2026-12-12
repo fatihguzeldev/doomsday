@@ -39,8 +39,10 @@ export function rankSearch(index: ReturnType<typeof indexSearch>, rawQuery: stri
   if (!query) return [];
   const compact = query.replaceAll(' ', '');
   const terms = query.split(' ');
+  // Some scripts do not use spaces to mark the start of a word.
+  const continuous = /[\p{Script=Han}\p{Script=Thai}\p{Script=Hiragana}\p{Script=Katakana}]/u.test(query);
   const matches = (words: string[], fuzzy = false) => terms.every(term => words.some(word =>
-    word.startsWith(term) || (fuzzy && Math.min(term.length, word.length) >= 4 && oneEdit(term, word))));
+    (continuous ? word.includes(term) : word.startsWith(term)) || (fuzzy && Math.min(term.length, word.length) >= 4 && oneEdit(term, word))));
   const ranked = index.flatMap(entry => {
     let score: number;
     if (entry.title === query || entry.title === 'the ' + query || entry.compact === compact) score = 0;
