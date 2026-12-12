@@ -33,6 +33,10 @@ test('renders local timelines, stories, universe routes, search, and Turkish red
 
   const style = file('index.html').match(/href="(\/site\.css\?v=[a-f0-9]+)"/)?.[1];
   assert.ok(style);
+  for (const home of ['index.html', 'tr/index.html']) {
+    assert.match(file(home), /<title>The Road to Doomsday<\/title>/);
+    assert.match(file(home), /<h1 lang="en" translate="no">\s*<span class="lead">The Road to<\/span>\s*<img [^>]*src="\/art\/doomsday\.webp"[^>]*alt="Doomsday"/);
+  }
   assert.match(file('index.html'), /<html lang="en">/);
   assert.match(file('tr/index.html'), /<html lang="tr">/);
   assert.match(file('universes/x-men/index.html'), /hreflang="tr" href="\/tr\/universes\/x-men\/"/);

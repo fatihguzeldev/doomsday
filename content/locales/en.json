@@ -1,8 +1,5 @@
 {
   "name": "English",
-  "title": "The Road to Doomsday",
-  "lead": "The Road to",
-  "headline": "Doomsday",
   "description": "Follow the Avengers, X-Men and Fantastic Four through the events leading up to Avengers: Doomsday.",
   "heroAlt": "Doctor Doom spreads his arms as two Sentinels tower behind him.",
   "skip": "Skip to content",
@@ -59,6 +56,5 @@
     "short": "Short film",
     "credits": "Post-credits scene",
     "preview": "Preview"
-  },
-  "leadPosition": "before"
+  }
 }

@@ -4,6 +4,8 @@ import { type Catalog, type World, chapterCredits, locales, worlds } from './cat
 import { escape as e } from './text.js';
 import { icon } from './icons.js';
 
+export const brand = { lead: 'The Road to', name: 'Doomsday' };
+const siteTitle = `${brand.lead} ${brand.name}`;
 const styleVersion = createHash('sha256').update(readFileSync('public/site.css')).digest('hex').slice(0, 12);
 
 function header({ base, code, ui }: Catalog, route: string) {
@@ -61,7 +63,7 @@ function search({ ui, base }: Catalog) {
 
 export function page(model: Catalog, route: string, title: string, description: string, content: string) {
   const { code, ui } = model;
-  const headTitle = route ? e(title) + ' | ' + e(ui.title) : e(ui.title);
+  const headTitle = route ? e(title) + ' | ' + siteTitle : siteTitle;
   return `<!doctype html>
 <html lang="${code}">
 <head>

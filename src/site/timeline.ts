@@ -1,20 +1,21 @@
 import { chapters, type Catalog, type World, type Entry, worlds } from './catalog.js';
-import { page } from './layout.js';
+import { brand, page } from './layout.js';
 import { icon } from './icons.js';
 import { escape as e } from './text.js';
 
 const number = (value: number) => String(value + 1).padStart(2, '0');
 
 export function cover({ui, base, entries}: Catalog) {
-  const lead = `<span class="lead">${e(ui.lead)}</span>`;
-  const name = `<span class="headline">${e(ui.headline)}</span>`;
   return `<section class="hero">
     <div class="sky">
       <img src="/art/doom.webp" srcset="/art/doom-small.webp 1500w, /art/doom.webp 2560w"
         sizes="(max-width: 900px) 1450px, 115vw" alt="${e(ui.heroAlt)}" fetchpriority="high">
     </div>
     <div class="intro">
-      <h1 aria-label="${e(ui.title)}">${ui.leadPosition === 'before' ? lead+name : name+lead}</h1>
+      <h1 lang="en" translate="no">
+        <span class="lead">${brand.lead}</span>
+        <img class="headline" src="/art/doomsday.webp" width="2198" height="170" alt="${brand.name}" fetchpriority="high">
+      </h1>
       <a class="begin" href="${base}events/${entries.keys().next().value}/">${e(ui.start)} ${icon('next')}</a>
       <a class="resume" hidden>${e(ui.resume)} · <strong></strong></a>
     </div>

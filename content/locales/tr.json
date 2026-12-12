@@ -1,8 +1,5 @@
 {
   "name": "Türkçe",
-  "title": "Doomsday’e Giden Yol",
-  "lead": "Giden Yol",
-  "headline": "Doomsday’e",
   "description": "Avengers, X-Men ve Fantastic Four’un yollarının Doomsday’e kadar nerelerde kesiştiğini takip et.",
   "heroAlt": "Doctor Doom kollarını açıyor. Arkasında iki dev Sentinel var.",
   "skip": "İçeriğe geç",
@@ -59,6 +56,5 @@
     "short": "Kısa film",
     "credits": "Jenerik sonrası",
     "preview": "Tanıtım"
-  },
-  "leadPosition": "after"
+  }
 }

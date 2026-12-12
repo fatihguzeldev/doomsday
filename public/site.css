@@ -138,14 +138,14 @@ main:focus { outline: none }
   opacity: .38;
 }
 .intro { position: relative; align-self: end; text-align: center; padding-bottom: clamp(80px, 10svh, 150px); z-index: 1 }
-.intro h1 { display: flex; flex-direction: column; align-items: center; font-family: Cinzel, Georgia, serif; text-transform: uppercase }
+.intro h1 { display: flex; flex-direction: column; align-items: center; gap: clamp(10px, 1.7svh, 22px); font-family: Cinzel, Georgia, serif; text-transform: uppercase }
 .lead {
   font-size: clamp(14px, 1.38vw, 24px);
   letter-spacing: .42em;
   font-weight: 600;
   display: flex;
   align-items: center;
-  color: #f6e6cc;
+  color: #f0f8ec;
   text-shadow: 0 2px 15px #000;
   line-height: 1.35;
 }
@@ -154,22 +154,15 @@ main:focus { outline: none }
   margin-inline: 1em 1.42em;
   height: 1px;
   width: clamp(50px, 7vw, 160px);
-  background: linear-gradient(90deg, transparent, #dabe8fd4);
+  background: linear-gradient(90deg, transparent, #b3e1c6ce);
 }
 .lead::after { transform: scaleX(-1); margin-inline: 1em 1.42em }
+/* Follow the D’s slanted edge where the Avengers emblem overlaps the lettering. */
 .headline {
-  color: #fcf3de;
-  font-size: clamp(70px, min(9.5vw, 15svh), 185px);
-  line-height: 1.15;
-  font-weight: 750;
-  letter-spacing: .035em;
-  padding-left: .035em;
-  background: linear-gradient(178deg,#fff7df 15%,#ede4ce 47%,#b7ae93 71%,#fff9df 85%);
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
-  filter: drop-shadow(0 3px 0 #726249) drop-shadow(0 6px 18px #000c);
+  width: min(72vw, 108svh, 1200px);
+  height: auto;
+  clip-path: polygon(1.7% 0, 100% 0, 100% 100%, 0 100%);
 }
-:lang(tr) .headline { font-size: min(8.4vw, 14svh, 172px) }
 .begin {
   display: inline-flex;
   align-items: center;
@@ -368,8 +361,7 @@ footer a:hover, footer summary:hover { color: var(--white) }
   .hero { height: clamp(700px, 100svh, 1000px) }
   .sky img { width: max(110%, min(145svh, 1320px)); top: 0; min-width: 920px }
   .sky::after { background: linear-gradient(#010302ab,transparent 22%,transparent 36%,var(--bg) 73%) }
-  .headline { font-size: 12vw }
-  :lang(tr) .headline { font-size: 10.6vw }
+  .headline { width: 86vw }
   .intro { padding-bottom: 9svh }
   .reel { overflow-x: auto; scrollbar-width: none; scroll-snap-type: x proximity; scroll-padding: var(--pad) }
   .slides { width: max-content; padding: 0 var(--pad); grid-template-columns: repeat(6,clamp(154px,23vw,200px)) }
@@ -406,8 +398,7 @@ footer a:hover, footer summary:hover { color: var(--white) }
   .world-list .compact { display: flex; padding: 12px }
   .intro { padding-bottom: clamp(70px,10svh,98px) }
   .lead { font-size: 13px; letter-spacing: .33em }
-  .headline { font-size: 13.4vw; line-height: 1.4; letter-spacing: .01em; filter: drop-shadow(0 2px 0 #726249) drop-shadow(0 6px 14px #000) }
-  :lang(tr) .headline { font-size: 11.2vw }
+  .headline { width: 90vw }
   .begin { margin-top: 26px; font-size: 14px; padding: 13px 22px 13px 26px }
   .hero { height: clamp(638px, 98svh, 920px) }
   .sky img { top: 20px; width: max(160%, min(150svh, 1390px)) }
