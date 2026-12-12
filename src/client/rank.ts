@@ -22,7 +22,7 @@ export function indexSearch(records: SearchRecord[]) {
     const details = [record.title, record.period, record.world, record.summary, record.text].join(
       ' ',
     );
-    const joined = details.replace(/(?<=[\p{L}\p{N}])['’.\p{Pd}](?=[\p{L}\p{N}])/gu, '');
+    const joined = details.replace(/([\p{L}\p{N}])['’.\p{Pd}](?=[\p{L}\p{N}])/gu, '$1');
     return {
       record,
       title,
