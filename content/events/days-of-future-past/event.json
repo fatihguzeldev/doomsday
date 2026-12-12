@@ -3,7 +3,10 @@
   "cover": {
     "credit": "Alan Markfield / 20th Century Fox",
     "url": "https://www.themoviedb.org/movie/127585-x-men-days-of-future-past/images/backdrops",
-    "focal": [50, 36]
+    "focal": [
+      50,
+      36
+    ]
   },
   "sources": [
     {
@@ -17,21 +20,21 @@
     "last-stand": {
       "then": {
         "paragraph": 4,
-        "image": "guide/jean-grey"
+        "image": "guide/logan-jean-alcatraz"
       },
       "now": {
         "paragraph": 5,
-        "image": "events/days-of-future-past/scene"
+        "image": "guide/scott-jean-school"
       }
     },
     "the-wolverine": {
       "then": {
         "paragraph": 5,
-        "image": "events/the-wolverine/cover"
+        "image": "guide/trask-airport"
       },
       "now": {
         "paragraph": 1,
-        "image": "guide/sentinel"
+        "image": "guide/sentinel-attack"
       }
     }
   }

@@ -1,10 +1,15 @@
 {
   "type": "film",
-  "searchYears": [2016],
+  "searchYears": [
+    2016
+  ],
   "cover": {
     "credit": "Sony Pictures / Marvel Studios",
     "url": "https://www.themoviedb.org/movie/315635-spider-man-homecoming/images/backdrops",
-    "focal": [98, 39]
+    "focal": [
+      98,
+      39
+    ]
   },
   "sources": [
     {
@@ -15,11 +20,11 @@
     "avengers": {
       "then": {
         "paragraph": 4,
-        "image": "guide/chitauri"
+        "image": "guide/chitauri-over-manhattan"
       },
       "now": {
         "paragraph": 2,
-        "image": "guide/adrian-toomes"
+        "image": "guide/toomes-salvage"
       }
     }
   }

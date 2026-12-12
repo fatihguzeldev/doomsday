@@ -1,10 +1,15 @@
 {
   "type": "film",
-  "searchYears": [2014],
+  "searchYears": [
+    2014
+  ],
   "cover": {
     "credit": "Marvel Studios / Disney",
     "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
-    "focal": [57, 8]
+    "focal": [
+      57,
+      8
+    ]
   },
   "sources": [
     {
@@ -18,11 +23,11 @@
     "first-avenger": {
       "then": {
         "paragraph": 5,
-        "image": "guide/bucky-barnes"
+        "image": "guide/bucky-reaching"
       },
       "now": {
         "paragraph": 3,
-        "image": "guide/bucky-barnes-winter"
+        "image": "guide/bucky-unmasked"
       }
     }
   }

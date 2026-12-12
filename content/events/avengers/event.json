@@ -16,11 +16,11 @@
     "thor": {
       "then": {
         "paragraph": 5,
-        "image": "guide/erik-selvig"
+        "image": "guide/loki-selvig-reflection"
       },
       "now": {
         "paragraph": 1,
-        "image": "events/avengers/scene"
+        "image": "guide/loki-selvig"
       }
     }
   }

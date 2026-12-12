@@ -3,7 +3,10 @@
   "cover": {
     "credit": "Marvel Studios / Disney",
     "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
-    "focal": [50, 5]
+    "focal": [
+      50,
+      5
+    ]
   },
   "sources": [
     {
@@ -17,11 +20,11 @@
     "avengers": {
       "then": {
         "paragraph": 5,
-        "image": "guide/avengers-missile"
+        "image": "guide/tony-portal"
       },
       "now": {
         "paragraph": 1,
-        "image": "events/iron-man-3/cover"
+        "image": "guide/tony-panic"
       }
     }
   }
