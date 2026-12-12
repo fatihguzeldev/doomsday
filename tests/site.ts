@@ -76,3 +76,22 @@ test('renders local timelines, stories, universe routes, search, and Turkish red
     }
   }
 });
+
+test('translations keep the same reading anchors, notes and scene breaks', () => {
+  const { files, eventIds, images } = renderSite();
+  function article(path: string) {
+    const html = files.get(path)!;
+    const prose = html.split('<div class="prose">')[1].split('</div>')[0];
+    const breaks = [...prose.matchAll(/<p id="(p-\d+)"|<img src="\/(events\/[^"]+)"/g)]
+      .map(([, anchor, image]) => {
+        if (image) assert.ok(images.includes(image), image);
+        return anchor ?? image;
+      });
+    const previews = [...prose.matchAll(/data-preview="([^"]+)"/g)].map(m => m[1]).sort();
+    return { breaks, previews };
+  }
+  for (const id of eventIds) {
+    const path = `events/${id}/index.html`;
+    assert.deepEqual(article('tr/' + path), article(path), id);
+  }
+});
