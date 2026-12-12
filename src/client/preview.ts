@@ -22,7 +22,7 @@ function showPreview(ref: HTMLElement) {
   const caption = document.createElement('strong');
   const note = document.createElement('p');
   note.textContent = ref.dataset.note!;
-  const {preview, alt, caption: text} = ref.dataset;
+  const { preview, alt, caption: text } = ref.dataset;
   picture.src = preview!;
   picture.alt = alt ?? '';
   caption.textContent = text!;
@@ -63,9 +63,14 @@ function showPreview(ref: HTMLElement) {
 
 export function setupPreviews() {
   const box = popup();
-  const later = () => { clearTimeout(dismiss); dismiss = window.setTimeout(hidePreview, 180); };
+  const later = () => {
+    clearTimeout(dismiss);
+    dismiss = window.setTimeout(hidePreview, 180);
+  };
   box.addEventListener('pointerenter', () => clearTimeout(dismiss));
-  box.addEventListener('pointerleave', event => { if (event.pointerType === 'mouse') later(); });
+  box.addEventListener('pointerleave', (event) => {
+    if (event.pointerType === 'mouse') later();
+  });
 
   for (const ref of document.querySelectorAll<HTMLElement>('[data-preview]')) {
     const link = !ref.classList.contains('photo');
@@ -74,16 +79,16 @@ export function setupPreviews() {
       ref.setAttribute('role', 'button');
       ref.setAttribute('aria-controls', 'preview');
       ref.setAttribute('aria-expanded', 'false');
-      ref.addEventListener('keydown', event => {
+      ref.addEventListener('keydown', (event) => {
         if (event.key !== ' ') return;
         event.preventDefault();
         if (!event.repeat) ref.click();
       });
     }
-    ref.addEventListener('pointerenter', event => {
+    ref.addEventListener('pointerenter', (event) => {
       if (event.pointerType === 'mouse') showPreview(ref);
     });
-    ref.addEventListener('pointerleave', event => {
+    ref.addEventListener('pointerleave', (event) => {
       if (event.pointerType === 'mouse') later();
     });
     ref.addEventListener('focus', () => {
@@ -92,7 +97,7 @@ export function setupPreviews() {
       });
     });
     ref.addEventListener('blur', later);
-    ref.addEventListener('click', event => {
+    ref.addEventListener('click', (event) => {
       if (event.ctrlKey || event.metaKey || event.altKey || event.shiftKey) return;
       if (link && (!event.detail || trigger === ref || matchMedia('(hover:hover)').matches)) return;
       event.preventDefault();
@@ -102,7 +107,7 @@ export function setupPreviews() {
   }
 }
 
-document.addEventListener('pointerdown', event => {
+document.addEventListener('pointerdown', (event) => {
   if (!(event.target as Element).closest('#preview, [data-preview]')) hidePreview();
 });
 window.addEventListener('resize', hidePreview);

@@ -12,20 +12,24 @@ function closeMenus(except?: Element | null) {
   }
 }
 
-document.addEventListener('click', event => {
+document.addEventListener('click', (event) => {
   const item = event.target as Element;
   closeMenus(item.closest('summary')?.parentElement);
 });
-document.addEventListener('focusin', event => closeMenus((event.target as Element).closest('details')));
-document.addEventListener('keydown', event => {
+document.addEventListener('focusin', (event) =>
+  closeMenus((event.target as Element).closest('details')),
+);
+document.addEventListener('keydown', (event) => {
   if (event.key === 'Escape') {
     hidePreview();
     document.querySelector<HTMLElement>('.mast [open] summary')?.focus();
     closeMenus();
   }
   if (event.target instanceof HTMLInputElement || event.isComposing) return;
-  if ((event.key === '/' && !event.metaKey && !event.ctrlKey) ||
-      (event.key.toLowerCase() === 'k' && (event.metaKey || event.ctrlKey))) {
+  if (
+    (event.key === '/' && !event.metaKey && !event.ctrlKey) ||
+    (event.key.toLowerCase() === 'k' && (event.metaKey || event.ctrlKey))
+  ) {
     event.preventDefault();
     document.querySelector<HTMLButtonElement>('[data-search]')!.click();
   }
@@ -35,7 +39,7 @@ function copyLink(button: HTMLButtonElement) {
   let timer: number;
   const label = button.querySelector('span')!;
   button.title = button.dataset.copy!;
-  button.addEventListener('click', async () => {
+  async function copy() {
     try {
       await navigator.clipboard.writeText(location.href);
       label.textContent = button.dataset.success!;
@@ -43,8 +47,11 @@ function copyLink(button: HTMLButtonElement) {
       label.textContent = button.dataset.failure!;
     }
     clearTimeout(timer);
-    timer = window.setTimeout(() => { label.textContent = ''; }, 1800);
-  });
+    timer = window.setTimeout(() => {
+      label.textContent = '';
+    }, 1800);
+  }
+  button.addEventListener('click', () => void copy());
 }
 
 let update: (remember?: boolean) => void;
@@ -66,8 +73,8 @@ function setup() {
     mast.classList.toggle('solid', scrollY > 28 || !hasCover);
     if (!sections.length) return;
     let index = 0;
-    for (let i=1; i<sections.length; i++) {
-      if (sections[i].getBoundingClientRect().top <= innerHeight * .35) index = i;
+    for (let i = 1; i < sections.length; i++) {
+      if (sections[i].getBoundingClientRect().top <= innerHeight * 0.35) index = i;
     }
     if (index !== selected) {
       links[selected]?.removeAttribute('aria-current');
@@ -78,6 +85,6 @@ function setup() {
   update();
 }
 window.addEventListener('resize', () => update());
-window.addEventListener('scroll', () => update(true), {passive: true});
+window.addEventListener('scroll', () => update(true), { passive: true });
 setup();
 navigate(setup);

@@ -7,14 +7,19 @@ import { icon } from './icons.js';
 export const brand = { lead: 'The Road to', name: 'Doomsday' };
 const siteTitle = `${brand.lead} ${brand.name}`;
 const github = 'https://github.com/fatihguzeldev/doomsday';
-const styleVersion = createHash('sha256').update(readFileSync('public/site.css')).digest('hex').slice(0, 12);
+const styleVersion = createHash('sha256')
+  .update(readFileSync('public/site.css'))
+  .digest('hex')
+  .slice(0, 12);
 
 function header({ base, code, ui }: Catalog, route: string) {
-  const sections = (Object.keys(worlds) as World[]).map(key => {
-    const { path, image } = worlds[key];
-    return `<a href="${base}universes/${path}/" ${route === 'universes/'+path+'/' ? 'aria-current="page"' : ''}>
+  const sections = (Object.keys(worlds) as World[])
+    .map((key) => {
+      const { path, image } = worlds[key];
+      return `<a href="${base}universes/${path}/" ${route === 'universes/' + path + '/' ? 'aria-current="page"' : ''}>
       <img src="/events/${image}/cover.webp" loading="lazy" alt="">${e(ui.worlds[key])} ${icon('arrow')}</a>`;
-  }).join('');
+    })
+    .join('');
   return `<header class="mast">
     <div class="shell topbar">
       <a class="brand" href="${base}" aria-label="${e(ui.home)}">
@@ -37,7 +42,7 @@ function header({ base, code, ui }: Catalog, route: string) {
         <details class="languages">
           <summary aria-label="${code.toUpperCase()}, ${e(ui.language)} (${e(ui.name)})">${icon('globe')}${code.toUpperCase()}${icon('down')}</summary>
           <div class="dropdown">
-            ${locales.map(lang => `<a href="${lang.base}${route}" lang="${lang.code}" hreflang="${lang.code}" ${lang.code === code ? 'aria-current="true"' : ''}>${e(lang.ui.name)} ${lang.code === code ? icon('check') : ''}</a>`).join('')}
+            ${locales.map((lang) => `<a href="${lang.base}${route}" lang="${lang.code}" hreflang="${lang.code}" ${lang.code === code ? 'aria-current="true"' : ''}>${e(lang.ui.name)} ${lang.code === code ? icon('check') : ''}</a>`).join('')}
             <a class="translate" href="${github}" target="_blank" rel="noopener noreferrer"
               aria-label="${e(ui.translate)} (GitHub)">${e(ui.translate)} ${icon('github')}</a>
           </div>
@@ -66,7 +71,13 @@ function search({ ui, base }: Catalog) {
   </dialog>`;
 }
 
-export function page(model: Catalog, route: string, title: string, description: string, content: string) {
+export function page(
+  model: Catalog,
+  route: string,
+  title: string,
+  description: string,
+  content: string,
+) {
   const { code, ui } = model;
   const headTitle = route ? e(title) + ' | ' + siteTitle : siteTitle;
   return `<!doctype html>
@@ -77,7 +88,7 @@ export function page(model: Catalog, route: string, title: string, description: 
   <title>${headTitle}</title>
   <meta name="description" content="${e(description)}">
   <meta name="theme-color" content="#080b0b">
-  ${locales.map(l => `<link rel="alternate" hreflang="${l.code}" href="${l.base}${route}">`).join('\n  ')}
+  ${locales.map((l) => `<link rel="alternate" hreflang="${l.code}" href="${l.base}${route}">`).join('\n  ')}
   <link rel="alternate" hreflang="x-default" href="/${route}">
   <link rel="icon" type="image/svg+xml" href="/art/avengers.svg">
   <link rel="preload" href="/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>

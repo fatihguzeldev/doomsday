@@ -34,7 +34,10 @@ function readingPosition() {
   for (const [index, item] of items.entries()) {
     const { top, bottom } = item.getBoundingClientRect();
     if (bottom > line && top < innerHeight) {
-      return { selector: item.id ? '#' + item.id : '.prose > :nth-child(' + (index + 1) + ')', top };
+      return {
+        selector: item.id ? '#' + item.id : '.prose > :nth-child(' + (index + 1) + ')',
+        top,
+      };
     }
   }
   if (prose && prose.getBoundingClientRect().bottom <= line) return { bottom };
@@ -77,8 +80,13 @@ export function navigate(setup: () => void) {
           if (style && nextStyle && style.href !== nextStyle.href) style.href = nextStyle.href;
           document.documentElement.lang = incoming.documentElement.lang;
           document.title = incoming.title;
-          for (const meta of document.head.querySelectorAll('meta[name=description], link[hreflang]')) meta.remove();
-          document.head.append(...incoming.head.querySelectorAll('meta[name=description], link[hreflang]'));
+          for (const meta of document.head.querySelectorAll(
+            'meta[name=description], link[hreflang]',
+          ))
+            meta.remove();
+          document.head.append(
+            ...incoming.head.querySelectorAll('meta[name=description], link[hreflang]'),
+          );
           document.getElementById('page')!.replaceWith(incoming.getElementById('page')!);
           rendered = url.pathname;
           setup();
@@ -86,9 +94,12 @@ export function navigate(setup: () => void) {
         let destination = restore;
         if (translated?.selector) {
           const anchor = document.querySelector(translated.selector);
-          if (anchor) destination = { y: scrollY + anchor.getBoundingClientRect().top - translated.top };
+          if (anchor)
+            destination = { y: scrollY + anchor.getBoundingClientRect().top - translated.top };
         } else if (translated?.bottom !== undefined) {
-          destination = { y: document.documentElement.scrollHeight - innerHeight - translated.bottom };
+          destination = {
+            y: document.documentElement.scrollHeight - innerHeight - translated.bottom,
+          };
         }
         place(url, destination ?? {}, current && !restore);
       };
@@ -100,21 +111,38 @@ export function navigate(setup: () => void) {
     }
   }
 
-  document.addEventListener('click', event => {
-    if (event.defaultPrevented || event.button || event.metaKey || event.shiftKey || event.ctrlKey || event.altKey) return;
+  document.addEventListener('click', (event) => {
+    if (
+      event.defaultPrevented ||
+      event.button ||
+      event.metaKey ||
+      event.shiftKey ||
+      event.ctrlKey ||
+      event.altKey
+    )
+      return;
     const link = (event.target as Element).closest<HTMLAnchorElement>('a[href]');
-    if (!link || link.target || link.hasAttribute('download') || link.origin !== location.origin || !link.pathname.endsWith('/')) return;
+    if (
+      !link ||
+      link.target ||
+      link.hasAttribute('download') ||
+      link.origin !== location.origin ||
+      !link.pathname.endsWith('/')
+    )
+      return;
     event.preventDefault();
     const url = new URL(link.href);
     const language = link.hasAttribute('hreflang');
     if (language) url.hash = location.hash;
-    const query = link.matches('.match') ? document.querySelector<HTMLInputElement>('#search input')!.value : undefined;
+    const query = link.matches('.match')
+      ? document.querySelector<HTMLInputElement>('#search input')!.value
+      : undefined;
     const focus = link.closest('li')?.id;
     history.replaceState({ entry, y: scrollY, query, focus }, '');
     void visit(url, undefined, language);
   });
 
-  window.addEventListener('popstate', event => {
+  window.addEventListener('popstate', (event) => {
     entry = event.state?.entry ?? ++latest;
     const y = positions.get(entry) ?? event.state?.y;
     void visit(new URL(location.href), { ...event.state, y });

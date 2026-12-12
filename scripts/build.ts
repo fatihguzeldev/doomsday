@@ -8,7 +8,7 @@ import { timeline } from '../src/site/timeline.js';
 
 export function renderSite() {
   const models = locales.map(catalog);
-  const turkish = models.find(model => model.code === 'tr');
+  const turkish = models.find((model) => model.code === 'tr');
   if (!turkish) throw new Error('Legacy event URLs require the Turkish catalog');
 
   const files = new Map<string, string>();
@@ -31,7 +31,7 @@ export function renderSite() {
         summary: entry.summary,
         text: [
           ...entry.story.map(plainText),
-          ...Object.values(entry.notes).flatMap(n => [n.name, n.text]),
+          ...Object.values(entry.notes).flatMap((n) => [n.name, n.text]),
           ...(entry.searchYears ?? []),
         ].join(' '),
       });
@@ -41,15 +41,21 @@ export function renderSite() {
 
   for (const { id, title } of turkish.entries.values()) {
     const url = `${turkish.base}events/${id}/`;
-    files.set(`olay/${id}/index.html`, `<!doctype html>
+    files.set(
+      `olay/${id}/index.html`,
+      `<!doctype html>
 <html lang="tr">
 <head><meta charset="utf-8"><title>${escape(title)}</title><meta http-equiv="refresh" content="0; url=${url}"></head>
 <body><a href="${url}">${escape(title)}</a></body>
-</html>`);
+</html>`,
+    );
   }
 
-  const images = [...turkish.entries.values()].flatMap(entry =>
-    ['cover', ...entry.stills.map(still => still.name)].map(name => `events/${entry.id}/${name}.webp`));
+  const images = [...turkish.entries.values()].flatMap((entry) =>
+    ['cover', ...entry.stills.map((still) => still.name)].map(
+      (name) => `events/${entry.id}/${name}.webp`,
+    ),
+  );
   return { files, images, eventIds: [...turkish.entries.keys()] };
 }
 
@@ -80,5 +86,7 @@ async function publish({ files, images }: ReturnType<typeof renderSite>) {
 if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {
   const site = renderSite();
   if (!process.argv.includes('--check')) await publish(site);
-  console.log(`Validated ${site.eventIds.length} events in ${locales.length} languages (${site.files.size} files).`);
+  console.log(
+    `Validated ${site.eventIds.length} events in ${locales.length} languages (${site.files.size} files).`,
+  );
 }

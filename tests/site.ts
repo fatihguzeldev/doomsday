@@ -3,8 +3,9 @@ import { test } from 'node:test';
 import { renderSite } from '../scripts/build.js';
 import { escape, plainText, segments } from '../src/site/text.js';
 
-test('inline links preserve the reading text, punctuation, and suffixes', () => {
-  const paragraph = '[[@peggy-carter|Peggy Carter]], [[endgame|1970 ziyaretinde]]; [[@shield|S.H.I.E.L.D.]]’da.';
+await test('inline links preserve the reading text, punctuation, and suffixes', () => {
+  const paragraph =
+    '[[@peggy-carter|Peggy Carter]], [[endgame|1970 ziyaretinde]]; [[@shield|S.H.I.E.L.D.]]’da.';
   assert.deepEqual(segments(paragraph), [
     { target: '@peggy-carter', text: 'Peggy Carter' },
     { text: ', ' },
@@ -17,13 +18,22 @@ test('inline links preserve the reading text, punctuation, and suffixes', () => 
   assert.equal(escape('A & <B> "C"'), 'A &amp; &lt;B&gt; &quot;C&quot;');
 });
 
-test('malformed inline markers fail instead of appearing in the story', () => {
-  for (const marker of ['[[#scene|A]]', '[[#cover|A]]', '[[@|A]]', '[[#other|A]]', '[[endgame|]]', '[[endgame|A|B]]', '[[endgame|A', 'A]]']) {
+await test('malformed inline markers fail instead of appearing in the story', () => {
+  for (const marker of [
+    '[[#scene|A]]',
+    '[[#cover|A]]',
+    '[[@|A]]',
+    '[[#other|A]]',
+    '[[endgame|]]',
+    '[[endgame|A|B]]',
+    '[[endgame|A',
+    'A]]',
+  ]) {
     assert.throws(() => segments(marker), /Malformed link/);
   }
 });
 
-test('renders local timelines, stories, universe routes, search, and Turkish redirects', () => {
+await test('renders local timelines, stories, universe routes, search, and Turkish redirects', () => {
   const { files, eventIds } = renderSite();
   const file = (path: string) => {
     const content = files.get(path);
@@ -35,7 +45,10 @@ test('renders local timelines, stories, universe routes, search, and Turkish red
   assert.ok(style);
   for (const home of ['index.html', 'tr/index.html']) {
     assert.match(file(home), /<title>The Road to Doomsday<\/title>/);
-    assert.match(file(home), /<h1 lang="en" translate="no">\s*<span class="lead">The Road to<\/span>\s*<img [^>]*src="\/art\/doomsday\.webp"[^>]*alt="Doomsday"/);
+    assert.match(
+      file(home),
+      /<h1 lang="en" translate="no">\s*<span class="lead">The Road to<\/span>\s*<img [^>]*src="\/art\/doomsday\.webp"[^>]*alt="Doomsday"/,
+    );
   }
   assert.match(file('index.html'), /<html lang="en">/);
   assert.match(file('tr/index.html'), /<html lang="tr">/);
@@ -43,19 +56,31 @@ test('renders local timelines, stories, universe routes, search, and Turkish red
   assert.match(file('tr/universes/x-men/index.html'), /hreflang="en" href="\/universes\/x-men\/"/);
   assert.match(file('events/first-avenger/index.html'), /\/events\/first-avenger\/scene\.webp/);
   assert.match(file('tr/events/agent-carter/index.html'), /href="\/tr\/events\/first-avenger\/"/);
-  assert.doesNotMatch(file('tr/events/first-avenger/index.html'), /Endgame|Kaynaklar ve görseller|Görsel kaynakları|\/tr\/events\/avengers\//);
-  assert.match(file('tr/events/first-avenger/index.html'), /data-caption="Abraham Erskine" data-note="Almanya/);
+  assert.doesNotMatch(
+    file('tr/events/first-avenger/index.html'),
+    /Endgame|Kaynaklar ve görseller|Görsel kaynakları|\/tr\/events\/avengers\//,
+  );
+  assert.match(
+    file('tr/events/first-avenger/index.html'),
+    /data-caption="Abraham Erskine" data-note="Almanya/,
+  );
   assert.match(file('tr/index.html'), />Infinity War</);
-  assert.match(file('olay/first-avenger/index.html'), /http-equiv="refresh" content="0; url=\/tr\/events\/first-avenger\/"/);
+  assert.match(
+    file('olay/first-avenger/index.html'),
+    /http-equiv="refresh" content="0; url=\/tr\/events\/first-avenger\/"/,
+  );
 
   for (const base of ['', 'tr/']) {
     const search: Record<string, string>[] = JSON.parse(file(base + 'search.json'));
-    assert.deepEqual(search.map(entry => entry.id), eventIds);
+    assert.deepEqual(
+      search.map((entry) => entry.id),
+      eventIds,
+    );
     // A relative caption still needs to match a calendar year in search.
-    assert.match(search.find(entry => entry.id === 'thor')!.text, /\b2010\b/);
+    assert.match(search.find((entry) => entry.id === 'thor')!.text, /\b2010\b/);
     for (const entry of search) {
       assert.deepEqual(Object.keys(entry), ['id', 'title', 'period', 'world', 'summary', 'text']);
-      assert.ok(Object.values(entry).every(value => typeof value === 'string' && value.trim()));
+      assert.ok(Object.values(entry).every((value) => typeof value === 'string' && value.trim()));
       assert.doesNotMatch(entry.text, /\[\[|\]\]/);
       const html = file(`${base}events/${entry.id}/index.html`);
       const prose = html.split('<div class="prose">')[1].split('</div>')[0];
@@ -63,13 +88,18 @@ test('renders local timelines, stories, universe routes, search, and Turkish red
       assert.match(prose, /data-preview="\/guide\/[a-z0-9-]+\.webp"[^>]+data-note="[^"]+"/);
       assert.match(prose, /<figure><img [^>]*width="[1-9]\d+" height="[1-9]\d+"/);
       for (const [, target] of prose.matchAll(/href="\/(?:tr\/)?events\/([a-z0-9-]+)\/"/g)) {
-        assert.ok(eventIds.slice(0, eventIds.indexOf(entry.id)).includes(target), `${entry.id} → ${target}`);
+        assert.ok(
+          eventIds.slice(0, eventIds.indexOf(entry.id)).includes(target),
+          `${entry.id} → ${target}`,
+        );
       }
     }
   }
   assert.notEqual(
-    JSON.parse(file('search.json')).find((entry: { id: string }) => entry.id === 'first-avenger').text,
-    JSON.parse(file('tr/search.json')).find((entry: { id: string }) => entry.id === 'first-avenger').text,
+    JSON.parse(file('search.json')).find((entry: { id: string }) => entry.id === 'first-avenger')
+      .text,
+    JSON.parse(file('tr/search.json')).find((entry: { id: string }) => entry.id === 'first-avenger')
+      .text,
   );
 
   for (const [path, html] of files) {
@@ -91,19 +121,21 @@ test('renders local timelines, stories, universe routes, search, and Turkish red
   }
 });
 
-test('translations keep the same reading anchors, notes and scene breaks', () => {
+await test('translations keep the same reading anchors, notes and scene breaks', () => {
   const { files, eventIds, images } = renderSite();
   function article(path: string) {
     const html = files.get(path)!;
     const prose = html.split('<div class="prose">')[1].split('</div>')[0];
-    const breaks = [...prose.matchAll(/<p id="(p-\d+)"|<img src="\/(events\/[^"]+)"/g)]
-      .map(([, anchor, image]) => {
+    const breaks = [...prose.matchAll(/<p id="(p-\d+)"|<img src="\/(events\/[^"]+)"/g)].map(
+      ([, anchor, image]) => {
         if (image) assert.ok(images.includes(image), image);
         return anchor ?? image;
-      });
+      },
+    );
     // Switching language restores a paragraph. Its references should travel with it.
     const previews = [...prose.matchAll(/<p id="p-\d+">(.*?)<\/p>/gs)].map(([, paragraph]) =>
-      [...paragraph.matchAll(/data-preview="([^"]+)"/g)].map(m => m[1]).sort());
+      [...paragraph.matchAll(/data-preview="([^"]+)"/g)].map((m) => m[1]).sort(),
+    );
     return { breaks, previews };
   }
   for (const id of eventIds) {
@@ -111,9 +143,12 @@ test('translations keep the same reading anchors, notes and scene breaks', () =>
     assert.deepEqual(article('tr/' + path), article(path), id);
   }
   assert.deepEqual(article('events/encore/index.html').breaks, [
-    'p-1', 'events/encore/scene.webp',
-    'p-2', 'events/encore/extra.webp',
-    'p-3', 'events/encore/closing.webp',
+    'p-1',
+    'events/encore/scene.webp',
+    'p-2',
+    'events/encore/extra.webp',
+    'p-3',
+    'events/encore/closing.webp',
     'p-4',
   ]);
 });

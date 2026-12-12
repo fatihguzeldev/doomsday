@@ -36,8 +36,9 @@ export function setupReading() {
     if (!remember || scrollY < 40) return;
     // A paragraph survives a change of language or screen size. Pixel offsets don't.
     const line = readingLine();
-    const current = paragraphs.find(p => p.getBoundingClientRect().bottom > line) ?? paragraphs.at(-1)!;
-    if (current.id === last || current.getBoundingClientRect().top > innerHeight * .7) return;
+    const current =
+      paragraphs.find((p) => p.getBoundingClientRect().bottom > line) ?? paragraphs.at(-1)!;
+    if (current.id === last || current.getBoundingClientRect().top > innerHeight * 0.7) return;
     last = current.id;
     try {
       localStorage.setItem(key, article.dataset.event + '#' + last);

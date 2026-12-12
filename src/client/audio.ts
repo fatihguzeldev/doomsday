@@ -4,11 +4,15 @@ const positionKey = 'doomsday.audio';
 const preferenceKey = 'doomsday.music';
 let enabled = true;
 let needsGesture = false;
-score.volume = .55;
+score.volume = 0.55;
 
 export function syncAudio() {
   const control = document.querySelector<HTMLButtonElement>('[data-music]')!;
-  const label = score.error ? control.dataset.error : score.paused ? control.dataset.play : control.dataset.pause;
+  const label = score.error
+    ? control.dataset.error
+    : score.paused
+      ? control.dataset.play
+      : control.dataset.pause;
   control.setAttribute('aria-pressed', String(!score.paused && !score.error));
   control.setAttribute('aria-label', label!);
   control.title = label!;
@@ -33,7 +37,9 @@ function onInteraction(event: Event) {
     enabled = score.paused;
     try {
       localStorage.setItem(preferenceKey, String(enabled));
-    } catch { /* Keep the choice in this document. */ }
+    } catch {
+      /* Keep the choice in this document. */
+    }
     if (enabled) void play();
     else score.pause();
   } else if (needsGesture && enabled && score.paused && event.isTrusted) {
@@ -46,23 +52,29 @@ for (const type of ['click', 'keydown', 'touchend']) document.addEventListener(t
 function remember() {
   try {
     sessionStorage.setItem(positionKey, String(score.currentTime));
-  } catch { /* Storage may be unavailable. */ }
+  } catch {
+    /* Storage may be unavailable. */
+  }
 }
 
 function restore() {
   try {
     enabled = localStorage.getItem(preferenceKey) !== 'false';
-  } catch { /* Storage may be unavailable. */ }
+  } catch {
+    /* Storage may be unavailable. */
+  }
   try {
     const position = Number(sessionStorage.getItem(positionKey));
     if (Number.isFinite(position) && position > 0) score.currentTime = position;
-  } catch { /* Playback can start without a saved position. */ }
+  } catch {
+    /* Playback can start without a saved position. */
+  }
   if (!enabled) score.pause();
   else if (score.paused) void play();
 }
 
 window.addEventListener('pagehide', remember);
-window.addEventListener('pageshow', event => {
+window.addEventListener('pageshow', (event) => {
   if (event.persisted) restore();
 });
 restore();

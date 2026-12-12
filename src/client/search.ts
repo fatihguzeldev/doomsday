@@ -5,7 +5,7 @@ const fields = ['id', 'title', 'period', 'world', 'summary', 'text'] as const;
 function validate(record: unknown): record is SearchRecord {
   if (!record || typeof record !== 'object') return false;
   const row = record as Partial<SearchRecord>;
-  return fields.every(field => typeof row[field] === 'string') && /^[a-z0-9-]+$/.test(row.id!);
+  return fields.every((field) => typeof row[field] === 'string') && /^[a-z0-9-]+$/.test(row.id!);
 }
 
 export function setupSearch(): void {
@@ -72,8 +72,11 @@ export function setupSearch(): void {
     results.replaceChildren(...options);
     results.parentElement!.scrollTop = 0;
     input.setAttribute('aria-expanded', String(options.length > 0));
-    status.textContent = matches.length ? `${status.dataset.results} (${matches.length})`
-      : input.value.trim() ? status.dataset.none! : '';
+    status.textContent = matches.length
+      ? `${status.dataset.results} (${matches.length})`
+      : input.value.trim()
+        ? status.dataset.none!
+        : '';
   }
 
   const load = async () => {
@@ -87,7 +90,8 @@ export function setupSearch(): void {
       const response = await fetch(indexUrl, { signal: current.signal });
       if (!response.ok) throw new Error(String(response.status));
       const records: unknown = await response.json();
-      if (!Array.isArray(records) || !records.every(validate)) throw new Error('Invalid search index');
+      if (!Array.isArray(records) || !records.every(validate))
+        throw new Error('Invalid search index');
       if (current.signal.aborted || !dialog.open || !dialog.isConnected) return;
       index = indexSearch(records);
       render();
@@ -135,33 +139,45 @@ export function setupSearch(): void {
     clear.hidden = !input.value;
     render();
   });
-  dialog.addEventListener('cancel', event => {
+  dialog.addEventListener('cancel', (event) => {
     event.preventDefault();
     closeSearch();
   });
-  dialog.addEventListener('click', event => {
+  dialog.addEventListener('click', (event) => {
     if (event.target === dialog) {
       const { left, right, top, bottom } = dialog.getBoundingClientRect();
-      if (event.clientX < left || event.clientX >= right || event.clientY < top || event.clientY >= bottom) {
+      if (
+        event.clientX < left ||
+        event.clientX >= right ||
+        event.clientY < top ||
+        event.clientY >= bottom
+      ) {
         closeSearch();
       }
-    } else if (event.button === 0 && !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey &&
-      (event.target as Element).closest('.match')) {
+    } else if (
+      event.button === 0 &&
+      !event.ctrlKey &&
+      !event.metaKey &&
+      !event.shiftKey &&
+      !event.altKey &&
+      (event.target as Element).closest('.match')
+    ) {
       closeSearch();
     }
   });
-  dialog.addEventListener('keydown', event => {
+  dialog.addEventListener('keydown', (event) => {
     if (event.key === 'Escape') {
       event.preventDefault();
       event.stopPropagation();
       closeSearch();
     }
   });
-  input.addEventListener('keydown', event => {
+  input.addEventListener('keydown', (event) => {
     if (event.isComposing || !options.length) return;
     if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
       event.preventDefault();
-      const next = event.key === 'ArrowDown' ? active + 1 : active < 0 ? options.length - 1 : active - 1;
+      const next =
+        event.key === 'ArrowDown' ? active + 1 : active < 0 ? options.length - 1 : active - 1;
       select((next + options.length) % options.length);
     } else if (event.key === 'Enter') {
       event.preventDefault();

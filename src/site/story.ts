@@ -4,40 +4,50 @@ import { icon } from './icons.js';
 import { escape as e, segments } from './text.js';
 
 function paragraph(model: Catalog, entry: Entry, text: string) {
-  return segments(text).map(({ text, target }) => {
-    if (!target) return e(text);
-    if (target.startsWith('@')) {
-      const slug = target.slice(1);
-      const note = entry.notes[slug];
-      const image = `/guide/${slug}.webp`;
-      return `<a href="${image}" class="reference photo" data-preview="${image}"
+  return segments(text)
+    .map(({ text, target }) => {
+      if (!target) return e(text);
+      if (target.startsWith('@')) {
+        const slug = target.slice(1);
+        const note = entry.notes[slug];
+        const image = `/guide/${slug}.webp`;
+        return `<a href="${image}" class="reference photo" data-preview="${image}"
         data-caption="${e(note.name)}" data-note="${e(note.text)}" aria-label="${e(text)}, ${e(model.ui.preview)}">${e(text)}</a>`;
-    }
-    const other = model.entries.get(target)!;
-    return `<a class="reference" href="${model.base}events/${target}/" data-preview="/events/${target}/cover.webp"
+      }
+      const other = model.entries.get(target)!;
+      return `<a class="reference" href="${model.base}events/${target}/" data-preview="/events/${target}/cover.webp"
       data-caption="${e(other.title)}" data-note="${e(other.summary)}" data-alt="${e(other.coverAlt)}">${e(text)}</a>`;
-  }).join('');
+    })
+    .join('');
 }
 
-function turnPage({ui,base,entries}: Catalog, id: string) {
+function turnPage({ ui, base, entries }: Catalog, id: string) {
   const order = Array.from(entries.values());
-  const index = order.findIndex(story => story.id === id);
-  const prev = order[index-1];
-  const next = order[index+1];
+  const index = order.findIndex((story) => story.id === id);
+  const prev = order[index - 1];
+  const next = order[index + 1];
   return `<nav class="turn">
     ${prev ? `<a class="prev" href="${base}events/${prev.id}/">${icon('back')} ${e(ui.previous)}</a>` : ''}
-    ${next ? `<a class="next" href="${base}events/${next.id}/">
+    ${
+      next
+        ? `<a class="next" href="${base}events/${next.id}/">
       <img src="/events/${next.id}/cover.webp" alt="" loading="lazy">
       <span><small>${e(ui.next)}</small>${e(next.title)}</span> ${icon('next')}</a>`
-      : `<a class="next" href="${e(ui.trailerUrl)}" target="_blank" rel="noopener noreferrer">${e(ui.trailer)} ${icon('external')}</a>`}
+        : `<a class="next" href="${e(ui.trailerUrl)}" target="_blank" rel="noopener noreferrer">${e(ui.trailer)} ${icon('external')}</a>`
+    }
   </nav>`;
 }
 
 export function storyPage(model: Catalog, entry: Entry) {
-  const {ui, base} = model;
-  const {id, world, title, stills} = entry;
-  const [x,y] = entry.cover.focal ?? [50,32];
-  return page(model, `events/${id}/`, title, entry.summary, `
+  const { ui, base } = model;
+  const { id, world, title, stills } = entry;
+  const [x, y] = entry.cover.focal ?? [50, 32];
+  return page(
+    model,
+    `events/${id}/`,
+    title,
+    entry.summary,
+    `
     <article lang="${entry.lang}" data-event="${id}" aria-label="${e(title)} (${e(ui.types[entry.type])})">
       <div class="still${entry.cover.fit ? ' poster' : ''}" style="--focal:${x}% ${y}%">
         <img src="/events/${id}/cover.webp" alt="${e(entry.coverAlt)}" fetchpriority="high">
@@ -53,14 +63,20 @@ export function storyPage(model: Catalog, entry: Entry) {
         <h1>${e(title)}</h1>
         <p class="period">${e(entry.period)}</p>
         <div class="prose">
-          ${entry.story.map((p,i) => {
-            const still = stills.find(image => image.after === i+1);
-            const prose = `<p id="p-${i+1}">${paragraph(model,entry,p)}</p>`;
-            return still ? prose + `<figure><img src="/events/${id}/${still.name}.webp" alt="${e(still.alt)}"
-              loading="lazy" width="${still.width}" height="${still.height}"></figure>` : prose;
-          }).join('')}
+          ${entry.story
+            .map((p, i) => {
+              const still = stills.find((image) => image.after === i + 1);
+              const prose = `<p id="p-${i + 1}">${paragraph(model, entry, p)}</p>`;
+              return still
+                ? prose +
+                    `<figure><img src="/events/${id}/${still.name}.webp" alt="${e(still.alt)}"
+              loading="lazy" width="${still.width}" height="${still.height}"></figure>`
+                : prose;
+            })
+            .join('')}
         </div>
-        ${turnPage(model,id)}
+        ${turnPage(model, id)}
       </div>
-    </article>`);
+    </article>`,
+  );
 }

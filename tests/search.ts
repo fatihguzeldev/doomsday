@@ -1,11 +1,21 @@
 import assert from 'node:assert/strict';
 import { indexSearch, rankSearch, type SearchRecord } from '../src/client/rank.js';
 
-const fixture = (id: string, title: string, text = '', period = '', world = ''): SearchRecord =>
-  ({ id, title, text, period, world, summary: '' });
+const fixture = (id: string, title: string, text = '', period = '', world = ''): SearchRecord => ({
+  id,
+  title,
+  text,
+  period,
+  world,
+  summary: '',
+});
 
 const index = indexSearch([
-  fixture('text', 'Avengers: Endgame', 'WandaVision uzun bir kışın ardından Westview’de geçer. X-Men ve Loki burada anılır.'),
+  fixture(
+    'text',
+    'Avengers: Endgame',
+    'WandaVision uzun bir kışın ardından Westview’de geçer. X-Men ve Loki burada anılır.',
+  ),
   fixture('loki-2', 'Loki Season 2', 'Victor Timely ile zaman yolculuğu.'),
   fixture('x-men', 'X-Men'),
   fixture('x2', 'X2: X-Men United', '', '', 'X-Men'),
@@ -16,7 +26,7 @@ const index = indexSearch([
   fixture('avengers', 'The Avengers'),
   fixture('thor', 'Thor', 'Ordinary men witness what happened in New Mexico.'),
 ]);
-const ids = (query: string) => rankSearch(index, query).map(hit => hit.id);
+const ids = (query: string) => rankSearch(index, query).map((hit) => hit.id);
 
 assert.deepEqual(ids('Avengers'), ['avengers', 'text']);
 assert.deepEqual(ids('Loki'), ['loki-1', 'loki-2', 'text']);
