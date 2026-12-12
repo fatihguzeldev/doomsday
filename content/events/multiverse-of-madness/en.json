@@ -3,12 +3,12 @@
   "period": "After Wanda lifts the spell",
   "summary": "America Chavez can open portals between universes. Strange helps her find out who sent the creatures hunting her.",
   "story": [
-    "[[@stephen-strange|Doctor Strange]] and [[@wong|Wong]] rescue [[@america-chavez|America Chavez]] from a creature in New York. Strange asks [[@wanda-westview|Wanda]] for help identifying the runes on its body.",
+    "[[@stephen-strange|Doctor Strange]] and [[@wong|Wong]] rescue [[@america-chavez|America Chavez]] from a creature. Strange asks [[@wanda-westview|Wanda]] for help identifying the runes on its body.",
     "Wanda sent the creature. She wants America’s power so she can live with the sons [[wandavision|she lost in Westview]] in another universe. Taking that power would kill America, so Strange shelters her at Kamar-Taj.",
     "When Wanda attacks, the two escape to Earth-838. The Illuminati, a council that includes [[@reed-838|Reed Richards]] and [[@charles-xavier|Professor Xavier]], question Strange. Their own Strange caused an incursion, a collision between two universes that destroyed one of them.",
     "Using a spell from the [[@darkhold|Darkhold]], Wanda takes over her counterpart’s body and kills most of the council. Strange uses the same spell to reach America through the body of a dead version of himself.",
     "America opens a portal to Billy and Tommy’s home. Seeing how frightened the boys are of her, Wanda lets them go. She destroys the temple on Mount Wundagore and every copy of the Darkhold.",
-    "Back in New York, Strange develops a third eye. [[@clea|Clea]] tells him he’s caused an incursion. They enter the Dark Dimension together to stop it."
+    "Back in his own universe, Strange develops a third eye. [[@clea|Clea]] tells him he’s caused an incursion. They enter the Dark Dimension together to stop it."
   ],
   "coverAlt": "Stephen Strange casts a spell to protect America Chavez in New York.",
   "sceneAlt": "Wanda levitates in meditation above a ring of candles.",
@@ -43,7 +43,7 @@
     },
     "clea": {
       "name": "Clea",
-      "text": "A sorceress who tracks Strange down in New York and cuts a passage into the Dark Dimension."
+      "text": "A sorceress who can open a passage to the Dark Dimension."
     },
     "charles-xavier": {
       "name": "Charles Xavier (Professor X)",

@@ -1,9 +1,9 @@
 {
   "title": "Marvel One-Shot: Agent Carter",
-  "period": "Peggy’s first year after the war",
+  "period": "A year after Steve disappeared",
   "summary": "Assigned to desk duty after the war, Peggy Carter takes a call reporting the location of Zodiac.",
   "story": [
-    "A year after [[first-avenger|Steve Rogers disappears]], [[@peggy-carter|Peggy Carter]] still works at the Strategic Scientific Reserve. Her boss, [[@john-flynn|John Flynn]], assigns fieldwork to the men and keeps Peggy at a desk breaking codes.",
+    "In 1946, [[@peggy-carter|Peggy Carter]] is still at the Strategic Scientific Reserve. Despite [[first-avenger|her wartime service alongside Steve Rogers]], her boss [[@john-flynn|John Flynn]] keeps her at a desk breaking codes while the men go on missions.",
     "Alone in the office one evening, Peggy takes a tip about the location of a substance called Zodiac. The operation calls for three to five agents. Peggy retrieves Zodiac on her own.",
     "The next morning Flynn is reprimanding her for going without authorization when [[@howard-stark|Howard Stark]] calls. He wants Peggy to run the newly formed [[@shield|S.H.I.E.L.D.]] with him."
   ],
@@ -20,7 +20,7 @@
     },
     "john-flynn": {
       "name": "John Flynn",
-      "text": "Peggy’s supervisor in New York discounts her wartime field experience when assigning missions."
+      "text": "Peggy’s supervisor at the Strategic Scientific Reserve. He decides which agents to send into the field."
     },
     "howard-stark": {
       "name": "Howard Stark",

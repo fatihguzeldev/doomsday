@@ -1,9 +1,9 @@
 {
   "title": "Marvel One-Shot: Agent Carter",
-  "period": "Savaşın ardından Peggy’nin ilk yılı",
+  "period": "Steve’in kayboluşundan bir yıl sonra",
   "summary": "Savaşın ardından masa başına çekilen Peggy Carter, Zodiac’ın yerini bildiren bir telefon alır.",
   "story": [
-    "[[first-avenger|Steve Rogers’ın kaybolmasından]] bir yıl sonra [[@peggy-carter|Peggy Carter]] hâlâ Strategic Scientific Reserve’de çalışır. Amiri [[@john-flynn|John Flynn]] saha görevlerini erkek ajanlara verirken Peggy ofiste şifre çözer.",
+    "1946’da [[@peggy-carter|Peggy Carter]] hâlâ Strategic Scientific Reserve’de çalışır. Savaşta [[first-avenger|Steve Rogers’la birlikte sahaya çıkan]] Peggy artık ofiste şifre çözer. Amiri [[@john-flynn|John Flynn]] saha görevlerini erkek ajanlara verir.",
     "Bir akşam ofiste yalnızken Zodiac adlı maddenin yerini öğrenir. Normalde üç ila beş ajanın katılacağı operasyonu tek başına tamamlayıp Zodiac’ı ele geçirir.",
     "Ertesi sabah Flynn, Peggy’yi izinsiz göreve çıktığı için azarlarken [[@howard-stark|Howard Stark]] arar. Peggy’den yeni kurulan [[@shield|S.H.I.E.L.D.]]’ı kendisiyle birlikte yönetmesini ister."
   ],
@@ -20,7 +20,7 @@
     },
     "john-flynn": {
       "name": "John Flynn",
-      "text": "Peggy’nin New York’taki birim amiri. Savaşta sahada edindiği deneyime rağmen Peggy’yi operasyonlara göndermiyor."
+      "text": "Strategic Scientific Reserve’de Peggy’nin amiri. Operasyonlara hangi ajanların katılacağına o karar verir."
     },
     "howard-stark": {
       "name": "Howard Stark",

@@ -3,12 +3,12 @@
   "period": "Wanda büyüyü bozduktan sonra",
   "summary": "America Chavez evrenler arasında geçit açabiliyor. Peşindeki yaratıkları kimin gönderdiğini öğrenmek için Strange’den yardım ister.",
   "story": [
-    "New York’ta [[@stephen-strange|Doctor Strange]] ve [[@wong|Wong]], [[@america-chavez|America Chavez]]’i bir yaratıktan kurtarır. Strange, yaratığın üzerindeki büyü işaretlerini araştırmak için [[@wanda-westview|Wanda]]’ya danışır.",
+    "[[@stephen-strange|Doctor Strange]] ve [[@wong|Wong]], [[@america-chavez|America Chavez]]’i bir yaratıktan kurtarır. Strange, yaratığın üzerindeki büyü işaretlerini araştırmak için [[@wanda-westview|Wanda]]’ya danışır.",
     "Yaratığı Wanda göndermiştir. Başka bir evrende [[wandavision|Westview’de kaybettiği oğullarıyla]] yaşayabilmek için America’nın gücünü almak ister. Bu işlem America’yı öldüreceği için Strange onu Kamar-Taj’da korumaya alır.",
     "Wanda saldırınca ikisi Earth-838’e kaçar. Burada [[@reed-838|Reed Richards]] ve [[@charles-xavier|Profesör Xavier]]’ın da üye olduğu Illuminati, Strange’i sorgular. Kendi evrenlerindeki Strange bir incursion’a yol açmıştır. İki evren çarpışmış ve biri yok olmuştur.",
     "Wanda, [[@darkhold|Darkhold]]’daki bir büyüyle Earth-838’deki bedenini kontrol eder ve kurulun çoğunu öldürür. Strange de aynı büyüyü ölmüş bir versiyonunun bedeninde kullanarak America’ya ulaşır.",
     "America, Billy ve Tommy’nin yaşadığı eve bir geçit açar. Çocukların kendisinden korktuğunu gören Wanda, America’nın gücünü almaktan vazgeçer. Wundagore’daki tapınağı ve Darkhold’un bütün kopyalarını yok eder.",
-    "New York’ta Strange’in alnında üçüncü bir göz açılır. [[@clea|Clea]], Strange’in bir incursion’a yol açtığını söyler. İkisi bunu durdurmak için Dark Dimension’a geçer."
+    "Kendi evrenine dönen Strange’in alnında üçüncü bir göz açılır. [[@clea|Clea]], Strange’in bir incursion’a yol açtığını söyler. İkisi bunu durdurmak için Dark Dimension’a geçer."
   ],
   "coverAlt": "Stephen Strange, New York’ta America Chavez’i korumak için büyü yapıyor.",
   "sceneAlt": "Wanda, mumların üzerinde havada durarak meditasyon yapıyor.",
@@ -43,7 +43,7 @@
     },
     "clea": {
       "name": "Clea",
-      "text": "New York’ta Strange’i bulup Dark Dimension’a geçit açan büyücü."
+      "text": "Dark Dimension’a geçit açabilen büyücü."
     },
     "charles-xavier": {
       "name": "Charles Xavier (Professor X)",
