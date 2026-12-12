@@ -1,6 +1,6 @@
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { segments } from './text.js';
-import english from '../../content/locales/en.json' with { type: 'json' };
+import english from '../../locales/en/ui.json' with { type: 'json' };
 
 export type UI = typeof english;
 export type World = keyof UI['worlds'];
@@ -65,13 +65,14 @@ function checkFields(reference: object, value: object, path: string) {
   }
 }
 
-export const locales = readdirSync('content/locales')
-  .filter((file) => file.endsWith('.json'))
+export const locales = readdirSync('locales', { withFileTypes: true })
+  .filter((item) => item.isDirectory())
+  .map((item) => item.name)
   .sort()
-  .map((file) => {
-    const code = file.slice(0, -5);
+  .map((code) => {
+    const file = `locales/${code}/ui.json`;
     if (!/^[a-z]{2,3}(-[a-z0-9]+)*$/.test(code)) throw new Error(`Invalid language: ${code}`);
-    const ui = read<UI>('content/locales/' + file);
+    const ui = read<UI>(file);
     checkFields(english, ui, file);
     if (new URL(ui.trailerUrl).protocol !== 'https:') throw new Error(file);
     return { code, base: code === 'en' ? '/' : `/${code}/`, ui };
@@ -151,11 +152,11 @@ export function catalog(locale: Locale): Catalog {
         ) {
           throw new Error(`Invalid search years: ${dir}`);
         }
-        const lang =
-          locale.code === 'tr' || existsSync(dir + locale.code + '.json') ? locale.code : 'en';
-        const copy = read<Story>(dir + lang + '.json');
+        const path = (lang: string) => `locales/${lang}/stories/${id}.json`;
+        const lang = locale.code === 'tr' || existsSync(path(locale.code)) ? locale.code : 'en';
+        const copy = read<Story>(path(lang));
         for (const key of ['title', 'period', 'summary', 'coverAlt', 'sceneAlt'] as const) {
-          if (!copy[key]?.trim()) throw new Error(`Missing ${dir}${lang}.${key}`);
+          if (!copy[key]?.trim()) throw new Error(`Missing ${path(lang)}.${key}`);
         }
         if (
           !copy.story ||
@@ -163,7 +164,7 @@ export function catalog(locale: Locale): Catalog {
           copy.story.some((text) => !text.trim()) ||
           !locale.ui.types[meta.type]
         ) {
-          throw new Error(`Invalid story: ${dir}${lang}`);
+          throw new Error(`Invalid story: ${path(lang)}`);
         }
         if (!statSync(dir + 'cover.webp').size) throw new Error(dir + 'cover');
         const stills = readStills(dir, copy);
@@ -181,14 +182,14 @@ export function catalog(locale: Locale): Catalog {
           copy.sourceLabels?.length !== meta.sources.length ||
           copy.sourceLabels.some((label) => !label.trim())
         ) {
-          throw new Error(`Missing credit: ${dir}${lang}`);
+          throw new Error(`Missing credit: ${path(lang)}`);
         }
         for (const source of [meta.cover, ...stills, ...meta.sources]) {
           if (new URL(source.url).protocol !== 'https:') {
             throw new Error(`Invalid credit: ${dir}`);
           }
         }
-        checkStory(copy, entries, dir + lang);
+        checkStory(copy, entries, path(lang));
         entries.set(id, { ...meta, ...copy, id, lang, stills, world, chapter });
       }
     }
