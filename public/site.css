@@ -54,7 +54,8 @@ main:focus { outline: none }
   align-items: center;
 }
 .topbar { height: var(--bar); gap: clamp(32px, 4vw, 70px); font-size: 15px; font-weight: 650 }
-.brand img { width: 132px }
+.brand { display: grid; place-items: center; min-width: 44px; min-height: 44px }
+.brand img { width: auto; height: clamp(38px, calc(var(--bar) - 32px), 50px) }
 .main-nav { gap: 35px }
 .main-nav > a, .topbar summary, .tools button { min-height: 44px; transition: color .22s }
 .main-nav > a { display: grid; align-items: center }
@@ -346,7 +347,6 @@ footer a:hover, footer summary:hover { color: var(--white) }
 }
 @media (max-width: 900px) {
   :root { --bar: 72px; --pad: 4vw }
-  .brand img { width: 104px }
   .topbar { gap: 24px; font-size: 14px }
   .main-nav { gap: 22px }
   .tools { gap: 12px }
@@ -384,7 +384,6 @@ footer a:hover, footer summary:hover { color: var(--white) }
   .main-nav > a, .tools .languages svg:first-child { display: none }
   .tools { gap: 8px; font-size: 13px }
   .tools .find { margin-right: -9px }
-  .brand img { width: 86px }
   .topbar summary { gap: 4px }
   .topbar details { position: static }
   .dropdown { top: var(--bar); right: var(--pad) }
@@ -416,7 +415,6 @@ footer a:hover, footer summary:hover { color: var(--white) }
 }
 @media (max-width: 400px) {
   .tools { gap: 3px }
-  .brand img { width: 75px }
   .topbar { gap: 10px }
   .tools button { width: 39px }
 }

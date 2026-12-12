@@ -10,7 +10,7 @@ function header({ base, code, ui }: Catalog, route: string) {
   }).join('');
   return `<header class="mast">
     <div class="shell topbar">
-      <a class="brand" href="${base}" aria-label="${e(ui.home)}"><img src="/art/avengers.webp" alt="Avengers: Doomsday"></a>
+      <a class="brand" href="${base}" aria-label="${e(ui.home)}"><img src="/art/avengers.svg" alt="Avengers"></a>
       <nav class="main-nav" aria-label="${e(ui.home)}">
         <a href="${base}#timeline">${e(ui.timeline)}</a>
         <details class="world-picker">
@@ -65,7 +65,7 @@ export function page(model: Catalog, route: string, title: string, description: 
   <meta name="theme-color" content="#080b0b">
   ${locales.map(l => `<link rel="alternate" hreflang="${l.code}" href="${l.base}${route}">`).join('\n  ')}
   <link rel="alternate" hreflang="x-default" href="/${route}">
-  <link rel="icon" href="/art/avengers.webp">
+  <link rel="icon" type="image/svg+xml" href="/art/avengers.svg">
   <link rel="preload" href="/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/fonts/fonts.css">
   <link rel="stylesheet" href="/site.css">
